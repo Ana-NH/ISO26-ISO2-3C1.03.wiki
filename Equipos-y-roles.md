@@ -1,1 +1,10 @@
-Quién es quién y quién coordina
+# Equipo de trabajo y roles (Grupo 3C1.03)
+
+| Nombre y Apellidos | Usuario de GitHub | Rol principal |
+| :--- | :--- | :--- |
+| Ana Navamuel Hazas | @Ana-NH | Coordinadora del proyecto / Ingeniería y Revisión |
+| María Ramos Campaya | maria.ramos16@alu.uclm.es | Equipo de Análisis, Diseño y Desarrollo |
+| Adriana Rodríguez Delgado | adrianapatricia.rodriguez1@alu.uclm.es | Equipo de Análisis, Diseño y Desarrollo |
+| Cristina Rodríguez Sánchez-Gil | @[usuario3] | Equipo de Análisis, Diseño y Desarrollo |
+| Lucía Villoldo Jiménez | lucia.villoldo1@alu.uclm.es | Equipo de Análisis, Diseño y Desarrollo |
+| Celia Zarcero de la Morena | celia.zarcero1@alu.uclm.es | Equipo de Análisis, Diseño y Desarrollo |
