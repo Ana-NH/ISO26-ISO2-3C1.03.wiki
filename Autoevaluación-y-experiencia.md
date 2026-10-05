@@ -5,11 +5,17 @@ Espacio reservado para la valoración personal y autocrítica constructiva de ca
 ## Ana Navamuel Hazas
 *(Se completará al finalizar el desarrollo del proyecto)*
 
-## [Nombre Compañero 2]
+## [María Ramos Campaya]
 *(Se completará al finalizar el desarrollo del proyecto)*
 
-## [Nombre Compañero 3]
+## [Adriana Rodríguez Delgado]
 *(Se completará al finalizar el desarrollo del proyecto)*
 
-## [Nombre Compañero 4]
+## [Cristina Rodríguez Sánchez-Gil]
+*(Se completará al finalizar el desarrollo del proyecto)*
+
+## [Lucía Villoldo Jiménez]
+*(Se completará al finalizar el desarrollo del proyecto)*
+
+## [Celia Zarcero de la Morena]
 *(Se completará al finalizar el desarrollo del proyecto)*
