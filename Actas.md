@@ -53,6 +53,6 @@
 
 **Compromisos y tareas (Issues asociados):**
 
-* Ejecución y resolución del Issue #12 ("Estructura Maven del proyecto") trabajando bajo la rama `feature/estructura-maven`.
+* Ejecución y resolución del Issue #5 ("Estructura Maven del proyecto") trabajando bajo la rama `feature/estructura-maven`.
 * Actualización del archivo `.gitignore` para excluir las carpetas compiladas `target/`.
-* Incorporar la decisión D-002 al archivo `DECISIONS.md`, abrir el Pull Request hacia `develop` con cierre automático del Issue (`Closes #12`), y realizar el *Merge* tras la aprobación por pares y validación del servidor de CI.
+* Incorporar la decisión D-002 al archivo `DECISIONS.md`, abrir el Pull Request hacia `develop` con cierre automático del Issue (`Closes #5`), y realizar el *Merge* tras la aprobación por pares y validación del servidor de CI.
