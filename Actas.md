@@ -34,3 +34,25 @@
 ### Compromisos y tareas (Issues asociados):
 - Subir la tabla de requisitos funcionales y los dos diagramas a la página de *Requisitos y casos de uso* de la Wiki.
 - Subir la tabla de priorización de fases a la página de *Planificación* de la Wiki y dar por cerrada la Iteración 0.
+
+**Acta 03 - 19/10/2026 (Configuración de Maven e Integración Continua - Práctica S.02)**
+
+**Asistentes:** Todo el equipo del grupo 3C1.03.
+
+**Orden del día:**
+
+1. Creación de la estructura base del proyecto con Apache Maven.
+2. Configuración de la integración continua (CI) mediante GitHub Actions.
+3. Resolución de incidencias de entorno local relativas a las versiones del JDK.
+
+**Decisiones tomadas (enlazadas a DECISIONS.md):**
+
+* Se establece una arquitectura Maven multimódulo (Decisión D-002) con un `pom.xml` padre (`radiodiagnostico`) que centraliza la herencia de dependencias, y dos módulos independientes (`servidor` y `cliente`).
+* Se fuerza el uso estricto de Java 21 (`maven.compiler.release`) en las propiedades del POM padre y en los *runners* de GitHub Actions para unificar el entorno de construcción de todo el equipo.
+* Se aprueba la automatización de la integración continua desplegando el *workflow* `maven.yml`, requiriendo que la construcción y los tests (`mvn -B verify`) pasen en verde antes de aprobar cualquier Pull Request hacia `main` o `develop`.
+
+**Compromisos y tareas (Issues asociados):**
+
+* Ejecución y resolución del Issue #12 ("Estructura Maven del proyecto") trabajando bajo la rama `feature/estructura-maven`.
+* Actualización del archivo `.gitignore` para excluir las carpetas compiladas `target/`.
+* Incorporar la decisión D-002 al archivo `DECISIONS.md`, abrir el Pull Request hacia `develop` con cierre automático del Issue (`Closes #12`), y realizar el *Merge* tras la aprobación por pares y validación del servidor de CI.
