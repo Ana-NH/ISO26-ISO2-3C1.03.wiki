@@ -14,8 +14,8 @@ En este repositorio tiene el desarrollo del sistema pedido en el enunciado y des
 
 Toda la documentación técnica y de gestión está estructurada en los siguientes apartados:
 
-### ⚙️ 1. Definición y Planificación
-*   **[Requisitos y casos de uso](Requisitos-y-casos-de-uso):** Inventario de Requisitos Funcionales, identificación de actores (humanos y sistemas) y Diagramas Generales de Casos de Uso.
+### ⚙️ 1. Definición y planificación del proyecto
+*   **[Requisitos y casos de uso](Requisitos-y-casos-de-uso):** Conjunto de Requisitos Funcionales, identificación de actores (humanos y sistemas) y Diagramas Generales de Casos de Uso.
 *   **[Planificación](Planificacion):** Estrategia de entregas, asignación de iteraciones por fases (Inicio, Elaboración, Construcción, Transición) y priorización.
 
 ### 👥 2. Organización del Equipo
