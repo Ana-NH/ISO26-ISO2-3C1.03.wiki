@@ -15,3 +15,22 @@
 
 ### Compromisos y tareas (Issues asociados):
 * Ejecución y cierre de las tareas de configuración y planificación inicial de la Iteración 0 (ver Issue de la It0 en el tablero del proyecto).
+
+
+
+## Acta 02 - 19/10/2026 (Definición de Requisitos y Planificación - Iteración 0)
+**Asistentes:** Todo el equipo
+
+### Orden del día:
+1. Cierre de la lista definitiva de Requisitos Funcionales.
+2. Elaboración de los diagramas UML de Casos de Uso.
+
+
+### Decisiones tomadas (enlazadas a `DECISIONS.md`):
+- Se redactan los requisitos funcionales y se mapean 1:1 con los Casos de Uso (1 requisito será 1 caso de uso). 
+- Se establece la separación de la arquitectura mediante dos diagramas de Casos de Uso, uno para la parte del Cliente y otro para la del Servidor.
+- Se acuerda el uso de GitHub Copilot (VS Code) para la implementación, pensando en que el esfuerzo del equipo se centrará en el diseño de contratos e interfaces y en la auditoría de código durante los Pull Requests.
+
+### Compromisos y tareas (Issues asociados):
+- Subir la tabla de requisitos funcionales y los dos diagramas a la página de *Requisitos y casos de uso* de la Wiki.
+- Subir la tabla de priorización de fases a la página de *Planificación* de la Wiki y dar por cerrada la Iteración 0.
