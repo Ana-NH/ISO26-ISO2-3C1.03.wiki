@@ -60,7 +60,7 @@
 
 
 
-### Acta 04 - 26/10/2026 (Despliegue de Planes de Gestión y Traslado de Casos de Uso a Issues - Iteración 0)
+## Acta 04 - 26/10/2026 (Despliegue de Planes de Gestión y Traslado de Casos de Uso a Issues - Iteración 0)
 **Asistentes:** Todo el equipo.
 
 **Orden del día:**
@@ -75,4 +75,4 @@
 
 **Compromisos y tareas (Issues asociados):**
 * Vincular cada *Issue* de Caso de Uso en GitHub con su correspondiente acta de la Wiki para garantizar trazabilidad completa.
-* Completar el borrador del documento único consolidado para la entrega en Moodle integrando los bloques redactados por los miembros del equipo.
+* Modificar y subir la nueva planificación según la calidad del software
