@@ -1,5 +1,5 @@
 ## 1. Estrategia de Ramificación con Git Flow y Protección de Ramas
-Para la gestión del código fuente del sistema de radiodiagnóstico e imagen médica del SESCAM, se adopta la metodología de ramificación Git Flow. Esto permite aislar el desarrollo de nuevas funcionalidades, asegurando que las ramas estables no se vean comprometidas.
+Para la gestión del código fuente del sistema de radiodiagnóstico e imagen médica del SESCAM, se usa la metodología de ramificación Git Flow. Esto permite aislar el desarrollo de nuevas funcionalidades, asegurando que las ramas estables no se vean comprometidas.
 Las ramas del repositorio se estructuran de la siguiente forma:   
 * **main (Rama de Producción):** Almacena únicamente código maduro, probado y listo para su entrega final al servicio de radiodiagnóstico. Cada integración en esta rama se asocia a una etiqueta (tag) de versión oficial (ej. v0.1.0).
 * **develop (Rama de Integración Principal):** Es la rama por defecto del repositorio donde convergen todos los desarrollos validados. Representa la línea base de trabajo sobre la que se construyen las iteraciones del Proceso Unificado de Desarrollo (PUD).
@@ -20,12 +20,12 @@ El control de la integración de componentes se rige por un principio estricto d
 
 ## 3. Estructura e Infraestructura Multimódulo con Apache Maven
 Para cumplir con el requisito de arquitectura cliente-servidor exigido en el sistema del SESCAM y garantizar un bajo acoplamiento y alta cohesión (principios SOLID), el repositorio se ha configurado como un proyecto Maven multimódulo:
-`ISO26-ISO2-3C1.03/
-├── pom.xml                  (POM Padre / Agregador y Herencia)
-├── servidor/                (Módulo Backend - Lógica y Persistencia)
-│   └── pom.xml
-└── cliente/                 (Módulo Frontend - Vistas y Controladores)
-    └── pom.xml`
+> * `ISO26-ISO2-3C1.03/`
+* > `├── pom.xml                  (POM Padre / Agregador y Herencia)`
+* > `├── servidor/                (Módulo Backend - Lógica y Persistencia)`
+* > `│   └── pom.xml
+* > `└── cliente/                 (Módulo Frontend - Vistas y Controladores)`
+* >  `   └── pom.xml`
 Funciones de los componentes:
 1. POM Padre (pom.xml en la raíz):
 > * Configurado con empaquetamiento <packaging>pom</packaging>.   
