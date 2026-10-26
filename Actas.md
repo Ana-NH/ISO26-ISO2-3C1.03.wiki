@@ -75,4 +75,4 @@
 
 **Compromisos y tareas (Issues asociados):**
 * Vincular cada *Issue* de Caso de Uso en GitHub con su correspondiente acta de la Wiki para garantizar trazabilidad completa.
-* Modificar y subir la nueva planificación según la calidad del software
+* Modificar y subir la nueva planificación según la calidad del software.
