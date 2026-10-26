@@ -41,13 +41,11 @@ Dado que estamos creando un sistema para un hospital y el ámbito sanitario, hem
 
 ## 2. Herramientas y Métricas para el Control de Calidad
 
-Para comprobar que todo esto se cumple, vamos a usar las siguientes herramientas y medidas:
+Para comprobar que todo se cumple, vamos a usar las siguientes herramientas y medidas:
 
-| Qué vamos a medir | Herramienta | Objetivo mínimo |
+| Qué vamos a medir | Herramienta | Objetivo |
 | :--- | :--- | :--- |
 | **Calidad del código** | SonarQube / Linters | Tener más del $80\%$ de pruebas unitarias hechas y menos de un $3\%$ de código repetido. |
 | **Seguridad del código** | OWASP Dependency-Check / Snyk | Cero fallos graves de seguridad en las librerías que utilicemos. |
-| **Interoperabilidad (HL7/FHIR/DICOM)** | JUnit / Postman | Que el $100\%$ de los mensajes y ficheros médicos pasen las validaciones sin errores. |
+| **Interoperabilidad** | JUnit / Postman | Que el $100\%$ de los mensajes y ficheros médicos pasen las validaciones sin errores. |
 | **Organización del proyecto** | GitHub Projects & Issues | Tener todas las tareas bien asignadas, con sus roles y horas claras. |
-
----
