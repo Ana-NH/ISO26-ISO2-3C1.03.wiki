@@ -57,3 +57,22 @@
 * Ejecución y resolución del Issue #5 ("Estructura Maven del proyecto") trabajando bajo la rama `feature/estructura-maven`.
 * Actualización del archivo `.gitignore` para excluir las carpetas compiladas `target/`.
 * Incorporar la decisión D-002 al archivo `DECISIONS.md`, abrir el Pull Request hacia `develop` con cierre automático del Issue (`Closes #5`), y realizar el *Merge* tras la aprobación por pares y validación del servidor de CI.
+
+
+
+### Acta 04 - 26/10/2026 (Despliegue de Planes de Gestión y Traslado de Casos de Uso a Issues - Iteración 0)
+**Asistentes:** Todo el equipo.
+
+**Orden del día:**
+1. Traslado operativo de la planificación y casos de uso al tablero Kanban y creación de los *Issues* en GitHub.
+2. Definición y publicación en la Wiki del Plan de Gestión de la Configuración.
+3. Definición y publicación en la Wiki del Plan de Gestión de la Calidad (Tema 3 / ISO 25010).
+
+**Decisiones tomadas (enlazadas a DECISIONS.md):**
+* Se formaliza la creación de los *Issues* individuales para cada Caso de Uso en el tablero de GitHub Projects, estructurados con la plantilla oficial y asignados a sus respectivos responsables.
+* Se aprueba el **Plan de Gestión de la Configuración**, ratificando las reglas de la estrategia Git Flow (`main`, `develop`, `feature/`), la prohibición de auto-aprobación en Pull Requests y el esquema de versionado semántico (*Semantic Versioning*) para los módulos Maven (`padre`, `servidor`, `cliente`).
+* Se aprueba el **Plan de Gestión de la Calidad**, seleccionando las características clave de la norma ISO 25010 adaptadas al sistema médico del SESCAM (Seguridad, Interoperabilidad, Adecuación Funcional y Fiabilidad) y estableciendo el uso de herramientas de verificación (JUnit, JaCoCo, análisis estático).
+
+**Compromisos y tareas (Issues asociados):**
+* Vincular cada *Issue* de Caso de Uso en GitHub con su correspondiente acta de la Wiki para garantizar trazabilidad completa.
+* Completar el borrador del documento único consolidado para la entrega en Moodle integrando los bloques redactados por los miembros del equipo.
