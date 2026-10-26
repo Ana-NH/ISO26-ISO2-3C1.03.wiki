@@ -66,7 +66,7 @@
 **Orden del día:**
 1. Traslado operativo de la planificación y casos de uso al tablero Kanban y creación de los *Issues* en GitHub.
 2. Definición y publicación en la Wiki del Plan de Gestión de la Configuración.
-3. Definición y publicación en la Wiki del Plan de Gestión de la Calidad (Tema 3 / ISO 25010).
+3. Definición y publicación en la Wiki del Plan de Gestión de la Calidad (ISO 25010).
 
 **Decisiones tomadas (enlazadas a DECISIONS.md):**
 * Se formaliza la creación de los *Issues* individuales para cada Caso de Uso en el tablero de GitHub Projects, estructurados con la plantilla oficial y asignados a sus respectivos responsables.
