@@ -10,7 +10,7 @@ Fases, iteraciones, costes, fechas y versiones
 ## 2. Priorización de Casos de Uso y asignación a Fases
 | Iteración | Fase | Caso de uso (Prioridad) | Módulo / Versión objetivo |
 | :--- | :--- | :--- | :--- |
-| **It. 0** | Inicio | Visión, alcance RIS/PACS, casos de uso y plan inicial de calidad (norma ISO/IEC 25010) | - |
-| **It. 1..X** | Elaboración | *(Casos de uso arquitectónicos y entidades centrales: seguridad RBAC y contratos de interoperabilidad HL7/FHIR/DICOM)* | `v0.1.0` |
-| **It. X..M** | Construcción | *(Resto de casos de uso del sistema: peticiones médicas, citas y visor web)* | `v0.X.0` |
-| **It. N** | Transición | Integración final, despliegue, validación de métricas de calidad y manual de usuario | `v1.0.0` |
+| **It. 0** | Inicio | Visión, casos de uso iniciales y definición del plan de calidad (norma ISO/IEC 25010) | - |
+| **It. 1..X** | Elaboración | *(Casos de uso arquitectónicos, control de accesos por roles de usuario y contratos de intercambio de datos)* | `v0.1.0` |
+| **It. X..M** | Construcción | *(Resto de casos de uso del sistema: peticiones, citas, gestión y visualización de expedientes e imágenes)* | `v0.X.0` |
+| **It. N** | Transición | Integración final, despliegue, verificación de métricas de calidad y manual de usuario | `v1.0.0` |
