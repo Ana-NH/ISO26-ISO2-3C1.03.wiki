@@ -39,9 +39,10 @@ Dado que estamos creando un sistema para un hospital y el ámbito sanitario, hem
 
 Para comprobar que esto se cumple, vamos a usar las siguientes herramientas y medidas:
 
-| Qué vamos a medir | Herramienta | Objetivo |
+| Qué vamos a medir | Herramientas | Objetivo mínimo |
 | :--- | :--- | :--- |
-| Calidad del código | SonarQube / Linters | Tener más del 80% de pruebas unitarias hechas y menos de un 3% de código repetido. |
-| Seguridad del código | OWASP Dependency-Check / Snyk | Cero fallos graves de seguridad en las librerías que utilicemos. |
-| Interoperabilidad | JUnit / Postman | Que el 100% de los mensajes y ficheros médicos pasen las validaciones sin errores. |
-| Organización del proyecto | GitHub Projects & Issues | Tener todas las tareas bien asignadas, con los roles y horas claras. |
+| **Calidad del código** | Pruebas unitarias y análisis estático | Cobertura de código superior al 80% y menos del 3% de código duplicado. |
+| **Seguridad del sistema** | Analizadores automáticos de vulnerabilidades | Cero fallos de seguridad críticos en la aplicación y sus dependencias. |
+| **Control de accesos** | Verificación de perfiles de usuario | Acceso restringido y validado según los permisos de cada rol. |
+| **Interoperabilidad y datos** | Pruebas de integración de formatos | El 100% de los intercambios de datos e imágenes deben validarse sin errores. |
+| **Gestión del proyecto** | Control de tareas en GitHub | Seguimiento completo de tareas, roles asignados y horas estimadas. |
