@@ -9,27 +9,34 @@ Dado que estamos creando un sistema para un hospital y el ámbito sanitario, hem
 - Cómo lo vamos a controlar:
   - Control de accesos según el tipo de usuario.
   - Cifrado de la información tanto al enviarla por la red como al guardarla.
-  - Registro histórico de quién entra a consultar cada dato. 
+  - Registro histórico de quién entra a consultar cada dato clínico. 
 
-### 1.2 Interoperabilidad
-- Por qué es importante: el sistema tiene que poder comunicarse con otros sistemas del hospital sin problemas.
-- Cómo lo vamos a controlar:
-  - Usaremos estándares médicos oficiales para los datos de los pacientes.
-  - Usaremos el estándar DICOM para guardar y abrir las imágenes de radiodiagnóstico 
-
-### 1.3 Adecuación Funcional
+### 1.2 Adecuación Funcional
 - Por qué es importante: queremos asegurarnos de que el programa hace exactamente lo que los médicos y el personal necesitan para su día a día.
 - Cómo lo vamos a controlar:
   - Mantendremos una relación directa entre lo que pide el enunciado, nuestros casos de uso y las tareas que cerramos en GitHub.
   - Comprobaremos que todas las pruebas diagnósticas del SESCAM funcionan. 
 
-### 1.4 Fiabilidad y Disponibilidad
+### 1.3 Compatibilidad (interoperabilidad)
+- Por qué es importante: el sistema tiene que poder comunicarse con otros sistemas del hospital sin problemas.
+- Cómo lo vamos a controlar:
+  - Usaremos estándares médicos oficiales para los datos de los pacientes.
+  - Usaremos el estándar DICOM para guardar y abrir las imágenes de radiodiagnóstico 
+
+### 1.4 Fiabilidad (disponibilidad y tolerancia a fallos)
 - Por qué es importante: en un hospital el servicio médico no puede detenerse. Si el programa falla, puede retrasar urgencias o diagnósticos importantes.
 - Cómo lo vamos a controlar:
   - Programando bien el manejo de errores para que el sistema no se quede colgado.
-  - Haciendo pruebas de rendimiento para ver cómo responde cuando se manejan muchas imágenes a la vez. 
+  - Comprobando con pruebas que, si un sistema externo (simulado) deja de responder, el servidor sigue funcionando. 
 
-### 1.5 Usabilidad
+### 1.5 Mantenibilidad ¿incluir o no?
+- Por qué es importante: el sistema se construye en 22 iteraciones, está dividido en módulos y gran parte del código lo genera un agente de IA. Hay que poder entenderlo, modificarlo y probarlo con facilidad.
+- Cómo lo vamos a controlar:
+   - Módulos Maven que solo se comunican a través de interfaces.
+   - Pruebas unitarias y análisis estático del código.
+   - Revisión humana obligatoria de cada pull request.
+
+### 1.6 Capacidad de uso
 - Por qué es importante: el programa tiene que ser fácil de usar tanto para los médicos como para los administrativos.
 - Cómo lo vamos a controlar:
   - Diseñando interfaces claras y sencillas.
