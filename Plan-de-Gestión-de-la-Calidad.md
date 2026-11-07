@@ -2,7 +2,7 @@ Este documento define la estrategia y los controles que seguiremos para asegurar
 
 ## 1. Selección y Justificación de Características ISO/IEC 25010
 
-Dado que estamos creando un sistema para un hospital y el ámbito sanitario, hemos priorizado cinco aspectos clave de la norma: 
+Dado que estamos creando un sistema para un hospital y el ámbito sanitario, hemos priorizado seis aspectos clave de la norma: 
 
 ### 1.1 Seguridad
 - Por qué es importante: el programa va a manejar datos personales e historias críticas de pacientes que son muy confidenciales. Tenemos que cumplir con las leyes de protección de datos y asegurar que nadie no autorizado acceda a la información.
