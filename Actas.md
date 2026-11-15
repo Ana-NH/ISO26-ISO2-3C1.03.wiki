@@ -76,3 +76,26 @@
 **Compromisos y tareas (Issues asociados):**
 * Vincular cada *Issue* de Caso de Uso en GitHub con su correspondiente acta de la Wiki para garantizar trazabilidad completa.
 * Modificar y subir la nueva planificación según la calidad del software.
+
+## Acta 05 - 09/11/2026 (Gestión de Pruebas)
+
+**Asistentes:** Todo el equipo del grupo.
+
+### Orden del día:
+
+1. Diseño y ejecución de pruebas mediante VS Code, Maven y GitHub Copilot.
+2. Integración de las pruebas unitarias en el flujo de trabajo de GitHub y verificación mediante integración continua (CI).
+
+### Decisiones tomadas (enlazadas a `DECISIONS.md`):
+
+- Se establece el uso de JUnit 6 para desarrollar las pruebas unitarias de los diferentes casos de uso, manteniendo las clases de prueba en `src/test/java` y utilizando las dependencias configuradas previamente en Maven.
+- Se acuerda diseñar las pruebas mediante técnicas como clases de equivalencia, análisis de valores límite y conjetura de errores, utilizando las anotaciones de JUnit y las aserciones correspondientes para comprobar los resultados esperados.
+- Se establece la ejecución de las pruebas, verificando que la compilación y los tests finalicen correctamente antes de integrar cualquier cambio en la rama `develop`.
+- Se acuerda mantener el flujo de trabajo basado en *Issues*, con revisión del código y validación de la integración continua.
+
+### Compromisos y tareas:
+
+- Desarrollar las pruebas unitarias de los casos de uso asignados a cada integrante del equipo, siguiendo los requisitos funcionales establecidos.
+- Continuar con la implementación y verificación de los casos de uso.
+- Ejecutar las pruebas, revisar sus resultados y corregir los posibles errores detectados antes de realizar los *Pull Requests* hacia `develop`.
+- Preparar la incorporación de informes de pruebas y cobertura, para documentar los resultados en la Wiki del proyecto.
