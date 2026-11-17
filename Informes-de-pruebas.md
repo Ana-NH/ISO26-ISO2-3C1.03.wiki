@@ -91,9 +91,8 @@ los fallos, los errores y las pruebas omitidas.
 - **Errores:** pendiente de registrar.
 - **Pruebas omitidas:** pendiente de registrar.
 
-### Evidencia
-
-Añadir captura del informe Surefire del módulo servidor.
+<img width="1567" height="882" alt="image" src="https://github.com/user-attachments/assets/9eb656d2-63f8-451e-ab44-40ba73a070b4" />
+<img width="1427" height="762" alt="image" src="https://github.com/user-attachments/assets/94b43880-2267-4dec-a35a-c7fe0fb3fe03" />
 
 ## 4. Informe de cobertura JaCoCo
 
@@ -107,14 +106,10 @@ pruebas adicionales.
 - **Cobertura de líneas del servidor:** pendiente de registrar.
 - **Cumplimiento del objetivo:** pendiente de comprobar
   en la versión integrada.
-
-### Evidencia
-
-Añadir captura del informe JaCoCo del módulo servidor.
-
-El módulo cliente todavía no disponía de pruebas en la
-revisión realizada, por lo que no se obtuvieron datos de
-cobertura para dicho módulo.
+<img width="1282" height="212" alt="image" src="https://github.com/user-attachments/assets/a98e515c-27c7-410f-95a5-cd2bc62d30f7" />
+<img width="1390" height="256" alt="image" src="https://github.com/user-attachments/assets/73406f26-fc12-458f-af50-bc536462efd0" />
+<img width="1165" height="212" alt="image" src="https://github.com/user-attachments/assets/950e5512-95de-489f-9b80-ab51fcc3f439" />
+<img width="720" height="632" alt="image" src="https://github.com/user-attachments/assets/75b736f3-e29d-4353-ada8-85439457a6f8" />
 
 ## 5. Gestión de la configuración
 
@@ -131,8 +126,6 @@ establecido en el proyecto.
 Los cambios se han incorporado mediante una Pull Request,
 tras superar las comprobaciones de GitHub Actions y obtener
 la aprobación de otro miembro del equipo.
-
-**Pull Request:** añadir enlace a la Pull Request fusionada.
 
 ## 6. Conclusiones
 
