@@ -64,13 +64,24 @@
 ### Orden del día:
 1. Presentación de la guía paso a paso para facilitar el desarrollo de los casos de uso al equipo.
 2. Revisión de las mejoras realizadas en CU00 y CU01, cierre de CU02 y estado de CU03.
-3. Reparto de los casos de uso restantes (del CU04 al CU21) entre las 6 integrantes del equipo.
 
 ### Decisiones tomadas (enlazadas a `DECISIONS.md`):
 - Se adopta como protocolo oficial la *Guía Completa Paso a Paso para Resolver un Caso de Uso (ISO2)* realizada por Ana para estandarizar el flujo de trabajo en todo el equipo (ramas `feature/`, diseño humano de contratos, mocks en memoria según D-006, uso controlado de Copilot según D-005, tabla de pruebas para la Wiki, tests en JUnit 6 y actualización de `DECISIONS.md`).
-- Se acuerda repartir de forma equitativa los 18 casos de uso pendientes (del CU04 al CU21) entre las 6 integrantes del equipo (3 casos de uso por persona) para avanzar en paralelo manteniendo la trazabilidad en el tablero Kanban y los Pull Requests hacia `develop`.
 
 ### Compromisos y tareas (Issues asociados):
 - Validación de las mejoras aplicadas en **CU00** (`#7`) y **CU01** (`#8`), así como la implementación y pruebas de **CU02** (`#9`).
 - Finalización del desarrollo, pruebas unitarias y Pull Request de **CU03** (`#10`).
+
+---
+
+## Acta 06 - 23/11/2026 (Reparto CU04–CU21 y mejoras en la wiki)
+**Asistentes:** Todo el equipo.
+
+### Orden del día:
+3. Reparto de los casos de uso restantes (del CU04 al CU21) entre las 6 integrantes del equipo.
+
+### Decisiones tomadas (enlazadas a `DECISIONS.md`):
+- Se acuerda repartir de forma equitativa los 18 casos de uso pendientes (del CU04 al CU21) entre las 6 integrantes del equipo (3 casos de uso por persona) para avanzar en paralelo manteniendo la trazabilidad en el tablero Kanban y los Pull Requests hacia `develop`.
+
+### Compromisos y tareas (Issues asociados):
 - Asignación y desarrollo en paralelo de los casos de uso **CU04 al CU21** (Issues `#11` en adelante) entre las 6 integrantes siguiendo la guía del proyecto.
