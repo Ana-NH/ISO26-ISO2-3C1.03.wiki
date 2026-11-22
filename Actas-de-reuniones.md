@@ -78,7 +78,8 @@
 **Asistentes:** Todo el equipo.
 
 ### Orden del día:
-3. Reparto de los casos de uso restantes (del CU04 al CU21) entre las 6 integrantes del equipo.
+1. Reparto de los casos de uso restantes (del CU04 al CU21) entre las 6 integrantes del equipo.
+2. Revisión y actualización del apartado de pruebas de la wiki.
 
 ### Decisiones tomadas (enlazadas a `DECISIONS.md`):
 - Se acuerda repartir de forma equitativa los 18 casos de uso pendientes (del CU04 al CU21) entre las 6 integrantes del equipo (3 casos de uso por persona) para avanzar en paralelo manteniendo la trazabilidad en el tablero Kanban y los Pull Requests hacia `develop`.
