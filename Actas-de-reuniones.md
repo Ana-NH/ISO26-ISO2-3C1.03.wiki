@@ -34,7 +34,23 @@
 
 ---
 
-## Acta 03 - 09/11/2026
+## Acta 03 - 09/11/2026 (Auditoría técnica del servidor, refactorización y preparación de pruebas CU00 y CU01)
+**Asistentes:** Todo el equipo.
+
+### Orden del día:
+1. Revisión técnica del módulo `servidor` y auditoría de las clases y contratos existentes (`AutenticacionSSO.java`, `Cita.java` y `GestionCitasPaciente.java`).
+2. Identificación de carencias estructurales en el dominio, validaciones y documentación Javadoc.
+3. Planificación de la refactorización estructural y preparación del entorno de pruebas unitarias con JUnit antes de avanzar a los siguientes casos de uso.
+
+### Decisiones tomadas (enlazadas a `DECISIONS.md`):
+- Se acuerda priorizar la refactorización estructural del módulo `servidor` antes de continuar con nuevos casos de uso, incorporando tipos seguros (`LocalDateTime` para la gestión de fechas y el enumerado `EstadoCita` para los estados de las citas), validaciones de entrada más estrictas y documentación Javadoc detallada en las interfaces para guiar la implementación asistida por IA (en línea con **D-004** y **D-005**).
+- Se consolida el uso de implementaciones *mock* en memoria bajo la arquitectura definida en **D-006**, asegurando la separación respecto al código de dominio y la trazabilidad del proyecto.
+- Se establece la preparación del entorno de pruebas y el diseño sistemático de tests unitarios en JUnit para verificar los contratos y garantizar la calidad del código antes de integrar cambios en `develop`.
+
+### Compromisos y tareas (Issues asociados):
+- Revisión, refinación y consolidación del contrato y *mock* del **CU00** (`#7` — `AutenticacionSSO.java` y su implementación *mock*).
+- Actualización de contratos y refactorización de `Cita.java` y `GestionCitasPaciente.java` incorporando `LocalDateTime`, `EstadoCita`, validaciones de negocio y Javadoc completo para el **CU01** (`#8`).
+- Consolidación de la implementación *mock* y puesta en marcha del proceso guiado de diseño y preparación de pruebas unitarias JUnit para el **CU01** (`#8`).
 
 ---
 
