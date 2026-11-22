@@ -34,22 +34,27 @@
 
 ---
 
-# Acta de Reunión — 19/11/2026  
-**Asistentes:** Todo el equipo  
+## Acta 03 - 09/11/2026
 
-## 1. Temas tratados
-1. **Protocolo de desarrollo de Casos de Uso:**  
-   Ana Navamuel ha elaborado y compartido con el equipo la *Guía Completa Paso a Paso para Resolver un Caso de Uso (ISO2)* para estandarizar el flujo de trabajo en todo el grupo (gestión de Issues, ramas `feature/` en Git Flow, diseño humano de contratos e interfaces, implementación de Mocks en `src/mock/java`, generación de tablas de casos de prueba con Copilot en modo *Ask*, tests en JUnit 6 y actualización de `DECISIONS.md`).
-2. **Revisión del estado de avance:**
-   - **CU00 (Iniciar sesión en el sistema):** Mejorado, verificado con Maven y cerrado en `Done`.
-   - **CU01 (Consultar y gestionar citas programadas):** Mejorado, verificado con pruebas unitarias y cerrado en `Done`.
-   - **CU02 (Recibir notificaciones y recordatorios):** Implementado y validado con su tabla de casos de prueba y tests JUnit 6.
-   - **CU03 (Consultar su historial de pruebas realizadas):** Actualmente en desarrollo (*In Progress*).
-3. **Planificación y reparto de los casos de uso restantes (CU04 – CU21):**  
-   Se acuerda repartir los 18 casos de uso pendientes (del CU04 al CU21) de forma equitativa entre las 6 integrantes del equipo (3 casos de uso por persona) para avanzar en paralelo manteniendo la trazabilidad en el tablero Kanban.
+---
 
-## 2. Acuerdos y compromisos
-- **Protocolo oficial:** Todo el equipo aplicará la guía paso a paso en sus respectivos casos de uso para mantener uniformidad en código, pruebas, Issues y `DECISIONS.md`.
-- **Cierre de CU03:** Finalizar la implementación del Mock, las pruebas unitarias y la integración en `develop` mediante Pull Request (Issue `#10`).
-- **Asignación de CU04 a CU21:** Cada integrante se asignará sus 3 Issues correspondientes en GitHub (sin asignar al agente de Copilot) y trabajará en ramas aisladas `feature/CUXX-...` a partir de `develop`.
-- **Control de calidad:** Todos los Pull Requests requerirán el check automático de Maven en verde y la aprobación de al menos una compañera antes del merge, sin borrar las ramas fusionadas.
+## Acta 04 - 16/11/2026
+
+---
+
+## Acta 05 - 22/11/2026 (Guía de casos de uso, avance y reparto CU04–CU21)
+**Asistentes:** Todo el equipo.
+
+### Orden del día:
+1. Presentación de la guía paso a paso para facilitar el desarrollo de los casos de uso al equipo.
+2. Revisión de las mejoras realizadas en CU00 y CU01, cierre de CU02 y estado de CU03.
+3. Reparto de los casos de uso restantes (del CU04 al CU21) entre las 6 integrantes del equipo.
+
+### Decisiones tomadas (enlazadas a `DECISIONS.md`):
+- Se adopta como protocolo oficial la *Guía Completa Paso a Paso para Resolver un Caso de Uso (ISO2)* realizada por Ana para estandarizar el flujo de trabajo en todo el equipo (ramas `feature/`, diseño humano de contratos, mocks en memoria según D-006, uso controlado de Copilot según D-005, tabla de pruebas para la Wiki, tests en JUnit 6 y actualización de `DECISIONS.md`).
+- Se acuerda repartir de forma equitativa los 18 casos de uso pendientes (del CU04 al CU21) entre las 6 integrantes del equipo (3 casos de uso por persona) para avanzar en paralelo manteniendo la trazabilidad en el tablero Kanban y los Pull Requests hacia `develop`.
+
+### Compromisos y tareas (Issues asociados):
+- Validación de las mejoras aplicadas en **CU00** (`#7`) y **CU01** (`#8`), así como la implementación y pruebas de **CU02** (`#9`).
+- Finalización del desarrollo, pruebas unitarias y Pull Request de **CU03** (`#10`).
+- Asignación y desarrollo en paralelo de los casos de uso **CU04 al CU21** (Issues `#11` en adelante) entre las 6 integrantes siguiendo la guía del proyecto.
