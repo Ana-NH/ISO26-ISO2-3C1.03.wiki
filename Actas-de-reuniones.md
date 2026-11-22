@@ -34,10 +34,8 @@
 
 ---
 
-# Acta de Reunión — 19/11/2026
-
-**Proyecto:** Sistema Integral de Gestión de Radiodiagnóstico e Imagen Médica (`ISO26-ISO2-3C1.03`)  
-**Asistentes:** Equipo completo (6 integrantes)  
+# Acta de Reunión — 19/11/2026  
+**Asistentes:** Todo el equipo  
 
 ## 1. Temas tratados
 1. **Protocolo de desarrollo de Casos de Uso:**  
