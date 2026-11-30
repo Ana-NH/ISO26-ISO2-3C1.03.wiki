@@ -2,10 +2,8 @@ Fases, iteraciones, costes, fechas y versiones
 # Planificación del Proyecto
 
 ## 1. Restricciones iniciales del proyecto
-* **Coste Iteración 0 (Fase de Inicio):** 1.000 €
-* **Coste Iteración N (Fase de Transición):** 2.000 €
-* **Dedicación semanal:** 40 horas/semana (coste base consultor: 25 €/h).
-* **Hitos clave:** Entrega Trabajo Teoría 1 (13/11/2026) y Fecha de terminación del proyecto (15/12/2026).
+<img width="770" height="382" alt="image" src="https://github.com/user-attachments/assets/c26311ef-0be8-4d3c-bf86-bba382923d02" />
+
 
 ## 2. Priorización de Casos de Uso y asignación a Fases
 | Iteración | Fase | Caso de uso (Prioridad) | Módulo / Versión objetivo |
