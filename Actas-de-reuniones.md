@@ -129,3 +129,34 @@
 ### Compromisos y tareas (Issues asociados):
 - Asignación y desarrollo en paralelo de los casos de uso **CU04 al CU21** (Issues `#11` en adelante) entre las 6 integrantes siguiendo la guía del proyecto.
 - Actualización de la página *Informes de pruebas* de la Wiki con las tablas de casos de prueba y los resultados actualizados de Surefire y JaCoCo.
+
+## Acta 08 – 30/11/2026 (Reunión de seguimiento y refactorización).
+- **Asistentes:** Todo el equipo del grupo 3C1.03.
+- **Objetivo:** Revisar el estado del proyecto con la profesora y establecer las medidas correctivas necesarias.
+
+### Temas tratados
+
+- Separación de la lógica de negocio y las dependencias externas.
+- Uso de Mocks únicamente cuando sea necesario simular dependencias, especialmente servicios externos.
+- Diseño y ejecución de pruebas unitarias sobre los servicios reales.
+- Refactorización de los casos de uso existentes antes de continuar con nuevas funcionalidades.
+- Replanificación del proyecto y gestión de versiones y releases.
+
+### Acuerdos adoptados
+
+1. Registrar el estado del repositorio anterior a la refactorización mediante el SHA de develop.
+2. Documentar la decisión arquitectónica D-012 en DECISIONS.md.
+3. Auditar los casos de uso existentes, revisando sus servicios, interfaces, Mocks y tests.
+4. Realizar las correcciones necesarias mediante issues y ramas `bugfix`.
+5. Revisar los diagramas y contratos afectados.
+6. Aplicar las técnicas de testing estudiadas en teoría y comprobar la cobertura de líneas y ramas.
+7. Conservar la planificación inicial y justificar las desviaciones mediante la replanificación.
+8. Organizar el equipo en tres subequipos de dos integrantes.
+9. Respetar el orden de las iteraciones, actualizar las versiones de los módulos y publicar las releases correspondientes.
+10. Garantizar que cada PR sea revisado por otra integrante del equipo.
+
+### Documentación asociada
+
+- **Decisión:** [D-012](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/DECISIONS.md).
+- **SHA previo a la refactorización:** [`7f03df2`](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/7f03df2ff7cfac6c9a6b8d253ceb047baf4d30ca).
+- **Replanificación:** [Planificación del proyecto](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Planificación).
