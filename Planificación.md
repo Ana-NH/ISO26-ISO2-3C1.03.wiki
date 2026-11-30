@@ -115,7 +115,16 @@ Además, se tendrán en cuenta requisitos complementarios de adecuación funcion
 
 Hemos utilizado el calendario de releases definido anteriormente para establecer distintos puntos de control. De esta manera, al terminar cada versión se comprobará que las funcionalidades desarrolladas cumplen los requisitos previstos y que no introducen problemas en las partes anteriores.
 
-<img width="712" height="572" alt="Captura de pantalla 2026-11-30 173335" src="https://github.com/user-attachments/assets/23eb84b4-856d-491f-b117-62495943170e" />
+| Release | Contenido | It. | Controles de calidad previstos |
+| :--- | :--- | :---: | :--- |
+| v0.1.0 | Línea base de arquitectura | 1-5 | Revisar la arquitectura, las interfaces entre módulos, el diseño de seguridad y los estándares de interoperabilidad que vamos a usar. |
+| v0.2.0 | Agendas y citas | 6-8 | Realizar pruebas funcionales de agendas y citas, comprobar la gestión de errores y verificar que los permisos de acceso son correctos. |
+| v0.3.0 | Listas de espera y seguimiento periódico | 9-10 | Comprobar el funcionamiento de las listas de espera, las asignaciones y el seguimiento de las pruebas periódicas. |
+| v0.4.0 | Realización, informes, estado e historial | 11-14 | Verificar la generación de informes, el almacenamiento de resultados, la consulta de historiales y la integración de datos e imágenes. |
+| v0.5.0 | Notificaciones, información de seguimiento e incidencias | 15-17 | Comprobar el envío de notificaciones, el registro de incidencias y el comportamiento del sistema frente a errores. |
+| v0.6.0 | Seguridad: roles y auditoría | 18-19 | Realizar pruebas específicas de seguridad, comprobar los permisos de cada perfil y verificar el registro de accesos. |
+| v0.7.0 | Estadísticas e informes operativos | 20-22 | Validar los resultados estadísticos, comprobar la exactitud de los informes y realizar pruebas de integración con el resto de módulos. |
+| v1.0.0 | Producto final integrado | N | Ejecutar pruebas globales, comprobar los objetivos de calidad, realizar pruebas de aceptación y verificar que el sistema está preparado para su entrega. |
 
 
 ### 3.3 Actividades de calidad durante el desarrollo
