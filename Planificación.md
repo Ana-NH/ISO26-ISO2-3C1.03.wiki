@@ -43,12 +43,9 @@
 
 | Sigla | Significado |
 |---|---|
-| HSA | Horas sin agente |
-| DSA | Días-subequipo sin agente |
-| CSA | Coste sin agente (€) |
-| HCA | Horas con agente |
-| DCA | Días-subequipo con agente |
-| CCA | Coste con agente (€) |
+| HSA | Horas sin agente | DSA | Días-subequipo sin agente |
+| CSA | Coste sin agente (€) | HCA | Horas con agente |
+| DCA | Días-subequipo con agente | CCA | Coste con agente (€) |
 
 
 
