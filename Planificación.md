@@ -68,7 +68,7 @@ G = Gestión fija.
 | v0.5.0 | Notificaciones, seguimiento e incidencias | 15–17 | 80,6 | 20/11/2026 | 24/11/2026 | 12/11/2026 | 16/11/2026 |
 | v0.6.0 | Seguridad: roles y auditoría | 18–19 | 67,8 | 25/11/2026 | 26/11/2026 | 17/11/2026 | 18/11/2026 |
 | v0.7.0 | Estadísticas e informes operativos | 20–22 | 79,1 | 27/11/2026 | 02/12/2026 | 19/11/2026 | 24/11/2026 |
-| **v1.0.0** | **Producto final integrado (Transición)** | 23 (N) | 80,0 | 03/12/2026 | 10/12/2026 | 25/11/2026 | 30/11/2026 |
+| **v1.0.0** | **Producto final integrado (Transición)** | 23 | 80,0 | 03/12/2026 | 10/12/2026 | 25/11/2026 | 30/11/2026 |
 
 **Leyenda:**
 - It.: Iteraciones.
