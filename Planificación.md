@@ -43,11 +43,26 @@
 
 | Sigla | Significado |
 |---|---|
-| HSA | Horas sin agente | DSA | Días-subequipo sin agente |
-| CSA | Coste sin agente (€) | HCA | Horas con agente |
-| DCA | Días-subequipo con agente | CCA | Coste con agente (€) |
+| HSA | Horas sin agente | 
+| DSA | Días-subequipo sin agente |
+| CSA | Coste sin agente (€) |
+| HCA | Horas con agente |
+| DCA | Días-subequipo con agente | 
+| CCA | Coste con agente (€) |
 
 
 
 ## 2. Calendario de releases
-<img width="727" height="222" alt="image" src="https://github.com/user-attachments/assets/8baf6d6e-4e49-4651-8130-1a0306503c72" />
+| Release | Contenido | It. | HCA | Fin SA | Fin CA |
+|---|---|:---:|---:|:---:|:---:|
+| v0.1.0 | Línea base de arquitectura (fin de Elaboración) | 1–5 | 248,3 | 30/10/2026 | 27/10/2026 |
+| v0.2.0 | Agendas y citas | 6–8 | 103,5 | 10/11/2026 | 04/11/2026 |
+| v0.3.0 | Listas de espera y seguimiento periódico | 9–10 | 67,8 | 12/11/2026 | 06/11/2026 |
+| v0.4.0 | Realización, informes, estado e historial | 11–14 | 110,0 | 19/11/2026 | 11/11/2026 |
+| v0.5.0 | Notificaciones, información de seguimiento e incidencias | 15–17 | 80,6 | 24/11/2026 | 16/11/2026 |
+| v0.6.0 | Seguridad: roles y auditoría | 18–19 | 67,8 | 26/11/2026 | 18/11/2026 |
+| v0.7.0 | Estadísticas e informes operativos | 20–22 | 79,1 | 02/12/2026 | 24/11/2026 |
+| **v1.0.0** | **Producto final integrado (Transición)** | 23 (N) | 80,0 | 10/12/2026 | 30/11/2026 |
+
+**Leyenda:** It. = Iteraciones; HCA = Horas con agente;
+SA = Sin agente; CA = Con agente.
