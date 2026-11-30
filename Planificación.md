@@ -1,14 +1,20 @@
-
 # Planificación del Proyecto
 
 ## 1. Parámetros iniciales y planificación
-## 1.1 Restricciones iniciales del proyecto
-- **Coste Iteración 0 (Fase de Inicio):** 1.000 €
-- **Coste Iteración N (Fase de Transición):** 2.000 €
-- **Dedicación semanal:** 40 horas/semana (coste base consultor: 25 €/h).
-- **Hitos clave:** Entrega Trabajo Teoría 1 (13/11/2026) y Fecha de terminación del proyecto (15/12/2026).
 
-## 1.2 Planificación
+### 1.1 Restricciones iniciales del proyecto
+
+- **Coste Iteración 0 (Fase de Inicio):** 1.000 €.
+- **Coste Iteración N (Fase de Transición):** 2.000 €.
+- **Dedicación semanal inicial:** 40 horas/semana.
+- **Coste de la hora:** 25 €/h.
+- **Integrantes del equipo:** 6.
+- **Entrega Trabajo Teoría 1:** 13/11/2026.
+- **Fecha límite :** 15/12/2026.
+
+
+### 1.2 Planificación inicial
+
 | It. | Fase | CDU | R | A | D | I | T | G | HSA | DSA | CSA | HCA | DCA | CCA |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 0 | Ini. | — | — | — | — | — | — | — | 40,0 | 5 | 1.000 | 40,0 | 5 | 1.000 |
@@ -35,16 +41,13 @@
 | 21 | Con. | CDU11 | 2 | 3 | 4 | 12 | 5 | 4 | 33,9 | 2 | 848 | 26,4 | 2 | 659 |
 | 22 | Con. | CDU21 | 2 | 3 | 4 | 12 | 5 | 4 | 33,9 | 2 | 848 | 26,4 | 2 | 659 |
 | 23 | Tra. | — | — | — | — | — | — | — | 80,0 | 4 | 2.000 | 80,0 | 4 | 2.000 |
-| **Total** | | | **60** | **90** | **134** | **353** | **133** | **88** | **1.093,5** | **60** | **27.338** | **877,0** | **53** | **21.925** |
+| **Total inicial publicado** | | | **60** | **90** | **134** | **353** | **133** | **88** | **1.093,5** | **60** | **27.338** | **877,0** | **53** | **21.925** |
 
-### Leyenda
+#### Leyenda
 
-**Fases del PUD:** Ini. = Inicio; Ela. = Elaboración;
-Con. = Construcción; Tra. = Transición.
+**Fases del PUD:** Ini. = Inicio; Ela. = Elaboración; Con. = Construcción; Tra. = Transición.
 
-**Disciplinas (horas):** R = Requisitos; A = Análisis;
-D = Diseño; I = Implementación; T = Testing;
-G = Gestión fija.
+**Disciplinas (horas):** R = Requisitos; A = Análisis; D = Diseño; I = Implementación; T = Testing; G = Gestión fija.
 
 | Sigla | Significado |
 |---|---|
@@ -55,114 +58,238 @@ G = Gestión fija.
 | DCA | Días-subequipo con agente |
 | CCA | Coste con agente (€) |
 
+La planificación inicial se conserva como referencia.
 
+### 1.3 Replanificación del proyecto (30/11/2026)
+
+#### 1.3.1 Motivos
+
+Durante el desarrollo se han producido desviaciones significativas respecto a la planificación inicial, principalmente debido a una definición inadecuada de la estructura inicial del sistema, que ha dificultado el desarrollo de los casos de uso y provocado errores en las funcionalidades ya implementadas.
+Como consecuencia, ha sido necesario reconsiderar la organización del sistema y revisar el trabajo realizado hasta el momento.
+
+A fecha de 30 de noviembre de 2026, se encuentran implementados los seis primeros casos de uso de la planificación inicial (CDU00, CDU12, CDU17, CDU06, CDU20 y CDU14). Sin embargo, estos presentan errores que deben corregirse antes de considerar finalizado su desarrollo.
+Además, la planificación inicial establecía una iteración independiente para cada caso de uso, lo que suponía una fragmentación excesiva del trabajo y una mayor carga de gestión.
+
+#### 1.3.2 Medidas adoptadas
+
+Para alcanzar la fecha de entrega establecida, se ha decidido realizar una replanificación que contempla las siguientes medidas:
+
+- Agrupar los seis primeros casos de uso en una única iteración replanificada de Elaboración, destinada a corregir los errores existentes y consolidar la arquitectura.
+- Revisar la estructura y las decisiones arquitectónicas del sistema, documentando los cambios en DECISIONS.md.
+- Agrupar los casos de uso pendientes en iteraciones según su relación funcional, tomando como referencia el calendario inicial de releases.
+- Organizar a los seis integrantes en tres subequipos de dos personas, permitiendo su reasignación según las necesidades del proyecto.
+- Ampliar el calendario de trabajo, incluyendo los fines de semana y manteniendo el 8 de diciembre como día de descanso.
+- Realizar pruebas de regresión sobre los casos de uso previamente implementados.
+- Incorporar los requisitos y controles de calidad dentro de las nuevas iteraciones.
+
+Como resultado de estas medidas, se pasa de las 24 iteraciones inicialmente previstas a 9 iteraciones, manteniendo los 22 casos de uso y las cuatro fases del Proceso Unificado de Desarrollo.
+
+
+
+#### 1.3.3 Nueva planificación
+
+| It. | Fase | CDU | R | A | D | I | T | G | HSA | DSA | CSA | HCA | DCA | CCA |
+|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 0 | Ini. | — | — | — | — | — | — | — | 40,0 | 3 | 1.000 | 40,0 | 3 | 1.000 |
+| 1 | Ela. | 00, 12, 17, 06, 20, 14 | 25 | 45 | 68 | 170 | 65 | 28 | 445,8 | 28 | 11.145 | 343,8 | 22 | 8.595 |
+| 2 | Con. | 13, 01 | 5 | 8 | 11 | 33 | 13 | 4 | 84,5 | 6 | 2.112,5 | 63,9 | 4 | 1.597,5 |
+| 3 | Con. | 15, 07 | 6 | 8 | 12 | 30 | 12 | 4 | 82,2 | 6 | 2.055 | 63,8 | 4 | 1.595 |
+| 4 | Con. | 10, 09, 08, 03 | 9 | 12 | 18 | 51 | 19 | 4 | 129,4 | 9 | 3.235 | 98,1 | 7 | 2.452,5 |
+| 5 | Con. | 02, 05, 04 | 6 | 9 | 13 | 38 | 14 | 4 | 96,1 | 7 | 2.402,5 | 72,6 | 5 | 1.815 |
+| 6 | Con. | 18, 19 | 6 | 8 | 12 | 30 | 12 | 4 | 82,2 | 6 | 2.055 | 63,8 | 4 | 1.595 |
+| 7 | Con. | 16, 11, 21 | 6 | 9 | 12 | 36 | 15 | 4 | 93,7 | 6 | 2.342,5 | 71,2 | 5 | 1.780 |
+| 8 | Tra. | — | — | — | — | — | — | — | 80,0 | 5 | 2.000 | 80,0 | 5 | 2.000 |
+| **Total** | | | **63** | **99** | **146** | **388** | **150** | **52** | **1.133,9** | **76** | **28.347,5** | **897,2** | **59** | **22.430** |
+
+La iteración 1 incluye el esfuerzo inicialmente estimado para la implementación de los seis primeros casos de uso y también el esfuerzo adicional para corregir sus errores y estabilizar la arquitectura.
+Para las iteraciones de Construcción se agrupan los esfuerzos correspondientes a los casos de uso relacionados, reduciendo las tareas de gestión repetitivas.
+Los días-subequipo se calculan considerando una capacidad de 16 horas diarias por subequipo, formado por dos integrantes, y redondeando hacia arriba, representan el esfuerzo no los días naturales (porque varios subequipos pueden participar en la misma iteración)
 
 
 ## 2. Calendario de releases
+
+### 2.1 Calendario inicial
+
 | Release | Contenido | It. | HCA | Inicio SA | Fin SA | Inicio CA | Fin CA |
 |---|---|:---:|---:|:---:|:---:|:---:|:---:|
-| v0.1.0 | Línea base de arquitectura | 1–5 | 248,3 | 05/10/2026 | 30/10/2026 | 05/10/2026 | 27/10/2026 |
-| v0.2.0 | Agendas y citas | 6–8 | 103,5 | 02/11/2026 | 10/11/2026 | 28/10/2026 | 04/11/2026 |
-| v0.3.0 | Listas de espera y seguimiento periódico | 9–10 | 67,8 | 11/11/2026 | 12/11/2026 | 05/11/2026 | 06/11/2026 |
-| v0.4.0 | Realización, informes, estado e historial | 11–14 | 110,0 | 13/11/2026 | 19/11/2026 | 09/11/2026 | 11/11/2026 |
-| v0.5.0 | Notificaciones, seguimiento e incidencias | 15–17 | 80,6 | 20/11/2026 | 24/11/2026 | 12/11/2026 | 16/11/2026 |
-| v0.6.0 | Seguridad: roles y auditoría | 18–19 | 67,8 | 25/11/2026 | 26/11/2026 | 17/11/2026 | 18/11/2026 |
-| v0.7.0 | Estadísticas e informes operativos | 20–22 | 79,1 | 27/11/2026 | 02/12/2026 | 19/11/2026 | 24/11/2026 |
-| **v1.0.0** | **Producto final integrado (Transición)** | 23 | 80,0 | 03/12/2026 | 10/12/2026 | 25/11/2026 | 30/11/2026 |
+| v0.1.0 | Línea base de arquitectura | 1–5 | 248,3 | 05/10/26 | 30/10/26 | 05/10/26 | 27/10/26 |
+| v0.2.0 | Agendas y citas | 6–8 | 103,5 | 02/11/26 | 10/11/26 | 28/10/26 | 04/11/26 |
+| v0.3.0 | Listas de espera y seguimiento periódico | 9–10 | 67,8 | 11/11/26 | 12/11/26 | 05/11/26 | 06/11/26 |
+| v0.4.0 | Realización, informes, estado e historial | 11–14 | 110,0 | 13/11/26 | 19/11/26 | 09/11/26 | 11/11/26 |
+| v0.5.0 | Notificaciones, seguimiento e incidencias | 15–17 | 80,6 | 20/11/26 | 24/11/26 | 12/11/26 | 16/11/26 |
+| v0.6.0 | Seguridad: roles y auditoría | 18–19 | 67,8 | 25/11/26 | 26/11/26 | 17/11/26 | 18/11/26 |
+| v0.7.0 | Estadísticas e informes operativos | 20–22 | 79,1 | 27/11/26 | 02/12/26 | 19/11/26 | 24/11/26 |
+| **v1.0.0** | **Producto final integrado** | 23 | 80,0 | 03/12/26 | 10/12/26 | 25/11/26 | 30/11/26 |
 
 **Leyenda:**
+
 - It.: Iteraciones.
+- HSA: Horas sin agente.
 - HCA: Horas con agente.
 - SA: Sin agente.
 - CA: Con agente.
 
-## 3. Nueva planificación: incorporación de los requisitos de calidad
+El calendario inicial se conserva como referencia.
+
+### 2.2 Calendario tras replanificación
+
+| Release | Contenido | It. | HSA pendiente | HCA pendiente | Inicio SA | Fin SA | Inicio CA | Fin CA |
+|---|---|:---:|---:|---:|:---:|:---:|:---:|:---:|
+| v0.1.0 | Línea base de arquitectura | 1 | 80,0 | 60,0 | 01/12/26 | 02/12/26 | 01/12/26 | 02/12/26 |
+| v0.2.0 | Agendas y citas | 2 | 84,5 | 63,9 | 02/12/26 | 04/12/26 | 02/12/26 | 03/12/26 |
+| v0.3.0 | Listas de espera y seguimiento | 3 | 82,2 | 63,8 | 04/12/26 | 06/12/26 | 03/12/26 | 04/12/26 |
+| v0.4.0 | Realización, informes e historial | 4 | 129,4 | 98,1 | 06/12/26 | 09/12/26 | 04/12/26 | 06/12/26 |
+| v0.5.0 | Notificaciones e incidencias | 5 | 96,1 | 72,6 | 09/12/26 | 11/12/26 | 06/12/26 | 09/12/26 |
+| v0.6.0 | Roles y auditoría | 6 | 82,2 | 63,8 | 11/12/26 | 13/12/26 | 09/12/26 | 10/12/26 |
+| v0.7.0 | Estadísticas e informes operativos | 7 | 93,7 | 71,2 | 13/12/26 | 15/12/26 | 10/12/26 | 12/12/26 |
+| **v1.0.0** | **Producto final integrado** | 8 | 80,0 | 80,0 | 15/12/26 | 17/12/26 | 12/12/26 | 13/12/26 |
+| **Total pendiente** | | | **728,1** | **573,4** | **01/12/26** | **17/12/26** | **01/12/26** | **13/12/26** |
+
+La fecha de finalización prevista con agente es el 13 de diciembre de 2026, reservando el día 14 para las comprobaciones en la clase de laboratorio y la entrega definitiva.
+
+
+## 3. Incorporación de los requisitos de calidad
 
 Una vez establecida la planificación inicial, hemos realizado una revisión teniendo en cuenta el Plan de Gestión de la Calidad y las características de calidad de la norma **ISO/IEC 25010**.
 
-Gracias a esta revisión hemos identificado algunos requisitos adicionales que debemos tener en cuenta durante el desarrollo. No se trata de cambiar la estructura general del proyecto, sino de incorporar nuevos controles y requisitos que permitan garantizar que el sistema, además de funcionar, cumple las condiciones de calidad necesarias para un entorno sanitario.
+Gracias a esta revisión hemos identificado algunos requisitos adicionales que debemos tener en cuenta durante el desarrollo. No se trata de cambiar el alcance general del proyecto, sino de incorporar nuevos controles y requisitos que permitan garantizar que el sistema, además de funcionar, cumple las condiciones de calidad necesarias para un entorno sanitario.
 
-Para realizar esta actualización hemos mantenido las **3 características prioritarias**: **seguridad, compatibilidad y fiabilidad**. Así, la nueva planificación sigue los criterios establecidos anteriormente. Además, hemos incorporado requisitos relacionados con la **adecuación funcional**, la **mantenibilidad** y la **capacidad de uso** como aspectos que también se tendrán en cuenta durante el desarrollo.
+Para realizar esta actualización hemos mantenido las tres características prioritarias: **seguridad, compatibilidad y fiabilidad**.
+
+Además, hemos incorporado requisitos relacionados con la adecuación funcional, la mantenibilidad y la capacidad de uso como aspectos que también se tendrán en cuenta durante el desarrollo.
 
 ### 3.1 Petición de cambio y nuevos requisitos de calidad
 
 Después de analizar las características de calidad seleccionadas, hemos identificado la necesidad de incorporar nuevos requisitos al proyecto mediante la siguiente petición de cambio:
 
 > **PC-01: Incorporación de requisitos de calidad**
-> * **Motivo:** Garantizar que el sistema cumple las condiciones de calidad necesarias para gestionar información sanitaria.
-> * **Cambio solicitado:** Incorporar requisitos relacionados con la protección de los datos, la continuidad del servicio ante posibles fallos y la interoperabilidad con otros sistemas.
-> * **Impacto:** Añadir tareas de implementación, revisión y pruebas a las iteraciones existentes.
-> * **Resultado esperado:** Garantizar que las funcionalidades cumplen los requisitos funcionales y los objetivos de calidad establecidos.
+>
+> - **Motivo:** Garantizar que el sistema cumple las condiciones de calidad necesarias para gestionar información sanitaria.
+> - **Cambio solicitado:** Incorporar requisitos relacionados con la protección de los datos, la continuidad del servicio ante posibles fallos y la interoperabilidad con otros sistemas.
+> - **Impacto:** Añadir tareas de implementación, revisión y pruebas a las iteraciones existentes.
+> - **Resultado esperado:** Garantizar que las funcionalidades cumplen los requisitos funcionales y los objetivos de calidad establecidos.
 
 Los nuevos requisitos identificados son:
 
-* **Seguridad**
-  * *Subcaracterísticas:* Confidencialidad y responsabilidad.
-  * *Requisito funcional:* Restringir la consulta y modificación de información clínica según los permisos del usuario.
-  * *Requisito no funcional:* Cifrar los datos sensibles y registrar las operaciones críticas con la identidad del usuario, fecha y hora.
-* **Adecuación funcional y Compatibilidad**
-  * *Subcaracterísticas:* Completitud y corrección funcionales; interoperabilidad.
-  * *Requisito funcional:* Permitir completar correctamente los procesos de gestión de pacientes, solicitudes, citas, pruebas e informes.
-  * *Requisito no funcional:* Utilizar formatos y protocolos estándar para garantizar la correcta comunicación entre sistemas.
-* **Fiabilidad**
-  * *Subcaracterística:* Tolerancia a fallos.
-  * *Requisito funcional:* Permitir que el sistema continúe ofreciendo sus funcionalidades principales cuando alguno de los subsistemas externos deje de responder.
-  * *Requisito no funcional:* Gestionar las excepciones y recuperar el funcionamiento normal sin provocar caídas del servidor ni bloqueos de sesión.
+- **Seguridad**
+  - **Subcaracterísticas:** Confidencialidad y responsabilidad.
+  - **Requisito funcional:** Restringir la consulta y modificación de información clínica según los permisos del usuario.
+  - **Requisito no funcional:** Cifrar los datos sensibles y registrar las operaciones críticas con la identidad del usuario, fecha y hora.
 
-Además, se tendrán en cuenta requisitos complementarios de adecuación funcional, mantenibilidad y capacidad de uso durante las revisiones y pruebas del sistema. No consideramos necesario crear nuevos casos de uso funcionales independientes, ya que estos requisitos pueden incorporarse a los casos de uso existentes mediante tareas técnicas específicas para su implementación y comprobación.
+- **Adecuación funcional y compatibilidad**
+  - **Subcaracterísticas:** Completitud y corrección funcionales e interoperabilidad.
+  - **Requisito funcional:** Permitir completar correctamente los procesos de gestión de pacientes, solicitudes, citas, pruebas e informes.
+  - **Requisito no funcional:** Utilizar formatos y protocolos estándar para garantizar la correcta comunicación entre sistemas.
+
+- **Fiabilidad**
+  - **Subcaracterística:** Tolerancia a fallos.
+  - **Requisito funcional:** Permitir que el sistema continúe ofreciendo sus funcionalidades principales cuando alguno de los subsistemas externos deje de responder.
+  - **Requisito no funcional:** Gestionar las excepciones y recuperar el funcionamiento normal sin provocar caídas del servidor ni bloqueos de sesión.
+
+Además, se tendrán en cuenta requisitos complementarios de adecuación funcional, mantenibilidad y capacidad de uso durante las revisiones y pruebas del sistema.
+
+No consideramos necesario crear nuevos casos de uso independientes cuando estos requisitos puedan incorporarse a los casos de uso existentes mediante tareas técnicas específicas para su implementación y comprobación.
+
+Se mantendrá la trazabilidad de estos requisitos mediante su asociación con los CDU afectados, los issues correspondientes y los casos de prueba.
 
 ### 3.2 Organización de los controles de calidad por releases
 
-Hemos utilizado el calendario de releases definido anteriormente para establecer distintos puntos de control. De esta manera, al terminar cada versión se comprobará que las funcionalidades desarrolladas cumplen los requisitos previstos y que no introducen problemas en las partes anteriores.
+Hemos utilizado el calendario de releases replanificado para establecer distintos puntos de control.
+
+Al terminar cada versión se comprobará que las funcionalidades desarrolladas cumplen los requisitos previstos y que no introducen errores en las partes anteriormente implementadas.
 
 | Release | Contenido | It. | Controles de calidad previstos |
-| :--- | :--- | :---: | :--- |
-| v0.1.0 | Línea base de arquitectura | 1-5 | Revisar la arquitectura, las interfaces entre módulos, el diseño de seguridad y los estándares de interoperabilidad que vamos a usar. |
-| v0.2.0 | Agendas y citas | 6-8 | Realizar pruebas funcionales de agendas y citas, comprobar la gestión de errores y verificar que los permisos de acceso son correctos. |
-| v0.3.0 | Listas de espera y seguimiento periódico | 9-10 | Comprobar el funcionamiento de las listas de espera, las asignaciones y el seguimiento de las pruebas periódicas. |
-| v0.4.0 | Realización, informes, estado e historial | 11-14 | Verificar la generación de informes, el almacenamiento de resultados, la consulta de historiales y la integración de datos e imágenes. |
-| v0.5.0 | Notificaciones, información de seguimiento e incidencias | 15-17 | Comprobar el envío de notificaciones, el registro de incidencias y el comportamiento del sistema frente a errores. |
-| v0.6.0 | Seguridad: roles y auditoría | 18-19 | Realizar pruebas específicas de seguridad, comprobar los permisos de cada perfil y verificar el registro de accesos. |
-| v0.7.0 | Estadísticas e informes operativos | 20-22 | Validar los resultados estadísticos, comprobar la exactitud de los informes y realizar pruebas de integración con el resto de módulos. |
-| v1.0.0 | Producto final integrado | N | Ejecutar pruebas globales, comprobar los objetivos de calidad, realizar pruebas de aceptación y verificar que el sistema está preparado para su entrega. |
-
+|---|---|:---:|---|
+| v0.1.0 | Línea base de arquitectura | 1 | Corregir los errores de los seis CDU, revisar la arquitectura, las interfaces y ejecutar pruebas de regresión. |
+| v0.2.0 | Agendas y citas | 2 | Realizar pruebas funcionales de agendas y citas, comprobar la gestión de errores y los permisos de acceso. |
+| v0.3.0 | Listas de espera y seguimiento | 3 | Comprobar las listas de espera, las asignaciones y el seguimiento periódico. |
+| v0.4.0 | Realización, informes e historial | 4 | Validar informes, resultados, historiales e integración de datos e imágenes. |
+| v0.5.0 | Notificaciones e incidencias | 5 | Comprobar las notificaciones, el registro de incidencias y la tolerancia a fallos. |
+| v0.6.0 | Seguridad: roles y auditoría | 6 | Validar permisos, confidencialidad, seguridad y registro de accesos. |
+| v0.7.0 | Estadísticas e informes operativos | 7 | Validar los resultados estadísticos, la exactitud de los informes y la integración entre módulos. |
+| v1.0.0 | Producto final integrado | 8 | Ejecutar pruebas globales, de integración y aceptación, y comprobar los objetivos de calidad. |
 
 ### 3.3 Actividades de calidad durante el desarrollo
 
 Además de los controles específicos de cada release, hemos establecido una serie de actividades que se repetirán durante el proyecto:
 
-* **Revisión del código:** Cada cambio generado con la IA será revisado por una persona del equipo antes de integrarse en el proyecto, comprobando que cumple la arquitectura y las interfaces establecidas.
-* **Pruebas unitarias:** Se utilizará **JUnit 6** para comprobar el funcionamiento de los métodos y componentes de forma individual, buscando alcanzar una cobertura de código superior al **80%** medida mediante **JaCoCo**.
-* **Pruebas de integración:** Se comprobará que los distintos módulos se comunican correctamente y que los intercambios de información no producen errores.
-* **Control de seguridad:** Se revisarán los permisos de acceso, prestando atención a la información clínica y a los perfiles de usuario.
-* **Análisis estático:** Se utilizarán herramientas de análisis para detectar problemas de código y mantener la duplicación por debajo del **3%**, utilizando **SonarQube** para su medición.
-* **Pruebas de usabilidad:** Se comprobará que las interfaces permiten realizar las operaciones habituales de forma clara y sencilla.
-* **Trazabilidad de requisitos:** Se comprobará que cada requisito está relacionado con su caso de uso y sus pruebas correspondientes.
-* **Pruebas de interoperabilidad:** Se comprobará que los datos intercambiados con los sistemas externos respetan los formatos y protocolos establecidos.
+- **Revisión del código:** Cada cambio generado con la IA será revisado por una persona del equipo antes de integrarse en el proyecto, comprobando que cumple la arquitectura y las interfaces establecidas.
 
-Estas actividades se realizarán de forma continua, sin esperar a que finalice una fase concreta. Los resultados se registrarán en **GitHub** para poder consultar las revisiones, pruebas realizadas y errores detectados.
+- **Pruebas unitarias:** Se utilizará JUnit 6 para comprobar el funcionamiento de los métodos y componentes de forma individual, buscando alcanzar una cobertura de líneas de código superior al 80 %, medida mediante JaCoCo.
+
+- **Pruebas de integración:** Se comprobará que los distintos módulos se comunican correctamente y que los intercambios de información no producen errores.
+
+- **Pruebas de regresión:** Se comprobará que las correcciones y nuevas funcionalidades no afectan negativamente a las funcionalidades existentes.
+
+- **Control de seguridad:** Se revisarán los permisos de acceso, prestando atención a la información clínica y a los perfiles de usuario.
+
+- **Análisis estático:** Se utilizará SonarQube para detectar problemas de código y comprobar que la duplicación se mantiene por debajo del 3 %.
+
+- **Pruebas de usabilidad:** Se comprobará que las interfaces permiten realizar las operaciones habituales de forma clara y sencilla.
+
+- **Trazabilidad de requisitos:** Se comprobará que cada requisito está relacionado con su caso de uso y sus pruebas correspondientes.
+
+- **Pruebas de interoperabilidad:** Se comprobará que los datos intercambiados con los sistemas externos respetan los formatos y protocolos establecidos.
+
+Estas actividades se realizarán de forma continua dentro de las disciplinas RADIT, sin esperar a que finalice una fase concreta.
+
+Los resultados se registrarán en GitHub para poder consultar las revisiones, las pruebas realizadas y los errores detectados.
 
 ### 3.4 Criterios de aceptación de las releases
 
-Para considerar que una release está terminada, será necesario comprobar que todas las funcionalidades previstas funcionan correctamente y que se han superado los siguientes criterios generales de aceptación:
+Para considerar que una release está terminada, será necesario comprobar que todas las funcionalidades previstas funcionan correctamente y que se han superado los criterios de aceptación aplicables a su alcance.
 
-* Conseguir una cobertura de pruebas **superior al 80%**, medida mediante JaCoCo sobre el código incluido en las pruebas unitarias.
-* Mantener el código duplicado **por debajo del 3%**, medido mediante SonarQube.
-* No presentar vulnerabilidades detectadas en los análisis de seguridad y validar el **100%** de los casos de prueba definidos en los permisos para comprobar que cada perfil pueda acceder únicamente a las operaciones autorizadas.
-* Garantizar que los datos clínicos únicamente son accesibles por usuarios autorizados y que las operaciones críticas quedan registradas con la identidad de usuario, fecha y hora.
-* Validar correctamente el **100%** de los escenarios de intercambio de datos e imágenes.
-* Conseguir que el servidor no sufra ninguna caída ante las desconexiones de los subsistemas externos y que el tiempo de recuperación sea **inferior a 5 segundos** desde que se detecta el fallo hasta que se restablece el servicio.
-* Verificar que el **100%** de las funcionalidades incluidas en cada release cumplen los requisitos y casos de uso previstos y superan sus pruebas correspondientes.
-* Comprobar que todos los requisitos seleccionados para la release están relacionados con sus casos de uso y pruebas correspondientes.
+| Criterio | Objetivo | Método de verificación |
+|---|---|---|
+| Cobertura de código | Superior al 80 % | JaCoCo |
+| Duplicación de código | Inferior al 3 % | SonarQube |
+| Vulnerabilidades detectadas | Ninguna pendiente de resolución | Análisis de seguridad |
+| Permisos de acceso | 100 % de los casos de prueba definidos superados | Pruebas de seguridad |
+| Confidencialidad | Acceso exclusivo de usuarios autorizados | Pruebas de control de acceso |
+| Auditoría | Registro de las operaciones críticas | Revisión de registros |
+| Interoperabilidad | 100 % de los escenarios definidos superados | Pruebas de integración |
+| Tolerancia a fallos | Ninguna caída del servidor en los escenarios definidos | Pruebas de desconexión |
+| Tiempo de recuperación | Inferior a 5 segundos | Pruebas de recuperación |
+| Adecuación funcional | 100 % de los CDU incluidos en la release validados | Pruebas funcionales |
+| Trazabilidad | 100 % de los requisitos incluidos relacionados con CDU y pruebas | Revisión documental |
+
+Los criterios globales se verificarán en la release final. Los criterios que no resulten aplicables a una release concreta deberán justificarse.
+
+En caso de no disponer de sistemas externos reales, se documentará el uso de simuladores para las pruebas de interoperabilidad y tolerancia a fallos, así como sus limitaciones.
 
 Los resultados de las comprobaciones quedarán registrados junto con las tareas correspondientes en GitHub.
 
+Los objetivos de calidad no se considerarán alcanzados hasta que existan evidencias que permitan comprobarlos.
+
 ### 3.5 Seguimiento del calendario actualizado
 
-Tras incorporar los requisitos y actividades de calidad, hemos revisado la planificación inicial para comprobar su impacto en el esfuerzo, los costes y la duración del proyecto:
+Tras incorporar los requisitos y actividades de calidad, se ha revisado la planificación del proyecto teniendo en cuenta las desviaciones detectadas durante el desarrollo.
 
-* **Mantenimiento de plazos y costes:** Se mantienen las fechas de inicio y finalización, las horas estimadas (**1.093,5 h** sin agente / **877 h** con agente) y los costes (**27.338 €** sin agente / **21.925 €** con agente), ya que las actividades de calidad se integran dentro de las tareas de desarrollo de cada iteración en lugar de plantearse como fases independientes.
-* **Distribución del esfuerzo:** La incorporación de los controles de calidad no añade nuevas iteraciones, sino tareas de verificación dentro del trabajo para cada release.
-* **Hitos clave de calidad:** La release **v0.1.0** sentará las bases de calidad de la arquitectura; en las versiones intermedias se validará progresivamente la integración; en la **v0.6.0** se pondrá atención en la seguridad; y en la **v1.0.0** se ejecutarán las pruebas globales de aceptación.
+La planificación inicial se conservará como referencia histórica, mientras que la replanificación del 30 de noviembre de 2026 constituirá la nueva referencia temporal y económica del proyecto.
 
-Por tanto, el calendario original se mantiene como referencia temporal y económica del proyecto, pero cada release incorpora controles de calidad obligatorios antes de dar por finalizada su entrega.
+| Concepto | Plan inicial | Plan actualizado |
+|---|---:|---:|
+| Iteraciones | 24 | 9 |
+| Casos de uso | 22 | 22 |
+| Horas sin agente | 1.093,5 | 1.133,9 |
+| Horas con agente | 877,0 | 897,2 |
+| Coste sin agente | 27.338 € | 28.347,50 € |
+| Coste con agente | 21.925 € | 22.430 € |
+| Fin previsto con agente | 30/11/2026 | 13/12/2026 |
+| Fecha límite de entrega | 15/12/2026 | 14/12/2026 |
+| Cobertura objetivo | > 80 % | > 80 % |
+| Duplicación máxima | < 3 % | < 3 % |
+
+La incorporación de los controles de calidad no supone la creación de nuevas iteraciones independientes, sino la integración de tareas de revisión y verificación dentro de las disciplinas RADIT de cada iteración.
+
+La iteración 1 permitirá corregir los errores de los seis casos de uso previamente implementados y consolidar la arquitectura mediante revisiones de diseño, correcciones de código y pruebas de regresión.
+
+Las iteraciones 2 a 7 incorporarán los controles de calidad correspondientes a los casos de uso agrupados, realizando comprobaciones al finalizar cada incremento.
+
+La iteración 8 corresponderá a la fase de Transición, en la que se realizarán las pruebas globales, la integración, la documentación y la preparación de la entrega del producto.
+
+Se prevé incluir las actividades de calidad dentro de las horas de desarrollo y testing estimadas. Si se detecta un esfuerzo adicional, se registrará y se evaluará su impacto en la planificación y en el margen de contingencia disponible.
+
+El seguimiento del proyecto se realizará mediante los issues, el tablero Kanban, las actas de reunión y los pull requests, manteniendo la trazabilidad entre requisitos, casos de uso, iteraciones, artefactos RADIT, pruebas y releases.
+
+De esta manera, la replanificación permite adaptar el desarrollo a las circunstancias actuales del equipo sin abandonar los principios del Proceso Unificado de Desarrollo ni los objetivos de calidad establecidos.
