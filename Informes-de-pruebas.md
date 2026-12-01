@@ -155,15 +155,32 @@ de los módulos en cada ejecución relevante.
 ### 5.1. Evidencias globales del 01/12/2026
 
 #### Surefire — Servidor
-<img width="1100" height="146" alt="CU00-Surefire" src="https://github.com/user-attachments/assets/5d6e0e8f-ed53-49c2-8a49-b71effb6ea3b" />
+<img width="1022" height="620" alt="image" src="https://github.com/user-attachments/assets/1f2e15fb-049d-4bee-9e78-af9750c06fac" />
 
 #### JaCoCo — Servidor
-
-<img width="1341" height="250" alt="C00-JaCoCo-servicio" src="https://github.com/user-attachments/assets/ec7fb515-f340-4ac0-8548-147264ec432e" />
+<img width="1370" height="347" alt="Captura de pantalla 2026-12-01 171052" src="https://github.com/user-attachments/assets/a54f18b2-8cf1-4fbe-9a6a-c5c6f32eb845" />
 
 #### Cliente
 
 Sin evidencias de pruebas disponibles en esta ejecución.
+
+### Cobertura global del servidor — 01/12/2026
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---|
+| Líneas | 229/329 | 69,60 % | 75 % | No |
+| Ramas | 108/198 | 54,55 % | 65 % | No |
+
+Los resultados de cobertura global han sido contrastados
+con el informe JaCoCo.
+
+El servicio refactorizado de CU00 alcanza el 100 %
+de cobertura de líneas y ramas.
+
+La cobertura global del servidor todavía no alcanza
+los objetivos establecidos. Se deberá mejorar durante
+las siguientes refactorizaciones y ampliaciones
+de las pruebas.
 
 ## 6. Resumen de cobertura por caso de uso
 
@@ -258,7 +275,7 @@ Se han cubierto los casos CP-01 a CP-29 mediante
 
 **Evidencia de Surefire:**
 
-<!-- Insertar captura CU00-Surefire.png -->
+<img width="1100" height="146" alt="CU00-Surefire" src="https://github.com/user-attachments/assets/5d6e0e8f-ed53-49c2-8a49-b71effb6ea3b" />
 
 #### Resultados de JaCoCo
 
@@ -271,7 +288,7 @@ Se han cubierto los casos CP-01 a CP-29 mediante
 
 **Evidencia de JaCoCo:**
 
-<!-- Insertar captura CU00-JaCoCo-servicio.png -->
+<img width="1341" height="250" alt="C00-JaCoCo-servicio" src="https://github.com/user-attachments/assets/ec7fb515-f340-4ac0-8548-147264ec432e" />
 
 #### Cumplimiento de los criterios de calidad
 
