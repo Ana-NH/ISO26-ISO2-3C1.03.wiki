@@ -563,6 +563,17 @@ Pendiente de revisión humana independiente e integración en develop mediante P
 
 La parte cliente, la autorización administrativa, la persistencia permanente y la integración efectiva con otros componentes quedan fuera del alcance de esta verificación.
 
+### CU17 — Configurar parámetros del sistema
+- **Fecha:** 02/12/2026. **Módulo / versión:** `servidor` / `1.0.0-SNAPSHOT`.
+- **Rama y commit:** `bugfix/CU17-refactor-servicio` (`3d15a3d`). **Issue/PR:** #68 (original #24) / [PR #69].
+- **RF, decisión y diseño:** RF17 · D-0012 · `docs/diagramas/CU17-diseno-servidor.puml`.
+- **Clases bajo prueba y tests:** `ParametroSistema` (`ParametroSistemaTest`), `RepositorioParametrosSistema` (`RepositorioParametrosSistemaTest`), `GestionParametrosSistemaImpl` (`GestionParametrosSistemaTest`).
+- **Técnicas y trazabilidad:** `docs/pruebas/CU17-casos-prueba.md` (`CP-01` a `CP-13`).
+- **Surefire (CU17):** 25 ejecutadas, 25 superadas, 0 fallos, 0 errores, 0 omitidas (Global módulo `servidor`: 403 ejecutadas, 403 superadas, 0 fallos, 0 errores, 0 omitidas).
+- **JaCoCo (CU17):** líneas 76/77 (98,70 %), ramas 52/54 (96,30 %) (Global módulo `servidor`: líneas 371/428 — 86,68 %, ramas 190/246 — 77,24 %).
+- **Evidencias:** [Insertar capturas de Surefire y JaCoCo del CU17 y global].
+- **Incidencias y limitaciones:** Persistencia en memoria sin BD real (D-006/D-012).
+- **Estado:** Pendiente de revisión y fusión en `develop`, alcance de servidor verificado.
 
 ## 8. Defectos detectados y acciones correctivas
 
