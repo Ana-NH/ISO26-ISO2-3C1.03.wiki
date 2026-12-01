@@ -151,6 +151,8 @@ de los módulos en cada ejecución relevante.
 |---|---|---|---|---:|---:|---:|---:|---:|---:|
 | 01/12/2026 | Servidor | 1.0.0-SNAPSHOT | bugfix/CU00-refactor-servicio | 284 | 0 | 0 | 0 | 69,60 % | 54,55 % |
 | 01/12/2026 | Cliente | 1.0.0-SNAPSHOT | bugfix/CU00-refactor-servicio | — | — | — | — | — | — |
+| 01/12/2026 | Servidor | 1.0.0-SNAPSHOT | bugfix/CU12-refactor-servicio | 378 | 0 | 0 | 0 | 78,25 % | 67,65 % |
+| 01/12/2026 | Cliente | 1.0.0-SNAPSHOT | bugfix/CU12-refactor-servicio | — | — | — | — | — | — |
 
 ### 5.1. Evidencias globales del 01/12/2026
 
@@ -182,6 +184,64 @@ los objetivos establecidos. Se deberá mejorar durante
 las siguientes refactorizaciones y ampliaciones
 de las pruebas.
 
+### 5.2. Evidencias globales del 01/12/2026 — CU12
+
+**Rama:** `bugfix/CU12-refactor-servicio`
+
+**Comando:** `mvn clean verify`
+
+**Resultado:** BUILD SUCCESS.
+
+#### Surefire — Servidor
+
+378 pruebas ejecutadas, 0 fallos, 0 errores y 0 omitidas.
+
+```text
+Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.132 s -- in es.uclm.esi.iso2.AutenticacionSSOMockTest
+Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.039 s -- in es.uclm.esi.iso2.CitaTest
+Tests run: 36, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.108 s -- in es.uclm.esi.iso2.GestionAgendasMedicosMockTest
+Tests run: 34, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.035 s -- in es.uclm.esi.iso2.GestionCitasPacienteMockTest
+Tests run: 30, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.030 s -- in es.uclm.esi.iso2.GestionHistorialPruebasPacienteMockTest
+Tests run: 32, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.044 s -- in es.uclm.esi.iso2.GestionIncidenciasEncuestasPacienteMockTest
+Tests run: 23, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 s -- in es.uclm.esi.iso2.GestionNotificacionesPacienteMockTest
+Tests run: 39, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.035 s -- in es.uclm.esi.iso2.GestionSolicitudesMedicoMockTest
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in es.uclm.esi.iso2.IntegracionHospitalariaMockTest
+Tests run: 35, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.121 s -- in es.uclm.esi.iso2.modelo.PacienteTest
+Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in es.uclm.esi.iso2.NotificacionTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in es.uclm.esi.iso2.persistencia.RepositorioPacientesTest
+Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in es.uclm.esi.iso2.PruebaRealizadaTest
+Tests run: 69, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.082 s -- in es.uclm.esi.iso2.servicio.GestionPacientesAdministrativoTest
+```
+
+#### JaCoCo — Servidor
+
+<img width="1087" height="196" alt="image" src="https://github.com/user-attachments/assets/9c92952a-d713-413b-937d-d02d1a6d6c7f" />
+
+
+#### Cliente
+
+Sin evidencias de pruebas disponibles en esta ejecución.
+
+#### Cobertura global del servidor — 01/12/2026
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---|---|---|---|
+| Líneas | 295/377 | 78,25 % | 75 % | Sí |
+| Ramas | 138/204 | 67,65 % | 65 % | Sí |
+
+Los resultados de cobertura global han sido contrastados
+con el informe JaCoCo.
+
+El servicio refactorizado del CU12 alcanza el 100 %
+de cobertura de líneas y ramas.
+
+La cobertura global del servidor alcanza los mínimos
+establecidos, aunque todavía no supera el objetivo
+del 80 % de cobertura de líneas.
+
+Estos resultados corresponden a la rama de trabajo del CU12,
+pendiente de integración en develop.
+
 ## 6. Resumen de cobertura por caso de uso
 
 Los resultados se actualizarán conforme avance la
@@ -193,7 +253,7 @@ como responsables de cada caso de uso.
 | CU | Líneas servidor | Ramas servidor | Pruebas servidor | Líneas cliente | Ramas cliente | Pruebas cliente | Estado |
 |---|---:|---:|---:|---:|---:|---:|---|
 | CU00 | 100 % | 100 % | 28/28 | — | — | — | Servicio servidor verificado |
-| CU12 | — | — | — | — | — | — | Pendiente de verificar |
+| CU12 | 100 % | 100 % | 108/108 | — | — | — | Servicio servidor verificado en rama de trabajo |
 | CU17 | — | — | — | — | — | — | Pendiente de verificar |
 | CU06 | — | — | — | — | — | — | Pendiente de verificar |
 | CU20 | — | — | — | — | — | — | Pendiente de verificar |
@@ -324,6 +384,185 @@ Pendiente de revisión humana e integración en develop.
 La parte cliente y la integración efectiva con el
 SSO hospitalario quedan fuera del alcance de esta
 verificación.
+
+
+### 7.2. CU12 — Gestión de pacientes
+
+#### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Fecha | 01/12/2026 |
+| Requisito funcional | RF12 |
+| Módulo | Servidor |
+| Versión durante las pruebas | 1.0.0-SNAPSHOT |
+| Release objetivo | v0.1.0 |
+| Fase | Elaboración |
+| Iteración | 1 |
+| Tipo de actuación | Refactorización |
+| Rama | `bugfix/CU12-refactor-servicio` |
+| Decisión arquitectónica | D-0012 |
+| Clases bajo prueba | `GestionPacientesAdministrativoImpl`, `Paciente` y `RepositorioPacientes` |
+| Clases de pruebas | `GestionPacientesAdministrativoTest`, `PacienteTest` y `RepositorioPacientesTest` |
+| Dependencia externa simulada | Ninguna |
+| Commit de diseño | `d1745bd` |
+| Commit de implementación | `f24484f` |
+| Commit de diseño de pruebas | `b280b0c` |
+| Commit de implementación de pruebas | Pendiente |
+| Issue | Pendiente de incorporar enlace |
+| Pull Request | Pendiente de creación |
+
+#### Objetivo
+
+Verificar el funcionamiento del servicio real de gestión de pacientes, comprobando las operaciones de alta, modificación, baja lógica y consulta por DNI.
+
+Se pretende garantizar el cumplimiento del contrato original del CU12, la validación de los datos obligatorios, la conservación de la información ante operaciones incorrectas y la ausencia de regresiones tras la refactorización.
+
+#### Diseño de pruebas
+
+El diseño del servidor se encuentra en:
+
+`docs/diagramas/CU12-diseno-servidor.puml`
+
+El diseño de pruebas y su trazabilidad se encuentran en:
+
+`docs/pruebas/CU12-casos-prueba.md`
+
+Se han utilizado las siguientes técnicas:
+
+- Clases de equivalencia.
+- Análisis de valores límite.
+- Each-use.
+- Pairwise binario.
+- Escenarios normales y alternativos.
+- Pruebas de regresión.
+- Cobertura de líneas y ramas.
+
+Se han cubierto los casos CP-01 a CP-40 y las combinaciones PW-01 a PW-08 mediante 108 ejecuciones de pruebas.
+
+Las ocho combinaciones Pairwise se han ejecutado tanto para el alta como para la modificación de pacientes.
+
+La matriz Pairwise cubre las 60 combinaciones binarias de validez correspondientes a las 15 parejas de parámetros. Al distinguir todas las clases de equivalencia, la matriz cubre 60 de las 200 combinaciones posibles.
+
+Las entradas nulas, vacías y en blanco se comprueban adicionalmente mediante Each-use.
+
+#### Trazabilidad de las pruebas
+
+| Casos de prueba | Operación o componente | Clase de pruebas |
+|---|---|---|
+| CP-01 a CP-10 | Alta de pacientes | GestionPacientesAdministrativoTest |
+| CP-11 a CP-20 | Modificación de pacientes | GestionPacientesAdministrativoTest |
+| CP-21 a CP-24 | Baja lógica | GestionPacientesAdministrativoTest |
+| CP-25 a CP-28 | Consulta de pacientes | GestionPacientesAdministrativoTest |
+| PW-01 a PW-08 | Pairwise de alta y modificación | GestionPacientesAdministrativoTest |
+| CP-29 a CP-35 y CP-40 | Entidad Paciente | PacienteTest |
+| CP-36 a CP-39 | Repositorio de pacientes | RepositorioPacientesTest |
+
+Los identificadores de los casos de prueba se incluyen en las anotaciones `@DisplayName` y en los nombres de las invocaciones parametrizadas de JUnit.
+
+#### Resultados de Surefire
+
+| Indicador | Resultado |
+|---|---|
+| Pruebas ejecutadas | 108 |
+| Pruebas superadas | 108 |
+| Fallos | 0 |
+| Errores | 0 |
+| Pruebas omitidas | 0 |
+| Tiempo de ejecución acumulado de las tres clases de pruebas | 0,206 s |
+
+Resultados por clase:
+
+| Clase de pruebas | Ejecutadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|
+| GestionPacientesAdministrativoTest | 69 | 0 | 0 | 0 |
+| PacienteTest | 35 | 0 | 0 | 0 |
+| RepositorioPacientesTest | 4 | 0 | 0 | 0 |
+| **Total CU12** | **108** | **0** | **0** | **0** |
+
+Evidencia de Surefire:
+
+<img width="1016" height="53" alt="image" src="https://github.com/user-attachments/assets/dfe2f169-d359-4d53-a9a5-5948008be1ba" />
+
+
+#### Resultados de JaCoCo
+
+| Indicador | Elementos cubiertos | Cobertura |
+|---|---|---|
+| Líneas | 109/109 | 100 % |
+| Ramas | 58/58 | 100 % |
+| Métodos | 28/28 | 100 % |
+| Clases | 3/3 | 100 % |
+
+Cobertura por clase:
+
+| Clase | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
+|---|---:|---:|---:|---:|
+| GestionPacientesAdministrativoImpl | 47/47 | 100 % | 14/14 | 100 % |
+| Paciente | 55/55 | 100 % | 44/44 | 100 % |
+| RepositorioPacientes | 7/7 | 100 % | No aplica | No aplica |
+| **Total CU12** | **109/109** | **100 %** | **58/58** | **100 %** |
+
+El repositorio no contiene estructuras condicionales que generen ramas contabilizadas por JaCoCo.
+
+Evidencia de JaCoCo — Servicio:
+
+<img width="1103" height="125" alt="image" src="https://github.com/user-attachments/assets/fc4b7e76-d569-44bb-92a5-0f0af4ccd4bf" />
+
+
+Evidencia de JaCoCo — Modelo:
+
+<img width="953" height="126" alt="image" src="https://github.com/user-attachments/assets/30cb7926-6a94-4fd4-93cc-6ec32475d8e8" />
+
+
+Evidencia de JaCoCo — Persistencia:
+<img width="1042" height="117" alt="image" src="https://github.com/user-attachments/assets/7e07cbfa-0d46-46ea-b4e9-5cebd501b9e7" />
+
+#### Cumplimiento de los criterios de calidad
+
+| Criterio | Objetivo | Resultado | Cumplimiento |
+|---|---|---|---|
+| Pruebas superadas | 100 % | 100 % | Sí |
+| Fallos | 0 | 0 | Sí |
+| Errores | 0 | 0 | Sí |
+| Pruebas omitidas | 0 | 0 | Sí |
+| Cobertura de líneas | 75 % | 100 % | Sí |
+| Cobertura de ramas | 65 % | 100 % | Sí |
+| Objetivo de cobertura de líneas | > 80 % | 100 % | Sí |
+| Duplicación | < 3 % | No medida | Pendiente |
+
+#### Observaciones
+
+- Se ha sustituido el Mock del caso de uso por un servicio real.
+- Se ha conservado el contrato original de GestionPacientesAdministrativo.
+- Se han separado las responsabilidades en los paquetes modelo, servicio y persistencia.
+- Se ha incorporado la inyección del repositorio mediante el constructor del servicio.
+- No se necesitan Mocks adicionales, puesto que no existen dependencias externas directas en la implementación actual.
+- El repositorio comienza vacío y los datos ficticios se preparan explícitamente en las pruebas.
+- Se conservan los escenarios de prueba anteriores.
+- Se comprueba que las operaciones rechazadas no alteran los datos almacenados.
+- El diseño de pruebas se ha documentado antes de implementar los tests.
+- Se han aplicado las técnicas Each-use y Pairwise binario.
+- Se ha utilizado Codex como herramienta de asistencia en sustitución de Copilot.
+- Durante la primera ejecución se detectó una advertencia de JaCoCo relacionada con las clases compiladas anteriormente. Se resolvió mediante `mvn clean verify`.
+- La verificación se ha realizado con JDK 25.0.1 y Maven 3.9.16, utilizando release 21. Queda pendiente comprobar la ejecución con JDK 21.
+- La cobertura global del servidor en esta rama alcanza el 78,25 % de líneas y el 67,65 % de ramas, superando los mínimos establecidos.
+- No se ha comprobado la persistencia permanente en una base de datos.
+- No se ha verificado la autorización administrativa ni la integración con CU00.
+- La actualización del modelo general de Visual Paradigm queda pendiente de confirmación por parte de la integrante responsable.
+
+#### Estado
+
+Pruebas unitarias del servicio superadas.
+
+La ejecución de `mvn clean verify`, realizada el 01/12/2026 a las 19:42:04, ha finalizado con BUILD SUCCESS.
+
+El servicio real del CU12 alcanza el 100 % de cobertura de líneas y ramas contabilizadas.
+
+Pendiente de revisión humana independiente e integración en develop mediante Pull Request.
+
+La parte cliente, la autorización administrativa, la persistencia permanente y la integración efectiva con otros componentes quedan fuera del alcance de esta verificación.
+
 
 ## 8. Defectos detectados y acciones correctivas
 
