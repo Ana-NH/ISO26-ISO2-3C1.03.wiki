@@ -408,9 +408,9 @@ verificación.
 | Commit de diseño | `d1745bd` |
 | Commit de implementación | `f24484f` |
 | Commit de diseño de pruebas | `b280b0c` |
-| Commit de implementación de pruebas | Pendiente |
-| Issue | Pendiente de incorporar enlace |
-| Pull Request | Pendiente de creación |
+| Commit de implementación de pruebas | `d88be41` |
+| Issue | [#63](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/63) |
+| Pull Request | [#65](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/65) |
 
 #### Objetivo
 
