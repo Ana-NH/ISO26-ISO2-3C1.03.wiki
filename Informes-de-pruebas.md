@@ -2,53 +2,54 @@
 
 ## 1. Objetivo
 
-El objetivo de esta práctica es automatizar la generación de informes
-de pruebas del sistema de gestión del Servicio de Radiodiagnóstico
-mediante Maven, utilizando Surefire para obtener los resultados de
-las pruebas JUnit y JaCoCo para medir la cobertura del código.
+Esta página recoge los resultados de las pruebas realizadas
+durante el desarrollo del sistema de gestión del Servicio
+de Radiodiagnóstico.
 
-Además, se ha configurado Maven Site para generar un sitio conjunto
-que permita consultar los informes de los módulos servidor y cliente.
+Su finalidad es realizar un seguimiento de la calidad
+del software mediante:
 
-## 2. Configuración realizada
+- Registro de las pruebas realizadas por módulo y caso de uso.
+- Cobertura de líneas y ramas.
+- Comprobación de los criterios de calidad.
+- Evidencias de ejecución de las pruebas.
+- Trazabilidad entre los casos de prueba y su implementación.
+- Identificación y seguimiento de los defectos detectados.
+- Evolución de la calidad durante las iteraciones.
 
-La configuración se ha incorporado al archivo `pom.xml` padre del
-proyecto, de manera que los módulos heredan la configuración y
-utilizan las mismas versiones de los plugins.
+## 2. Herramientas y configuración
 
-### Paso 1. Surefire y Maven Site
+La configuración de las herramientas de pruebas se encuentra
+en el archivo `pom.xml` padre del proyecto, de manera que
+los módulos servidor y cliente heredan dicha configuración.
 
-Se han incorporado los siguientes plugins en la sección `build`:
+### 2.1. Maven Surefire
 
-- **Maven Surefire :** ejecución de las pruebas JUnit.
-- **Maven Site :** generación del sitio de informes del proyecto.
+Permite ejecutar automáticamente las pruebas JUnit y obtener
+los siguientes resultados:
 
-### Paso 2. JaCoCo
+- Pruebas ejecutadas.
+- Pruebas superadas.
+- Fallos.
+- Errores.
+- Pruebas omitidas.
+- Tiempo de ejecución.
 
-Se ha incorporado el plugin `jacoco-maven-plugin`,
-con tres ejecuciones:
+### 2.2. JaCoCo
 
-- `prepare-agent`: prepara la medición de cobertura durante
-  la ejecución de las pruebas.
+Se utiliza el plugin `jacoco-maven-plugin`, versión 0.8.16,
+para medir la cobertura del código.
+
+Dispone de tres ejecuciones:
+
+- `prepare-agent`: prepara la medición de cobertura.
 - `report`: genera el informe de cobertura.
-- `check`: comprueba si se alcanza el umbral de cobertura establecido.
+- `check`: comprueba los umbrales configurados.
 
-Se ha configurado un objetivo mínimo del 75 % de cobertura de
-líneas mediante los siguientes parámetros:
+### 2.3. Maven Site
 
-- Elemento: `BUNDLE`.
-- Contador: `LINE`.
-- Valor: `COVEREDRATIO`.
-- Mínimo: `0.75`.
-- `haltOnFailure`: `false`.
-
-Esta última propiedad permite continuar la ejecución de Maven
-aunque no se alcance el porcentaje mínimo de cobertura.
-
-### Paso 3. Sección reporting
-
-Se ha configurado la sección `reporting` del POM padre para
-incorporar los informes al sitio Maven.
+Permite generar un sitio conjunto con los informes
+de los módulos servidor y cliente.
 
 Los plugins utilizados son:
 
@@ -56,87 +57,278 @@ Los plugins utilizados son:
 - Maven Surefire Report: versión 3.5.6.
 - JaCoCo: versión 0.8.16.
 
-Esta configuración permite consultar la información general
-del proyecto, los resultados de las pruebas y los informes
-de cobertura disponibles.
+### 2.4. Generación de informes
 
-### Paso 4. Generación del sitio conjunto
+Para ejecutar las pruebas y generar los informes
+de cobertura se utiliza el siguiente comando
+desde la raíz del proyecto:
 
-Se han incorporado las secciones `url` y `distributionManagement`
-siguiendo las indicaciones de la práctica.
+    mvn clean verify
 
-Las URL utilizadas son de ejemplo y no implican la publicación
-de los informes en Internet.
+Los informes de Surefire se encuentran en:
 
-Para generar los informes se ejecuta desde la raíz del proyecto:
+    servidor/target/surefire-reports/
+    cliente/target/surefire-reports/
+
+Los informes de JaCoCo se encuentran en:
+
+    servidor/target/site/jacoco/index.html
+    cliente/target/site/jacoco/index.html
+
+Para generar el sitio conjunto se utiliza:
 
     mvn clean install site site:stage
 
-Una vez finalizada la ejecución, el sitio conjunto se encuentra en:
+El sitio generado se encuentra en:
 
     target/staging/index.html
 
-Se ha comprobado que el sitio permite acceder a las páginas
-de los módulos servidor y cliente.
+Los informes estarán disponibles cuando existan
+pruebas y datos de ejecución en el módulo correspondiente.
 
-## 3. Informe de pruebas Surefire
+## 3. Criterios de calidad
 
-Surefire permite consultar el número de pruebas ejecutadas,
-los fallos, los errores y las pruebas omitidas.
+| Indicador | Objetivo |
+|---|---:|
+| Pruebas superadas | 100 % |
+| Fallos | 0 |
+| Errores | 0 |
+| Pruebas omitidas sin justificación | 0 |
+| Cobertura de líneas | 75 % |
+| Cobertura de ramas | 65 % |
 
-### Resultados
+### 3.1. Configuración actual de los controles
 
-- **Pruebas ejecutadas:** pendiente de registrar.
-- **Fallos:** pendiente de registrar.
-- **Errores:** pendiente de registrar.
-- **Pruebas omitidas:** pendiente de registrar.
+Actualmente, JaCoCo tiene configurado un umbral
+mínimo de cobertura de líneas del 75 %.
 
-<img width="1567" height="882" alt="image" src="https://github.com/user-attachments/assets/9eb656d2-63f8-451e-ab44-40ba73a070b4" />
-<img width="1427" height="762" alt="image" src="https://github.com/user-attachments/assets/94b43880-2267-4dec-a35a-c7fe0fb3fe03" />
+- Elemento: `BUNDLE`.
+- Contador: `LINE`.
+- Valor: `COVEREDRATIO`.
+- Mínimo: `0.75`.
+- `haltOnFailure`: `false`.
 
-## 4. Informe de cobertura JaCoCo
+Esta configuración permite que Maven finalice
+correctamente aunque no se alcance el umbral.
 
-JaCoCo permite identificar qué partes del código han sido
-ejecutadas durante las pruebas y qué partes requieren
-pruebas adicionales.
+Está pendiente incorporar el control automático
+de cobertura de ramas y regularizar el comportamiento
+de la construcción ante el incumplimiento de los
+criterios de calidad.
 
-### Resultados
+## 4. Estrategia de pruebas
 
-- **Cobertura mínima establecida:** 75 %.
-- **Cobertura de líneas del servidor:** pendiente de registrar.
-- **Cumplimiento del objetivo:** pendiente de comprobar
-  en la versión integrada.
-<img width="1282" height="212" alt="image" src="https://github.com/user-attachments/assets/a98e515c-27c7-410f-95a5-cd2bc62d30f7" />
-<img width="1390" height="256" alt="image" src="https://github.com/user-attachments/assets/73406f26-fc12-458f-af50-bc536462efd0" />
-<img width="1165" height="212" alt="image" src="https://github.com/user-attachments/assets/950e5512-95de-489f-9b80-ab51fcc3f439" />
-<img width="720" height="632" alt="image" src="https://github.com/user-attachments/assets/75b736f3-e29d-4353-ada8-85439457a6f8" />
+Las pruebas se realizan sobre las implementaciones
+reales de los servicios del sistema.
 
-## 5. Gestión de la configuración
+Cuando un servicio depende de un sistema externo,
+se pueden utilizar Mocks para simular exclusivamente
+el comportamiento de dicha dependencia.
 
-Los cambios se han realizado siguiendo el flujo de trabajo
-establecido en el proyecto.
+Los Mocks no deben contener la lógica de negocio
+correspondiente al caso de uso.
 
-- **Rama de trabajo:** `feature/informes-pruebas`.
-- **Rama de destino:** `develop`.
-- **Archivo modificado:** `pom.xml`.
-- **Integración continua:** correcta.
-- **Revisión por otro miembro del equipo:** aprobada.
-- **Integración en develop:** realizada.
+Las técnicas de diseño de pruebas utilizadas incluyen:
 
-Los cambios se han incorporado mediante una Pull Request,
-tras superar las comprobaciones de GitHub Actions y obtener
-la aprobación de otro miembro del equipo.
+- Clases de equivalencia.
+- Análisis de valores límite, cuando proceda.
+- Each-use.
+- Pairwise.
+- Conjetura de errores.
+- Cobertura de líneas y ramas.
 
-## 6. Conclusiones
+Los diseños de pruebas y su trazabilidad se almacenan
+en el directorio:
 
-La configuración permite automatizar la ejecución de pruebas
-y la generación de informes mediante Maven.
+    docs/pruebas/
 
-Los informes de Surefire y JaCoCo facilitan el seguimiento
-de los resultados de las pruebas y la identificación de las
-partes del código que necesitan pruebas adicionales.
+## 5. Histórico de resultados globales
 
-A medida que avance el desarrollo de los casos de uso,
-se deberán ampliar las pruebas y actualizar los informes
-para comprobar el cumplimiento de los objetivos de cobertura
-y calidad del producto.
+En este apartado se registran los resultados globales
+de los módulos en cada ejecución relevante.
+
+| Fecha | Módulo | Versión | Rama | Pruebas | Fallos | Errores | Omitidas | Líneas | Ramas |
+|---|---|---|---|---:|---:|---:|---:|---:|---:|
+| 01/12/2026 | Servidor | 1.0.0-SNAPSHOT | bugfix/CU00-refactor-servicio | 284 | 0 | 0 | 0 | 69,60 % | 54,55 % |
+| 01/12/2026 | Cliente | 1.0.0-SNAPSHOT | bugfix/CU00-refactor-servicio | — | — | — | — | — | — |
+
+### 5.1. Evidencias globales del 01/12/2026
+
+#### Surefire — Servidor
+<img width="1100" height="146" alt="CU00-Surefire" src="https://github.com/user-attachments/assets/5d6e0e8f-ed53-49c2-8a49-b71effb6ea3b" />
+
+#### JaCoCo — Servidor
+
+<img width="1341" height="250" alt="C00-JaCoCo-servicio" src="https://github.com/user-attachments/assets/ec7fb515-f340-4ac0-8548-147264ec432e" />
+
+#### Cliente
+
+Sin evidencias de pruebas disponibles en esta ejecución.
+
+## 6. Resumen de cobertura por caso de uso
+
+Los resultados se actualizarán conforme avance la
+implementación y refactorización de los casos de uso.
+
+La cobertura corresponde a las clases identificadas
+como responsables de cada caso de uso.
+
+| CU | Líneas servidor | Ramas servidor | Pruebas servidor | Líneas cliente | Ramas cliente | Pruebas cliente | Estado |
+|---|---:|---:|---:|---:|---:|---:|---|
+| CU00 | 100 % | 100 % | 28/28 | — | — | — | Servicio servidor verificado |
+| CU12 | — | — | — | — | — | — | Pendiente de verificar |
+| CU17 | — | — | — | — | — | — | Pendiente de verificar |
+| CU06 | — | — | — | — | — | — | Pendiente de verificar |
+| CU20 | — | — | — | — | — | — | Pendiente de verificar |
+| CU14 | — | — | — | — | — | — | Pendiente de verificar |
+| CU13 | — | — | — | — | — | — | Pendiente de verificar |
+| CU01 | — | — | — | — | — | — | Pendiente de verificar |
+| CU15 | — | — | — | — | — | — | Pendiente de verificar |
+| CU07 | — | — | — | — | — | — | Pendiente de verificar |
+| CU10 | — | — | — | — | — | — | Pendiente de verificar |
+| CU09 | — | — | — | — | — | — | Pendiente de verificar |
+| CU08 | — | — | — | — | — | — | Pendiente de verificar |
+| CU03 | — | — | — | — | — | — | Pendiente de verificar |
+| CU02 | — | — | — | — | — | — | Pendiente de verificar |
+| CU05 | — | — | — | — | — | — | Pendiente de verificar |
+| CU04 | — | — | — | — | — | — | Pendiente de verificar |
+| CU18 | — | — | — | — | — | — | Pendiente de verificar |
+| CU19 | — | — | — | — | — | — | Pendiente de verificar |
+| CU16 | — | — | — | — | — | — | Pendiente de verificar |
+| CU11 | — | — | — | — | — | — | Pendiente de verificar |
+| CU21 | — | — | — | — | — | — | Pendiente de verificar |
+
+
+La cobertura global de cada módulo se obtiene
+directamente de JaCoCo y no mediante la media
+de las coberturas individuales de los casos de uso.
+
+## 7. Informes individuales por caso de uso
+
+### 7.1. CU00 — Autenticación SSO
+
+#### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Fecha | 01/12/2026 |
+| Módulo | Servidor |
+| Versión durante las pruebas | 1.0.0-SNAPSHOT |
+| Tipo de actuación | Refactorización |
+| Rama | `bugfix/CU00-refactor-servicio` |
+| Decisión arquitectónica | D-0012 |
+| Clase bajo prueba | `AutenticacionSSOService` |
+| Clase de pruebas | `AutenticacionSSOServiceTest` |
+| Dependencia externa simulada | `ProveedorSSOMock` |
+
+#### Objetivo
+
+Verificar el funcionamiento del servicio real
+de autenticación SSO, comprobando la validación
+de las entradas y la delegación de la autenticación
+al proveedor externo.
+
+#### Diseño de pruebas
+
+El diseño y la trazabilidad se encuentran en:
+
+    docs/pruebas/CU00-casos-prueba.md
+
+Se han utilizado las siguientes técnicas:
+
+- Clases de equivalencia.
+- Each-use.
+- Pairwise.
+- Conjetura de errores.
+- Cobertura de líneas y ramas.
+
+Se han cubierto los casos CP-01 a CP-29 mediante
+28 ejecuciones de pruebas.
+
+#### Resultados de Surefire
+
+| Indicador | Resultado |
+|---|---:|
+| Pruebas ejecutadas | 28 |
+| Pruebas superadas | 28 |
+| Fallos | 0 |
+| Errores | 0 |
+| Pruebas omitidas | 0 |
+| Tiempo de ejecución | 0,183 s |
+
+**Evidencia de Surefire:**
+
+<!-- Insertar captura CU00-Surefire.png -->
+
+#### Resultados de JaCoCo
+
+| Indicador | Elementos cubiertos | Cobertura |
+|---|---:|---:|
+| Instrucciones | 30/30 | 100 % |
+| Líneas | 6/6 | 100 % |
+| Ramas | 8/8 | 100 % |
+| Métodos | 2/2 | 100 % |
+
+**Evidencia de JaCoCo:**
+
+<!-- Insertar captura CU00-JaCoCo-servicio.png -->
+
+#### Cumplimiento de los criterios de calidad
+
+| Criterio | Objetivo | Resultado | Cumplimiento |
+|---|---:|---:|---|
+| Pruebas superadas | 100 % | 100 % | Sí |
+| Cobertura de líneas | 75 % | 100 % | Sí |
+| Cobertura de ramas | 65 % | 100 % | Sí |
+
+#### Observaciones
+
+- Se ha sustituido el Mock del caso de uso por
+  un servicio real.
+- Se ha incorporado la inyección de dependencias.
+- El Mock simula únicamente el proveedor externo.
+- Se conservan los escenarios de prueba anteriores.
+- Se han aplicado las técnicas each-use y pairwise.
+- La documentación del diseño de pruebas se completó
+  después de la implementación inicial de los tests.
+- Se ha revisado la trazabilidad entre los casos
+  documentados y las pruebas implementadas.
+- No se ha comprobado la conexión con el SSO
+  hospitalario real.
+- La cobertura global del servidor todavía requiere
+  mejoras.
+
+#### Estado
+
+Pruebas unitarias del servicio superadas.
+
+Pendiente de revisión humana e integración en develop.
+
+La parte cliente y la integración efectiva con el
+SSO hospitalario quedan fuera del alcance de esta
+verificación.
+
+## 8. Defectos detectados y acciones correctivas
+
+Los defectos e incidencias detectados durante las pruebas
+deberán registrarse mediante Issues de GitHub.
+
+Cada defecto deberá vincularse con su rama de corrección
+y su Pull Request correspondiente.
+
+| Fecha | Módulo | Defecto o incidencia | Acción correctiva | Issue | PR | Estado |
+|---|---|---|---|---|---|---|
+| 01/12/2026 | Servidor | Cobertura global inferior a los objetivos | Ampliar las pruebas durante la refactorización | Pendiente de registrar | — | Pendiente |
+| 01/12/2026 | Configuración | Control de cobertura no bloqueante y ausencia de umbral automático de ramas | Regularizar la configuración JaCoCo | Pendiente de registrar | — | Pendiente |
+
+## 9. Seguimiento de la calidad
+
+Los informes se actualizarán tras cada implementación,
+refactorización o corrección relevante de un caso de uso.
+
+Se conservará el histórico de resultados para poder
+comprobar la evolución de la calidad del producto
+durante las distintas iteraciones.
+
+Antes de integrar los cambios se realizará una revisión
+humana del código, las pruebas y las evidencias obtenidas.
