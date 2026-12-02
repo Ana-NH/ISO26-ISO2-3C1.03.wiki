@@ -575,6 +575,80 @@ La parte cliente, la autorización administrativa, la persistencia permanente y 
 - **Incidencias y limitaciones:** Persistencia en memoria sin BD real (D-006/D-012).
 - **Estado:** Pendiente de revisión y fusión en `develop`, alcance de servidor verificado.
 
+
+### 7.4. CU06 — Solicitar pruebas diagnósticas justificadas indicando prioridad
+
+#### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Fecha | 02/12/2026 |
+| Requisito funcional | RF06 |
+| Módulo | Servidor |
+| Versión durante las pruebas | 1.0.0-SNAPSHOT |
+| Release objetivo | v0.1.0 |
+| Fase | Elaboración |
+| Iteración | 1 |
+| Tipo de actuación | Refactorización / Bugfix |
+| Rama | `bugfix/CU06-refactor-servicio` |
+| Decisiones arquitectónicas | D-0012, D-006 |
+| Clases bajo prueba | `ServicioSolicitudesMedico`, `SolicitudPrueba`, `Prioridad` |
+| Clases de pruebas | `ServicioSolicitudesMedicoTest` |
+| Dependencia simulada | `RepositorioSolicitudesMock` (almacenamiento en memoria sin lógica de negocio del CU) |
+| Commit de implementación del servicio | `6ae3535` |
+| Issue | #66 (original #13) |
+| Pull Request | Pendiente de apertura / revisión hacia `develop` |
+
+#### Objetivo
+
+Verificar el funcionamiento del servicio real `ServicioSolicitudesMedico` (bajo el contrato `GestionSolicitudesMedico`), comprobando la inyección obligatoria del repositorio, la validación de entradas, la existencia de paciente y tipo de prueba, la generación de identificador y estado inicial, los duplicados, la consulta por médico y el manejo controlado de fallos del repositorio.
+
+#### Diseño de pruebas
+
+- Diseño de arquitectura: `docs/diagramas/CU06-diseno-servidor.puml`
+- Diseño de pruebas y trazabilidad: `docs/pruebas/CU06-casos-prueba.md` (`CP-01` a `CP-18`)
+- Técnicas aplicadas: clases de equivalencia, análisis de valores límite, *each-use*, *pairwise*, conjetura de errores y cobertura de líneas/ramas.
+
+#### Resultados de Surefire
+
+| Indicador | Resultado |
+|---|---:|
+| Pruebas ejecutadas en CU06 (`ServicioSolicitudesMedicoTest`) | 36 |
+| Pruebas superadas en CU06 | 36 |
+| Fallos / Errores / Omitidas en CU06 | 0 / 0 / 0 |
+| Total global módulo `servidor` (`mvn clean verify`) | 272 ejecutadas, 0 fallos, 0 errores, 0 omitidas |
+
+**Evidencia de Surefire (CU06 y global):**
+
+<img width="764" height="88" alt="Captura de pantalla 2026-12-02 003024" src="https://github.com/user-attachments/assets/9eac676d-617e-43df-ae27-5a89e4a116fc" />
+
+#### Resultados de JaCoCo
+
+| Clase / Ámbito | Instrucciones | Líneas | Ramas | Métodos |
+|---|---:|---:|---:|---:|
+| `ServicioSolicitudesMedico` | 91 % (136/149) | 90,24 % (37/41) | 83 % (15/18) | 100 % (5/5) |
+| `Prioridad` | 100 % | 100 % (4/4) | n/a | 100 % (1/1) |
+| `SolicitudPrueba` | 68 % | 94,12 % (32/34) | 50 % | 100 % (12/12) |
+| Global módulo `servidor` | 56 % (1.660/2.958) | 71 % (463/647 líneas en paquete base / 71 % umbral `check`) | 46 % (155/330) | — |
+
+**Evidencia de JaCoCo:**
+
+<img width="740" height="91" alt="Captura de pantalla 2026-12-02 003139" src="https://github.com/user-attachments/assets/6db42869-accf-45d2-a1f2-f4a02b508bb7" />
+
+#### Cumplimiento de los criterios de calidad
+
+| Criterio | Objetivo | Resultado (`ServicioSolicitudesMedico`) | Cumplimiento |
+|---|---:|---:|---|
+| Pruebas superadas | 100 % | 100 % (36/36) | Sí |
+| Fallos y errores | 0 | 0 | Sí |
+| Cobertura de líneas | ≥ 75 % (objetivo ≥ 80 %) | 90,24 % | Sí |
+| Cobertura de ramas | ≥ 65 % | 83,33 % | Sí |
+
+#### Incidencias, limitaciones y estado
+
+- **Incidencias / limitaciones:** La cobertura global del módulo `servidor` sigue por debajo del 75 % mientras se completan otros casos de uso (el control `jacoco:check` tiene `haltOnFailure=false`). El bloqueo de carpetas de Windows/OneDrive en `target/` se resolvió para obtener una ejecución limpia de `mvn clean verify`. El módulo `cliente` y las integraciones externas reales quedan fuera del alcance de esta rama.
+- **Estado:** Verificación en servidor completada en rama `bugfix/CU06-refactor-servicio`; pendiente de revisión humana por compañera y fusión en `develop` mediante Pull Request.
+
 ## 8. Defectos detectados y acciones correctivas
 
 Los defectos e incidencias detectados durante las pruebas
