@@ -150,11 +150,16 @@ de los módulos en cada ejecución relevante.
 | Fecha | Módulo | Versión | Rama | Pruebas | Fallos | Errores | Omitidas | Líneas | Ramas |
 |---|---|---|---|---:|---:|---:|---:|---:|---:|
 | 01/12/2026 | Servidor | 1.0.0-SNAPSHOT | bugfix/CU00-refactor-servicio | 284 | 0 | 0 | 0 | 69,60 % | 54,55 % |
-| 01/12/2026 | Cliente | 1.0.0-SNAPSHOT | bugfix/CU00-refactor-servicio | — | — | — | — | — | — |
 | 01/12/2026 | Servidor | 1.0.0-SNAPSHOT | bugfix/CU12-refactor-servicio | 378 | 0 | 0 | 0 | 78,25 % | 67,65 % |
 | 01/12/2026 | Cliente | 1.0.0-SNAPSHOT | bugfix/CU12-refactor-servicio | — | — | — | — | — | — |
 | 02/12/2026 | Servidor | 1.0.0-SNAPSHOT | bugfix/CU14-refactor-servicio | 502 | 0 | 0 | 0 | 91,21 % | 84,75 % |
 | 02/12/2026 | Cliente | 1.0.0-SNAPSHOT | bugfix/CU14-refactor-servicio | — | — | — | — | — | — |
+| 02/12/2026 | Servidor | 1.0.0-SNAPSHOT | feature/CU00-cliente | 438 | 0 | 0 | 0 | 89,59 % | 80,20 % |
+| 02/12/2026 | Cliente | 1.0.0-SNAPSHOT | feature/CU00-cliente | 53 | 0 | 0 | 0 | 88,78 % | 97,50 % |
+
+Los resultados de cada ejecución corresponden al estado del código existente en la rama indicada en el momento de realizar las pruebas.
+Las diferencias en el número de pruebas y en los porcentajes de cobertura entre ramas pueden deberse al desarrollo paralelo de los casos de uso.
+Los resultados globales definitivos se obtendrán tras integrar los cambios correspondientes en develop.
 
 ### 5.1. Evidencias globales del 01/12/2026
 
@@ -287,6 +292,142 @@ Los resultados de cobertura global han sido contrastados con el informe JaCoCo.
 La cobertura global del servidor supera los mínimos establecidos y el objetivo del 80 % de cobertura de líneas.
 
 Estos resultados corresponden a la rama de trabajo del CU14, verificada antes de su integración en develop mediante el PR #73, fusionado el 02/12/2026.
+
+### 5.4. Evidencias globales del 02/12/2026 — CU00 Cliente
+
+**Rama:** `feature/CU00-cliente`
+
+**Commit:** `2775bd0`
+
+**Comando:** `mvn verify`
+
+**Resultado:** BUILD SUCCESS.
+
+**Fecha y hora:** 02/12/2026, 16:55:01.
+
+**Tiempo total de ejecución:** 13,858 s.
+
+#### Surefire — Cliente
+
+53 pruebas ejecutadas, 0 fallos, 0 errores y 0 omitidas.
+
+```text
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.162 s -- in es.uclm.esi.iso2.cliente.configuracion.AplicacionClienteTest
+Tests run: 34, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.352 s -- in es.uclm.esi.iso2.cliente.controlador.ControladorAutenticacionTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in es.uclm.esi.iso2.cliente.modelo.SesionUsuarioTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.068 s -- in es.uclm.esi.iso2.cliente.navegacion.NavegadorAplicacionTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.104 s -- in es.uclm.esi.iso2.cliente.vista.VistaInicioSesionTest
+
+Tests run: 53, Failures: 0, Errors: 0, Skipped: 0
+```
+
+#### JaCoCo — Cliente
+
+<img width="1417" height="337" alt="image" src="https://github.com/user-attachments/assets/d421c0ba-8055-44e8-9d03-1a7050de1c11" />
+
+#### Surefire — Servidor
+
+438 pruebas ejecutadas, 0 fallos, 0 errores y 0 omitidas.
+
+```text
+Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.422 s -- in es.uclm.esi.iso2.CitaTest
+Tests run: 36, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.179 s -- in es.uclm.esi.iso2.GestionAgendasMedicosMockTest
+Tests run: 34, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.102 s -- in es.uclm.esi.iso2.GestionCitasPacienteMockTest
+Tests run: 30, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.087 s -- in es.uclm.esi.iso2.GestionHistorialPruebasPacienteMockTest
+Tests run: 32, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.095 s -- in es.uclm.esi.iso2.GestionIncidenciasEncuestasPacienteMockTest
+Tests run: 23, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.073 s -- in es.uclm.esi.iso2.GestionNotificacionesPacienteMockTest
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.489 s -- in es.uclm.esi.iso2.integracion.cu00.AutenticacionCu00IntegracionTest
+Tests run: 35, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.079 s -- in es.uclm.esi.iso2.modelo.PacienteTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.047 s -- in es.uclm.esi.iso2.modelo.ParametroSistemaTest
+Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.053 s -- in es.uclm.esi.iso2.NotificacionTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in es.uclm.esi.iso2.persistencia.RepositorioPacientesTest
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in es.uclm.esi.iso2.persistencia.RepositorioParametrosSistemaTest
+Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.044 s -- in es.uclm.esi.iso2.PruebaRealizadaTest
+Tests run: 28, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.094 s -- in es.uclm.esi.iso2.servicio.AutenticacionSSOServiceTest
+Tests run: 69, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.101 s -- in es.uclm.esi.iso2.servicio.GestionPacientesAdministrativoTest
+Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.032 s -- in es.uclm.esi.iso2.servicio.GestionParametrosSistemaTest
+Tests run: 34, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.058 s -- in es.uclm.esi.iso2.servicio.ServicioIntegracionHospitalariaTest
+Tests run: 36, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.068 s -- in es.uclm.esi.iso2.servicio.ServicioSolicitudesMedicoTest
+
+Tests run: 438, Failures: 0, Errors: 0, Skipped: 0
+```
+
+#### JaCoCo — Servidor
+
+<img width="1530" height="327" alt="image" src="https://github.com/user-attachments/assets/2025435e-be87-45ee-9e54-bb6c874035ba" />
+
+#### Resumen de ejecución
+
+- Pruebas unitarias y de componentes del cliente: 53.
+- Pruebas previas del servidor: 432.
+- Pruebas de integración de CU00: 6.
+- Total de pruebas ejecutadas: 491.
+- Fallos: 0.
+- Errores: 0.
+- Pruebas omitidas: 0.
+
+#### Resultado de Maven
+
+```text
+Reactor Summary:
+
+radiodiagnostico 0.1.0-SNAPSHOT .................... SUCCESS
+contratos 0.1.0-SNAPSHOT ........................... SUCCESS
+cliente 1.0.0-SNAPSHOT ............................. SUCCESS
+servidor 1.0.0-SNAPSHOT ............................ SUCCESS
+
+BUILD SUCCESS
+Total time: 13.858 s
+Finished at: 2026-12-02T16:55:01+01:00
+```
+#### Cobertura global del cliente — 02/12/2026
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---|---|---|---|
+| Líneas | 174/196 | 88,78 % | 75 % | Sí |
+| Ramas | 39/40 | 97,50 % | 65 % | Sí |
+
+#### Cobertura global del servidor — 02/12/2026
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---|---|---|---|
+| Líneas | 508/567 | 89,59 % | 75 % | Sí |
+| Ramas | 239/298 | 80,20 % | 65 % | Sí |
+
+Los resultados han sido contrastados directamente con
+los informes XML de JaCoCo generados durante la ejecución
+del 02/12/2026 a las 16:55:01.
+
+Ambos módulos superan los mínimos establecidos del
+75 % de cobertura de líneas y del 65 % de cobertura
+de ramas.
+
+Asimismo, ambos módulos superan el objetivo adicional
+del 80 % de cobertura de líneas.
+
+El control automático de cobertura de ramas continúa
+pendiente de incorporación a la configuración Maven.
+
+#### Observaciones
+
+Los módulos cliente y servidor superan los controles de
+cobertura configurados actualmente en JaCoCo.
+
+Las seis pruebas de integración de CU00 han sido
+superadas satisfactoriamente, utilizando los componentes
+reales del cliente y del servidor y simulando únicamente
+el proveedor externo SSO.
+
+Durante el desarrollo se detectó y corrigió el defecto
+registrado en la Issue
+[#74](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/74),
+incorporando la prueba de regresión CPC46.
+
+Los resultados corresponden a la rama feature/CU00-cliente,
+pendiente de revisión e integración en develop.
+
+Queda pendiente la verificación mediante una compilación
+limpia con JDK 21.
 
 ## 6. Resumen de cobertura por caso de uso
 
