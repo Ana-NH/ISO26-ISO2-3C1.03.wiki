@@ -695,7 +695,7 @@ Verificar el funcionamiento del servicio real `ServicioSolicitudesMedico` (bajo 
 - **Incidencias / limitaciones:** La cobertura global del módulo `servidor` sigue por debajo del 75 % mientras se completan otros casos de uso (el control `jacoco:check` tiene `haltOnFailure=false`). El bloqueo de carpetas de Windows/OneDrive en `target/` se resolvió para obtener una ejecución limpia de `mvn clean verify`. El módulo `cliente` y las integraciones externas reales quedan fuera del alcance de esta rama.
 - **Estado:** Verificación en servidor completada en rama `bugfix/CU06-refactor-servicio`; pendiente de revisión humana por compañera y fusión en `develop` mediante Pull Request.
 
-### 7.5. CU14 — Gestionar las agendas diarias de los médicos
+ — Gestionar las agendas diarias de los médicos
 
 #### Datos generales
 
@@ -717,9 +717,11 @@ Verificar el funcionamiento del servicio real `ServicioSolicitudesMedico` (bajo 
 | Commit de diseño | `688b5d4` |
 | Commit de implementación | `2f1be1d` |
 | Commit de diseño de pruebas | `51a4010` |
-| Commit de implementación de pruebas | Pendiente |
+| Commit de implementación de pruebas | `8abb95c` |
+| Commit de documentación de resultados | `e505efc` |
+| Commit verificado | `e505efc` |
 | Issue | [#72](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/72) (original #21) |
-| Pull Request | Pendiente de apertura |
+| Pull Request | [#73](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/73) |
 
 #### Objetivo
 
@@ -864,6 +866,8 @@ Pruebas unitarias del servicio superadas.
 
 La ejecución de `mvn clean verify`, realizada el 02/12/2026 a las 10:35:17 con Java 21.0.4, ha finalizado con BUILD SUCCESS.
 
+La verificación final del commit `e505efc`, realizada el 02/12/2026 a las 11:07:38 mediante `mvn clean verify`, también ha finalizado con BUILD SUCCESS y mantiene los mismos resultados de pruebas y cobertura global.
+
 El CU14 alcanza el 100 % de cobertura de líneas y el 98,53 % de cobertura de ramas.
 
 Pendiente de revisión humana independiente e integración en develop mediante Pull Request.
@@ -882,7 +886,7 @@ y su Pull Request correspondiente.
 |---|---|---|---|---|---|---|
 | 01/12/2026 | Servidor | Cobertura global inferior a los objetivos | Ampliar las pruebas durante la refactorización | Pendiente de registrar | — | Pendiente |
 | 01/12/2026 | Configuración | Control de cobertura no bloqueante y ausencia de umbral automático de ramas | Regularizar la configuración JaCoCo | Pendiente de registrar | — | Pendiente |
-| 02/12/2026 | Servidor | Bloqueo de target e incompatibilidad de datos de ejecución de JaCoCo durante la verificación inicial de CU14 | Configurar Java 21 y ejecutar mvn clean verify desde la raíz del proyecto | #72 | Pendiente | Resuelto |
+| 02/12/2026 | Servidor | Bloqueo de target e incompatibilidad de datos de ejecución de JaCoCo durante la verificación inicial de CU14 | Configurar Java 21 y ejecutar mvn clean verify desde la raíz del proyecto | #72 | [#73](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/73) | Resuelto |
 
 ## 9. Seguimiento de la calidad
 
