@@ -153,6 +153,8 @@ de los módulos en cada ejecución relevante.
 | 01/12/2026 | Cliente | 1.0.0-SNAPSHOT | bugfix/CU00-refactor-servicio | — | — | — | — | — | — |
 | 01/12/2026 | Servidor | 1.0.0-SNAPSHOT | bugfix/CU12-refactor-servicio | 378 | 0 | 0 | 0 | 78,25 % | 67,65 % |
 | 01/12/2026 | Cliente | 1.0.0-SNAPSHOT | bugfix/CU12-refactor-servicio | — | — | — | — | — | — |
+| 02/12/2026 | Servidor | 1.0.0-SNAPSHOT | bugfix/CU14-refactor-servicio | 502 | 0 | 0 | 0 | 91,21 % | 84,75 % |
+| 02/12/2026 | Cliente | 1.0.0-SNAPSHOT | bugfix/CU14-refactor-servicio | — | — | — | — | — | — |
 
 ### 5.1. Evidencias globales del 01/12/2026
 
@@ -242,6 +244,50 @@ del 80 % de cobertura de líneas.
 Estos resultados corresponden a la rama de trabajo del CU12,
 pendiente de integración en develop.
 
+### 5.3. Evidencias globales del 02/12/2026 — CU14
+
+**Rama:** `bugfix/CU14-refactor-servicio`
+
+**Comando:** `mvn clean verify`
+
+**Resultado:** BUILD SUCCESS.
+
+**Java:** 21.0.4.
+
+**Maven:** 3.9.16.
+
+#### Surefire — Servidor
+
+502 pruebas ejecutadas y superadas, 0 fallos, 0 errores y 0 omitidas.
+
+```text
+tests = 502
+failures = 0
+errors = 0
+skipped = 0
+```
+
+#### JaCoCo — Servidor
+
+<img width="1365" height="258" alt="Captura de pantalla 2026-12-02 103631" src="https://github.com/user-attachments/assets/a5d7d974-9530-4c54-bab3-26adacc2a35a" />
+
+#### Cliente
+
+Sin evidencias de pruebas disponibles en esta ejecución, debido a que el módulo cliente todavía no dispone de código ni pruebas.
+
+#### Cobertura global del servidor — 02/12/2026
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---|
+| Líneas | 581/637 | 91,21 % | 75 % | Sí |
+| Ramas | 300/354 | 84,75 % | 65 % | Sí |
+
+Los resultados de cobertura global han sido contrastados con el informe JaCoCo.
+
+La cobertura global del servidor supera los mínimos establecidos y el objetivo del 80 % de cobertura de líneas.
+
+Estos resultados corresponden a la rama de trabajo del CU14, pendiente de revisión e integración en develop.
+
 ## 6. Resumen de cobertura por caso de uso
 
 Los resultados se actualizarán conforme avance la
@@ -257,7 +303,7 @@ como responsables de cada caso de uso.
 | CU17 | — | — | — | — | — | — | Pendiente de verificar |
 | CU06 | — | — | — | — | — | — | Pendiente de verificar |
 | CU20 | — | — | — | — | — | — | Pendiente de verificar |
-| CU14 | — | — | — | — | — | — | Pendiente de verificar |
+| CU14 | 100 % | 98,53 % | 106/106 | — | — | — | Servicio servidor verificado en rama de trabajo |
 | CU13 | — | — | — | — | — | — | Pendiente de verificar |
 | CU01 | — | — | — | — | — | — | Pendiente de verificar |
 | CU15 | — | — | — | — | — | — | Pendiente de verificar |
@@ -649,6 +695,181 @@ Verificar el funcionamiento del servicio real `ServicioSolicitudesMedico` (bajo 
 - **Incidencias / limitaciones:** La cobertura global del módulo `servidor` sigue por debajo del 75 % mientras se completan otros casos de uso (el control `jacoco:check` tiene `haltOnFailure=false`). El bloqueo de carpetas de Windows/OneDrive en `target/` se resolvió para obtener una ejecución limpia de `mvn clean verify`. El módulo `cliente` y las integraciones externas reales quedan fuera del alcance de esta rama.
 - **Estado:** Verificación en servidor completada en rama `bugfix/CU06-refactor-servicio`; pendiente de revisión humana por compañera y fusión en `develop` mediante Pull Request.
 
+### 7.5. CU14 — Gestionar las agendas diarias de los médicos
+
+#### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Fecha | 02/12/2026 |
+| Requisito funcional | RF14 |
+| Módulo | Servidor |
+| Versión durante las pruebas | 1.0.0-SNAPSHOT |
+| Release objetivo | v0.1.0 |
+| Fase | Elaboración |
+| Iteración | 1 |
+| Tipo de actuación | Refactorización |
+| Rama | `bugfix/CU14-refactor-servicio` |
+| Decisión arquitectónica | D-0012 |
+| Clases bajo prueba | GestionAgendasMedicosImpl, HuecoAgenda, EstadoHueco y RepositorioAgendasMedicos |
+| Clases de pruebas | GestionAgendasMedicosTest, HuecoAgendaTest y RepositorioAgendasMedicosTest |
+| Dependencia externa simulada | Ninguna |
+| Commit de diseño | `688b5d4` |
+| Commit de implementación | `2f1be1d` |
+| Commit de diseño de pruebas | `51a4010` |
+| Commit de implementación de pruebas | Pendiente |
+| Issue | [#72](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/72) (original #21) |
+| Pull Request | Pendiente de apertura |
+
+#### Objetivo
+
+Verificar el funcionamiento del servicio real de gestión de agendas diarias de los médicos, comprobando las operaciones de consulta de agendas, habilitación, bloqueo y desbloqueo de huecos.
+
+Se pretende garantizar el cumplimiento del contrato original del CU14, la validación de las entradas, la detección de solapamientos entre huecos y la conservación de los datos ante operaciones incorrectas.
+
+#### Diseño de pruebas
+
+El diseño del servidor se encuentra en:
+
+`docs/diagramas/CU14-diseno-servidor.puml`
+
+El diseño de pruebas y su trazabilidad se encuentran en:
+
+`docs/pruebas/CU14-casos-prueba.md`
+
+Se han utilizado las siguientes técnicas:
+
+- Clases de equivalencia.
+- Análisis de valores límite.
+- Each-use.
+- Pairwise mediante agrupaciones de clases de equivalencia.
+- Escenarios normales y alternativos.
+- Conjetura de errores.
+- Pruebas de regresión.
+- Cobertura de líneas y ramas.
+
+Se han cubierto los casos CP-01 a CP-76 y las 27 combinaciones Pairwise documentadas mediante 106 ejecuciones de pruebas.
+
+Las combinaciones Pairwise se realizan sobre clases agrupadas. Las clases de equivalencia individuales se comprueban adicionalmente mediante Each-use.
+
+#### Trazabilidad de las pruebas
+
+| Casos de prueba | Operación o componente | Clase de pruebas |
+|---|---|---|
+| CP-01 a CP-09 | Consultar agenda diaria | GestionAgendasMedicosTest |
+| CP-10 a CP-36 | Habilitar huecos | GestionAgendasMedicosTest |
+| CP-37 a CP-46 | Bloquear huecos | GestionAgendasMedicosTest |
+| CP-47 a CP-54 | Desbloquear huecos | GestionAgendasMedicosTest |
+| CP-55 a CP-61 | Modelo HuecoAgenda | HuecoAgendaTest |
+| CP-62 a CP-70 y CP-72 | Repositorio de agendas | RepositorioAgendasMedicosTest |
+| CP-71 | Inyección de dependencias | GestionAgendasMedicosTest |
+| CP-73 a CP-76 | Integridad y fiabilidad | GestionAgendasMedicosTest |
+| PW-C01 a PW-C09 | Pairwise de consulta | GestionAgendasMedicosTest |
+| PW-H01 a PW-H08 | Pairwise de habilitación | GestionAgendasMedicosTest |
+| PW-B01 a PW-B10 | Pairwise de bloqueo | GestionAgendasMedicosTest |
+
+#### Resultados de Surefire
+
+| Indicador | Resultado |
+|---|---:|
+| Pruebas ejecutadas | 106 |
+| Pruebas superadas | 106 |
+| Fallos | 0 |
+| Errores | 0 |
+| Pruebas omitidas | 0 |
+| Tiempo de ejecución acumulado de las tres clases de pruebas | 0,955 s |
+
+Resultados por clase:
+
+| Clase de pruebas | Ejecutadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|
+| GestionAgendasMedicosTest | 86 | 0 | 0 | 0 |
+| HuecoAgendaTest | 10 | 0 | 0 | 0 |
+| RepositorioAgendasMedicosTest | 10 | 0 | 0 | 0 |
+| **Total CU14** | **106** | **0** | **0** | **0** |
+
+**Evidencia de Surefire:**
+
+```text
+HuecoAgendaTest: Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.529 s
+RepositorioAgendasMedicosTest: Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.066 s
+GestionAgendasMedicosTest: Tests run: 86, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.360 s
+```
+
+<img width="780" height="149" alt="Captura de pantalla 2026-12-02 104225" src="https://github.com/user-attachments/assets/79a59e17-a634-42f6-8d3b-3e393d963122" />
+
+#### Resultados de JaCoCo
+
+| Indicador | Elementos cubiertos | Cobertura |
+|---|---:|---:|
+| Líneas | 91/91 | 100 % |
+| Ramas | 67/68 | 98,53 % |
+
+Cobertura por clase:
+
+| Clase | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
+|---|---:|---:|---:|---:|
+| GestionAgendasMedicosImpl | 45/45 | 100 % | 43/44 | 97,73 % |
+| HuecoAgenda | 22/22 | 100 % | 12/12 | 100 % |
+| EstadoHueco | 4/4 | 100 % | No aplica | No aplica |
+| RepositorioAgendasMedicos | 20/20 | 100 % | 12/12 | 100 % |
+| **Total CU14** | **91/91** | **100 %** | **67/68** | **98,53 %** |
+
+**Evidencia de JaCoCo — Servicio:**
+
+<img width="1365" height="311" alt="Captura de pantalla 2026-12-02 103800" src="https://github.com/user-attachments/assets/019333cf-b063-4a25-9e35-2045cd1512cd" />
+
+**Evidencia de JaCoCo — Modelo:**
+
+<img width="1361" height="434" alt="Captura de pantalla 2026-12-02 103741" src="https://github.com/user-attachments/assets/02c9bfde-eb3e-42d3-8610-b035f9d0bb26" />
+
+**Evidencia de JaCoCo — Persistencia:**
+
+<img width="1365" height="252" alt="Captura de pantalla 2026-12-02 103814" src="https://github.com/user-attachments/assets/1d13892a-f648-4238-bd98-ad23bab203e5" />
+
+#### Cumplimiento de los criterios de calidad
+
+| Criterio | Objetivo | Resultado | Cumplimiento |
+|---|---:|---:|---|
+| Pruebas superadas | 100 % | 100 % | Sí |
+| Fallos | 0 | 0 | Sí |
+| Errores | 0 | 0 | Sí |
+| Pruebas omitidas | 0 | 0 | Sí |
+| Cobertura de líneas | 75 % | 100 % | Sí |
+| Cobertura de ramas | 65 % | 98,53 % | Sí |
+| Objetivo de cobertura de líneas | > 80 % | 100 % | Sí |
+| Duplicación | < 3 % | No medida | Pendiente |
+
+#### Observaciones
+
+- Se ha sustituido el Mock del caso de uso por una implementación real del servicio.
+- Se ha conservado el contrato original de GestionAgendasMedicos.
+- Se han separado las responsabilidades en los paquetes modelo, servicio y persistencia.
+- Se ha incorporado la inyección del repositorio mediante el constructor del servicio.
+- No se necesitan Mocks adicionales, puesto que la implementación actual no dispone de dependencias externas directas.
+- El repositorio comienza vacío y los datos ficticios se preparan en las pruebas.
+- Se han conservado los escenarios de regresión anteriores.
+- Se comprueba que las operaciones incorrectas no alteran los datos almacenados.
+- El diseño de pruebas se ha documentado antes de implementar las nuevas pruebas JUnit.
+- Se ha utilizado GitHub Copilot como herramienta de asistencia.
+- Durante la primera ejecución se detectaron problemas de bloqueo de target y de incompatibilidad de datos de JaCoCo. La ejecución posterior de `mvn clean verify` con Java 21 se completó correctamente.
+- La cobertura global del servidor alcanza el 91,21 % de líneas y el 84,75 % de ramas.
+- No se ha comprobado la persistencia permanente en una base de datos.
+- No se ha verificado la autorización administrativa ni la integración efectiva con CU00 y la gestión de citas.
+- No se ha actualizado el modelo general de Visual Paradigm; queda pendiente su actualización por el equipo.
+
+#### Estado
+
+Pruebas unitarias del servicio superadas.
+
+La ejecución de `mvn clean verify`, realizada el 02/12/2026 a las 10:35:17 con Java 21.0.4, ha finalizado con BUILD SUCCESS.
+
+El CU14 alcanza el 100 % de cobertura de líneas y el 98,53 % de cobertura de ramas.
+
+Pendiente de revisión humana independiente e integración en develop mediante Pull Request.
+
+La parte cliente, la autorización administrativa, la persistencia permanente y las integraciones con otros componentes quedan fuera del alcance de esta verificación.
+
 ## 8. Defectos detectados y acciones correctivas
 
 Los defectos e incidencias detectados durante las pruebas
@@ -661,6 +882,7 @@ y su Pull Request correspondiente.
 |---|---|---|---|---|---|---|
 | 01/12/2026 | Servidor | Cobertura global inferior a los objetivos | Ampliar las pruebas durante la refactorización | Pendiente de registrar | — | Pendiente |
 | 01/12/2026 | Configuración | Control de cobertura no bloqueante y ausencia de umbral automático de ramas | Regularizar la configuración JaCoCo | Pendiente de registrar | — | Pendiente |
+| 02/12/2026 | Servidor | Bloqueo de target e incompatibilidad de datos de ejecución de JaCoCo durante la verificación inicial de CU14 | Configurar Java 21 y ejecutar mvn clean verify desde la raíz del proyecto | #72 | Pendiente | Resuelto |
 
 ## 9. Seguimiento de la calidad
 
