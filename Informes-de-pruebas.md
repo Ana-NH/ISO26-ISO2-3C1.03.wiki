@@ -448,7 +448,7 @@ como responsables de cada caso de uso.
 | CU12 | 100 % | 100 % | 108/108 | — | — | — | Servicio servidor verificado en rama de trabajo |
 | CU17 | — | — | — | — | — | — | Pendiente de verificar |
 | CU06 | — | — | — | — | — | — | Pendiente de verificar |
-| CU20 | 100 % | 100 % | 34/34 | — | — | — | Servicio servidor verificado en rama de trabajo |
+| CU20 | — | — | — | — | — | — | Pendiente de verificar |
 | CU14 | 100 % | 98,53 % | 106/106 | — | — | — | Servicio servidor verificado e integrado en develop |
 | CU13 | — | — | — | — | — | — | Pendiente de verificar |
 | CU01 | — | — | — | — | — | — | Pendiente de verificar |
@@ -975,74 +975,81 @@ La parte cliente, la autorización administrativa, la persistencia permanente y 
 
 #### Datos generales
 
+### CU06 — Solicitar pruebas diagnósticas justificadas indicando prioridad
+
+#### Datos generales
+
 | Campo | Valor |
 |---|---|
-| Fecha | 02/12/2026 |
-| Requisito funcional | RF06 |
-| Módulo | Servidor |
-| Versión durante las pruebas | 1.0.0-SNAPSHOT |
-| Release objetivo | v0.1.0 |
-| Fase | Elaboración |
-| Iteración | 1 |
+| Fecha de ejecución | 02/12/2026 |
+| Requisito funcional asociado | RF06 |
+| Módulo evaluado | `servidor` (pendiente `cliente` en iteración 1) |
+| Versión del módulo | `1.0.0-SNAPSHOT` |
+| Release objetivo | `v0.1.0` |
+| Fase / Iteración | Elaboración · Iteración 1 (replanificada) |
 | Tipo de actuación | Refactorización / Bugfix |
-| Rama | `bugfix/CU06-refactor-servicio` |
-| Decisiones arquitectónicas | D-0012, D-006 |
+| Rama verificada | `bugfix/CU06-refactor-servicio` |
+| Commit de implementación | `6ae3535` |
+| Decisiones arquitectónicas | D-004, D-006, D-0011, D-0012 |
 | Clases bajo prueba | `ServicioSolicitudesMedico`, `SolicitudPrueba`, `Prioridad` |
-| Clases de pruebas | `ServicioSolicitudesMedicoTest` |
-| Dependencia simulada | `RepositorioSolicitudesMock` (almacenamiento en memoria sin lógica de negocio del CU) |
-| Commit de implementación del servicio | `6ae3535` |
-| Issue | #66 (original #13) |
-| Pull Request | Pendiente de apertura / revisión hacia `develop` |
+| Clase de pruebas JUnit | `ServicioSolicitudesMedicoTest` |
+| Doble de prueba utilizado | `RepositorioSolicitudesMock` (simulación de almacenamiento en memoria sin lógica de negocio del CU) |
+| Issues vinculados | #66 (refactorización servidor) · #13 (issue original) |
+| Pull Request | PR hacia `develop` (pendiente de revisión independiente y fusión) |
 
-#### Objetivo
+#### Objetivo de la verificación
 
-Verificar el funcionamiento del servicio real `ServicioSolicitudesMedico` (bajo el contrato `GestionSolicitudesMedico`), comprobando la inyección obligatoria del repositorio, la validación de entradas, la existencia de paciente y tipo de prueba, la generación de identificador y estado inicial, los duplicados, la consulta por médico y el manejo controlado de fallos del repositorio.
+Comprobar el funcionamiento real del servicio `ServicioSolicitudesMedico` bajo el contrato `GestionSolicitudesMedico`: validación de inyección obligatoria del repositorio en el constructor, comprobación de campos obligatorios y límites de longitud, verificación de existencia de paciente y tipo de prueba en catálogo, asignación de identificador único (`SOL-XXX`) y estado inicial `PENDIENTE_CITACION`, admisión de solicitudes duplicadas con distinto identificador, aislamiento de consultas por médico y tolerancia ante indisponibilidad del repositorio.
 
-#### Diseño de pruebas
+#### Trazabilidad con el diseño de pruebas (`docs/pruebas/CU06-casos-prueba.md`)
 
-- Diseño de arquitectura: `docs/diagramas/CU06-diseno-servidor.puml`
-- Diseño de pruebas y trazabilidad: `docs/pruebas/CU06-casos-prueba.md` (`CP-01` a `CP-18`)
-- Técnicas aplicadas: clases de equivalencia, análisis de valores límite, *each-use*, *pairwise*, conjetura de errores y cobertura de líneas/ramas.
+- **Diseño completo:** `docs/pruebas/CU06-casos-prueba.md` (`CP-01` a `CP-18`).
+- **Técnicas aplicadas:**
+  - *Clases de equivalencia y valores límite:* longitud mínima (1 carácter) y máxima (500 caracteres) en `indicacionClinica` y `justificacion` (`CP-05`, `CP-06`), identificador de médico válido/inválido (`CP-17`).
+  - *Each-Use y Pairwise:* combinación de los valores válidos de `Prioridad` (`URGENTE`, `PREFERENTE`, `ORDINARIO`) con pacientes y códigos de prueba válidos (`CP-02` a `CP-04`).
+  - *Conjetura de errores y casos especiales:* parámetros nulos, vacíos o en blanco (`CP-01`, `CP-07` a `CP-10`), paciente o código de prueba inexistente y sensibilidad a mayúsculas (`CP-11` a `CP-13`), solicitudes duplicadas (`CP-14`), consultas sin resultados (`CP-16`) y fallo controlado del repositorio (`CP-18`).
 
 #### Resultados de Surefire
 
-| Indicador | Resultado |
-|---|---:|
-| Pruebas ejecutadas en CU06 (`ServicioSolicitudesMedicoTest`) | 36 |
-| Pruebas superadas en CU06 | 36 |
-| Fallos / Errores / Omitidas en CU06 | 0 / 0 / 0 |
-| Total global módulo `servidor` (`mvn clean verify`) | 272 ejecutadas, 0 fallos, 0 errores, 0 omitidas |
+| Ámbito | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|---:|
+| `CU06` (`ServicioSolicitudesMedicoTest`) | 36 | 36 | 0 | 0 | 0 |
+| Global módulo `servidor` (`mvn verify`) | 272 | 272 | 0 | 0 | 0 |
 
-**Evidencia de Surefire (CU06 y global):**
+**Evidencias de Surefire:**
 
-<img width="764" height="88" alt="Captura de pantalla 2026-12-02 003024" src="https://github.com/user-attachments/assets/9eac676d-617e-43df-ae27-5a89e4a116fc" />
+<img width="578" height="47" alt="Captura de pantalla 2026-12-02 003513" src="https://github.com/user-attachments/assets/0a6a54dc-cc22-4951-b463-d3190f000671" />
 
 #### Resultados de JaCoCo
 
 | Clase / Ámbito | Instrucciones | Líneas | Ramas | Métodos |
 |---|---:|---:|---:|---:|
-| `ServicioSolicitudesMedico` | 91 % (136/149) | 90,24 % (37/41) | 83 % (15/18) | 100 % (5/5) |
-| `Prioridad` | 100 % | 100 % (4/4) | n/a | 100 % (1/1) |
-| `SolicitudPrueba` | 68 % | 94,12 % (32/34) | 50 % | 100 % (12/12) |
-| Global módulo `servidor` | 56 % (1.660/2.958) | 71 % (463/647 líneas en paquete base / 71 % umbral `check`) | 46 % (155/330) | — |
+| `ServicioSolicitudesMedico` | 91 % (136/149) | 90,24 % (37/41) | 83,33 % (15/18) | 100 % (5/5) |
+| `Prioridad` | 100 % (26/26) | 100 % (4/4) | n/a | 100 % (1/1) |
+| `SolicitudPrueba` | 68 % (80/117) | 94,12 % (32/34) | 50 % (3/6) | 100 % (12/12) |
+| Global módulo `servidor` | 56 % (1.660/2.958) | 71 % | 46 % (155/330) | — |
 
-**Evidencia de JaCoCo:**
+**Evidencias de JaCoCo:**
 
-<img width="740" height="91" alt="Captura de pantalla 2026-12-02 003139" src="https://github.com/user-attachments/assets/6db42869-accf-45d2-a1f2-f4a02b508bb7" />
+<img width="764" height="88" alt="Captura de pantalla 2026-12-02 003024" src="https://github.com/user-attachments/assets/a9e5eb80-c799-40ec-a634-a419917cf654" />
 
-#### Cumplimiento de los criterios de calidad
+<img width="785" height="167" alt="Captura de pantalla 2026-12-02 002330" src="https://github.com/user-attachments/assets/0b563a3b-f239-43cb-835d-31fdabf19ed3" />
 
-| Criterio | Objetivo | Resultado (`ServicioSolicitudesMedico`) | Cumplimiento |
+<img width="789" height="104" alt="Captura de pantalla 2026-12-02 003148" src="https://github.com/user-attachments/assets/e3270deb-ef94-45ba-b2c7-a5c5d69bdf21" />
+
+#### Evaluación frente a criterios de calidad
+
+| Indicador | Objetivo | Resultado (`ServicioSolicitudesMedico`) | Estado |
 |---|---:|---:|---|
-| Pruebas superadas | 100 % | 100 % (36/36) | Sí |
-| Fallos y errores | 0 | 0 | Sí |
-| Cobertura de líneas | ≥ 75 % (objetivo ≥ 80 %) | 90,24 % | Sí |
-| Cobertura de ramas | ≥ 65 % | 83,33 % | Sí |
+| Pruebas superadas | 100 % | 100 % (36/36) | Cumple |
+| Fallos y errores | 0 | 0 | Cumple |
+| Cobertura de líneas | ≥ 75 % (objetivo > 80 %) | 90,24 % | Cumple |
+| Cobertura de ramas | ≥ 65 % | 83,33 % | Cumple |
 
-#### Incidencias, limitaciones y estado
+#### Limitaciones y estado
 
-- **Incidencias / limitaciones:** La cobertura global del módulo `servidor` sigue por debajo del 75 % mientras se completan otros casos de uso (el control `jacoco:check` tiene `haltOnFailure=false`). El bloqueo de carpetas de Windows/OneDrive en `target/` se resolvió para obtener una ejecución limpia de `mvn clean verify`. El módulo `cliente` y las integraciones externas reales quedan fuera del alcance de esta rama.
-- **Estado:** Verificación en servidor completada en rama `bugfix/CU06-refactor-servicio`; pendiente de revisión humana por compañera y fusión en `develop` mediante Pull Request.
+- **Limitaciones:** La cobertura global del módulo `servidor` (71 % líneas / 46 % ramas) permanece temporalmente por debajo del umbral final hasta completar la refactorización del resto de casos de uso de la iteración 1 (Issue #61). En `SolicitudPrueba`, las ramas no cubiertas corresponden a combinaciones parciales de `equals`/`hashCode` no ejercitadas en los tests del servicio. La interfaz gráfica del médico (`cliente`) y las integraciones externas reales (HCE / RIS-PACS) quedan fuera del alcance de esta rama.
+- **Estado:** Refactorización y pruebas del **servidor** finalizadas; pendiente de revisión por pares, fusión en `develop` y posterior desarrollo del módulo `cliente` (`feature/CU06-cliente`).
 
 ### 7.5. CU14 — Gestionar las agendas diarias de los médicos
 
