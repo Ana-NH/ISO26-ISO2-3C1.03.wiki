@@ -448,7 +448,7 @@ como responsables de cada caso de uso.
 | CU12 | 100 % | 100 % | 108/108 | — | — | — | Servicio servidor verificado en rama de trabajo |
 | CU17 | — | — | — | — | — | — | Pendiente de verificar |
 | CU06 | — | — | — | — | — | — | Pendiente de verificar |
-| CU20 | — | — | — | — | — | — | Pendiente de verificar |
+| CU20 | 100 % | 100 % | 34/34 | — | — | — | Servicio servidor verificado en rama de trabajo |
 | CU14 | 100 % | 98,53 % | 106/106 | — | — | — | Servicio servidor verificado e integrado en develop |
 | CU13 | — | — | — | — | — | — | Pendiente de verificar |
 | CU01 | — | — | — | — | — | — | Pendiente de verificar |
