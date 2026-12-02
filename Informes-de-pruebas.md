@@ -429,6 +429,10 @@ pendiente de revisión e integración en develop.
 Queda pendiente la verificación mediante una compilación
 limpia con JDK 21.
 
+Antes de la fusión del cliente se actualizará la rama con los
+cambios de develop, incluida la refactorización de CU14 integrada
+mediante el PR #73, y se repetirán las pruebas de regresión.
+
 ## 6. Resumen de cobertura por caso de uso
 
 Los resultados se actualizarán conforme avance la
@@ -439,7 +443,7 @@ como responsables de cada caso de uso.
 
 | CU | Líneas servidor | Ramas servidor | Pruebas servidor | Líneas cliente | Ramas cliente | Pruebas cliente | Estado |
 |---|---:|---:|---:|---:|---:|---:|---|
-| CU00 | 100 % | 100 % | 28/28 | — | — | — | Servicio servidor verificado |
+| CU00 | 100 % | 100 % | 28/28 | 88,78 % | 97,50 % | 53/53 | Servidor integrado; cliente verificado en rama de trabajo; integración simulada 6/6; pendiente de fusión del cliente |
 | CU12 | 100 % | 100 % | 108/108 | — | — | — | Servicio servidor verificado en rama de trabajo |
 | CU17 | — | — | — | — | — | — | Pendiente de verificar |
 | CU06 | — | — | — | — | — | — | Pendiente de verificar |
@@ -571,6 +575,209 @@ Pendiente de revisión humana e integración en develop.
 La parte cliente y la integración efectiva con el
 SSO hospitalario quedan fuera del alcance de esta
 verificación.
+
+
+#### Actualización del estado del servidor — 02/12/2026
+
+El servicio refactorizado de CU00 ya se ha integrado en develop.
+En la ejecución del apartado 5.4 se han superado nuevamente
+las 28 pruebas de AutenticacionSSOServiceTest, sin fallos,
+errores ni omisiones (0,094 s). Se conserva el informe del
+01/12/2026 como evidencia histórica de la refactorización.
+
+#### Implementación y verificación del cliente — 02/12/2026
+
+##### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Fecha | 02/12/2026 |
+| Módulo | Cliente |
+| Versión durante las pruebas | 1.0.0-SNAPSHOT |
+| Release objetivo | v0.1.0 |
+| Fase | Elaboración |
+| Iteración | 1 |
+| Tipo de actuación | Implementación de nueva funcionalidad |
+| Rama | `feature/CU00-cliente` |
+| Decisiones arquitectónicas | D-0012 y D-0013 |
+| Clases bajo prueba | `AplicacionCliente`, `ControladorAutenticacion`, `SesionUsuario`, `NavegadorAplicacion` y `VistaInicioSesion` |
+| Issue | [#64](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/64) |
+| Commit de referencia | `2775bd0` |
+| Pull Request | Pendiente de apertura |
+
+##### Objetivo
+
+Verificar el funcionamiento del cliente de autenticación SSO,
+la validación de entradas, la delegación al servicio del servidor,
+el tratamiento de errores, la sesión y la navegación según el rol.
+
+##### Diseño de pruebas
+
+El diseño y la trazabilidad se encuentran en:
+
+    docs/pruebas/CU00-casos-prueba-cliente.md
+
+Se han utilizado las siguientes técnicas:
+
+- Clases de equivalencia.
+- Each-use.
+- Pairwise.
+- Conjetura de errores y tratamiento de excepciones.
+- Pruebas de asincronía y navegación.
+- Pruebas de regresión.
+- Cobertura de líneas y ramas.
+
+El criterio Each-use se cubre mediante CPC01, CPC06, CPC11
+y CPC16. El criterio Pairwise se cubre mediante las 16
+combinaciones de DNI y contraseña de CPC01 a CPC16.
+
+Se han documentado 46 casos de prueba unitarios y de
+componentes, materializados en 53 ejecuciones JUnit.
+CPC46 corresponde a la regresión del defecto #74.
+
+##### Trazabilidad de las pruebas
+
+| Casos de prueba | Componente | Clase de pruebas |
+|---|---|---|
+| CPC01–CPC29 y CPC46 | Validación, autenticación, sesión, navegación y asincronía | ControladorAutenticacionTest |
+| CPC30–CPC31 | Modelo de sesión | SesionUsuarioTest |
+| CPC32–CPC38 | Navegación | NavegadorAplicacionTest |
+| CPC39–CPC44 | Formulario de inicio de sesión | VistaInicioSesionTest |
+| CPC45 | Configuración de la aplicación | AplicacionClienteTest |
+| CPI01–CPI06 | Integración cliente-servidor | AutenticacionCu00IntegracionTest |
+
+##### Resultados de Surefire
+
+| Clase de pruebas | Ejecutadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|
+| AplicacionClienteTest | 1 | 0 | 0 | 0 |
+| ControladorAutenticacionTest | 34 | 0 | 0 | 0 |
+| SesionUsuarioTest | 5 | 0 | 0 | 0 |
+| NavegadorAplicacionTest | 7 | 0 | 0 | 0 |
+| VistaInicioSesionTest | 6 | 0 | 0 | 0 |
+| **Total cliente CU00** | **53** | **0** | **0** | **0** |
+
+Pruebas superadas: 53/53.
+
+Las evidencias de Surefire se encuentran en el apartado 5.4.
+
+##### Resultados de JaCoCo
+
+| Indicador | Elementos cubiertos | Cobertura |
+|---|---:|---:|
+| Líneas | 174/196 | 88,78 % |
+| Ramas | 39/40 | 97,50 % |
+
+La cobertura corresponde al módulo cliente, cuya única
+funcionalidad implementada en esta rama es CU00.
+Las evidencias de JaCoCo se encuentran en el apartado 5.4.
+
+##### Pruebas de integración cliente-servidor
+
+Las pruebas se encuentran en `AutenticacionCu00IntegracionTest`,
+dentro de `servidor/src/test/java/es/uclm/esi/iso2/integracion/cu00/`.
+
+| Caso | Descripción | Resultado |
+|---|---|---|
+| CPI01 | Autenticación como paciente | Superado |
+| CPI02 | Autenticación como médico | Superado |
+| CPI03 | Autenticación como administrativo | Superado |
+| CPI04 | Autenticación como administrador | Superado |
+| CPI05 | Rechazo de credenciales incorrectas | Superado |
+| CPI06 | Validación local sin invocar el servicio del servidor | Superado |
+
+- Pruebas ejecutadas y superadas: 6/6.
+- Fallos, errores y omitidas: 0.
+- Tiempo de ejecución: 0,489 s.
+
+Se utilizan la vista, el controlador y el navegador reales,
+junto con AutenticacionSSOService. ProveedorSSOMock simula
+únicamente el proveedor externo de autenticación SSO.
+
+La composición se realiza en una misma JVM mediante interfaces
+Java compartidas y una dependencia Maven de alcance `test`
+desde servidor hacia cliente, conforme a D-004 y D-0013.
+
+Las seis pruebas están incluidas en las 438 ejecuciones del
+servidor registradas en el apartado 5.4.
+
+##### Cumplimiento de los criterios de calidad del cliente
+
+| Criterio | Objetivo | Resultado | Cumplimiento |
+|---|---|---|---|
+| Pruebas superadas | 100 % | 100 % (53/53) | Sí |
+| Fallos | 0 | 0 | Sí |
+| Errores | 0 | 0 | Sí |
+| Pruebas omitidas | 0 | 0 | Sí |
+| Cobertura de líneas | 75 % | 88,78 % | Sí |
+| Cobertura de ramas | 65 % | 97,50 % | Sí |
+| Objetivo de cobertura de líneas | > 80 % | 88,78 % | Sí |
+| Duplicación | < 3 % | No medida | Pendiente |
+
+##### Verificación gráfica
+
+Se ha implementado `DemoAplicacionCliente` para ejecutar
+la aplicación Swing en un entorno controlado de pruebas.
+
+Se ha comprobado el arranque del formulario de inicio de
+sesión y el acceso al área inicial del administrativo.
+Las áreas iniciales de los roles son provisionales y se
+ampliarán con los restantes casos de uso.
+
+El lanzador y el proveedor simulado quedan fuera de los
+artefactos de producción.
+
+**Evidencia — Formulario de inicio de sesión:**
+
+<img width="627" height="472" alt="image" src="https://github.com/user-attachments/assets/d2940304-80cf-4dd9-a0e5-17d8e1de7def" />
+
+**Evidencia — Área inicial del administrativo:**
+
+<img width="612" height="467" alt="image" src="https://github.com/user-attachments/assets/03e46e38-b660-4185-9111-79410809a9cc" />
+
+Las demás comprobaciones visuales manuales se registrarán
+cuando hayan sido confirmadas.
+
+##### Defectos detectados y corregidos
+
+- Issue: [#74](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/74).
+- Defecto: mensaje residual de autenticación en curso tras un acceso correcto.
+- Prueba de regresión: CPC46.
+- Resultado previo a la corrección: no superado.
+- Resultado posterior a la corrección: superado.
+- Commit de corrección: `a85fe71`.
+- Estado: corregido y verificado, pendiente de revisión independiente y fusión.
+
+##### Trazabilidad de commits
+
+- `6bae6cb`: incorporación de la decisión arquitectónica D-0013.
+- `18477f2`: incorporación del módulo contratos.
+- `28c42b1`: implementación del cliente Swing.
+- `45a46c7`: diseño de pruebas.
+- `d083de6`: implementación de las pruebas unitarias.
+- `a85fe71`: corrección del defecto #74 y prueba de regresión.
+- `fb46f8b`: concreción de la integración en D-0013.
+- `2775bd0`: pruebas de integración y demostración Swing.
+
+##### Observaciones y estado
+
+El cliente de CU00 se encuentra implementado y verificado
+mediante pruebas unitarias, de componentes y de integración
+simulada. La ejecución de `mvn verify` del 02/12/2026 a
+las 16:55:01 finalizó con BUILD SUCCESS.
+
+La integración simulada no acredita una conexión real
+con el SSO corporativo ni una comunicación de red entre
+procesos independientes. La sesión del cliente contiene
+el rol, no la contraseña, y no sustituye la autorización
+del servidor.
+
+Quedan pendientes las comprobaciones manuales restantes,
+la actualización de los diagramas de Visual Paradigm,
+la trazabilidad con los requisitos funcionales, el
+versionado del cliente, la incorporación de los últimos
+cambios de develop, la verificación limpia con JDK 21 y
+la revisión independiente y fusión de la Pull Request.
 
 
 ### 7.2. CU12 — Gestión de pacientes
@@ -1032,6 +1239,7 @@ y su Pull Request correspondiente.
 | 01/12/2026 | Servidor | Cobertura global inferior a los objetivos | Ampliar las pruebas durante la refactorización | Pendiente de registrar | — | Pendiente |
 | 01/12/2026 | Configuración | Control de cobertura no bloqueante y ausencia de umbral automático de ramas | Regularizar la configuración JaCoCo | Pendiente de registrar | — | Pendiente |
 | 02/12/2026 | Servidor | Bloqueo de target e incompatibilidad de datos de ejecución de JaCoCo durante la verificación inicial de CU14 | Configurar Java 21 y ejecutar mvn clean verify desde la raíz del proyecto | #72 | [#73](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/73) | Resuelto |
+| 02/12/2026 | Cliente | CU00: mensaje residual de autenticación en curso tras un acceso correcto | Limpiar el mensaje al crear la sesión; prueba de regresión CPC46; rama `feature/CU00-cliente`, commit `a85fe71` | [#74](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/74) | Pendiente de apertura | Corregido y verificado; pendiente de revisión y fusión |
 
 ## 9. Seguimiento de la calidad
 
