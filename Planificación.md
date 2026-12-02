@@ -293,3 +293,44 @@ Se prevé incluir las actividades de calidad dentro de las horas de desarrollo y
 El seguimiento del proyecto se realizará mediante los issues, el tablero Kanban, las actas de reunión y los pull requests, manteniendo la trazabilidad entre requisitos, casos de uso, iteraciones, artefactos RADIT, pruebas y releases.
 
 De esta manera, la replanificación permite adaptar el desarrollo a las circunstancias actuales del equipo sin abandonar los principios del Proceso Unificado de Desarrollo ni los objetivos de calidad establecidos.
+
+## 4. Seguimiento real de las iteraciones
+
+### 4.1. Iteración 1 — Elaboración
+
+- Casos de uso: CU00, CU12, CU17, CU06, CU20 y CU14.
+- Release objetivo: v0.1.0.
+- Inicio previsto tras la replanificación: 01/12/2026.
+- Fin previsto tras la replanificación: 02/12/2026.
+
+#### Seguimiento de CU00 — Iniciar sesión en el sistema
+
+| Campo | Resultado |
+|---|---|
+| Refactorización del servidor | Completada e integrada en develop |
+| Implementación del cliente | Completada |
+| Rama del cliente | `feature/CU00-cliente` |
+| Versión del cliente durante las pruebas | 1.0.0-SNAPSHOT |
+| Decisiones arquitectónicas | D-0012 y D-0013 |
+| Pruebas del servicio | 28/28 superadas |
+| Pruebas del cliente | 53/53 superadas |
+| Pruebas de integración | 6/6 superadas |
+| Cobertura de líneas del cliente | 88,78 % |
+| Cobertura de ramas del cliente | 97,50 % |
+| Issue de implementación | [#64](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/64) |
+| Issue de corrección | [#74](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/74) |
+| Fecha de inicio real | Pendiente de registrar |
+| Fecha de finalización real | Pendiente de fusión |
+| Esfuerzo real | Pendiente de registrar |
+| Coste real | Pendiente de registrar |
+| Estado | Implementado y verificado, pendiente de revisión y fusión |
+
+**Observaciones:**
+
+Se ha refactorizado el servicio de autenticación SSO yse ha implementado el cliente mediante Java Swing, siguiendo una arquitectura MVC.
+Se ha incorporado un módulo de contratos compartidos y se ha verificado la integración simulada entre cliente y servidor.
+
+Los resultados y las evidencias se encuentran en la página [[Informes de pruebas]].
+
+La release v0.1.0 se publicará cuando se hayan completado, revisado e integrado todos los casos de uso de la iteración.
+Las fechas previstas se conservan para permitir el análisis posterior de las desviaciones.
