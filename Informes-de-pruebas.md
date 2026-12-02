@@ -156,6 +156,7 @@ de los módulos en cada ejecución relevante.
 | 02/12/2026 | Cliente | 1.0.0-SNAPSHOT | bugfix/CU14-refactor-servicio | — | — | — | — | — | — |
 | 02/12/2026 | Servidor | 1.0.0-SNAPSHOT | feature/CU00-cliente | 438 | 0 | 0 | 0 | 89,59 % | 80,20 % |
 | 02/12/2026 | Cliente | 1.0.0-SNAPSHOT | feature/CU00-cliente | 53 | 0 | 0 | 0 | 88,78 % | 97,50 % |
+| 02/12/2026 | Servidor | 1.0.0-SNAPSHOT | bugfix/CU06-refactor-servicio | 272 | 0 | 0 | 0 | 71 % | 46 % |
 
 Los resultados de cada ejecución corresponden al estado del código existente en la rama indicada en el momento de realizar las pruebas.
 Las diferencias en el número de pruebas y en los porcentajes de cobertura entre ramas pueden deberse al desarrollo paralelo de los casos de uso.
