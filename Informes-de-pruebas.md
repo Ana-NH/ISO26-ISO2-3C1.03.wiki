@@ -286,7 +286,7 @@ Los resultados de cobertura global han sido contrastados con el informe JaCoCo.
 
 La cobertura global del servidor supera los mínimos establecidos y el objetivo del 80 % de cobertura de líneas.
 
-Estos resultados corresponden a la rama de trabajo del CU14, pendiente de revisión e integración en develop.
+Estos resultados corresponden a la rama de trabajo del CU14, verificada antes de su integración en develop mediante el PR #73, fusionado el 02/12/2026.
 
 ## 6. Resumen de cobertura por caso de uso
 
@@ -303,7 +303,7 @@ como responsables de cada caso de uso.
 | CU17 | — | — | — | — | — | — | Pendiente de verificar |
 | CU06 | — | — | — | — | — | — | Pendiente de verificar |
 | CU20 | — | — | — | — | — | — | Pendiente de verificar |
-| CU14 | 100 % | 98,53 % | 106/106 | — | — | — | Servicio servidor verificado en rama de trabajo |
+| CU14 | 100 % | 98,53 % | 106/106 | — | — | — | Servicio servidor verificado e integrado en develop |
 | CU13 | — | — | — | — | — | — | Pendiente de verificar |
 | CU01 | — | — | — | — | — | — | Pendiente de verificar |
 | CU15 | — | — | — | — | — | — | Pendiente de verificar |
@@ -695,7 +695,7 @@ Verificar el funcionamiento del servicio real `ServicioSolicitudesMedico` (bajo 
 - **Incidencias / limitaciones:** La cobertura global del módulo `servidor` sigue por debajo del 75 % mientras se completan otros casos de uso (el control `jacoco:check` tiene `haltOnFailure=false`). El bloqueo de carpetas de Windows/OneDrive en `target/` se resolvió para obtener una ejecución limpia de `mvn clean verify`. El módulo `cliente` y las integraciones externas reales quedan fuera del alcance de esta rama.
 - **Estado:** Verificación en servidor completada en rama `bugfix/CU06-refactor-servicio`; pendiente de revisión humana por compañera y fusión en `develop` mediante Pull Request.
 
- — Gestionar las agendas diarias de los médicos
+### 7.5. CU14 — Gestionar las agendas diarias de los médicos
 
 #### Datos generales
 
@@ -722,6 +722,10 @@ Verificar el funcionamiento del servicio real `ServicioSolicitudesMedico` (bajo 
 | Commit verificado | `e505efc` |
 | Issue | [#72](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/72) (original #21) |
 | Pull Request | [#73](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/73) |
+| Commit de fusión | `4b9f666` |
+| Fecha de fusión | 02/12/2026 |
+| Revisión y fusión independiente | Lucía Villoldo Jiménez |
+| Integración continua | Superada (1 check) |
 
 #### Objetivo
 
@@ -870,7 +874,7 @@ La verificación final del commit `e505efc`, realizada el 02/12/2026 a las 11:07
 
 El CU14 alcanza el 100 % de cobertura de líneas y el 98,53 % de cobertura de ramas.
 
-Pendiente de revisión humana independiente e integración en develop mediante Pull Request.
+Refactorización del servicio del servidor revisada e integrada en develop mediante el PR #73 el 02/12/2026. La fusión independiente fue realizada por Lucía Villoldo Jiménez (commit `4b9f666`), con el control de integración continua superado. El Issue #72 está cerrado y figura como Done en el tablero. Queda pendiente registrar el esfuerzo real.
 
 La parte cliente, la autorización administrativa, la persistencia permanente y las integraciones con otros componentes quedan fuera del alcance de esta verificación.
 
