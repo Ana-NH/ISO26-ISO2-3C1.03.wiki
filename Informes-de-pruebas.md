@@ -447,7 +447,7 @@ como responsables de cada caso de uso.
 | CU00 | 100 % | 100 % | 28/28 | 88,78 % | 97,50 % | 53/53 | Servidor integrado; cliente verificado en rama de trabajo; integración simulada 6/6; pendiente de fusión del cliente |
 | CU12 | 100 % | 100 % | 108/108 | — | — | — | Servicio servidor verificado en rama de trabajo |
 | CU17 | — | — | — | — | — | — | Pendiente de verificar |
-| CU06 | — | — | — | — | — | — | Pendiente de verificar |
+| CU06 | 92,41% | 75% | 36/36 | — | — | — | Pendiente de verificar |
 | CU20 | — | — | — | — | — | — | Pendiente de verificar |
 | CU14 | 100 % | 98,53 % | 106/106 | — | — | — | Servicio servidor verificado e integrado en develop |
 | CU13 | — | — | — | — | — | — | Pendiente de verificar |
