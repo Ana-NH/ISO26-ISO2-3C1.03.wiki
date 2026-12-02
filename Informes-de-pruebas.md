@@ -157,6 +157,8 @@ de los módulos en cada ejecución relevante.
 | 02/12/2026 | Servidor | 1.0.0-SNAPSHOT | feature/CU00-cliente | 438 | 0 | 0 | 0 | 89,59 % | 80,20 % |
 | 02/12/2026 | Cliente | 1.0.0-SNAPSHOT | feature/CU00-cliente | 53 | 0 | 0 | 0 | 88,78 % | 97,50 % |
 | 02/12/2026 | Servidor | 1.0.0-SNAPSHOT | bugfix/CU06-refactor-servicio | 272 | 0 | 0 | 0 | 71 % | 46 % |
+| 02/12/2026 | Cliente | 1.1.0-SNAPSHOT | feature/CU12-cliente | 176 | 0 | 0 | 0 | 92,93 % | 92,59 % |
+| 02/12/2026 | Servidor | 1.0.0-SNAPSHOT | feature/CU12-cliente | 686 | 0 | 0 | 0 | 91,40 % | 84,75 % |
 
 Los resultados de cada ejecución corresponden al estado del código existente en la rama indicada en el momento de realizar las pruebas.
 Las diferencias en el número de pruebas y en los porcentajes de cobertura entre ramas pueden deberse al desarrollo paralelo de los casos de uso.
@@ -434,6 +436,72 @@ Antes de la fusión del cliente se actualizará la rama con los
 cambios de develop, incluida la refactorización de CU14 integrada
 mediante el PR #73, y se repetirán las pruebas de regresión.
 
+### 5.5. Evidencias globales del 02/12/2026 — CU12 Cliente
+
+**Rama:** `feature/CU12-cliente`
+
+**Commit de referencia de las pruebas:** `1234f6b`
+
+**Comando:** `mvn clean verify`
+
+**Resultado:** BUILD SUCCESS, antes de incorporar el PR #77 de develop.
+
+**Java:** 21.0.13.1 (Temurin).
+
+#### Surefire — Cliente
+
+176 pruebas ejecutadas y superadas, 0 fallos, 0 errores y 0 omitidas.
+
+#### Surefire — Servidor
+
+686 pruebas ejecutadas y superadas, 0 fallos, 0 errores y 0 omitidas.
+
+#### Resumen de ejecución
+
+- Pruebas previas del cliente y servidor: 561.
+- Nuevas pruebas unitarias del cliente CU12: 123.
+- Nuevas pruebas del adaptador del servidor CU12: 140.
+- Nuevas pruebas de integración de CU12: 38 (incluidas en las 686 del servidor).
+- Total de pruebas ejecutadas y superadas: 862.
+- Fallos, errores y omitidas: 0.
+- Módulo contratos: sin pruebas ni informe JaCoCo propio.
+
+#### Cobertura global del cliente — 02/12/2026
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---|---|---|---|
+| Líneas | 513/552 | 92,93 % | 75 % | Sí |
+| Ramas | 150/162 | 92,59 % | 65 % | Sí |
+
+#### Cobertura global del servidor — 02/12/2026
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---|---|---|---|
+| Líneas | 595/651 | 91,40 % | 75 % | Sí |
+| Ramas | 300/354 | 84,75 % | 65 % | Sí |
+
+Los resultados se han contrastado con los informes Surefire
+y JaCoCo y se encuentran registrados en
+`docs/pruebas/CU12-casos-prueba-cliente.md`.
+Ambos módulos superan los mínimos establecidos y el objetivo
+adicional del 80 % de cobertura de líneas.
+
+#### Observaciones
+
+Tras incorporar el PR #77 de develop y actualizar la versión
+del cliente a `1.2.0-SNAPSHOT` en los POM, la ejecución de
+`mvn clean verify` finalizó con BUILD FAILURE por un error de
+compilación en CU20: `ServicioIntegracionHospitalaria.java`
+importa `es.uclm.esi.iso2.modelo.Rol`, clase ausente en la base
+actual. El enumerado disponible pertenece al módulo contratos.
+
+En esta última ejecución se superaron las 176 pruebas del cliente,
+con los mismos resultados de cobertura. El servidor no llegó a
+ejecutar sus pruebas ni a generar un nuevo informe de cobertura.
+Se conservan los resultados completos anteriores como evidencia
+histórica. Queda pendiente repetir la verificación global tras
+resolver la incidencia.
+
 ## 6. Resumen de cobertura por caso de uso
 
 Los resultados se actualizarán conforme avance la
@@ -445,7 +513,7 @@ como responsables de cada caso de uso.
 | CU | Líneas servidor | Ramas servidor | Pruebas servidor | Líneas cliente | Ramas cliente | Pruebas cliente | Estado |
 |---|---:|---:|---:|---:|---:|---:|---|
 | CU00 | 100 % | 100 % | 28/28 | 88,78 % | 97,50 % | 53/53 | Servidor integrado; cliente verificado en rama de trabajo; integración simulada 6/6; pendiente de fusión del cliente |
-| CU12 | 100 % | 100 % | 108/108 | — | — | — | Servicio servidor verificado en rama de trabajo |
+| CU12 | 100 % | 100 % | 248/248 | 98,37 % | 95,10 % | 123/123 | Servidor integrado; cliente verificado en rama de trabajo; integración simulada 38/38; pendiente de verificación global y fusión del cliente |
 | CU17 | — | — | — | — | — | — | Pendiente de verificar |
 | CU06 | 92,41% | 75% | 36/36 | — | — | — | Pendiente de verificar |
 | CU20 | — | — | — | — | — | — | Pendiente de verificar |
@@ -958,6 +1026,214 @@ Pendiente de revisión humana independiente e integración en develop mediante P
 
 La parte cliente, la autorización administrativa, la persistencia permanente y la integración efectiva con otros componentes quedan fuera del alcance de esta verificación.
 
+#### Actualización del estado del servidor — 02/12/2026
+
+El servicio refactorizado de CU12 se ha integrado en develop
+mediante el PR #65. Las 108 pruebas originales se han superado
+nuevamente en la ejecución del apartado 5.5 con JDK 21.
+Se conserva el informe del 01/12/2026 como evidencia histórica.
+
+#### Implementación y verificación del cliente — 02/12/2026
+
+##### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Fecha | 02/12/2026 |
+| Requisito funcional | RF12 |
+| Módulo | Cliente e integración cliente-servidor |
+| Versión del cliente durante las pruebas | 1.1.0-SNAPSHOT |
+| Versión del servidor durante las pruebas | 1.0.0-SNAPSHOT |
+| Release objetivo | v0.1.0 |
+| Fase | Elaboración |
+| Iteración | 1 |
+| Tipo de actuación | Implementación de nueva funcionalidad |
+| Rama | `feature/CU12-cliente` |
+| Decisiones arquitectónicas | D-0012 y D-0013 |
+| Clases bajo prueba | `VistaGestionPacientes`, `ControladorGestionPacientes`, `EstadoGestionPacientes`, `NavegadorAplicacion` y `GestionPacientesAdaptador` |
+| Dependencia externa simulada | Proveedor SSO |
+| Issue | [#76](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/76) |
+| Commit de referencia de las pruebas | `1234f6b` |
+| Pull Request | Pendiente de confirmación de apertura |
+
+##### Objetivo
+
+Verificar el funcionamiento del cliente de gestión de pacientes,
+la validación de entradas, la delegación al servicio real del
+servidor, el tratamiento de errores y la integración con la sesión
+y la navegación de CU00.
+
+Se comprueban las operaciones de consulta, alta, modificación
+y baja lógica de pacientes por parte del personal administrativo.
+
+##### Diseño de pruebas
+
+El diseño y la trazabilidad se encuentran en:
+
+    docs/pruebas/CU12-casos-prueba-cliente.md
+
+Se han utilizado las siguientes técnicas:
+
+- Clases de equivalencia.
+- Análisis de valores límite.
+- Each-use.
+- Pairwise.
+- Transiciones de estado.
+- Pruebas de asincronía y navegación.
+- Pruebas de regresión.
+- Cobertura de líneas y ramas.
+
+| Matriz Pairwise | Filas | Parejas cubiertas | Cobertura |
+|---|---:|---:|---:|
+| PW-SA — Alta desde Swing | 27 | 219/219 | 100 % |
+| PW-SM — Modificación desde Swing | 18 | 114/114 | 100 % |
+| PW-CA — Alta mediante contrato | 31 | 257/257 | 100 % |
+| PW-CM — Modificación mediante contrato | 31 | 257/257 | 100 % |
+
+Los porcentajes corresponden a las parejas aplicables según
+las clases de equivalencia y restricciones del diseño. No
+representan la cobertura de código medida por JaCoCo.
+
+##### Trazabilidad de las pruebas
+
+| Casos de prueba | Componente | Clase de pruebas |
+|---|---|---|
+| MOD | Estado de presentación | EstadoGestionPacientesTest |
+| VIS | Vista Swing | VistaGestionPacientesTest |
+| CTL, EU-SW, EU-LIM y PW-SM | Controlador y validación del formulario | ControladorGestionPacientesTest |
+| NAV-01 a NAV-06 | Navegación | NavegadorGestionPacientesTest |
+| ADP, EU-CT, PW-CA y PW-CM | Contrato y adaptador | GestionPacientesAdaptadorTest |
+| INT-01 a INT-06 y PW-SA | Integración cliente-servidor | GestionPacientesCu12IntegracionTest |
+
+Los casos NAV-07 a NAV-09 quedan pendientes de la coordinación
+de los cambios en la composición común de la aplicación.
+
+##### Resultados de Surefire
+
+| Clase de pruebas | Ejecutadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|
+| EstadoGestionPacientesTest | 11 | 0 | 0 | 0 |
+| VistaGestionPacientesTest | 13 | 0 | 0 | 0 |
+| ControladorGestionPacientesTest | 89 | 0 | 0 | 0 |
+| NavegadorGestionPacientesTest | 10 | 0 | 0 | 0 |
+| **Total cliente CU12** | **123** | **0** | **0** | **0** |
+| GestionPacientesAdaptadorTest | 140 | 0 | 0 | 0 |
+| GestionPacientesCu12IntegracionTest | 38 | 0 | 0 | 0 |
+| **Total nuevas pruebas CU12** | **301** | **0** | **0** | **0** |
+
+Pruebas nuevas superadas: 301/301 (263 unitarias y 38 de integración).
+
+Junto con las 108 pruebas originales del servidor, el total de
+pruebas asociadas a CU12 asciende a 409/409. Las pruebas del
+adaptador y de integración se ejecutan en el módulo servidor.
+
+Las evidencias numéricas se encuentran en el apartado 5.5 y en
+el documento de diseño y resultados de pruebas del cliente.
+
+##### Resultados de JaCoCo
+
+| Alcance | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
+|---|---:|---:|---:|---:|
+| Clases propias del cliente CU12 | 301/306 | 98,37 % | 97/102 | 95,10 % |
+| Servidor CU12, incluido el adaptador | 128/128 | 100 % | 58/58 | 100 % |
+
+La cobertura específica del cliente corresponde a sus clases
+propias de vista, controlador y estado de presentación. La del
+servidor incluye adaptador, servicio, entidad y repositorio.
+Los resultados globales por módulo se recogen en el apartado 5.5.
+
+##### Pruebas de integración cliente-servidor
+
+Las pruebas se encuentran en `GestionPacientesCu12IntegracionTest`,
+dentro de `servidor/src/test/java/es/uclm/esi/iso2/integracion/cu12/`.
+
+| Caso | Descripción | Resultado |
+|---|---|---|
+| INT-01 | Recorrido de consulta, alta, modificación, baja y consulta final | Superado |
+| INT-02 | Rechazo de altas duplicadas | Superado |
+| INT-03 | Restricción gráfica de acceso según el rol | Superado |
+| INT-04 | Cancelación de baja | Superado |
+| INT-05 | Rechazo de modificación de ficha dada de baja en servidor | Superado |
+| INT-06 | Limpieza de datos al navegar y reautenticar | Superado |
+| PW-SA | 27 combinaciones de alta desde Swing | 27/27 |
+
+Se han ejecutado 11 pruebas correspondientes a INT-01 a INT-06,
+incluidas sus variantes, y 27 pruebas parametrizadas de PW-SA.
+
+Se utilizan los componentes reales del cliente y del servidor,
+con repositorio en memoria, proveedor SSO simulado y confirmación
+de baja controlada. La composición se realiza en una misma JVM
+mediante contratos Java compartidos y dependencia Maven de alcance
+`test` desde servidor hacia cliente.
+
+Las 38 pruebas están incluidas en las 686 ejecuciones del módulo
+servidor del apartado 5.5.
+
+##### Cumplimiento de los criterios de calidad del cliente
+
+| Criterio | Objetivo | Resultado | Cumplimiento |
+|---|---|---|---|
+| Pruebas ejecutadas superadas | 100 % | 301/301 | Sí |
+| Fallos | 0 | 0 | Sí |
+| Errores | 0 | 0 | Sí |
+| Pruebas omitidas | 0 | 0 | Sí |
+| Cobertura de líneas | 75 % | 98,37 % | Sí |
+| Cobertura de ramas | 65 % | 95,10 % | Sí |
+| Objetivo de cobertura de líneas | > 80 % | 98,37 % | Sí |
+| Duplicación | < 3 % | No medida | Pendiente |
+| Verificación global tras actualizar develop | BUILD SUCCESS | Bloqueada por CU20 | Pendiente |
+| Revisión independiente | Realizada | Pendiente | Pendiente |
+
+Los resultados de las pruebas ejecutadas no implican que se hayan
+completado todos los casos diseñados ni todos los criterios de cierre.
+
+##### Verificación gráfica
+
+Se ha implementado `DemoGestionPacientesCu12` en el entorno de
+pruebas para ejecutar el cliente Swing con el servicio real de
+CU12. Se ha realizado la demostración manual de la gestión de
+pacientes y se dispone de una captura de la interfaz.
+
+Los casos MAN-01 a MAN-06 quedan pendientes de registro individual
+de sus resultados. El lanzador y el proveedor simulado quedan
+fuera de los artefactos de producción.
+
+##### Trazabilidad de commits
+
+- `12eddee`: adaptación de contratos compartidos.
+- `c462d1c`: implementación del cliente Swing.
+- `8421674`: integración en la navegación común.
+- `806435d`: diseño de pruebas del cliente.
+- `0f845ea`: implementación de pruebas unitarias.
+- `1234f6b`: pruebas de integración cliente-servidor y demostración.
+- `a423191`: actualización de diagramas del cliente.
+
+##### Observaciones y estado
+
+El cliente de CU12 se encuentra implementado y verificado mediante
+pruebas unitarias y de integración simulada. La última ejecución
+completa satisfactoria de `mvn clean verify` obtuvo 862 pruebas
+superadas con Java 21.
+
+Se ha utilizado Codex como herramienta de asistencia, con revisión
+parcial del código y verificación de los resultados. El diseño de
+pruebas se documentó antes de implementar los tests. La elaboración
+de los diagramas se aplazó hasta el final de la implementación por
+acuerdo del equipo.
+
+Se ha generado `docs/diagramas/CU12-diseno-cliente.puml`. Queda
+pendiente validar su renderizado y actualizar el modelo compartido
+de Visual Paradigm.
+
+La integración simulada no acredita la conexión con el SSO real,
+la comunicación de red entre procesos independientes, la persistencia
+permanente ni la autorización efectiva del servidor.
+
+Quedan pendientes NAV-07 a NAV-09, la medición de duplicación,
+las comprobaciones manuales individualizadas, la revisión independiente,
+la verificación global tras corregir CU20 y la fusión del cliente
+en develop. No se considera cerrado el caso de uso.
+
 ### CU17 — Configurar parámetros del sistema
 - **Fecha:** 02/12/2026. **Módulo / versión:** `servidor` / `1.0.0-SNAPSHOT`.
 - **Rama y commit:** `bugfix/CU17-refactor-servicio` (`3d15a3d`). **Issue/PR:** #68 (original #24) / [PR #69].
@@ -1248,6 +1524,8 @@ y su Pull Request correspondiente.
 | 01/12/2026 | Configuración | Control de cobertura no bloqueante y ausencia de umbral automático de ramas | Regularizar la configuración JaCoCo | Pendiente de registrar | — | Pendiente |
 | 02/12/2026 | Servidor | Bloqueo de target e incompatibilidad de datos de ejecución de JaCoCo durante la verificación inicial de CU14 | Configurar Java 21 y ejecutar mvn clean verify desde la raíz del proyecto | #72 | [#73](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/73) | Resuelto |
 | 02/12/2026 | Cliente | CU00: mensaje residual de autenticación en curso tras un acceso correcto | Limpiar el mensaje al crear la sesión; prueba de regresión CPC46; rama `feature/CU00-cliente`, commit `a85fe71` | [#74](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/74) | Pendiente de apertura | Corregido y verificado; pendiente de revisión y fusión |
+
+| 02/12/2026 | Servidor | CU20: error de compilación por importación de `es.uclm.esi.iso2.modelo.Rol` tras incorporar el PR #77 | Coordinar la corrección del CU20 en develop y repetir `mvn clean verify` | Pendiente de registrar | [#77](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/77) (origen de la incidencia) | Pendiente; bloquea la verificación global de CU12 |
 
 ## 9. Seguimiento de la calidad
 
