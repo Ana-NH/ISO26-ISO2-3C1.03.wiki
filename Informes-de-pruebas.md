@@ -576,7 +576,7 @@ como responsables de cada caso de uso.
 |---|---:|---:|---:|---:|---:|---:|---|
 | CU00 | 100 % | 100 % | 28/28 | 88,78 % | 97,50 % | 53/53 | Servidor integrado; cliente verificado en rama de trabajo; integración simulada 6/6; pendiente de fusión del cliente |
 | CU12 | 100 % | 100 % | 248/248 | 98,37 % | 95,10 % | 123/123 | Servidor integrado; cliente verificado en rama de trabajo; integración simulada 38/38; verificación global superada el 03/12/2026; pendiente de revisión y fusión del cliente |
-| CU17 | — | — | — | — | — | — | Pendiente de verificar |
+| CU17 | 98,70 % | 96,30 % | 29/29 | 98,85 % | 81,94 % | 16/16 | Servidor integrado; cliente verificado en rama de trabajo; integración simulada 2/2; pendiente de revisión y fusión del cliente |
 | CU06 | 92,41% | 75% | 36/36 | — | — | — | Pendiente de verificar |
 | CU20 | — | — | — | — | — | — | Pendiente de verificar |
 | CU14 | 100 % | 98,53 % | 106/106 | — | — | — | Servicio servidor verificado e integrado en develop |
@@ -1303,6 +1303,9 @@ la comprobación de los resultados específicos de CU12 en la nueva
 ejecución y la fusión del cliente en develop. No se considera cerrado el caso de uso.
 
 ### CU17 — Configurar parámetros del sistema
+### 7.3. CU17 — Configurar parámetros del sistema
+
+#### Refactorización del servidor — 02/12/2026
 - **Fecha:** 02/12/2026. **Módulo / versión:** `servidor` / `1.0.0-SNAPSHOT`.
 - **Rama y commit:** `bugfix/CU17-refactor-servicio` (`3d15a3d`). **Issue/PR:** #68 (original #24) / [PR #69].
 - **RF, decisión y diseño:** RF17 · D-0012 · `docs/diagramas/CU17-diseno-servidor.puml`.
@@ -1312,9 +1315,57 @@ ejecución y la fusión del cliente en develop. No se considera cerrado el caso 
 - **JaCoCo (CU17):** líneas 76/77 (98,70 %), ramas 52/54 (96,30 %) (Global módulo `servidor`: líneas 371/428 — 86,68 %, ramas 190/246 — 77,24 %).
 - **Evidencias:** [Insertar capturas de Surefire y JaCoCo del CU17 y global].
 - **Incidencias y limitaciones:** Persistencia en memoria sin BD real (D-006/D-012).
-- **Estado:** Pendiente de revisión y fusión en `develop`, alcance de servidor verificado.
+- **Estado:** Integrado en `develop`, alcance de servidor verificado.
 
+#### Implementación y verificación del cliente — 03/12/2026
 
+##### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Fecha | 03/12/2026 |
+| Requisito funcional | RF17 |
+| Módulo | Cliente e integración cliente-servidor (`contratos`, `cliente`, `servidor`) |
+| Versión del cliente durante las pruebas | 1.2.0-SNAPSHOT |
+| Versión del servidor durante las pruebas | 1.0.0-SNAPSHOT |
+| Release objetivo | v0.1.0 |
+| Fase / Iteración | Elaboración · Iteración 1 |
+| Tipo de actuación | Implementación de nueva funcionalidad |
+| Rama | `feature/CU17-cliente` |
+| Decisiones arquitectónicas | D-0012 y D-0013 |
+| Clases bajo prueba | `VistaConfiguracionParametros`, `ControladorConfiguracionParametros`, `NavegadorAplicacion` y `GestionParametrosSistemaAdaptador` |
+| Issue | [#84](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/84) |
+| Commit verificado | `b34d19f` |
+| Pull Request | [PR #XX] |
+
+##### Diseño y trazabilidad de pruebas
+
+El diseño de pruebas se encuentra en `docs/pruebas/CU17-casos-prueba-cliente.md` (partición de equivalencia, valores límite, Each-Use, Pairwise y conjetura de errores).
+
+| Casos de prueba | Componente | Clase de pruebas | Ejecutadas | Resultado |
+|---|---|---|---:|---|
+| CP-AD-01 a CP-AD-04 | Adaptador servidor | `GestionParametrosSistemaAdaptadorTest` | 4 | 4/4 superadas |
+| CP-VI-01 a CP-VI-04 | Vista Swing | `VistaConfiguracionParametrosTest` | 4 | 4/4 superadas |
+| CP-CO-01 a CP-CO-10 | Controlador MVC | `ControladorConfiguracionParametrosTest` | 10 | 10/10 superadas |
+| CP-NA-01 a CP-NA-03 | Navegación CU17 | `NavegadorConfiguracionParametrosTest` | 2 | 2/2 superadas |
+| CP-IN-01 a CP-IN-02 | Integración cliente-servidor | `ConfiguracionParametrosCu17IntegracionTest` | 2 | 2/2 superadas |
+
+##### Resultados de JaCoCo (clases propias de CU17)
+
+| Clase | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
+|---|---:|---:|---:|---:|
+| `VistaConfiguracionParametros` | 164/164 | 100 % | 22/24 | 91,67 % |
+| `ControladorConfiguracionParametros` | 93/96 | 96,88 % | 37/48 | 77,08 % |
+| `GestionParametrosSistemaAdaptador` | 15/15 | 100 % | No aplica | No aplica |
+| **Total CU17 (cliente + adaptador)** | **272/275** | **98,91 %** | **59/72** | **81,94 %** |
+
+##### Verificación gráfica, limitaciones y estado
+
+- **Comando ejecutado:** `mvn clean verify` → **BUILD SUCCESS** (0 fallos, 0 errores, 0 omitidos).
+- **Demostración gráfica:** implementada en `DemoConfiguracionParametrosCu17` (entorno de pruebas, fuera de producción).
+- **Evidencias:** [Insertar capturas de JaCoCo y de la demostración gráfica `DemoConfiguracionParametrosCu17`].
+- **Limitaciones:** comunicación cliente-servidor simulada dentro de la misma JVM (D-004 / D-0013); duplicación de código pendiente de medición automática.
+- **Estado:** Implementado y verificado en rama `feature/CU17-cliente`; pendiente de revisión independiente y fusión en `develop`.
 ### 7.4. CU06 — Solicitar pruebas diagnósticas justificadas indicando prioridad
 
 #### Datos generales
