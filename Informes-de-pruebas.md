@@ -159,6 +159,8 @@ de los módulos en cada ejecución relevante.
 | 02/12/2026 | Servidor | 1.0.0-SNAPSHOT | bugfix/CU06-refactor-servicio | 272 | 0 | 0 | 0 | 71 % | 46 % |
 | 02/12/2026 | Cliente | 1.1.0-SNAPSHOT | feature/CU12-cliente | 176 | 0 | 0 | 0 | 92,93 % | 92,59 % |
 | 02/12/2026 | Servidor | 1.0.0-SNAPSHOT | feature/CU12-cliente | 686 | 0 | 0 | 0 | 91,40 % | 84,75 % |
+| 03/12/2026 | Cliente | 1.2.0-SNAPSHOT | feature/CU12-cliente | 176 | 0 | 0 | 0 | 92,93 % | 92,59 % |
+| 03/12/2026 | Servidor | 1.0.0-SNAPSHOT | feature/CU12-cliente | 683 | 0 | 0 | 0 | 91,40 % | 84,75 % |
 
 Los resultados de cada ejecución corresponden al estado del código existente en la rama indicada en el momento de realizar las pruebas.
 Las diferencias en el número de pruebas y en los porcentajes de cobertura entre ramas pueden deberse al desarrollo paralelo de los casos de uso.
@@ -499,8 +501,53 @@ En esta última ejecución se superaron las 176 pruebas del cliente,
 con los mismos resultados de cobertura. El servidor no llegó a
 ejecutar sus pruebas ni a generar un nuevo informe de cobertura.
 Se conservan los resultados completos anteriores como evidencia
-histórica. Queda pendiente repetir la verificación global tras
-resolver la incidencia.
+histórica. La verificación global posterior a la corrección
+se recoge en el apartado 5.6.
+
+### 5.6. Evidencias globales del 03/12/2026 — CU12 Cliente
+
+**Rama:** `feature/CU12-cliente`
+
+**Comando:** `mvn clean verify`
+
+**Resultado:** BUILD SUCCESS.
+
+**Fecha y hora:** 03/12/2026, 07:39:56.
+
+**Tiempo total de ejecución:** 23,907 s.
+
+#### Surefire — Cliente y servidor
+
+| Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|---:|
+| Cliente | 176 | 176 | 0 | 0 | 0 |
+| Servidor | 683 | 683 | 0 | 0 | 0 |
+| **Total** | **859** | **859** | **0** | **0** | **0** |
+
+#### Cobertura global del cliente — 03/12/2026
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---|---|---|---|
+| Líneas | 513/552 | 92,93 % | 75 % | Sí |
+| Ramas | 150/162 | 92,59 % | 65 % | Sí |
+
+#### Cobertura global del servidor — 03/12/2026
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---|---|---|---|
+| Líneas | 595/651 | 91,40 % | 75 % | Sí |
+| Ramas | 300/354 | 84,75 % | 65 % | Sí |
+
+#### Observaciones
+
+Tras la corrección de CU20, los cuatro módulos finalizan
+correctamente la construcción. Se mantienen los porcentajes
+globales de cobertura de líneas y ramas de ambos módulos.
+Los resultados se han contrastado con Surefire y las capturas
+de JaCoCo. La cobertura específica por clase y el recuento
+individual de pruebas de CU12 de esta ejecución quedan pendientes
+de comprobación; se conservan los resultados del apartado 5.5.
+La duplicación continúa sin medir.
 
 ## 6. Resumen de cobertura por caso de uso
 
@@ -513,7 +560,7 @@ como responsables de cada caso de uso.
 | CU | Líneas servidor | Ramas servidor | Pruebas servidor | Líneas cliente | Ramas cliente | Pruebas cliente | Estado |
 |---|---:|---:|---:|---:|---:|---:|---|
 | CU00 | 100 % | 100 % | 28/28 | 88,78 % | 97,50 % | 53/53 | Servidor integrado; cliente verificado en rama de trabajo; integración simulada 6/6; pendiente de fusión del cliente |
-| CU12 | 100 % | 100 % | 248/248 | 98,37 % | 95,10 % | 123/123 | Servidor integrado; cliente verificado en rama de trabajo; integración simulada 38/38; pendiente de verificación global y fusión del cliente |
+| CU12 | 100 % | 100 % | 248/248 | 98,37 % | 95,10 % | 123/123 | Servidor integrado; cliente verificado en rama de trabajo; integración simulada 38/38; verificación global superada el 03/12/2026; pendiente de revisión y fusión del cliente |
 | CU17 | — | — | — | — | — | — | Pendiente de verificar |
 | CU06 | 92,41% | 75% | 36/36 | — | — | — | Pendiente de verificar |
 | CU20 | — | — | — | — | — | — | Pendiente de verificar |
@@ -1212,8 +1259,12 @@ fuera de los artefactos de producción.
 
 El cliente de CU12 se encuentra implementado y verificado mediante
 pruebas unitarias y de integración simulada. La última ejecución
-completa satisfactoria de `mvn clean verify` obtuvo 862 pruebas
-superadas con Java 21.
+completa del 02/12/2026 obtuvo 862 pruebas superadas con Java 21.
+La nueva ejecución de `mvn clean verify` del 03/12/2026, tras
+resolver la incidencia de CU20, obtuvo 859 pruebas globales
+superadas (apartado 5.6). Se mantienen las coberturas globales;
+las cifras específicas de CU12 de este informe corresponden
+a la ejecución del 02/12/2026.
 
 Se ha utilizado Codex como herramienta de asistencia, con revisión
 parcial del código y verificación de los resultados. El diseño de
@@ -1231,8 +1282,8 @@ permanente ni la autorización efectiva del servidor.
 
 Quedan pendientes NAV-07 a NAV-09, la medición de duplicación,
 las comprobaciones manuales individualizadas, la revisión independiente,
-la verificación global tras corregir CU20 y la fusión del cliente
-en develop. No se considera cerrado el caso de uso.
+la comprobación de los resultados específicos de CU12 en la nueva
+ejecución y la fusión del cliente en develop. No se considera cerrado el caso de uso.
 
 ### CU17 — Configurar parámetros del sistema
 - **Fecha:** 02/12/2026. **Módulo / versión:** `servidor` / `1.0.0-SNAPSHOT`.
@@ -1525,7 +1576,7 @@ y su Pull Request correspondiente.
 | 02/12/2026 | Servidor | Bloqueo de target e incompatibilidad de datos de ejecución de JaCoCo durante la verificación inicial de CU14 | Configurar Java 21 y ejecutar mvn clean verify desde la raíz del proyecto | #72 | [#73](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/73) | Resuelto |
 | 02/12/2026 | Cliente | CU00: mensaje residual de autenticación en curso tras un acceso correcto | Limpiar el mensaje al crear la sesión; prueba de regresión CPC46; rama `feature/CU00-cliente`, commit `a85fe71` | [#74](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/74) | Pendiente de apertura | Corregido y verificado; pendiente de revisión y fusión |
 
-| 02/12/2026 | Servidor | CU20: error de compilación por importación de `es.uclm.esi.iso2.modelo.Rol` tras incorporar el PR #77 | Coordinar la corrección del CU20 en develop y repetir `mvn clean verify` | Pendiente de registrar | [#77](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/77) (origen de la incidencia) | Pendiente; bloquea la verificación global de CU12 |
+| 02/12/2026 | Servidor | CU20: error de compilación por importación de `es.uclm.esi.iso2.modelo.Rol` tras incorporar el PR #77 | Coordinar la corrección del CU20 en develop y repetir `mvn clean verify` | Pendiente de registrar | [#77](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/77) (origen de la incidencia) | Resuelto en la verificación del 03/12/2026; BUILD SUCCESS |
 
 ## 9. Seguimiento de la calidad
 
