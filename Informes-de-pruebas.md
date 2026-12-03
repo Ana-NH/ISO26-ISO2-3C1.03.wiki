@@ -506,6 +506,7 @@ se recoge en el apartado 5.6.
 
 ### 5.6. Evidencias globales del 03/12/2026 — CU12 Cliente
 
+
 **Rama:** `feature/CU12-cliente`
 
 **Comando:** `mvn clean verify`
@@ -525,6 +526,8 @@ se recoge en el apartado 5.6.
 | **Total** | **859** | **859** | **0** | **0** | **0** |
 
 #### Cobertura global del cliente — 03/12/2026
+<img width="1107" height="207" alt="image" src="https://github.com/user-attachments/assets/2d34ed60-3569-482c-93b5-4df53be4ba0c" />
+
 
 | Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
 |---|---|---|---|---|
@@ -532,6 +535,8 @@ se recoge en el apartado 5.6.
 | Ramas | 150/162 | 92,59 % | 65 % | Sí |
 
 #### Cobertura global del servidor — 03/12/2026
+<img width="1070" height="203" alt="image" src="https://github.com/user-attachments/assets/2b1486b0-d9ef-46e4-b752-2d2792ed63c4" />
+
 
 | Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
 |---|---|---|---|---|
@@ -539,6 +544,8 @@ se recoge en el apartado 5.6.
 | Ramas | 300/354 | 84,75 % | 65 % | Sí |
 
 #### Observaciones
+<img width="502" height="453" alt="image" src="https://github.com/user-attachments/assets/77301ba3-f17b-44f7-a9e5-b560b7a0d04d" />
+
 
 Tras la corrección de CU20, los cuatro módulos finalizan
 correctamente la construcción. Se mantienen los porcentajes
@@ -1240,6 +1247,8 @@ Se ha implementado `DemoGestionPacientesCu12` en el entorno de
 pruebas para ejecutar el cliente Swing con el servicio real de
 CU12. Se ha realizado la demostración manual de la gestión de
 pacientes y se dispone de una captura de la interfaz.
+<img width="502" height="453" alt="image" src="https://github.com/user-attachments/assets/77301ba3-f17b-44f7-a9e5-b560b7a0d04d" />
+
 
 Los casos MAN-01 a MAN-06 quedan pendientes de registro individual
 de sus resultados. El lanzador y el proveedor simulado quedan
