@@ -1302,7 +1302,6 @@ las comprobaciones manuales individualizadas, la revisión independiente,
 la comprobación de los resultados específicos de CU12 en la nueva
 ejecución y la fusión del cliente en develop. No se considera cerrado el caso de uso.
 
-### CU17 — Configurar parámetros del sistema
 ### 7.3. CU17 — Configurar parámetros del sistema
 
 #### Refactorización del servidor — 02/12/2026
@@ -1336,7 +1335,7 @@ ejecución y la fusión del cliente en develop. No se considera cerrado el caso 
 | Clases bajo prueba | `VistaConfiguracionParametros`, `ControladorConfiguracionParametros`, `NavegadorAplicacion` y `GestionParametrosSistemaAdaptador` |
 | Issue | [#84](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/84) |
 | Commit verificado | `b34d19f` |
-| Pull Request | [PR #XX] |
+| Pull Request | [PR #86] |
 
 ##### Diseño y trazabilidad de pruebas
 
