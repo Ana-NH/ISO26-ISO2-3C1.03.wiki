@@ -334,3 +334,59 @@ Los resultados y las evidencias se encuentran en la página [[Informes de prueba
 
 La release v0.1.0 se publicará cuando se hayan completado, revisado e integrado todos los casos de uso de la iteración.
 Las fechas previstas se conservan para permitir el análisis posterior de las desviaciones.
+
+
+#### Seguimiento de CU12 — Gestión de pacientes
+
+| Campo | Resultado |
+|---|---|
+| Refactorización del servidor | Completada e integrada en develop |
+| Implementación del cliente | Completada |
+| Rama del cliente | `feature/CU12-cliente` |
+| Versión del cliente | 1.2.0-SNAPSHOT |
+| Decisiones arquitectónicas | D-0012 y D-0013 |
+| Pruebas originales del servidor | 108/108 superadas |
+| Pruebas unitarias del cliente | 123/123 superadas |
+| Pruebas del adaptador | 140/140 superadas |
+| Pruebas de integración | 38/38 superadas |
+| Total pruebas CU12 | 409/409 superadas |
+| Cobertura de líneas del cliente CU12 | 99,30 % |
+| Cobertura de ramas del cliente CU12 | 94,79 % |
+| Cobertura del servidor CU12 | 100 % de líneas y ramas |
+| Issue del servidor | #63 |
+| Pull Request del servidor | #65 |
+| Issue del cliente | #76 |
+| Pull Request del cliente | #81 |
+| Fecha de inicio real del cliente | 02/12/2026 |
+| Fin de implementación del cliente | 03/12/2026 |
+| Fecha de finalización definitiva | Pendiente de fusión |
+| Esfuerzo previsto inicial del CU12 con agente | 40,2 h |
+| Esfuerzo previsto inicial del CU12 sin agente | 51,2 h |
+| Esfuerzo real | Conforme a la planificación, según la desarrolladora; pendiente de desglose |
+| Coste real | Pendiente de consolidación |
+| Integración continua | Superada |
+| Estado | Implementado y verificado, pendiente de revisión y fusión |
+
+**Observaciones:**
+
+Se ha refactorizado el servicio de gestión de pacientes y se ha
+implementado el cliente mediante Java Swing y arquitectura MVC.
+
+La integración utiliza contratos compartidos y los servicios
+reales del servidor en una misma JVM.
+
+La verificación global del 03/12/2026 ha finalizado con
+BUILD SUCCESS y 859 pruebas superadas.
+
+La cobertura específica del cliente corresponde a sus tres
+clases principales, sin incluir las clases anidadas.
+
+La actualización de Visual Paradigm se aplaza hasta el final
+del desarrollo por acuerdo del equipo.
+
+Los resultados y las evidencias se encuentran en la página
+[[Informes de pruebas]].
+
+La finalización definitiva queda pendiente de la revisión
+independiente, las comprobaciones de calidad restantes
+y la integración en develop mediante el PR #81.
