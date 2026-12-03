@@ -544,17 +544,25 @@ se recoge en el apartado 5.6.
 | Ramas | 300/354 | 84,75 % | 65 % | Sí |
 
 #### Observaciones
-<img width="502" height="453" alt="image" src="https://github.com/user-attachments/assets/77301ba3-f17b-44f7-a9e5-b560b7a0d04d" />
 
 
-Tras la corrección de CU20, los cuatro módulos finalizan
-correctamente la construcción. Se mantienen los porcentajes
-globales de cobertura de líneas y ramas de ambos módulos.
-Los resultados se han contrastado con Surefire y las capturas
-de JaCoCo. La cobertura específica por clase y el recuento
-individual de pruebas de CU12 de esta ejecución quedan pendientes
-de comprobación; se conservan los resultados del apartado 5.5.
-La duplicación continúa sin medir.
+Tras la corrección de CU20 mediante el PR #80, los cuatro
+módulos finalizan correctamente la construcción.
+
+Se han confirmado las 859 pruebas globales y las 409
+pruebas asociadas al CU12, sin fallos, errores ni omisiones.
+
+Las tres clases principales del cliente CU12, sin incluir
+sus clases anidadas, alcanzan el 99,30 % de cobertura de
+líneas y el 94,79 % de ramas.
+
+El servidor CU12, incluido el adaptador, alcanza el 100 %
+de cobertura de líneas y ramas.
+
+Los resultados se han contrastado con Surefire y JaCoCo.
+
+El PR #81 queda pendiente de revisión independiente
+e integración en develop. La duplicación continúa sin medir.
 
 ## 6. Resumen de cobertura por caso de uso
 
