@@ -702,11 +702,11 @@ La implementación se encuentra registrada en la Issue #85 y en el PR #89, pendi
 
 **Evidencia de Surefire — Cliente:**
 
-<!-- CAPTURA CU13-01: pegar aquí Surefire del cliente (417 pruebas). -->
+<img width="126" height="122" alt="image" src="https://github.com/user-attachments/assets/d9c99a5c-e7f9-4414-893f-72363d159c2c" />
 
 **Evidencia de Surefire — Servidor:**
+<img width="127" height="130" alt="image" src="https://github.com/user-attachments/assets/93f711b3-082b-4e4a-8ea8-e67589630af0" />
 
-<!-- CAPTURA CU13-02: pegar aquí Surefire del servidor (874 pruebas). -->
 
 #### Resumen de ejecución
 
@@ -718,7 +718,7 @@ La implementación se encuentra registrada en la Issue #85 y en el PR #89, pendi
 
 #### Cobertura global del cliente — 04/12/2026
 
-<!-- CAPTURA CU13-03: pegar aquí JaCoCo global del cliente. -->
+<img width="1112" height="207" alt="image" src="https://github.com/user-attachments/assets/6a8360a5-7c9e-4644-85e5-9448a7cc4f4d" />
 
 | Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
 |---|---:|---:|---:|---|
@@ -727,7 +727,7 @@ La implementación se encuentra registrada en la Issue #85 y en el PR #89, pendi
 
 #### Cobertura global del servidor — 04/12/2026
 
-<!-- CAPTURA CU13-04: pegar aquí JaCoCo global del servidor. -->
+<img width="1077" height="201" alt="image" src="https://github.com/user-attachments/assets/f4a16ac7-415b-47b5-b839-7782e2495c2b" />
 
 | Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
 |---|---:|---:|---:|---|
@@ -752,16 +752,13 @@ mvn org.apache.maven.plugins:maven-pmd-plugin:3.26.0:cpd
 
 Los porcentajes corresponden a la métrica local de CU14, calculada a partir de los informes CPD y las líneas no vacías del código Java de producción. No constituyen una medición de SonarQube.
 
-**Evidencia de PMD CPD:**
-
-<!-- CAPTURA CU13-05: pegar aquí los resultados de duplicación por módulo. -->
+ 
 
 #### Integración continua
 
 [Build con Maven #86 — SUCCESS](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47351084769), correspondiente al commit `8da9ccd` del PR #91.
 
-<!-- CAPTURA CU13-06: pegar aquí la ejecución satisfactoria de GitHub Actions. -->
-
+<img width="617" height="206" alt="image" src="https://github.com/user-attachments/assets/03be1c77-0afd-4c7d-a51e-13d366c8a70a" />
 #### Observaciones
 
 Se han superado las 102 nuevas pruebas asociadas al servidor CU13 y la regresión existente. Las pruebas incluyen consistencia, concurrencia, restauración ante fallos e integración entre los servicios reales de CU06, CU12, CU13 y CU14, con repositorios compartidos en memoria.
@@ -2146,8 +2143,7 @@ Pruebas superadas: 102/102. Los valores de las clases ampliadas representan úni
 
 **Evidencia de Surefire — Pruebas específicas CU13:**
 
-<!-- CAPTURA CU13-07: pegar aquí el resumen de las nuevas pruebas CU13. -->
-
+<img width="796" height="217" alt="image" src="https://github.com/user-attachments/assets/35fe9f17-bcfc-44cd-8655-477082788fd8" />
 Las evidencias globales se encuentran en el apartado 5.8.
 
 #### Resultados de JaCoCo
@@ -2161,8 +2157,7 @@ La cobertura corresponde al conjunto de clases nuevas y adaptadas de CU13, no ex
 
 **Evidencia de JaCoCo — Cobertura específica CU13:**
 
-<!-- CAPTURA CU13-08: pegar aquí los contadores de cobertura específica de CU13. -->
-
+<img width="606" height="237" alt="image" src="https://github.com/user-attachments/assets/b578bddf-a699-4ca6-8043-7dbc4b27adca" />
 La clase `SolicitudPrueba` presenta 11/22 ramas cubiertas (50 %). Las once ramas pendientes corresponden exclusivamente al constructor heredado de CU06: dos por cada validación de DNI, médico, tipo de prueba, indicación y justificación, y una de prioridad nula. CU13 añadió constantes y un constructor de copia sin introducir ramas. El constructor de copia tiene sus 11/11 líneas cubiertas. No se han añadido pruebas de CU06 únicamente para incrementar el porcentaje.
 
 #### Consistencia, concurrencia y restauración
