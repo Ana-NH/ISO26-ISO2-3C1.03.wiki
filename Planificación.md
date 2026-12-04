@@ -391,6 +391,192 @@ La finalización definitiva queda pendiente de la revisión
 independiente, las comprobaciones de calidad restantes
 y la integración en develop mediante el PR #81.
 
+#### Seguimiento de CU06 — Solicitar pruebas diagnósticas justificadas indicando prioridad
+
+| **Campo** | **Resultado** |
+|---|---|
+| Refactorización del servidor | Completada e integrada en develop |
+| Implementación del cliente | Completada e integrada en develop |
+| Rama del servidor | `bugfix/CU06-refactor-servicio` |
+| Rama del cliente | `feature/CU06-cliente` |
+| Versión del cliente durante las pruebas | 1.2.0-SNAPSHOT |
+| Versión del servidor durante las pruebas | 1.0.0-SNAPSHOT |
+| Decisiones arquitectónicas | D-0012 y D-0013 |
+| Pruebas originales del servidor | 36/36 superadas |
+| Pruebas del servicio tras su ampliación | 40/40 superadas |
+| Pruebas unitarias de vista y controlador | 40/40 superadas |
+| Pruebas de navegación | 15/15 superadas |
+| Pruebas de composición | 10/10 superadas |
+| Total pruebas del módulo cliente asociadas a CU06 | 65/65 superadas |
+| Pruebas del adaptador | 12/12 superadas |
+| Pruebas de integración | 13/13 superadas |
+| Total pruebas CU06 | 130/130 superadas |
+| Cobertura de líneas del cliente CU06 | 97,86 % |
+| Cobertura de ramas del cliente CU06 | 95,24 % |
+| Cobertura de líneas del servicio CU06 | 90,24 % |
+| Cobertura de ramas del servicio CU06 | 88,89 % |
+| Cobertura global de líneas del módulo cliente | 96,91 % |
+| Cobertura global de ramas del módulo cliente | 88,96 % |
+| Cobertura global de líneas del módulo servidor | 91,78 % |
+| Cobertura global de ramas del módulo servidor | 85,28 % |
+| Duplicación de código | Pendiente de medición |
+| Issue del servidor | [#66](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/66) |
+| Pull Request del servidor | [#70](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/70) |
+| Issue del cliente | [#78](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/78) |
+| Pull Request del cliente | [#87](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/87) |
+| Commit de fusión del cliente | `94b796b` |
+| Responsable de la fusión | adrianarodriguez22 |
+| Fecha de inicio registrado del cliente | 03/12/2026 |
+| Fin de implementación y verificación del cliente | 03/12/2026 |
+| Fecha de integración definitiva | 03/12/2026 |
+| Esfuerzo previsto inicial del CU06 con agente | 51,5 h |
+| Esfuerzo previsto inicial del CU06 sin agente | 66,1 h |
+| Esfuerzo real del servidor | Pendiente de registrar |
+| Esfuerzo real del cliente | Pendiente de registrar |
+| Esfuerzo real total del CU06 | Pendiente de consolidación |
+| Coste real del servidor | Pendiente de calcular |
+| Coste real del cliente | Pendiente de calcular |
+| Coste real total del CU06 | Pendiente de calcular |
+| Integración continua | Superada |
+| Estado de la issue | Cerrada |
+| Estado | Integrado en develop, pendiente de completar las comprobaciones de calidad y las tareas documentales restantes |
+
+**Observaciones:**
+
+Se ha refactorizado el servicio de solicitud de pruebas
+diagnósticas y se ha implementado el cliente mediante
+Java Swing y arquitectura MVC, siguiendo los principios
+SOLID y la inyección de dependencias mediante constructor.
+
+Se ha reutilizado la autenticación y la navegación común
+de CU00, incorporando la opción de solicitar pruebas
+diagnósticas al área del médico.
+
+La interfaz permite introducir el DNI del paciente, el
+código del tipo de prueba, la indicación clínica, la
+justificación y la prioridad de la solicitud.
+
+La integración utiliza contratos compartidos y los
+servicios reales del servidor en una misma JVM,
+conforme a las decisiones arquitectónicas D-0012 y D-0013.
+
+Durante la implementación del cliente se han ampliado
+las pruebas del servicio original de 36 a 40 ejecuciones
+y se han incorporado las pruebas del adaptador, de la
+vista, del controlador, de la navegación, de la
+composición y de la integración cliente-servidor.
+
+Se han aplicado las técnicas de clases de equivalencia,
+análisis de valores límite, Each-Use, Pairwise, conjetura
+de errores y pruebas de regresión.
+
+Las pruebas Pairwise del servicio y de integración
+cubren los 16 pares posibles de sus factores.
+Las pruebas Pairwise del controlador cubren los
+48 pares posibles de los factores seleccionados.
+
+La verificación global del 03/12/2026 mediante
+`mvn clean verify`, con Java 21, ha finalizado con
+BUILD SUCCESS y 975 pruebas superadas, sin fallos,
+errores ni omisiones.
+
+La integración continua mediante GitHub Actions ha
+confirmado estos resultados, con un tiempo total
+de ejecución de 22,331 segundos.
+
+La cobertura específica del cliente corresponde a
+las clases VistaSolicitudPruebaDiagnostica y
+ControladorSolicitudesMedico, incluyendo SwingWorker.
+
+La cobertura específica del servidor indicada
+corresponde a ServicioSolicitudesMedico en la
+ejecución seleccionada de las pruebas ampliadas.
+
+Los resultados globales de ambos módulos superan
+los objetivos de cobertura de líneas y ramas
+establecidos en la planificación.
+
+La duplicación de código continúa pendiente de
+medición, por lo que todavía no se considera
+verificado el cumplimiento del objetivo inferior
+al 3 %.
+
+Se ha realizado una demostración gráfica del caso
+de uso, comprobando el acceso al área médica,
+la apertura del formulario, el registro satisfactorio
+de una solicitud y la validación del formulario vacío.
+
+Durante el desarrollo se detectó y corrigió un
+defecto relacionado con la pérdida o sustitución
+de la sesión médica durante una operación pendiente.
+
+Se han incorporado pruebas de regresión para
+comprobar que una respuesta anterior no modifica
+un formulario abierto posteriormente.
+
+Se ha utilizado ChatGPT y Codex como herramientas
+de asistencia durante el análisis, diseño,
+implementación, testing y documentación del caso
+de uso, bajo supervisión humana y conforme a D-005.
+
+La documentación de las pruebas de navegación
+y composición se completó después de su
+implementación. El diseño de las pruebas de
+integración se documentó antes de implementarlas.
+
+Respecto a la replanificación del 30/11/2026,
+se ha producido una desviación temporal de un
+día respecto a la fecha prevista de finalización
+de la iteración 1, establecida para el 02/12/2026,
+puesto que la implementación, verificación e
+integración del cliente CU06 finalizaron el
+03/12/2026.
+
+Las fechas previstas se conservan como referencia
+para el análisis posterior de las desviaciones.
+
+El esfuerzo previsto inicial del CU06 era de
+66,1 horas sin agente y 51,5 horas con agente,
+con unos costes inicialmente estimados de
+1.653 € y 1.288 €, respectivamente.
+
+El esfuerzo real y el coste correspondiente
+se registrarán tras consolidar las horas dedicadas
+a la refactorización del servidor y a la
+implementación y verificación del cliente,
+aplicando el coste establecido de 25 €/hora.
+
+Los resultados y las evidencias se encuentran
+en la página [Informes de pruebas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Informes-de-pruebas).
+
+La refactorización del servidor se encuentra
+integrada en develop mediante el PR #70.
+
+El cliente de CU06 se ha integrado en develop
+el 03/12/2026 mediante el PR #87, fusionado por
+adrianarodriguez22. El commit de fusión es
+`94b796b` y el workflow de integración continua
+ha finalizado correctamente.
+
+La issue #78 se encuentra cerrada.
+
+Se mantiene la versión 1.2.0-SNAPSHOT del cliente
+durante esta implementación, dejando el incremento
+de versión pendiente de coordinación con el equipo.
+
+La integración actual utiliza identidad médica
+y persistencia simuladas en el entorno de pruebas.
+La conexión con los sistemas hospitalarios reales,
+la persistencia permanente y la autorización
+efectiva del servidor quedan pendientes de
+integración.
+
+Quedan pendientes la medición de duplicación,
+la coordinación del versionado, la confirmación
+de la revisión humana independiente, las
+comprobaciones manuales restantes y la actualización
+del modelo compartido de Visual Paradigm.
+
 #### Seguimiento de CU14 — Gestionar las agendas diarias de los médicos
 
 | **Campo** | **Resultado** |
