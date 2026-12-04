@@ -621,3 +621,81 @@ e integración en develop mediante el PR #91.
 
 La siguiente actividad prevista es el desarrollo del
 cliente de CU13.
+
+### Seguimiento del CU01 — Servidor
+
+#### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Caso de uso | CU01 — Consultar y gestionar sus citas programadas |
+| Requisito funcional | RF01 |
+| Fase | Construcción |
+| Iteración | 2 |
+| Release objetivo | v0.2.0 |
+| Módulo | Servidor |
+| Versión inicial | 1.1.0-SNAPSHOT |
+| Versión actual | 1.2.0-SNAPSHOT |
+| Rama | `bugfix/CU01-refactor-servicio` |
+| Issue | [#82](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/82) |
+| Pull Request | Pendiente |
+| Fecha de inicio | Pendiente de registro |
+| Fecha de la verificación local | 04/12/2026 |
+
+#### Seguimiento de actividades
+
+| Actividad | Estado |
+|---|---|
+| Identificación de requisitos | Completada |
+| Análisis | Completado |
+| Diseño funcional | Elaborado |
+| Implementación del servidor | Completada |
+| Diseño de pruebas | Completado |
+| Implementación de pruebas | Completada |
+| Verificación y regresión | Completadas |
+| Documentación de pruebas | Completada |
+| Diagramas PlantUML | Elaborados. Validación con el motor y renderizado de los siete diagramas pendientes |
+| Actualización de Visual Paradigm | Pendiente |
+| Incremento de versión del servidor | Completado |
+| Ratificación del versionado de contratos | Pendiente |
+| Verificación local de la nueva versión | Superada |
+| Integración continua de la nueva versión | Pendiente |
+| Revisión independiente | Pendiente |
+| Integración en develop | Pendiente |
+| Implementación del cliente | Pendiente |
+
+#### Resultados de calidad
+
+| Indicador | Resultado | Cumplimiento |
+|---|---:|---|
+| Pruebas globales | 1.466/1.466 | Sí |
+| Pruebas del cliente / servidor | 466 / 1.000 | Sí |
+| Fallos | 0 | Sí |
+| Errores | 0 | Sí |
+| Pruebas omitidas | 0 | Sí |
+| Cobertura de líneas del servidor | 95,08 % | Sí |
+| Cobertura de ramas del servidor | 89,03 % | Sí |
+| Cobertura de líneas del cliente | 96,10 % | Sí |
+| Cobertura de ramas del cliente | 85,28 % | Sí |
+| Cobertura Each-Use | 42/42 niveles | Sí |
+| Cobertura Pairwise | 63/63 pares en 23 filas | Sí |
+| Duplicación mediante PMD CPD | Pendiente de medición | Pendiente |
+| SonarQube | Pendiente de comprobación | Pendiente |
+
+#### Versionado
+
+Se ha incrementado la versión del módulo servidor de `1.1.0-SNAPSHOT` a `1.2.0-SNAPSHOT` por la incorporación de sesiones autenticadas junto con la refactorización de CU01. El incremento se encuentra registrado en `529b0f2`.
+
+El reactor se ha verificado con contratos `0.2.0-SNAPSHOT`, cliente `1.7.0-SNAPSHOT` y padre `0.1.0-SNAPSHOT`. El versionado independiente de contratos queda pendiente de ratificación. La verificación con Java 21.0.4 y Maven terminó con BUILD SUCCESS. Se mantiene `v0.2.0` como release objetivo de la iteración 2.
+
+#### Seguimiento del esfuerzo y coste
+
+El esfuerzo real y el coste quedan pendientes de registro.
+
+#### Observaciones
+
+El servidor de CU01 se ha verificado en su rama de trabajo. Reutiliza el repositorio de citas de CU13 y autentica al paciente mediante sesiones vinculadas a CU00 en una misma JVM.
+
+Quedan pendientes la ratificación de D-0014, los acuerdos con CU12 sobre el efecto de las bajas y con CU13 sobre el acceso administrativo al motivo de cambio. La revisión humana independiente, la integración continua, la fusión y la implementación del cliente CU01 siguen pendientes.
+
+Los resultados y las limitaciones de calidad se recogen en el [apartado 7.7 de Informes de pruebas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Informes-de-pruebas#77-cu01--consultar-y-gestionar-sus-citas-programadas).

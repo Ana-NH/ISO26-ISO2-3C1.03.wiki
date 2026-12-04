@@ -980,7 +980,7 @@ como responsables de cada caso de uso.
 | CU20 | — | — | — | — | — | — | Pendiente de verificar |
 | CU14 | 100 % | 98,53 % | 114/114 | 94,89 % | 84,91 % | 119/119 | Servidor integrado; cliente verificado en rama de trabajo; integración simulada 21/21; verificación global superada el 04/12/2026; pendiente de revisión y fusión del cliente |
 | CU13 | 96,72 % | 91,00 % | 102/102 | 96,39 % | 85,47 % | 49/49 | Servidor integrado (#91); cliente verificado (#93); 23 pruebas adicionales en servidor durante la etapa cliente (incluidas 5 de integración); 174 nuevas pruebas en total; revisión y fusión del cliente y comprobaciones manuales pendientes |
-| CU01 | — | — | — | — | — | — | Pendiente de verificar |
+| CU01 | 100 % (servicio y adaptador) | 100 % (servicio y adaptador) | 103/103 | — | — | — | Servidor verificado localmente en su rama; CI, revisión y fusión pendientes; cliente pendiente. Véase [apartado 7.7](#77-cu01--consultar-y-gestionar-sus-citas-programadas) |
 | CU15 | — | — | — | — | — | — | Pendiente de verificar |
 | CU07 | — | — | — | — | — | — | Pendiente de verificar |
 | CU10 | — | — | — | — | — | — | Pendiente de verificar |
@@ -3181,6 +3181,151 @@ Durante la revisión del controlador se corrigieron dos defectos: el refresco co
 ##### Observaciones y estado
 
 He utilizado Codex como asistencia para propuesta de diseño, implementación, pruebas y documentación. El servidor está integrado y el cliente está implementado, versionado y verificado automáticamente. El PR #93 está abierto como borrador, con CI satisfactoria. Quedan pendientes la confirmación de MAN-01 y MAN-02, la revisión independiente y la fusión. El control de rol es gráfico; la autorización efectiva del servidor, la coordinación con bajas concurrentes de CU12 y la migración de CU01 siguen pendientes. No se considera cerrado el caso de uso completo.
+
+### 7.7. CU01 — Consultar y gestionar sus citas programadas
+
+#### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Fecha de la verificación | 04/12/2026 |
+| Requisito funcional | RF01 |
+| Actor | Paciente |
+| Módulo | Servidor |
+| Versión durante las pruebas | Servidor `1.2.0-SNAPSHOT`, contratos `0.2.0-SNAPSHOT`, cliente `1.7.0-SNAPSHOT` |
+| Release objetivo | v0.2.0 |
+| Fase | Construcción |
+| Iteración | 2 |
+| Tipo de actuación | Refactorización del servicio e incorporación de sesiones autenticadas |
+| Rama | `bugfix/CU01-refactor-servicio` |
+| Decisiones arquitectónicas | D-0011, D-0012, D-0013 y propuesta D-0014 |
+| Issue original | [#8](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/8) |
+| Issue de implementación | [#82](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/82) |
+| Pull Request | Pendiente |
+
+#### Objetivo
+
+Verificar que el paciente autenticado puede consultar sus propias citas, confirmarlas, solicitar un cambio y cancelarlas cuando su estado lo permite. Comprobar la conservación del motivo mientras la petición de cambio está pendiente y del histórico al cancelar.
+
+Comprobar la identidad resuelta por el servidor, la vigencia y revocación de las sesiones, y la consistencia entre citas, solicitudes y huecos de agenda al operar con CU13.
+
+#### Diseño de pruebas
+
+El diseño del servidor y el diseño de pruebas se encuentran en:
+
+- [CU01-diseno-servidor.puml](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/529b0f2/docs/diagramas/CU01-diseno-servidor.puml).
+- [CU01-casos-prueba.md](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/529b0f2/docs/pruebas/CU01-casos-prueba.md).
+
+Se han utilizado clases de equivalencia, análisis de valores límite, Each-Use, Pairwise, transiciones de estado, inyección de fallos, pruebas de concurrencia, integración y regresión.
+
+#### Trazabilidad de las pruebas
+
+| Casos de prueba | Operación o componente | Clase de pruebas |
+|---|---|---|
+| CON-*, VAL-*, TR-*, OWN-*, PW-* | Consultas, validaciones, transiciones, titularidad y matriz Pairwise | GestionCitasPacienteServiceTest |
+| AUT-*, SES-01 a SES-08, SES-10 a SES-13 | Autorización en el adaptador y ciclo de vida de sesiones | CitasPacienteAdaptadorTest, ServicioSesionesTest |
+| CC-*, FAL-* | Contención de monitores y restauración ante fallos | ConcurrenciaCitasPacienteTest, GestionCitasPacienteServiceTest |
+| MOD-* y escenarios históricos | Modelo de citas y 51 pruebas históricas trazadas | CitaTest, GestionCitasPacienteMockTest y escenarios trasladados a GestionCitasPacienteServiceTest |
+| INT-01 a INT-06, SES-09 | Integración entre servicios reales y compatibilidad con CU13 | GestionCitasPacienteIntegracionTest, GestionCitasClienteCu13IntegracionTest y suites de servicio |
+| REG-* | Regresión | Suites existentes y reactor Maven |
+
+#### Cobertura Each-Use y Pairwise
+
+| Matriz | Combinaciones ejecutadas | Pares cubiertos | Cobertura de pares |
+|---|---:|---:|---:|
+| PW — Mutaciones de citas del paciente | 23 | 63/63 | 100 % |
+
+Se han verificado **42/42 niveles Each-Use**, incluidos los de referencia de sesión inválida y revocada. La prueba de cobertura Pairwise comprueba los pares aplicables sobre las mismas filas que ejecutan las pruebas parametrizadas.
+
+#### Resultados de Surefire
+
+La ejecución con Java 21.0.4 y Maven 3.10.0 mediante `mvn -o -Djava.awt.headless=true clean verify` terminó con BUILD SUCCESS.
+
+| Clase de pruebas | Nuevas ejecuciones | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|
+| GestionCitasPacienteServiceTest | 48 | 0 | 0 | 0 |
+| CitasPacienteAdaptadorTest | 8 | 0 | 0 | 0 |
+| ConcurrenciaCitasPacienteTest | 15 | 0 | 0 | 0 |
+| ServicioSesionesTest | 24 | 0 | 0 | 0 |
+| GestionCitasPacienteIntegracionTest | 7 | 0 | 0 | 0 |
+| GestionCitasClienteCu13IntegracionTest, ampliación de regresión | 1 | 0 | 0 | 0 |
+| **Total de nuevas ejecuciones asociadas a CU01** | **103** | **0** | **0** | **0** |
+
+| Módulo | Pruebas superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|
+| Cliente | 466 | 0 | 0 | 0 |
+| Servidor | 1.000 | 0 | 0 | 0 |
+| **Total del reactor** | **1.466** | **0** | **0** | **0** |
+
+Las nuevas ejecuciones y la regresión Swing de CU13 están incluidas en las 1.000 pruebas de servidor. Contratos carece de suite propia.
+
+#### Resultados de JaCoCo
+
+| Alcance | Líneas cubiertas | Ramas cubiertas |
+|---|---:|---:|
+| Cliente global | 2.315/2.409 (96,10 %) | 643/754 (85,28 %) |
+| Servidor global | 1.083/1.139 (95,08 %) | 487/547 (89,03 %) |
+| Servicio de citas del paciente y adaptador | 38/38 (100 %) | 14/14 (100 %) |
+| Servicio de sesiones y su clase anidada | 61/64 (95,31 %) | 23/26 (88,46 %) |
+
+La cobertura global de cliente corresponde a la regresión del cliente existente. Contratos carece de informe JaCoCo propio.
+
+#### Consistencia, concurrencia y restauración
+
+| Escenario | Resultado |
+|---|---|
+| Mutaciones del paciente frente a reprogramación o cancelación de CU13 | Superado |
+| Dos peticiones de cambio o dos cancelaciones simultáneas | Superado |
+| Fallos antes y después de escribir en los repositorios | Superado |
+| Operación admitida antes de expirar o revocar la sesión | Superado |
+| Llamada posterior a la expiración o revocación | Denegada antes del acceso a citas |
+
+Las pruebas de concurrencia comprueban la espera efectiva en el monitor esperado. Las pruebas de restauración comparan las instantáneas de la cita, la solicitud y el hueco, incluido el motivo pendiente.
+
+#### Integración entre servicios y regresión
+
+| Caso | Descripción | Resultado |
+|---|---|---|
+| INT-01 e INT-02 | Alta, solicitud, agenda y asignación por los servicios existentes. Consulta, confirmación y cambio en CU01 y reprogramación en CU13 | Superado |
+| INT-03, INT-04 e INT-06 | Cancelación desde ambos servicios, histórico y nueva asignación de la solicitud | Superado |
+| SES-07 y SES-09 | Apertura de sesión con CU00, aislamiento entre pacientes y repositorios compartidos con CU13 | Superado |
+| REG-02 | Actualización del cliente Swing existente de CU13 tras operaciones del paciente | Superado |
+
+La integración utiliza servicios internos reales en una JVM y un doble del proveedor SSO externo. Las ejecuciones de integración están incluidas en los resultados de Surefire.
+
+#### Cumplimiento de los criterios de calidad
+
+| Criterio | Objetivo | Resultado | Cumplimiento |
+|---|---|---|---|
+| Verificación local | BUILD SUCCESS | BUILD SUCCESS | Sí |
+| Fallos, errores y omisiones | 0 | 0 | Sí |
+| Cobertura de líneas del servidor | > 80 % | 95,08 % | Sí |
+| Cobertura de ramas del servidor | ≥ 65 % | 89,03 % | Sí |
+| Duplicación mediante PMD CPD | < 3 % | Pendiente | Pendiente |
+| Análisis mediante SonarQube | Evidencia registrada | Pendiente | Pendiente |
+| Integración continua | Correcta | Pendiente | Pendiente |
+| Revisión humana independiente | Realizada | Pendiente | Pendiente |
+
+PMD CPD 3.26.0 no pudo resolverse desde la caché Maven y falló el acceso a Maven Central mediante el proxy. Los siete bloques PlantUML pasaron la comprobación estructural. La validación con el motor, el renderizado y la actualización de Visual Paradigm quedan pendientes.
+
+#### Defectos detectados y corregidos
+
+Se corrigió la expiración de sesiones ante saltos del reloj de pared con una fuente monotónica. Las regresiones verifican retrocesos y adelantos, límites de expiración, revocación y el cruce del límite del contador. También se reforzaron las comprobaciones de contención y las aserciones del segundo paciente.
+
+#### Trazabilidad de commits
+
+- `ceacac6`: diseño del servidor y casos de prueba.
+- `e3f99bb`: servicio real de CU01 e integración con CU13.
+- `0ad60df`: refuerzo de concurrencia y trazabilidad.
+- `734a663`: sesiones autenticadas compatibles con CU00.
+- `6dbc478`: expiración monotónica.
+- `529b0f2`: versiones y verificación definitiva.
+
+#### Observaciones y estado
+
+El servidor está implementado y verificado localmente en `bugfix/CU01-refactor-servicio`. La persistencia y el registro de sesiones son en memoria y la integración se ha comprobado en una JVM. El cliente de CU01 está pendiente de implementación.
+
+Quedan pendientes la ratificación de D-0014 y del versionado independiente de contratos, el acuerdo con CU12 sobre las bajas y el acuerdo con CU13 sobre el acceso administrativo al motivo de cambio. La revisión humana independiente, la CI y la fusión en `develop` siguen pendientes.
 
 ## 8. Defectos detectados y acciones correctivas
 
