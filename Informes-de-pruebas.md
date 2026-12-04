@@ -161,6 +161,8 @@ de los módulos en cada ejecución relevante.
 | 02/12/2026 | Servidor | 1.0.0-SNAPSHOT | feature/CU12-cliente | 686 | 0 | 0 | 0 | 91,40 % | 84,75 % |
 | 03/12/2026 | Cliente | 1.2.0-SNAPSHOT | feature/CU12-cliente | 176 | 0 | 0 | 0 | 92,93 % | 92,59 % |
 | 03/12/2026 | Servidor | 1.0.0-SNAPSHOT | feature/CU12-cliente | 683 | 0 | 0 | 0 | 91,40 % | 84,75 % |
+| 04/12/2026 | Cliente | 1.6.0-SNAPSHOT | feature/CU14-cliente | 417 | 0 | 0 | 0 | 95,75 % | 84,73 % |
+| 04/12/2026 | Servidor | 1.0.0-SNAPSHOT | feature/CU14-cliente | 772 | 0 | 0 | 0 | 92,60 % | 86,30 % |
 
 Los resultados de cada ejecución corresponden al estado del código existente en la rama indicada en el momento de realizar las pruebas.
 Las diferencias en el número de pruebas y en los porcentajes de cobertura entre ramas pueden deberse al desarrollo paralelo de los casos de uso.
@@ -564,6 +566,104 @@ Los resultados se han contrastado con Surefire y JaCoCo.
 El PR #81 queda pendiente de revisión independiente
 e integración en develop. La duplicación continúa sin medir.
 
+### 5.7. Evidencias globales del 04/12/2026 — CU14 Cliente
+
+**Rama:** `feature/CU14-cliente`
+
+**Commit de referencia de las pruebas:** `aeedd3f`
+
+**Commit de documentación definitiva:** `00521d9`
+
+**Versión del cliente:** 1.6.0-SNAPSHOT.
+
+**Versión del servidor:** 1.0.0-SNAPSHOT.
+
+**Comando:** `mvn clean verify`
+
+**Resultado:** BUILD SUCCESS.
+
+**Fecha y hora:** 04/12/2026, 02:26:11.
+
+**Java:** 21.0.4 (Eclipse Adoptium).
+
+**Maven:** 3.9.16.
+
+#### Surefire — Cliente y servidor
+
+| **Módulo** | **Ejecutadas** | **Superadas** | **Fallos** | **Errores** | **Omitidas** |
+|---|---:|---:|---:|---:|---:|
+| Cliente | 417 | 417 | 0 | 0 | 0 |
+| Servidor | 772 | 772 | 0 | 0 | 0 |
+| **Total** | **1189** | **1189** | **0** | **0** | **0** |
+
+#### Resumen de ejecución
+
+- Pruebas previas del cliente y servidor: 1041.
+- Nuevas pruebas unitarias del cliente CU14: 119.
+- Nuevas pruebas unitarias del adaptador del servidor CU14: 8.
+- Nuevas pruebas de integración cliente-servidor del CU14: 21.
+- Total de nuevas pruebas asociadas al CU14: 148.
+- Total de pruebas ejecutadas y superadas: 1189.
+- Fallos, errores y omitidas: 0.
+- Módulo contratos: sin pruebas ni informe JaCoCo propio.
+
+#### Cobertura global del cliente — 04/12/2026
+
+<img width="1357" height="280" alt="Captura de pantalla 2026-12-04 014818" src="https://github.com/user-attachments/assets/dfd18c41-2fe0-4431-9352-d77dd7a3e2d5" />
+
+
+| **Indicador** | **Elementos cubiertos** | **Cobertura** | **Objetivo** | **Cumplimiento** |
+|---|---:|---:|---:|---|
+| Líneas | 1959/2046 | 95,75 % | 75 % | Sí |
+| Ramas | 527/622 | 84,73 % | 65 % | Sí |
+
+#### Cobertura global del servidor — 04/12/2026
+
+<img width="1363" height="281" alt="Captura de pantalla 2026-12-04 014830" src="https://github.com/user-attachments/assets/da0a314a-0d50-4225-b021-c630a824256a" />
+
+
+| **Indicador** | **Elementos cubiertos** | **Cobertura** | **Objetivo** | **Cumplimiento** |
+|---|---:|---:|---:|---|
+| Líneas | 701/757 | 92,60 % | 75 % | Sí |
+| Ramas | 334/387 | 86,30 % | 65 % | Sí |
+
+Los resultados se han contrastado con los informes Surefire y JaCoCo. Ambos módulos superan los mínimos establecidos y el objetivo adicional del 80 % de cobertura de líneas.
+
+#### Análisis de duplicación de código
+
+Se ha realizado un análisis de duplicación mediante PMD CPD utilizando el siguiente comando:
+
+```
+mvn org.apache.maven.plugins:maven-pmd-plugin:3.26.0:cpd
+```
+
+| **Módulo** | **Líneas contabilizadas** | **Líneas duplicadas** | **Duplicación** | **Objetivo** | **Cumplimiento** |
+|---|---:|---:|---:|---:|---|
+| Cliente | 3295 | 38 | 1,15 % | Inferior al 3 % | Sí |
+| Servidor | 1842 | 0 | 0,00 % | Inferior al 3 % | Sí |
+| Contratos | 276 | 0 | 0,00 % | Inferior al 3 % | Sí |
+
+Los porcentajes se han calculado a partir de los informes CPD de cada módulo y del número de líneas no vacías del código Java de producción.
+
+Los tres módulos cumplen el objetivo de duplicación establecido en el Plan de Gestión de la Calidad según la métrica local utilizada.
+
+#### Observaciones
+
+Se han superado las 148 nuevas pruebas asociadas a la implementación del cliente CU14, así como las pruebas de regresión del resto del sistema.
+
+Las pruebas de integración utilizan los componentes reales del cliente y del servidor mediante los contratos compartidos, conforme a la decisión D-0013.
+
+Durante el desarrollo se produjo una incidencia en la fase de limpieza de Maven relacionada con la eliminación de los directorios `target`. La ejecución definitiva de `mvn clean verify` con Java 21 ha finalizado correctamente.
+
+Los resultados corresponden a la rama `feature/CU14-cliente`.
+
+El diseño de pruebas, los resultados y las evidencias gráficas se encuentran registrados en:
+
+- [CU14-casos-prueba-cliente.md](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/00521d9/docs/pruebas/CU14-casos-prueba-cliente.md).
+- [Evidencias gráficas del CU14](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/tree/00521d9/docs/pruebas/evidencias/CU14).
+
+La implementación se encuentra registrada en la Issue #85 y en el PR #89, pendiente de revisión independiente e integración en develop.
+
 ## 6. Resumen de cobertura por caso de uso
 
 Los resultados se actualizarán conforme avance la
@@ -579,7 +679,7 @@ como responsables de cada caso de uso.
 | CU17 | 98,70 % | 96,30 % | 29/29 | 98,85 % | 81,94 % | 16/16 | Servidor integrado; cliente verificado en rama de trabajo; integración simulada 2/2; pendiente de revisión y fusión del cliente |
 | CU06 | 92,41% | 75% | 36/36 | — | — | — | Pendiente de verificar |
 | CU20 | — | — | — | — | — | — | Pendiente de verificar |
-| CU14 | 100 % | 98,53 % | 106/106 | — | — | — | Servicio servidor verificado e integrado en develop |
+| CU14 | 100 % | 98,53 % | 114/114 | 94,89 % | 84,91 % | 119/119 | Servidor integrado; cliente verificado en rama de trabajo; integración simulada 21/21; verificación global superada el 04/12/2026; pendiente de revisión y fusión del cliente |
 | CU13 | — | — | — | — | — | — | Pendiente de verificar |
 | CU01 | — | — | — | — | — | — | Pendiente de verificar |
 | CU15 | — | — | — | — | — | — | Pendiente de verificar |
@@ -1627,6 +1727,242 @@ El CU14 alcanza el 100 % de cobertura de líneas y el 98,53 % de cobertura de ra
 Refactorización del servicio del servidor revisada e integrada en develop mediante el PR #73 el 02/12/2026. La fusión independiente fue realizada por Lucía Villoldo Jiménez (commit `4b9f666`), con el control de integración continua superado. El Issue #72 está cerrado y figura como Done en el tablero. Queda pendiente registrar el esfuerzo real.
 
 La parte cliente, la autorización administrativa, la persistencia permanente y las integraciones con otros componentes quedan fuera del alcance de esta verificación.
+
+#### Implementación y verificación del cliente — 04/12/2026
+
+##### Datos generales
+
+| **Campo** | **Valor** |
+|---|---|
+| Fecha | 04/12/2026 |
+| Requisito funcional | RF14 |
+| Actor principal | Administrativo |
+| Módulo | Cliente e integración cliente-servidor |
+| Versión del cliente durante las pruebas definitivas | 1.6.0-SNAPSHOT |
+| Versión del servidor durante las pruebas | 1.0.0-SNAPSHOT |
+| Release objetivo | v0.1.0 |
+| Fase | Elaboración |
+| Iteración | 1 |
+| Tipo de actuación | Implementación de nueva funcionalidad |
+| Rama | `feature/CU14-cliente` |
+| Decisiones arquitectónicas | D-0012 y D-0013 |
+| Clases bajo prueba | `VistaGestionAgendas`, `ControladorGestionAgendas`, `EstadoGestionAgendas`, `NavegadorAplicacion`, `AplicacionCliente` y `GestionAgendasAdaptador` |
+| Issue | [#85](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/85) |
+| Commit de referencia de las pruebas | `aeedd3f` |
+| Commit de documentación definitiva | `00521d9` |
+| Pull Request | [#89](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/89) |
+
+##### Objetivo
+
+Verificar el funcionamiento del cliente de gestión de agendas diarias de los médicos, comprobando la validación de entradas, la delegación al servicio real del servidor, el tratamiento de errores y la integración con la sesión y la navegación común del CU00.
+
+Se comprueban las siguientes operaciones realizadas por el personal administrativo:
+
+- Consulta de la agenda diaria de un médico.
+- Visualización de los huecos horarios y sus estados.
+- Habilitación de nuevas franjas horarias.
+- Bloqueo de huecos indicando un motivo.
+- Desbloqueo de huecos previamente bloqueados.
+
+##### Diseño de pruebas
+
+El diseño del cliente se encuentra en:
+
+`docs/diagramas/CU14-diseno-cliente.puml`
+
+El diseño de pruebas y su trazabilidad se encuentran en:
+
+`docs/pruebas/CU14-casos-prueba-cliente.md`
+
+Se han utilizado las siguientes técnicas:
+
+- Clases de equivalencia.
+- Análisis de valores límite.
+- Each-Use.
+- Pairwise.
+- Conjetura de errores.
+- Transiciones de estado.
+- Pruebas de asincronía y navegación.
+- Pruebas de regresión.
+- Cobertura de líneas y ramas.
+
+Las combinaciones Pairwise se han aplicado a la consulta, habilitación y bloqueo de huecos horarios. En la habilitación se ha utilizado una matriz Pairwise binaria, complementada con casos individuales para comprobar las distintas clases de equivalencia.
+
+##### Trazabilidad de las pruebas
+
+| **Casos de prueba** | **Componente** | **Clase de pruebas** |
+|---|---|---|
+| CPE01 a CPE06 | Estado de presentación | `EstadoGestionAgendasTest` |
+| CPV01 a CPV13 | Vista Swing | `VistaGestionAgendasTest` |
+| CPC, CPH, CPP, CPB, CPD y CPS | Controlador, validación, operaciones y sesión | `ControladorGestionAgendasTest` |
+| CPN01 a CPN10 | Navegación | `NavegadorGestionAgendasTest` |
+| CPF01 a CPF06 | Configuración de la aplicación | `AplicacionClienteGestionAgendasTest` |
+| CPA01 a CPA08 | Contrato y adaptador | `GestionAgendasAdaptadorTest` |
+| CPI01 a CPI21 | Integración cliente-servidor | `GestionAgendasCu14IntegracionTest` |
+
+La correspondencia detallada entre los identificadores de los casos de prueba y los métodos de JUnit se encuentra documentada en el diseño de pruebas del cliente.
+
+##### Resultados de Surefire
+
+| **Clase de pruebas** | **Ejecutadas** | **Fallos** | **Errores** | **Omitidas** |
+|---|---:|---:|---:|---:|
+| EstadoGestionAgendasTest | 6 | 0 | 0 | 0 |
+| VistaGestionAgendasTest | 13 | 0 | 0 | 0 |
+| ControladorGestionAgendasTest | 84 | 0 | 0 | 0 |
+| NavegadorGestionAgendasTest | 10 | 0 | 0 | 0 |
+| AplicacionClienteGestionAgendasTest | 6 | 0 | 0 | 0 |
+| **Total cliente CU14** | **119** | **0** | **0** | **0** |
+| GestionAgendasAdaptadorTest | 8 | 0 | 0 | 0 |
+| GestionAgendasCu14IntegracionTest | 21 | 0 | 0 | 0 |
+| **Total nuevas pruebas CU14** | **148** | **0** | **0** | **0** |
+
+Pruebas nuevas superadas: 148/148, correspondientes a 127 pruebas unitarias y 21 pruebas de integración.
+
+Junto con las 106 pruebas originales del servidor, el total de pruebas asociadas al CU14 asciende a 254.
+
+Las pruebas del adaptador y de integración se ejecutan en el módulo servidor.
+
+La ejecución global de `mvn clean verify` del 04/12/2026 ha finalizado con 1189 pruebas superadas, sin fallos, errores ni omisiones.
+
+##### Resultados de JaCoCo
+
+Los siguientes resultados específicos corresponden a la ejecución previa de `mvn verify`.
+
+| **Clase** | **Líneas cubiertas** | **Cobertura de líneas** | **Ramas cubiertas** | **Cobertura de ramas** |
+|---|---:|---:|---:|---:|
+| EstadoGestionAgendas | 13/13 | 100 % | No aplica | No aplica |
+| VistaGestionAgendas | 145/145 | 100 % | 30/30 | 100 % |
+| ControladorGestionAgendas | 176/194 | 90,72 % | 60/76 | 78,95 % |
+| **Total clases propias del cliente CU14** | **334/352** | **94,89 %** | **90/106** | **84,91 %** |
+| GestionAgendasAdaptador | 20/20 | 100 % | 3/3 | 100 % |
+| **Total cliente y adaptador CU14** | **354/372** | **95,16 %** | **93/109** | **85,32 %** |
+
+Los resultados de la vista y del controlador incluyen sus clases anidadas.
+
+La cobertura de las clases compartidas se recoge por separado, puesto que estas también contienen funcionalidades correspondientes a otros casos de uso.
+
+| **Clase compartida** | **Líneas cubiertas** | **Cobertura de líneas** | **Ramas cubiertas** | **Cobertura de ramas** |
+|---|---:|---:|---:|---:|
+| NavegadorAplicacion | 212/212 | 100 % | 72/82 | 87,80 % |
+| AplicacionCliente | 91/108 | 84,26 % | 13/20 | 65 % |
+
+Los resultados globales definitivos de cobertura se recogen en el apartado de evidencias globales del CU14 Cliente del 04/12/2026.
+
+##### Pruebas de integración cliente-servidor
+
+Las pruebas se encuentran en `GestionAgendasCu14IntegracionTest`, dentro del directorio:
+
+`servidor/src/test/java/es/uclm/esi/iso2/integracion/cu14/`
+
+| **Caso** | **Descripción** | **Resultado** |
+|---|---|---|
+| CPI01 | Consulta de agenda con huecos | Superado |
+| CPI02 | Consulta de agenda vacía | Superado |
+| CPI03 | Habilitación de un nuevo hueco | Superado |
+| CPI04 | Rechazo de solapamiento horario | Superado |
+| CPI05 | Rechazo de horas de inicio y fin iguales | Superado |
+| CPI06 | Rechazo de intervalo horario invertido | Superado |
+| CPI07 | Habilitación de huecos contiguos | Superado |
+| CPI08 | Bloqueo de hueco disponible | Superado |
+| CPI09 | Rechazo del bloqueo de hueco ocupado | Superado |
+| CPI10 | Desbloqueo de hueco bloqueado | Superado |
+| CPI11 | Rechazo del desbloqueo de hueco disponible | Superado |
+| CPI12 | Rechazo del desbloqueo de hueco ocupado | Superado |
+| CPI13 | Rechazo de fecha inválida | Superado |
+| CPI14 | Rechazo de motivo de bloqueo vacío | Superado |
+| CPI15 | Filtrado por médico y fecha | Superado |
+| CPI16 | Acceso del personal administrativo | Superado |
+| CPI17 | Restricción de acceso desde otros roles | Superado |
+| CPI18 | Rechazo del bloqueo de hueco inexistente | Superado |
+| CPI19 | Rechazo del desbloqueo de hueco inexistente | Superado |
+| CPI20 | Habilitación de hueco al inicio del día | Superado |
+| CPI21 | Habilitación de hueco al final del día | Superado |
+
+- Pruebas ejecutadas y superadas: 21/21.
+- Fallos, errores y omitidas: 0.
+
+Se utilizan los componentes reales de la vista, el controlador, el adaptador, el servicio de gestión de agendas y el repositorio en memoria.
+
+La composición se realiza en una misma JVM mediante contratos Java compartidos y una dependencia Maven de alcance `test` desde servidor hacia cliente, conforme a D-0013.
+
+Las 21 pruebas de integración están incluidas en las 772 ejecuciones del módulo servidor registradas en las evidencias globales.
+
+##### Cumplimiento de los criterios de calidad del cliente
+
+| **Criterio** | **Objetivo** | **Resultado** | **Cumplimiento** |
+|---|---|---|---|
+| Nuevas pruebas superadas | 100 % | 148/148 | Sí |
+| Fallos | 0 | 0 | Sí |
+| Errores | 0 | 0 | Sí |
+| Pruebas omitidas | 0 | 0 | Sí |
+| Cobertura de líneas del cliente CU14 | 75 % | 94,89 % | Sí |
+| Cobertura de ramas del cliente CU14 | 65 % | 84,91 % | Sí |
+| Objetivo de cobertura de líneas | > 80 % | 94,89 % | Sí |
+| Duplicación global del módulo cliente | < 3 % | 1,15 % | Sí |
+| Verificación global tras actualizar develop | BUILD SUCCESS | BUILD SUCCESS | Sí |
+| Revisión humana independiente | Realizada | Pendiente | Pendiente |
+| Integración continua | Correcta | Pendiente de comprobación | Pendiente |
+
+La duplicación se ha medido localmente mediante PMD CPD. Los resultados de cobertura específicos corresponden a la ejecución previa de `mvn verify`, mientras que los resultados globales corresponden a la verificación definitiva.
+
+##### Verificación gráfica
+
+Se han implementado los lanzadores `DemoGestionAgendasCu14` y `DemoNavegacionAdministrativaCu14` para ejecutar la aplicación Swing en un entorno controlado de pruebas.
+
+Se han realizado las siguientes comprobaciones:
+
+- Acceso a la gestión de agendas desde el área administrativa.
+- Consulta de la agenda diaria de un médico.
+- Visualización de huecos disponibles, ocupados y bloqueados.
+- Habilitación de nuevas franjas horarias.
+- Bloqueo y desbloqueo de huecos.
+- Presentación de mensajes de error.
+- Regreso al área administrativa y nueva entrada al formulario.
+- Restricción gráfica de acceso desde otros roles.
+- Navegación conjunta de los casos de uso CU12 y CU14.
+
+La prevención de operaciones simultáneas y el comportamiento durante la carga se han comprobado mediante pruebas automatizadas.
+
+Los lanzadores de demostración quedan fuera de los artefactos de producción.
+
+Las evidencias gráficas se encuentran disponibles en:
+
+[Evidencias gráficas del CU14](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/tree/00521d9/docs/pruebas/evidencias/CU14).
+
+##### Defectos e incidencias
+
+Durante el desarrollo se produjo una incidencia en la fase de limpieza de Maven relacionada con la eliminación de los directorios `target`.
+
+La ejecución definitiva de `mvn clean verify` con Java 21 ha finalizado correctamente.
+
+No se han identificado defectos funcionales pendientes en las pruebas ejecutadas. La incidencia de limpieza no corresponde a un defecto funcional del CU14.
+
+##### Trazabilidad de commits
+
+- `f36c83b`: documentación del diseño del cliente.
+- `0ba45ec`: adaptación de contratos compartidos.
+- `ca2726f`: implementación del cliente Swing y adaptador.
+- `23853b8`: implementación de pruebas unitarias.
+- `773bfbf`: pruebas de integración cliente-servidor.
+- `fd66506`: documentación de resultados de pruebas.
+- `aeedd3f`: incremento de la versión del cliente a 1.6.0-SNAPSHOT.
+- `00521d9`: documentación de la verificación definitiva y métricas de calidad.
+
+##### Observaciones y estado
+
+El cliente del CU14 se encuentra implementado y verificado mediante pruebas unitarias, de integración y regresión.
+
+Se ha utilizado ChatGPT como herramienta de asistencia durante el análisis, diseño, implementación, elaboración de pruebas, resolución de incidencias y documentación.
+
+Se ha reutilizado la arquitectura común del CU00, manteniendo las reglas de negocio en el servidor y utilizando contratos compartidos para la comunicación entre módulos.
+
+La integración simulada no acredita una comunicación real de red entre procesos independientes, la persistencia permanente en una base de datos ni la autorización efectiva en el servidor.
+
+La verificación definitiva del 04/12/2026 mediante `mvn clean verify`, con Java 21.0.4 y Maven 3.9.16, ha finalizado con BUILD SUCCESS.
+
+Quedan pendientes la actualización del modelo compartido de Visual Paradigm, la confirmación del versionado con el equipo, la revisión humana independiente, la comprobación de la integración continua y la fusión del PR #89 en develop.
+
+No se considera cerrado el caso de uso hasta completar las comprobaciones pendientes.
 
 ## 8. Defectos detectados y acciones correctivas
 
