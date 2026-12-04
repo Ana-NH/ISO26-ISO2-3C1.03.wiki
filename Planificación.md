@@ -456,3 +456,100 @@ El cliente del CU14 se ha integrado en develop el 04/12/2026 mediante el PR #89,
 La issue #85 se encuentra cerrada. El esfuerzo real aproximado del CU14 ha sido de 4,5 horas, con un coste total de 112,50 €, calculado a partir del coste establecido de 25 €/hora.
 
 Quedan pendientes la confirmación de la revisión humana independiente y del versionado con el equipo, la comprobación mediante SonarQube y la actualización del modelo compartido de Visual Paradigm.
+
+### Seguimiento del CU13 — 04/12/2026
+
+#### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Caso de uso | CU13 — Asignar, reprogramar y cancelar citas |
+| Requisito funcional | RF13 |
+| Fase | Construcción |
+| Iteración | 2 |
+| Release objetivo | v0.2.0 |
+| Módulo | Servidor |
+| Versión inicial | 1.0.0-SNAPSHOT |
+| Versión actual | 1.1.0-SNAPSHOT |
+| Rama | `feature/CU13-servidor` |
+| Issue | [#90](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/90) |
+| Pull Request | [#91](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/91) |
+| Fecha de inicio | 04/12/2026 |
+| Fecha de finalización de implementación y pruebas | 04/12/2026 |
+
+#### Seguimiento de actividades
+
+| Actividad | Estado |
+|---|---|
+| Identificación de requisitos | Completada |
+| Análisis | Completada |
+| Diseño funcional | Elaborado |
+| Implementación del servidor | Completada |
+| Diseño de pruebas | Completada |
+| Implementación de pruebas | Completada |
+| Verificación y regresión | Completada |
+| Documentación de pruebas | Completada |
+| Diagramas PlantUML | Completada |
+| Actualización de Visual Paradigm | Pendiente |
+| Incremento de versión del servidor | Completada |
+| Verificación local de la nueva versión | Superada |
+| Integración continua de la nueva versión | Pendiente de confirmación |
+| Revisión independiente | Pendiente |
+| Integración en develop | Pendiente |
+| Implementación del cliente | Pendiente |
+
+#### Resultados de calidad
+
+| Indicador | Resultado | Cumplimiento |
+|---|---:|---|
+| Nuevas pruebas de CU13 | 102/102 | Sí |
+| Pruebas globales | 1291/1291 | Sí |
+| Fallos | 0 | Sí |
+| Errores | 0 | Sí |
+| Pruebas omitidas | 0 | Sí |
+| Cobertura de líneas CU13 | 96,72 % | Sí |
+| Cobertura de ramas CU13 | 91,00 % | Sí |
+| Cobertura Pairwise | 100 % | Sí |
+| Duplicación del servidor | 0,00 % | Sí |
+
+#### Versionado
+
+Se ha incrementado la versión del módulo servidor de
+`1.0.0-SNAPSHOT` a `1.1.0-SNAPSHOT` debido a la incorporación
+de nueva funcionalidad correspondiente al CU13.
+
+El incremento se encuentra registrado en el commit `fb49be5`.
+
+Se ha repetido la ejecución de `mvn clean verify` con Java
+21.0.13.1, obteniendo BUILD SUCCESS y manteniendo los
+resultados de pruebas y cobertura anteriores.
+
+La versión del módulo servidor es independiente de la
+release del producto completo. Se mantiene `v0.2.0` como
+release objetivo de la iteración 2.
+
+#### Seguimiento del esfuerzo y coste
+
+El esfuerzo real y el coste correspondiente al CU13 se
+registrarán al completar el seguimiento de la iteración,
+diferenciando las actividades realizadas con y sin agente.
+
+#### Observaciones
+
+Se ha completado la implementación y verificación del
+servidor CU13, reutilizando los componentes existentes
+de CU01, CU06, CU12 y CU14.
+
+Se ha incorporado la persistencia compartida en memoria,
+la coordinación entre repositorios y la restauración
+de registros ante fallos parciales.
+
+Se han superado los objetivos globales de calidad
+establecidos para las pruebas, la cobertura y la
+duplicación de código.
+
+El servidor queda pendiente de revisión independiente
+e integración en develop mediante el PR #91.
+
+La siguiente actividad prevista es el desarrollo del
+cliente de CU13.
