@@ -86,6 +86,10 @@ El sitio generado se encuentra en:
 Los informes estarán disponibles cuando existan
 pruebas y datos de ejecución en el módulo correspondiente.
 
+### 2.5. PMD CPD
+
+Se utiliza PMD CPD 3.26.0 para medir localmente la duplicación del código Java de producción por módulo, siguiendo el procedimiento documentado en CU14 y CU13. Esta medición no sustituye automáticamente la herramienta prevista en el plan de calidad ni configura un control bloqueante en Maven.
+
 ## 3. Criterios de calidad
 
 | Indicador | Objetivo |
@@ -96,6 +100,8 @@ pruebas y datos de ejecución en el módulo correspondiente.
 | Pruebas omitidas sin justificación | 0 |
 | Cobertura de líneas | 75 % |
 | Cobertura de ramas | 65 % |
+| Objetivo adicional de cobertura de líneas | > 80 % |
+| Duplicación de código | Inferior al 3 % |
 
 ### 3.1. Configuración actual de los controles
 
@@ -163,6 +169,8 @@ de los módulos en cada ejecución relevante.
 | 03/12/2026 | Servidor | 1.0.0-SNAPSHOT | feature/CU12-cliente | 683 | 0 | 0 | 0 | 91,40 % | 84,75 % |
 | 04/12/2026 | Cliente | 1.6.0-SNAPSHOT | feature/CU14-cliente | 417 | 0 | 0 | 0 | 95,75 % | 84,73 % |
 | 04/12/2026 | Servidor | 1.0.0-SNAPSHOT | feature/CU14-cliente | 772 | 0 | 0 | 0 | 92,60 % | 86,30 % |
+| 04/12/2026 | Cliente | 1.6.0-SNAPSHOT | feature/CU13-servidor | 417 | 0 | 0 | 0 | 95,74 % | 84,73 % |
+| 04/12/2026 | Servidor | 1.0.0-SNAPSHOT | feature/CU13-servidor | 874 | 0 | 0 | 0 | 94,48 % | 88,47 % |
 
 Los resultados de cada ejecución corresponden al estado del código existente en la rama indicada en el momento de realizar las pruebas.
 Las diferencias en el número de pruebas y en los porcentajes de cobertura entre ramas pueden deberse al desarrollo paralelo de los casos de uso.
@@ -664,6 +672,104 @@ El diseño de pruebas, los resultados y las evidencias gráficas se encuentran r
 
 La implementación se encuentra registrada en la Issue #85 y en el PR #89, pendiente de revisión independiente e integración en develop.
 
+### 5.8. Evidencias globales del 04/12/2026 — CU13 Servidor
+
+**Rama:** `feature/CU13-servidor`
+
+**Commit de implementación:** `f618b72`
+
+**Commit de pruebas y resultados:** `a2a7562`
+
+**Commit de documentación del diseño:** `8da9ccd`
+
+**Versión del cliente:** 1.6.0-SNAPSHOT.
+
+**Versión del servidor:** 1.0.0-SNAPSHOT.
+
+**Comando:** `mvn clean verify`
+
+**Resultado:** BUILD SUCCESS.
+
+**Java:** 21.0.13.1 (Temurin).
+
+#### Surefire — Cliente y servidor
+
+| Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|---:|
+| Cliente | 417 | 417 | 0 | 0 | 0 |
+| Servidor | 874 | 874 | 0 | 0 | 0 |
+| **Total** | **1291** | **1291** | **0** | **0** | **0** |
+
+**Evidencia de Surefire — Cliente:**
+
+<!-- CAPTURA CU13-01: pegar aquí Surefire del cliente (417 pruebas). -->
+
+**Evidencia de Surefire — Servidor:**
+
+<!-- CAPTURA CU13-02: pegar aquí Surefire del servidor (874 pruebas). -->
+
+#### Resumen de ejecución
+
+- Pruebas previas del cliente y servidor: 1189.
+- Nuevas ejecuciones de CU13: 102 (97 de servicio, entidades y persistencia y 5 de integración entre servicios).
+- Total de pruebas ejecutadas y superadas: 1291.
+- Fallos, errores y omitidas: 0.
+- Módulo contratos: sin informe JaCoCo propio.
+
+#### Cobertura global del cliente — 04/12/2026
+
+<!-- CAPTURA CU13-03: pegar aquí JaCoCo global del cliente. -->
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---|
+| Líneas | 1953/2040 | 95,74 % | 75 % | Sí |
+| Ramas | 527/622 | 84,73 % | 65 % | Sí |
+
+#### Cobertura global del servidor — 04/12/2026
+
+<!-- CAPTURA CU13-04: pegar aquí JaCoCo global del servidor. -->
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---|
+| Líneas | 890/942 | 94,48 % | 75 % | Sí |
+| Ramas | 422/477 | 88,47 % | 65 % | Sí |
+
+Los resultados se han contrastado con los informes XML de Surefire y JaCoCo según la verificación documentada en `docs/pruebas/CU13-casos-prueba.md`. Ambos módulos superan los mínimos establecidos y el objetivo adicional de cobertura de líneas superior al 80 %.
+
+#### Análisis de duplicación de código
+
+Se ha reproducido el procedimiento de CU14 utilizando PMD CPD 3.26.0:
+
+```powershell
+mvn org.apache.maven.plugins:maven-pmd-plugin:3.26.0:cpd
+```
+
+| Módulo | Líneas contabilizadas | Líneas duplicadas | Duplicación | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---|---|
+| Cliente | 3295 | 38 | 1,15 % | Inferior al 3 % | Sí |
+| Servidor | 2194 | 0 | 0,00 % | Inferior al 3 % | Sí |
+| Contratos | 276 | 0 | 0,00 % | Inferior al 3 % | Sí |
+
+Los porcentajes corresponden a la métrica local de CU14, calculada a partir de los informes CPD y las líneas no vacías del código Java de producción. No constituyen una medición de SonarQube.
+
+**Evidencia de PMD CPD:**
+
+<!-- CAPTURA CU13-05: pegar aquí los resultados de duplicación por módulo. -->
+
+#### Integración continua
+
+[Build con Maven #86 — SUCCESS](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47351084769), correspondiente al commit `8da9ccd` del PR #91.
+
+<!-- CAPTURA CU13-06: pegar aquí la ejecución satisfactoria de GitHub Actions. -->
+
+#### Observaciones
+
+Se han superado las 102 nuevas pruebas asociadas al servidor CU13 y la regresión existente. Las pruebas incluyen consistencia, concurrencia, restauración ante fallos e integración entre los servicios reales de CU06, CU12, CU13 y CU14, con repositorios compartidos en memoria.
+
+Los resultados corresponden a la rama `feature/CU13-servidor`, no a una ejecución posterior a su fusión en develop. La revisión independiente y la fusión del [PR #91](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/91) permanecen pendientes. El cliente de CU13 todavía no se ha implementado.
+
+La cobertura específica de CU13 y sus limitaciones se recogen en el apartado 7.6. El control automático de ramas y el carácter bloqueante de los umbrales JaCoCo continúan pendientes de regularización.
+
 ## 6. Resumen de cobertura por caso de uso
 
 Los resultados se actualizarán conforme avance la
@@ -680,7 +786,7 @@ como responsables de cada caso de uso.
 | CU06 | 92,41% | 75% | 36/36 | — | — | — | Pendiente de verificar |
 | CU20 | — | — | — | — | — | — | Pendiente de verificar |
 | CU14 | 100 % | 98,53 % | 114/114 | 94,89 % | 84,91 % | 119/119 | Servidor integrado; cliente verificado en rama de trabajo; integración simulada 21/21; verificación global superada el 04/12/2026; pendiente de revisión y fusión del cliente |
-| CU13 | — | — | — | — | — | — | Pendiente de verificar |
+| CU13 | 96,72 % | 91,00 % | 102/102 | — | — | — | Servidor verificado en rama de trabajo; cobertura de clases nuevas y adaptadas; 5 ejecuciones de integración entre servicios incluidas; PR #91 pendiente de revisión y fusión; cliente pendiente |
 | CU01 | — | — | — | — | — | — | Pendiente de verificar |
 | CU15 | — | — | — | — | — | — | Pendiente de verificar |
 | CU07 | — | — | — | — | — | — | Pendiente de verificar |
@@ -1964,6 +2070,167 @@ Quedan pendientes la actualización del modelo compartido de Visual Paradigm, la
 
 No se considera cerrado el caso de uso hasta completar las comprobaciones pendientes.
 
+### 7.6. CU13 — Asignar, reprogramar y cancelar citas
+
+#### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Fecha | 04/12/2026 |
+| Requisito funcional | RF13 |
+| Actor | Administrativo |
+| Módulo | Servidor |
+| Versión durante las pruebas | 1.0.0-SNAPSHOT |
+| Release objetivo | v0.2.0 |
+| Fase | Construcción |
+| Iteración | 2 |
+| Tipo de actuación | Implementación de nueva funcionalidad |
+| Rama | `feature/CU13-servidor` |
+| Decisiones arquitectónicas | D-004, D-005, D-008, D-0012 y D-0013 |
+| Issue original | [#20](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/20) |
+| Issue de implementación | [#90](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/90) |
+| Pull Request | [#91](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/91) |
+
+#### Objetivo
+
+Verificar la asignación, reprogramación y cancelación de citas de pruebas solicitadas por médicos, utilizando el servicio real de CU13 y reutilizando el modelo de CU01 y los componentes de CU06, CU12 y CU14.
+
+Comprobar las transiciones de estado, las asociaciones entre cita, solicitud y hueco, la prevención de asignaciones duplicadas, la conservación del histórico y la restauración de los registros ante fallos parciales.
+
+#### Diseño de pruebas
+
+El diseño del servidor y el diseño de pruebas se encuentran en:
+
+- [CU13-diseno-servidor.puml](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/8da9ccd/docs/diagramas/CU13-diseno-servidor.puml).
+- [CU13-casos-prueba.md](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a2a7562/docs/pruebas/CU13-casos-prueba.md).
+
+Se han utilizado clases de equivalencia, análisis de valores límite, Each-Use, Pairwise, transiciones de estado, inyección de fallos, pruebas de concurrencia, integración y regresión.
+
+#### Trazabilidad de las pruebas
+
+| Casos de prueba | Operación o componente | Clase de pruebas |
+|---|---|---|
+| ASI-*, REP-*, CAN-* | Asignación, reprogramación y cancelación | GestionCitasAdministrativoTest |
+| PW-A-*, PW-R-* | Matrices Pairwise | GestionCitasAdministrativoTest |
+| FAL-*, CON-* | Restauración y concurrencia | GestionCitasAdministrativoTest |
+| PER-C-* | Repositorio de citas | RepositorioCitasTest |
+| PER-S-* | Repositorio de solicitudes | RepositorioSolicitudesEnMemoriaTest |
+| PER-H-* | Copias y restauración de huecos | RepositorioAgendasMedicosTest |
+| MOD-* | Modelo común de citas y copias | CitaTest |
+| INT-* | Integración entre servicios reales | GestionCitasCu13IntegracionTest |
+| REG-* | Regresión | Suites existentes y reactor Maven |
+
+#### Cobertura Each-Use y Pairwise
+
+| Matriz | Combinaciones ejecutadas | Pares cubiertos | Cobertura de pares |
+|---|---:|---:|---:|
+| PW-A — Asignación | 15 | 39/39 | 100 % |
+| PW-R — Reprogramación | 18 | 45/45 | 100 % |
+| **Total** | **33** | **84/84** | **100 %** |
+
+Se han ejecutado las clases Each-Use y las transiciones válidas no representadas como escenarios exitosos en las matrices. La cobertura de pares se ha comprobado independientemente de la cobertura de código de JaCoCo.
+
+#### Resultados de Surefire
+
+| Clase de pruebas | Nuevas ejecuciones | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|
+| GestionCitasAdministrativoTest | 75 | 0 | 0 | 0 |
+| RepositorioCitasTest | 8 | 0 | 0 | 0 |
+| RepositorioSolicitudesEnMemoriaTest | 6 | 0 | 0 | 0 |
+| GestionCitasCu13IntegracionTest | 5 | 0 | 0 | 0 |
+| RepositorioAgendasMedicosTest | 2 | 0 | 0 | 0 |
+| CitaTest | 6 | 0 | 0 | 0 |
+| **Total de nuevas ejecuciones CU13** | **102** | **0** | **0** | **0** |
+
+Pruebas superadas: 102/102. Los valores de las clases ampliadas representan únicamente las nuevas ejecuciones. Las cinco ejecuciones de integración están incluidas en las 102 pruebas nuevas del servidor, no se suman de nuevo.
+
+**Evidencia de Surefire — Pruebas específicas CU13:**
+
+<!-- CAPTURA CU13-07: pegar aquí el resumen de las nuevas pruebas CU13. -->
+
+Las evidencias globales se encuentran en el apartado 5.8.
+
+#### Resultados de JaCoCo
+
+La cobertura corresponde al conjunto de clases nuevas y adaptadas de CU13, no exclusivamente al servicio nuevo.
+
+| Indicador | Elementos cubiertos | Cobertura |
+|---|---:|---:|
+| Líneas | 324/335 | 96,72 % |
+| Ramas | 182/200 | 91,00 % |
+
+**Evidencia de JaCoCo — Cobertura específica CU13:**
+
+<!-- CAPTURA CU13-08: pegar aquí los contadores de cobertura específica de CU13. -->
+
+La clase `SolicitudPrueba` presenta 11/22 ramas cubiertas (50 %). Las once ramas pendientes corresponden exclusivamente al constructor heredado de CU06: dos por cada validación de DNI, médico, tipo de prueba, indicación y justificación, y una de prioridad nula. CU13 añadió constantes y un constructor de copia sin introducir ramas. El constructor de copia tiene sus 11/11 líneas cubiertas. No se han añadido pruebas de CU06 únicamente para incrementar el porcentaje.
+
+#### Consistencia, concurrencia y restauración
+
+| Escenario | Resultado |
+|---|---|
+| Dos asignaciones de una misma solicitud | Superado |
+| Dos asignaciones de solicitudes distintas al mismo hueco | Superado |
+| Asignación CU13 frente a bloqueo CU14: CU13 primero | Superado |
+| Asignación CU13 frente a bloqueo CU14: CU14 primero | Superado |
+| Fallo parcial de asignación (FAL-01) | Superado |
+| Fallo parcial de reprogramación (FAL-02) | Superado |
+| Fallo parcial de cancelación (FAL-03) | Superado |
+
+Se han comparado los campos relevantes de los registros y sus asociaciones, no únicamente `equals()`. Se ha verificado la conservación del hueco original tras una reprogramación fallida y la restauración de cita, solicitud y hueco tras fallos parciales.
+
+#### Integración entre servicios y regresión
+
+| Caso | Descripción | Resultado |
+|---|---|---|
+| INT-01 | Registrar paciente, hueco y solicitud mediante CU12, CU14 y CU06, y asignar mediante CU13 | Superado |
+| INT-02 | Reprogramar y cancelar, consultando los estados desde los servicios y repositorios compartidos | Superado |
+| INT-03 | Baja previa de paciente y comprobación de asignación, reprogramación y cancelación | Superado (tres variantes) |
+
+Total de ejecuciones de integración: 5/5, sin fallos, errores ni omisiones. Se utilizan servicios reales y las mismas instancias de los repositorios en memoria, con datos ficticios. La comprobación de bajas de pacientes es secuencial.
+
+Se han superado también las pruebas existentes de CU01, CU06, CU12 y CU14 y el reactor completo (1291 ejecuciones). La regresión de CU01 acredita compatibilidad con el modelo heredado, pero no la visibilidad de las citas de CU13 desde su servicio, que todavía utiliza un mock independiente.
+
+#### Cumplimiento de los criterios de calidad
+
+| Criterio | Objetivo | Resultado | Cumplimiento |
+|---|---:|---:|---|
+| Pruebas superadas CU13 | 100 % | 102/102 | Sí |
+| Fallos | 0 | 0 | Sí |
+| Errores | 0 | 0 | Sí |
+| Pruebas omitidas | 0 | 0 | Sí |
+| Cobertura de líneas CU13 | 75 % | 96,72 % | Sí |
+| Cobertura de ramas CU13 | 65 % | 91,00 % | Sí |
+| Objetivo de cobertura de líneas | > 80 % | 96,72 % | Sí |
+| Duplicación global del servidor | Inferior al 3 % | 0,00 % | Sí |
+| Integración continua | Correcta | BUILD SUCCESS | Sí |
+| Revisión humana independiente | Realizada | Pendiente | Pendiente |
+
+La duplicación se ha medido localmente mediante PMD CPD 3.26.0. Las métricas globales por módulo y la evidencia de integración continua se encuentran en el apartado 5.8.
+
+#### Defectos detectados y corregidos
+
+Durante la inspección estática se detectaron dos defectos, corregidos en el commit `f618b72`:
+
+- El repositorio de agendas exponía referencias mutables que permitían modificar los huecos fuera de la coordinación. Se incorporaron copias defensivas al guardar y consultar. Se adaptó la preparación de un escenario Pairwise de CU14 para persistir explícitamente el hueco, conservando sus aserciones. Las 86 pruebas de `GestionAgendasMedicosTest` pasaron tras la corrección.
+- `RepositorioCitas.restaurar` permitía utilizar una clave diferente del ID de la cita. Se incorporó una validación previa a la escritura, conservando la eliminación de entradas nuevas cuando se restaura con un registro nulo.
+
+Las pruebas específicas de persistencia y restauración y la regresión global se han superado. No se han identificado otros defectos de producción en los casos ejecutados.
+
+#### Trazabilidad de commits
+
+- `f618b72`: implementación del servidor y corrección de los defectos detectados.
+- `a2a7562`: implementación de pruebas y documentación de resultados.
+- `8da9ccd`: documentación del diseño del servidor (cuatro diagramas PlantUML renderizados).
+
+#### Observaciones y estado
+
+He utilizado Codex como asistencia para inspección, propuesta de alternativas, implementación, codificación de pruebas y documentación. La revisión humana independiente permanece pendiente.
+
+El servidor se encuentra implementado y verificado en su rama de trabajo, con persistencia en memoria. Las garantías de concurrencia se limitan a servicios que comparten repositorios y monitores; no abarcan las bajas concurrentes de CU12. La autorización efectiva del servidor y la migración del servicio CU01 al repositorio común permanecen pendientes.
+
+La integración continua del PR #91 ha finalizado correctamente. Quedan pendientes la revisión independiente, la fusión en develop, la validación del modelo compartido de Visual Paradigm y el desarrollo y verificación del cliente CU13. No se considera cerrado el caso de uso completo.
+
 ## 8. Defectos detectados y acciones correctivas
 
 Los defectos e incidencias detectados durante las pruebas
@@ -1978,8 +2245,10 @@ y su Pull Request correspondiente.
 | 01/12/2026 | Configuración | Control de cobertura no bloqueante y ausencia de umbral automático de ramas | Regularizar la configuración JaCoCo | Pendiente de registrar | — | Pendiente |
 | 02/12/2026 | Servidor | Bloqueo de target e incompatibilidad de datos de ejecución de JaCoCo durante la verificación inicial de CU14 | Configurar Java 21 y ejecutar mvn clean verify desde la raíz del proyecto | #72 | [#73](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/73) | Resuelto |
 | 02/12/2026 | Cliente | CU00: mensaje residual de autenticación en curso tras un acceso correcto | Limpiar el mensaje al crear la sesión; prueba de regresión CPC46; rama `feature/CU00-cliente`, commit `a85fe71` | [#74](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/74) | Pendiente de apertura | Corregido y verificado; pendiente de revisión y fusión |
-
 | 02/12/2026 | Servidor | CU20: error de compilación por importación de `es.uclm.esi.iso2.modelo.Rol` tras incorporar el PR #77 | Coordinar la corrección del CU20 en develop y repetir `mvn clean verify` | Pendiente de registrar | [#77](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/77) (origen de la incidencia) | Resuelto en la verificación del 03/12/2026; BUILD SUCCESS |
+
+| 04/12/2026 | Servidor | CU13/CU14: referencias mutables expuestas por RepositorioAgendasMedicos | Copias defensivas al guardar y consultar; adaptación de la preparación de la prueba de CU14; regresión y pruebas específicas superadas | [#90](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/90) | [#91](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/91) | Corregido en `f618b72`; pendiente de revisión y fusión |
+| 04/12/2026 | Servidor | CU13: restauración de citas con clave distinta del ID | Validación previa a la escritura en RepositorioCitas.restaurar; pruebas específicas y regresión superadas | [#90](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/90) | [#91](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/91) | Corregido en `f618b72`; pendiente de revisión y fusión |
 
 ## 9. Seguimiento de la calidad
 
