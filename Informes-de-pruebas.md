@@ -1664,9 +1664,6 @@ El diseño de pruebas se encuentra en `docs/pruebas/CU17-casos-prueba-cliente.md
 
 #### Datos generales
 
-### CU06 — Solicitar pruebas diagnósticas justificadas indicando prioridad
-
-#### Datos generales
 
 | Campo | Valor |
 |---|---|
