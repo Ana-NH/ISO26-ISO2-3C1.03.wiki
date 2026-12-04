@@ -963,6 +963,118 @@ Medición local PMD CPD sobre líneas no vacías del código Java de producción
 
 Se han comprobado las nuevas consultas, el adaptador, Swing MVC, la navegación y la integración con los servicios reales de CU06, CU12 y CU14. Los resultados específicos se detallan en el apartado 7.6. El PR #93 está abierto, pendiente de revisión independiente y fusión. MAN-01 y MAN-02 están pendientes de confirmación humana.
 
+
+### 5.10 Evidencias globales del 04/12/2026 — CU01 Servidor
+
+**Rama:** `bugfix/CU01-refactor-servicio`
+
+**Commit de implementación:** `e3f99bb`
+
+**Commit de documentación del diseño:** `ceacac6`
+
+**Commit de pruebas y correcciones:** `0ad60df`
+
+**Commit de sesiones autenticadas:** `734a663`
+
+**Commit de corrección de expiración:** `6dbc478`
+
+**Commit de versionado y verificación definitiva:** `529b0f2`
+
+**Versión del cliente:** 1.7.0-SNAPSHOT.
+
+**Versión del servidor:** 1.2.0-SNAPSHOT.
+
+**Versión de contratos:** 0.2.0-SNAPSHOT.
+
+**Comando:** `mvn -o -Djava.awt.headless=true clean verify`
+
+**Resultado:** BUILD SUCCESS.
+
+**Java:** 21.0.4.
+
+#### Surefire — Cliente y servidor
+
+| Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|---:|
+| Cliente | 466 | 466 | 0 | 0 | 0 |
+| Servidor | 1000 | 1000 | 0 | 0 | 0 |
+| Total | 1466 | 1466 | 0 | 0 | 0 |
+
+**Evidencia de Surefire — Cliente:**
+
+<img width="157" height="165" alt="image" src="https://github.com/user-attachments/assets/7429900e-13ca-416e-9d17-5a117aefc1cc" />
+
+**Evidencia de Surefire — Servidor:**
+
+<img width="185" height="140" alt="image" src="https://github.com/user-attachments/assets/87c58c22-9c6a-4563-80d8-a0cc67939023" />
+
+#### Resumen de ejecución
+
+- Pruebas previas del cliente y servidor: 1363.
+- Nuevas ejecuciones asociadas al servidor CU01: 103.
+- Total de pruebas ejecutadas y superadas: 1466.
+- Fallos, errores y omitidas: 0.
+- Módulo contratos: sin informe JaCoCo propio.
+
+#### Cobertura global del cliente — 04/12/2026
+
+<img width="1481" height="287" alt="image" src="https://github.com/user-attachments/assets/86945598-3d30-4f60-a0eb-858e72c80b78" />
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---:|
+| Líneas | 2315/2409 | 96,10 % | 75 % | Sí |
+| Ramas | 643/754 | 85,28 % | 65 % | Sí |
+
+#### Cobertura global del servidor — 04/12/2026
+
+<img width="1427" height="382" alt="image" src="https://github.com/user-attachments/assets/ac177532-c7db-42a9-89f1-ae2fe6daabdf" />
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---:|
+| Líneas | 1083/1139 | 95,08 % | 75 % | Sí |
+| Ramas | 487/547 | 89,03 % | 65 % | Sí |
+
+Los resultados se han contrastado con los informes XML de Surefire y JaCoCo y con la verificación documentada en `docs/pruebas/CU01-casos-prueba.md`.
+
+Ambos módulos superan los mínimos establecidos y el objetivo adicional de cobertura de líneas superior al 80 %.
+
+#### Análisis de duplicación de código
+
+Se ha intentado reproducir el procedimiento utilizado en CU13 mediante PMD CPD 3.26.0:
+
+`mvn org.apache.maven.plugins:maven-pmd-plugin:3.26.0:cpd`
+
+| Módulo | Líneas contabilizadas | Líneas duplicadas | Duplicación | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---:|---|
+| Cliente | — | — | Pendiente | Inferior al 3 % | Pendiente |
+| Servidor | — | — | Pendiente | Inferior al 3 % | Pendiente |
+| Contratos | — | — | Pendiente | Inferior al 3 % | Pendiente |
+
+La ejecución no pudo completarse debido a la indisponibilidad del plugin en la caché local y a problemas de acceso mediante proxy a Maven Central.
+
+El análisis mediante SonarQube permanece pendiente.
+
+#### Integración continua
+
+[Build con Maven #91 — SUCCESS](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47430322914), correspondiente al commit `529b0f2` del PR #94.
+
+<img width="1252" height="467" alt="image" src="https://github.com/user-attachments/assets/ec8d36b9-01a5-4fe2-9abd-8fbc49a934b0" />
+
+#### Observaciones
+
+Se han superado las 103 nuevas ejecuciones asociadas al desarrollo del servidor CU01 y la regresión existente.
+
+Las pruebas incluyen transiciones de estado, titularidad de las citas, concurrencia, restauración ante fallos, sesiones autenticadas, expiración, revocación e integración con CU00 y CU13.
+
+Los resultados corresponden a la rama `bugfix/CU01-refactor-servicio`.
+
+La revisión independiente y la fusión del PR #94 permanecen pendientes. El cliente de CU01 todavía no se ha implementado.
+
+La cobertura específica de CU01 y sus limitaciones se recogen en el apartado 7.7.
+
+El control automático de ramas y el carácter bloqueante de los umbrales JaCoCo continúan pendientes de regularización.
+
+
 ## 6. Resumen de cobertura por caso de uso
 
 Los resultados se actualizarán conforme avance la
