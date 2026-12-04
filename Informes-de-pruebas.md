@@ -2386,7 +2386,7 @@ Se han ejecutado los casos Each-Use y comprobado los pares de ambas matrices. El
 
 **Evidencia de cobertura específica:**
 
-<!-- CAPTURA CU13-CLIENTE-05: tabla de cobertura específica cliente y servidor -->
+<img width="457" height="157" alt="image" src="https://github.com/user-attachments/assets/466a12e0-ec06-4e6f-9fdc-22f4423ae965" />
 
 ##### Integración cliente-servidor
 
