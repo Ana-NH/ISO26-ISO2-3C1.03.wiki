@@ -1076,16 +1076,111 @@ El control automático de ramas y el carácter bloqueante de los umbrales JaCoCo
 
 ### 5.11. Evidencias globales del 04/12/2026 — CU01 Cliente
 
-Verificación local en Java 21.0.4 con `mvn -o -Djava.awt.headless=true clean verify`.
+### 5.11. Evidencias globales del 04/12/2026 — CU01 Cliente
 
-| Indicador | Cliente | Servidor | Reactor |
-|---|---:|---:|---:|
-| Pruebas Surefire | 525 | 1.004 | 1.529 |
-| Fallos, errores y omisiones | 0 | 0 | 0 |
-| Líneas JaCoCo | 93,59 % | 95,08 % | |
-| Ramas JaCoCo | 82,16 % | 89,03 % | |
+**Rama:** `feature/CU01-cliente`
 
-El reactor terminó con `BUILD SUCCESS`. Cliente y servidor superan el objetivo de líneas superior al 80 % y el mínimo de ramas del 65 %. Queda pendiente medir el objetivo de duplicación inferior al 3 % mediante PMD CPD 3.26.0. El plugin no está en la caché y el proxy impide acceder a Maven Central. La validación y el renderizado mediante PlantUML quedan pendientes por falta de motor local y de acceso a la distribución oficial.
+**Commit de implementación, diseño y pruebas:** `b7910eb`
+
+**Commit de versionado:** `6cc7778`
+
+**Versión del cliente:** 1.8.0-SNAPSHOT.
+
+**Versión del servidor:** 1.2.0-SNAPSHOT.
+
+**Versión de contratos:** 0.2.0-SNAPSHOT.
+
+**Comando:** `mvn -o -Djava.awt.headless=true clean verify`
+
+**Resultado:** BUILD SUCCESS.
+
+**Java:** 21.0.4.
+
+**Maven:** 3.10.0.
+
+#### Surefire — Cliente y servidor
+
+| Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|---:|
+| Cliente | 525 | 525 | 0 | 0 | 0 |
+| Servidor | 1004 | 1004 | 0 | 0 | 0 |
+| Total | 1529 | 1529 | 0 | 0 | 0 |
+
+**Evidencia de Surefire — Cliente:**
+
+<img width="152" height="157" alt="Surefire cliente CU01" src="https://github.com/user-attachments/assets/333913d3-9e58-4d93-a7db-e2efeed1bbd1" />
+
+**Evidencia de Surefire — Servidor:**
+
+<img width="162" height="137" alt="Surefire servidor CU01" src="https://github.com/user-attachments/assets/d4f82533-9492-4b2b-b031-af5ae82b0711" />
+
+#### Resumen de ejecución
+
+- Pruebas previas del cliente y servidor: 1466.
+- Nuevas ejecuciones asociadas al cliente CU01: 63.
+- Nuevas pruebas del módulo cliente: 59.
+- Nuevas pruebas de integración en el servidor: 4.
+- Total de pruebas ejecutadas y superadas: 1529.
+- Fallos, errores y omitidas: 0.
+- Módulo contratos: sin informe JaCoCo propio.
+
+#### Cobertura global del cliente — 04/12/2026
+
+<img width="1492" height="255" alt="Cobertura JaCoCo cliente" src="https://github.com/user-attachments/assets/5424d74a-c64e-4721-8236-934ba59decdf" />
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---|
+| Líneas | 2641/2822 | 93,59 % | 75 % | Sí |
+| Ramas | 792/964 | 82,16 % | 65 % | Sí |
+
+#### Cobertura global del servidor — 04/12/2026
+
+<img width="1401" height="357" alt="Cobertura JaCoCo servidor" src="https://github.com/user-attachments/assets/eb14308b-ee92-4bb6-b37e-5a333de6c86f" />
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---|
+| Líneas | 1083/1139 | 95,08 % | 75 % | Sí |
+| Ramas | 487/547 | 89,03 % | 65 % | Sí |
+
+La cobertura del servidor se mantiene respecto a la verificación anterior, documentada en el apartado 5.10.
+
+Los resultados se han contrastado con los informes XML de Surefire y JaCoCo, según la verificación documentada en `docs/pruebas/CU01-casos-prueba-cliente.md`.
+
+Ambos módulos superan los mínimos establecidos y el objetivo adicional de cobertura de líneas superior al 80 %.
+
+#### Análisis de duplicación de código
+
+Se ha intentado reproducir el procedimiento utilizado en CU13 mediante PMD CPD 3.26.0:
+
+`mvn org.apache.maven.plugins:maven-pmd-plugin:3.26.0:cpd`
+
+| Módulo | Líneas contabilizadas | Líneas duplicadas | Duplicación | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---|---|
+| Cliente | — | — | Pendiente | Inferior al 3 % | Pendiente |
+| Servidor | — | — | Pendiente | Inferior al 3 % | Pendiente |
+| Contratos | — | — | Pendiente | Inferior al 3 % | Pendiente |
+
+La ejecución no pudo completarse debido a la indisponibilidad del plugin en la caché local y a problemas de acceso mediante proxy a Maven Central.
+
+El análisis mediante SonarQube permanece pendiente.
+
+#### Integración continua
+
+Pendiente de publicación del Pull Request del cliente y ejecución del workflow correspondiente.
+
+#### Observaciones
+
+Se han superado las 63 nuevas pruebas asociadas al desarrollo del cliente CU01 y la regresión existente.
+
+Las pruebas incluyen gestión de citas, autenticación, habilitación de acciones según estado, expiración y revocación de sesiones, concurrencia, respuestas obsoletas e integración con los servicios reales de CU00, CU01 y CU13.
+
+Los resultados corresponden a la rama `feature/CU01-cliente`.
+
+La cobertura específica del cliente CU01 y las evidencias funcionales se recogen en el apartado 7.7.
+
+La validación y el renderizado mediante PlantUML permanecen pendientes por falta de herramienta local y problemas de acceso a la distribución oficial.
+
+La confirmación individual de los recorridos manuales MAN-01 a MAN-07, la revisión independiente y la fusión permanecen pendientes.
 
 ## 6. Resumen de cobertura por caso de uso
 
@@ -3315,17 +3410,22 @@ He utilizado Codex como asistencia para propuesta de diseño, implementación, p
 | Fecha de la verificación | 04/12/2026 |
 | Requisito funcional | RF01 |
 | Actor | Paciente |
-| Módulo | Servidor |
-| Versión durante las pruebas | Servidor `1.2.0-SNAPSHOT`, contratos `0.2.0-SNAPSHOT`, cliente `1.7.0-SNAPSHOT` |
+| Módulos | Servidor y cliente |
+| Versión del servidor | `1.2.0-SNAPSHOT` |
+| Versión del cliente | `1.8.0-SNAPSHOT` |
+| Versión de contratos | `0.2.0-SNAPSHOT` |
 | Release objetivo | v0.2.0 |
 | Fase | Construcción |
 | Iteración | 2 |
-| Tipo de actuación | Refactorización del servicio e incorporación de sesiones autenticadas |
-| Rama | `bugfix/CU01-refactor-servicio` |
+| Tipo de actuación | Refactorización del servidor, sesiones autenticadas e implementación del cliente Swing MVC |
+| Rama del servidor | `bugfix/CU01-refactor-servicio` |
+| Rama del cliente | `feature/CU01-cliente` |
 | Decisiones arquitectónicas | D-0011, D-0012, D-0013 y propuesta D-0014 |
 | Issue original | [#8](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/8) |
-| Issue de implementación | [#82](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/82) |
-| Pull Request | Pendiente |
+| Issue del servidor | [#82](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/82) |
+| Issue del cliente | [#95](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/95) |
+| Pull Request del servidor | [#94](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/94) |
+| Pull Request del cliente | Pendiente |
 
 #### Objetivo
 
@@ -3361,9 +3461,7 @@ Se han utilizado clases de equivalencia, análisis de valores límite, Each-Use,
 
 Se han verificado **42/42 niveles Each-Use**, incluidos los de referencia de sesión inválida y revocada. La prueba de cobertura Pairwise comprueba los pares aplicables sobre las mismas filas que ejecutan las pruebas parametrizadas.
 
-#### Resultados de Surefire
-
-La ejecución con Java 21.0.4 y Maven 3.10.0 mediante `mvn -o -Djava.awt.headless=true clean verify` terminó con BUILD SUCCESS.
+#### Resultados de Surefire — Servidor CU01
 
 | Clase de pruebas | Nuevas ejecuciones | Fallos | Errores | Omitidas |
 |---|---:|---:|---:|---:|
@@ -3372,25 +3470,63 @@ La ejecución con Java 21.0.4 y Maven 3.10.0 mediante `mvn -o -Djava.awt.headles
 | ConcurrenciaCitasPacienteTest | 15 | 0 | 0 | 0 |
 | ServicioSesionesTest | 24 | 0 | 0 | 0 |
 | GestionCitasPacienteIntegracionTest | 7 | 0 | 0 | 0 |
-| GestionCitasClienteCu13IntegracionTest, ampliación de regresión | 1 | 0 | 0 | 0 |
-| **Total de nuevas ejecuciones asociadas a CU01** | **103** | **0** | **0** | **0** |
+| Ampliación de regresión CU13 | 1 | 0 | 0 | 0 |
+| **Total** | **103** | **0** | **0** | **0** |
 
 | Módulo | Pruebas superadas | Fallos | Errores | Omitidas |
 |---|---:|---:|---:|---:|
 | Cliente | 466 | 0 | 0 | 0 |
-| Servidor | 1.000 | 0 | 0 | 0 |
-| **Total del reactor** | **1.466** | **0** | **0** | **0** |
+| Servidor | 1000 | 0 | 0 | 0 |
+| **Total del reactor** | **1466** | **0** | **0** | **0** |
 
-Las nuevas ejecuciones y la regresión Swing de CU13 están incluidas en las 1.000 pruebas de servidor. Contratos carece de suite propia.
-
-#### Resultados de JaCoCo
+#### Resultados de JaCoCo — Servidor CU01
 
 | Alcance | Líneas cubiertas | Ramas cubiertas |
 |---|---:|---:|
-| Cliente global | 2.315/2.409 (96,10 %) | 643/754 (85,28 %) |
-| Servidor global | 1.083/1.139 (95,08 %) | 487/547 (89,03 %) |
-| Servicio de citas del paciente y adaptador | 38/38 (100 %) | 14/14 (100 %) |
-| Servicio de sesiones y su clase anidada | 61/64 (95,31 %) | 23/26 (88,46 %) |
+| Cliente global (regresión) | 96,10 % | 85,28 % |
+| Servidor global | 95,08 % | 89,03 % |
+| Servicio de citas del paciente y adaptador | 100 % | 100 % |
+| Servicio de sesiones y su clase anidada | 95,31 % | 88,46 % |
+
+Las evidencias gráficas correspondientes al cierre del servidor se encuentran en el apartado 5.10.
+
+#### Resultados de Surefire — Cliente CU01
+
+| Alcance | Nuevas ejecuciones | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|
+| Controlador y pruebas del cliente de citas | 49 | 0 | 0 | 0 |
+| Autenticación Swing | 10 | 0 | 0 | 0 |
+| Integración con servicios reales | 4 | 0 | 0 | 0 |
+| **Total** | **63** | **0** | **0** | **0** |
+
+| Módulo | Pruebas superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|
+| Cliente | 525 | 0 | 0 | 0 |
+| Servidor | 1004 | 0 | 0 | 0 |
+| **Total del reactor** | **1529** | **0** | **0** | **0** |
+
+#### Resultados de JaCoCo — Cliente CU01
+
+| Alcance | Líneas cubiertas | Ramas cubiertas |
+|---|---:|---:|
+| Cliente global | 93,59 % | 82,16 % |
+| Servidor global | 95,08 % | 89,03 % |
+| Vista, estado y controlador de CU01 | 90,48 % | 81,06 % |
+
+Las evidencias gráficas de Surefire y JaCoCo se encuentran en el apartado 5.11.
+
+#### Cobertura Each-Use y Pairwise — Cliente
+
+| Técnica | Combinaciones ejecutadas | Elementos cubiertos | Cobertura |
+|---|---:|---:|---:|
+| Each-Use | — | 38/38 niveles | 100 % |
+| Pairwise PW-A | 24 | 36/36 pares | 100 % |
+| Pairwise PW-R | 12 | 33/33 pares | 100 % |
+
+#### Trazabilidad de commits del cliente
+
+- `b7910eb`: implementación Swing MVC, integración autenticada, diseño y pruebas.
+- `6cc7778`: actualización de la versión del cliente a `1.8.0-SNAPSHOT`.
 
 La cobertura global de cliente corresponde a la regresión del cliente existente. Contratos carece de informe JaCoCo propio.
 
@@ -3427,7 +3563,7 @@ La integración utiliza servicios internos reales en una JVM y un doble del prov
 | Cobertura de ramas del servidor | ≥ 65 % | 89,03 % | Sí |
 | Duplicación mediante PMD CPD | < 3 % | Pendiente | Pendiente |
 | Análisis mediante SonarQube | Evidencia registrada | Pendiente | Pendiente |
-| Integración continua | Correcta | Pendiente | Pendiente |
+| Integración continua | Correcta |[Build con Maven #91 — SUCCESS](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47430322914) | Si|
 | Revisión humana independiente | Realizada | Pendiente | Pendiente |
 
 PMD CPD 3.26.0 no pudo resolverse desde la caché Maven y falló el acceso a Maven Central mediante el proxy. Los siete bloques PlantUML pasaron la comprobación estructural. La validación con el motor, el renderizado y la actualización de Visual Paradigm quedan pendientes.
@@ -3445,11 +3581,17 @@ Se corrigió la expiración de sesiones ante saltos del reloj de pared con una f
 - `6dbc478`: expiración monotónica.
 - `529b0f2`: versiones y verificación definitiva.
 
-#### Observaciones y estado
+#### Observaciones y estado del servidor
 
-El servidor está implementado y verificado localmente en `bugfix/CU01-refactor-servicio`. La persistencia y el registro de sesiones son en memoria y la integración se ha comprobado en una JVM. El cliente de CU01 está pendiente de implementación.
+El servidor está implementado y verificado en la rama `bugfix/CU01-refactor-servicio`. La persistencia y el registro de sesiones son en memoria y la integración se ha comprobado en una JVM.
 
-Quedan pendientes la ratificación de D-0014 y del versionado independiente de contratos, el acuerdo con CU12 sobre las bajas y el acuerdo con CU13 sobre el acceso administrativo al motivo de cambio. La revisión humana independiente, la CI y la fusión en `develop` siguen pendientes.
+La integración continua del PR #94 ha finalizado correctamente.
+
+El cliente de CU01 también se encuentra implementado y verificado localmente en la rama `feature/CU01-cliente`.
+
+Quedan pendientes la ratificación de D-0014 y del versionado independiente de contratos, el acuerdo con CU12 sobre las bajas y el acuerdo con CU13 sobre el acceso administrativo al motivo de cambio.
+
+La revisión humana independiente y la fusión en `develop` siguen pendientes.
 
 #### Implementación y verificación del cliente — 04/12/2026
 
