@@ -699,3 +699,7 @@ El servidor de CU01 se ha verificado en su rama de trabajo. Reutiliza el reposit
 Quedan pendientes la ratificación de D-0014, los acuerdos con CU12 sobre el efecto de las bajas y con CU13 sobre el acceso administrativo al motivo de cambio. La revisión humana independiente, la integración continua, la fusión y la implementación del cliente CU01 siguen pendientes.
 
 Los resultados y las limitaciones de calidad se recogen en el [apartado 7.7 de Informes de pruebas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Informes-de-pruebas#77-cu01--consultar-y-gestionar-sus-citas-programadas).
+
+### Seguimiento del CU01 — Cliente
+
+Para el Issue #95, en Construcción, iteración 2, se ha implementado el cliente Swing de RF01 y completado su verificación local automatizada. Versiones del reactor: padre `0.1.0-SNAPSHOT`, contratos `0.2.0-SNAPSHOT`, cliente `1.8.0-SNAPSHOT` y servidor `1.2.0-SNAPSHOT`. La integración autenticada depende del PR #94. La release objetivo es `v0.2.0`. Quedan pendientes los recorridos manuales con capturas, PMD CPD, SonarQube, la validación y el renderizado con PlantUML, la revisión humana, la integración continua y la fusión.

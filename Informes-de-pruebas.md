@@ -1074,6 +1074,18 @@ La cobertura específica de CU01 y sus limitaciones se recogen en el apartado 7.
 
 El control automático de ramas y el carácter bloqueante de los umbrales JaCoCo continúan pendientes de regularización.
 
+### 5.11. Evidencias globales del 04/12/2026 — CU01 Cliente
+
+Verificación local en Java 21.0.4 con `mvn -o -Djava.awt.headless=true clean verify`.
+
+| Indicador | Cliente | Servidor | Reactor |
+|---|---:|---:|---:|
+| Pruebas Surefire | 525 | 1.004 | 1.529 |
+| Fallos, errores y omisiones | 0 | 0 | 0 |
+| Líneas JaCoCo | 93,59 % | 95,08 % | |
+| Ramas JaCoCo | 82,16 % | 89,03 % | |
+
+El reactor terminó con `BUILD SUCCESS`. Cliente y servidor superan el objetivo de líneas superior al 80 % y el mínimo de ramas del 65 %. Queda pendiente medir el objetivo de duplicación inferior al 3 % mediante PMD CPD 3.26.0. El plugin no está en la caché y el proxy impide acceder a Maven Central. La validación y el renderizado mediante PlantUML quedan pendientes por falta de motor local y de acceso a la distribución oficial.
 
 ## 6. Resumen de cobertura por caso de uso
 
@@ -3438,6 +3450,30 @@ Se corrigió la expiración de sesiones ante saltos del reloj de pared con una f
 El servidor está implementado y verificado localmente en `bugfix/CU01-refactor-servicio`. La persistencia y el registro de sesiones son en memoria y la integración se ha comprobado en una JVM. El cliente de CU01 está pendiente de implementación.
 
 Quedan pendientes la ratificación de D-0014 y del versionado independiente de contratos, el acuerdo con CU12 sobre las bajas y el acuerdo con CU13 sobre el acceso administrativo al motivo de cambio. La revisión humana independiente, la CI y la fusión en `develop` siguen pendientes.
+
+#### Implementación y verificación del cliente — 04/12/2026
+
+Issue #95 · `feature/CU01-cliente` · Cliente `1.8.0-SNAPSHOT` · Dependencia PR #94
+
+La pantalla **Mis citas** permite consultar las citas propias y su histórico, confirmar una cita programada, solicitar un cambio con motivo obligatorio y cancelar previa confirmación. La sesión de CU00 vincula el contrato de citas a la identidad verificada por el servidor en el ensamblaje en una JVM. El cliente limpia el estado al abandonar el panel, ignora las respuestas obsoletas y vuelve a inicio de sesión cuando el servidor deniega el acceso de la sesión vigente.
+
+Las 63 ejecuciones nuevas abarcan controlador de citas (49), autenticación Swing (10) e integración real (4). Se verificaron 38/38 niveles Each-Use, 36/36 pares PW-A en 24 filas y 33/33 pares PW-R en 12 filas. Incluyen verificación del cambio de usuario con respuesta retenida y de la visibilidad desde CU13 de los cambios realizados por el paciente. La regresión completa del reactor terminó correctamente.
+
+#### Recorridos manuales y capturas
+
+| Caso | Recorrido | Estado | Espacio para capturas |
+|---|---|---|---|
+| MAN-01 | Listado propio e histórico | Pendiente | `CU01-cliente-01-listado.png` |
+| MAN-02 | Confirmación y refresco | Pendiente | `CU01-cliente-02-confirmada.png` |
+| MAN-03 | Motivo obligatorio y solicitud de cambio | Pendiente | `CU01-cliente-03-motivo-obligatorio.png`, `CU01-cliente-04-cambio-solicitado.png` |
+| MAN-04 | Rechazo de la confirmación y cancelación efectiva | Pendiente | `CU01-cliente-05-confirmacion-cancelacion.png`, `CU01-cliente-06-historico.png` |
+| MAN-05 | Listado vacío, teclado, tamaño y retorno al área paciente | Pendiente | `CU01-cliente-07-sin-citas.png`, `CU01-cliente-08-area-paciente.png` |
+| MAN-06 | Expiración, respuesta tardía y segundo paciente | Pendiente | `CU01-cliente-09-sesion-finalizada.png`, `CU01-cliente-10-segundo-paciente.png` |
+| MAN-07 | Visibilidad de estados desde CU13 | Pendiente | `CU01-cliente-11-regresion-cu13.png` |
+
+Incorporar cada captura después de confirmar el resultado del recorrido correspondiente. Las instrucciones y los datos de la demo figuran en [el catálogo de pruebas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/feature/CU01-cliente/docs/pruebas/CU01-casos-prueba-cliente.md).
+
+SonarQube sigue pendiente de comprobación, al igual que la revisión humana independiente, la integración continua y la fusión.
 
 ## 8. Defectos detectados y acciones correctivas
 
