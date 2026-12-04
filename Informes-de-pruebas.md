@@ -3475,6 +3475,25 @@ Incorporar cada captura después de confirmar el resultado del recorrido corresp
 
 SonarQube sigue pendiente de comprobación, al igual que la revisión humana independiente, la integración continua y la fusión.
 
+#### Interfaz gráfica del cliente CU01
+
+**Consulta de citas propias e histórico**
+
+La interfaz muestra las citas del paciente autenticado,
+su fecha y hora, el tipo de prueba y su estado.
+Las acciones permanecen deshabilitadas cuando no
+hay ninguna cita seleccionada.
+
+<img width="860" height="702" alt="image" src="https://github.com/user-attachments/assets/1da34cb2-9afe-4399-b09f-5860eacc5360" />
+
+**Solicitud de cambio de cita**
+
+Al seleccionar una cita susceptible de cambio,
+la aplicación permite introducir el motivo mediante
+un diálogo específico.
+
+<img width="857" height="722" alt="image" src="https://github.com/user-attachments/assets/03ae126b-10eb-4a9b-9b9d-0dbe492bc955" />
+
 ## 8. Defectos detectados y acciones correctivas
 
 Los defectos e incidencias detectados durante las pruebas
