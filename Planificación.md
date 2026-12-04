@@ -390,3 +390,60 @@ Los resultados y las evidencias se encuentran en la página
 La finalización definitiva queda pendiente de la revisión
 independiente, las comprobaciones de calidad restantes
 y la integración en develop mediante el PR #81.
+
+#### Seguimiento de CU14 — Gestionar las agendas diarias de los médicos
+
+| **Campo** | **Resultado** |
+|---|---|
+| Refactorización del servidor | Completada e integrada en develop |
+| Implementación del cliente | Completada |
+| Rama del cliente | `feature/CU14-cliente` |
+| Versión del cliente | 1.6.0-SNAPSHOT |
+| Versión del servidor | 1.0.0-SNAPSHOT |
+| Decisiones arquitectónicas | D-0012 y D-0013 |
+| Pruebas originales del servidor | 106/106 superadas |
+| Pruebas unitarias del cliente | 119/119 superadas |
+| Pruebas del adaptador | 8/8 superadas |
+| Pruebas de integración | 21/21 superadas |
+| Total pruebas CU14 | 254/254 superadas |
+| Cobertura de líneas del cliente CU14 | 94,89 % |
+| Cobertura de ramas del cliente CU14 | 84,91 % |
+| Cobertura del servidor CU14, anterior a la incorporación del adaptador | 100 % de líneas y 98,53 % de ramas |
+| Cobertura global de líneas del módulo cliente | 95,75 % |
+| Cobertura global de ramas del módulo cliente | 84,73 % |
+| Duplicación global del módulo cliente mediante PMD CPD | 1,15 % |
+| Issue del servidor | [#72](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/72) |
+| Pull Request del servidor | [#73](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/73) |
+| Issue del cliente | [#85](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/85) |
+| Pull Request del cliente | [#89](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/89) |
+| Fecha de inicio real del cliente | 03/12/2026 |
+| Fin de implementación y verificación del cliente | 04/12/2026 |
+| Fecha de finalización definitiva | Pendiente de fusión |
+| Esfuerzo previsto inicial del CU14 con agente | 35,6 h |
+| Esfuerzo previsto inicial del CU14 sin agente | 46,6 h |
+| Esfuerzo real | Pendiente de contabilización |
+| Coste real | Pendiente de contabilización |
+| Integración continua | Pendiente de comprobación |
+| Estado | Implementado y verificado, pendiente de revisión y fusión |
+
+**Observaciones:**
+
+Se ha refactorizado el servicio de gestión de agendas diarias de los médicos y se ha implementado el cliente mediante Java Swing y arquitectura MVC.
+
+La integración utiliza contratos compartidos y los servicios reales del servidor en una misma JVM. Se ha reutilizado la autenticación y la navegación común del CU00, incorporando la gestión de agendas al área administrativa junto con el CU12.
+
+La verificación global del 04/12/2026 mediante `mvn clean verify`, con Java 21 y Maven 3.9.16, ha finalizado con BUILD SUCCESS y 1189 pruebas superadas, sin fallos, errores ni omisiones.
+
+La cobertura específica del cliente corresponde a las clases de vista, controlador y estado de presentación, incluyendo sus clases anidadas, obtenida en la ejecución previa de `mvn verify`.
+
+Los resultados globales definitivos superan los objetivos de cobertura establecidos. La duplicación se ha comprobado mediante PMD CPD como medición local, quedando pendiente su comprobación mediante SonarQube.
+
+Se ha utilizado ChatGPT como herramienta de asistencia durante el desarrollo y la documentación del caso de uso.
+
+Respecto a la replanificación del 30/11/2026, se ha producido una desviación temporal, puesto que la finalización prevista de la iteración 1 era el 02/12/2026 y la implementación y verificación del cliente CU14 han finalizado el 04/12/2026.
+
+La actualización del modelo compartido de Visual Paradigm permanece pendiente.
+
+Los resultados y las evidencias se encuentran en la página [Informes de pruebas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Informes-de-pruebas).
+
+La finalización definitiva queda pendiente de la revisión independiente, la confirmación del versionado, las comprobaciones de calidad restantes y la integración en develop mediante el PR #89.
