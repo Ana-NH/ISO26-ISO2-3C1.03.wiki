@@ -807,7 +807,7 @@ El PR #91 se integró en develop mediante el commit `7728b53`.
 
 **Evidencia de Surefire — Cliente y servidor:**
 
-<!-- CAPTURA CU13-CLIENTE-01: resumen Surefire 466 cliente y 897 servidor -->
+<img width="125" height="130" alt="image" src="https://github.com/user-attachments/assets/d51e2801-ee5a-4a3a-8ae9-9812bd6e7311" />
 
 #### Resumen de ejecución
 
@@ -819,7 +819,7 @@ El PR #91 se integró en develop mediante el commit `7728b53`.
 
 #### Cobertura global del cliente — 04/12/2026
 
-<!-- CAPTURA CU13-CLIENTE-02: JaCoCo global cliente -->
+<img width="1122" height="205" alt="image" src="https://github.com/user-attachments/assets/82417810-95d8-4ddc-87cd-1f07ee212400" />
 
 | Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
 |---|---:|---:|---:|---|
@@ -828,7 +828,7 @@ El PR #91 se integró en develop mediante el commit `7728b53`.
 
 #### Cobertura global del servidor — 04/12/2026
 
-<!-- CAPTURA CU13-CLIENTE-03: JaCoCo global servidor -->
+<img width="1073" height="220" alt="image" src="https://github.com/user-attachments/assets/21dede23-2ef1-4d8a-b78d-cd8801e612ba" />
 
 | Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
 |---|---:|---:|---:|---|
@@ -1664,6 +1664,9 @@ El diseño de pruebas se encuentra en `docs/pruebas/CU17-casos-prueba-cliente.md
 
 #### Datos generales
 
+### CU06 — Solicitar pruebas diagnósticas justificadas indicando prioridad
+
+#### Datos generales
 
 | Campo | Valor |
 |---|---|
@@ -2362,7 +2365,7 @@ Cero fallos, errores y omisiones. Las 49 pruebas del cliente y las 23 del servid
 
 **Evidencia de Surefire — suites específicas de la etapa cliente:**
 
-<!-- CAPTURA CU13-CLIENTE-04: seis suites y resultados -->
+<img width="612" height="226" alt="image" src="https://github.com/user-attachments/assets/2de8f6a0-09c1-4b49-9368-1ad88e5757d9" />
 
 ##### Each-Use y Pairwise
 
@@ -2421,20 +2424,17 @@ Se ha preparado `DemoGestionCitasCu13` en el código de pruebas, con datos ficti
 
 **Evidencia — Solicitud pendiente y huecos disponibles:**
 
-<!-- CAPTURA CU13-CLIENTE-06: solicitud RX y huecos 09:00 y 10:00 -->
+
 
 **Evidencia — Cita asignada:**
 
-<!-- CAPTURA CU13-CLIENTE-07: cita PROGRAMADA a las 09:00 -->
-
+<img width="680" height="678" alt="image" src="https://github.com/user-attachments/assets/799eccae-3c12-489c-ae39-7246916ad8d6" />
 **Evidencia — Cita reprogramada:**
 
-<!-- CAPTURA CU13-CLIENTE-08: mismo ID PROGRAMADA a las 10:00 -->
-
+<img width="682" height="677" alt="image" src="https://github.com/user-attachments/assets/e6fe5183-2e91-4305-998e-eb32e262ac9c" />
 **Evidencia — Cita cancelada:**
 
-<!-- CAPTURA CU13-CLIENTE-09: histórico CANCELADA y solicitud pendiente -->
-
+<img width="685" height="681" alt="image" src="https://github.com/user-attachments/assets/de6054a5-8c0f-4292-b267-70b713779aba" />
 ##### Defectos detectados y corregidos
 
 Durante la revisión del controlador se corrigieron dos defectos: el refresco conjunto descartaba resultados válidos ante un fallo parcial, y al cambiar el DNI permanecía visible el mensaje del paciente anterior. Se incorporaron refrescos independientes y limpieza del mensaje, con pruebas específicas de regresión (`e388e78`). En la revisión de pruebas se reforzaron las aserciones NAV-02 y NAV-03 sobre destinos de navegación y compatibilidad de las fábricas anteriores (`e865072`). No se identificaron defectos de producción adicionales en la ejecución de las pruebas automáticas.
