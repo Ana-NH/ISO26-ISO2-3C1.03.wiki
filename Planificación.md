@@ -423,8 +423,12 @@ y la integración en develop mediante el PR #81.
 | Fecha de integración definitiva | 04/12/2026 |
 | Esfuerzo previsto inicial del CU14 con agente | 35,6 h |
 | Esfuerzo previsto inicial del CU14 sin agente | 46,6 h |
-| Esfuerzo real | Pendiente de contabilización |
-| Coste real | Pendiente de contabilización |
+| Esfuerzo real del servidor | 2 h |
+| Esfuerzo real del cliente | 2,5 h |
+| Esfuerzo real total del CU14 | 4,5 h |
+| Coste real del servidor | 50 € |
+| Coste real del cliente | 62,50 € |
+| Coste real total del CU14 | 112,50 € |
 | Integración continua | Superada |
 | Estado de la issue | Cerrada |
 | Estado | Integrado en develop, pendiente de completar las tareas documentales y de revisión restantes |
@@ -449,4 +453,6 @@ Los resultados y las evidencias se encuentran en la página [Informes de pruebas
 
 El cliente del CU14 se ha integrado en develop el 04/12/2026 mediante el PR #89, fusionado por LuciaVilloldo. El commit de fusión es `d80b829` y el workflow de integración continua ha finalizado correctamente.
 
-La issue #85 se encuentra cerrada. Quedan pendientes el registro del esfuerzo y coste real, la confirmación de la revisión humana independiente y del versionado con el equipo, y la actualización del modelo compartido de Visual Paradigm.
+La issue #85 se encuentra cerrada. El esfuerzo real aproximado del CU14 ha sido de 4,5 horas, con un coste total de 112,50 €, calculado a partir del coste establecido de 25 €/hora.
+
+Quedan pendientes la confirmación de la revisión humana independiente y del versionado con el equipo, la comprobación mediante SonarQube y la actualización del modelo compartido de Visual Paradigm.
