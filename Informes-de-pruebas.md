@@ -678,7 +678,7 @@ El diseño de pruebas, los resultados y las evidencias gráficas se encuentran r
 
 La implementación se encuentra registrada en la Issue #85 y en el PR #89, pendiente de revisión independiente e integración en develop.
 
-### 5.7. Evidencias globales del 03/12/2026 — CU06 Cliente
+### 5.8. Evidencias globales del 03/12/2026 — CU06 Cliente
 
 **Rama:** `feature/CU06-cliente`
 
@@ -723,7 +723,7 @@ del módulo servidor.
 
 #### Cobertura global del cliente — 03/12/2026
 
-<!-- INSERTAR CAPTURA JACOCO GLOBAL DEL CLIENTE -->
+<img width="881" height="170" alt="Captura de pantalla 2026-12-03 224838" src="https://github.com/user-attachments/assets/51a74ffa-346e-4e69-92f7-e0c60aa02e38" />
 
 | Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
 |---|---:|---:|---:|---|
@@ -732,7 +732,7 @@ del módulo servidor.
 
 #### Cobertura global del servidor — 03/12/2026
 
-<!-- INSERTAR CAPTURA JACOCO GLOBAL DEL SERVIDOR -->
+<img width="798" height="155" alt="image" src="https://github.com/user-attachments/assets/bec76fbe-c813-4e47-ab92-63c806e09e36" />
 
 | Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
 |---|---:|---:|---:|---|
@@ -1764,6 +1764,7 @@ El diseño de pruebas se encuentra en `docs/pruebas/CU17-casos-prueba-cliente.md
 - **Evidencias:** [Insertar capturas de JaCoCo y de la demostración gráfica `DemoConfiguracionParametrosCu17`].
 - **Limitaciones:** comunicación cliente-servidor simulada dentro de la misma JVM (D-004 / D-0013); duplicación de código pendiente de medición automática.
 - **Estado:** Implementado y verificado en rama `feature/CU17-cliente`; pendiente de revisión independiente y fusión en `develop`.
+
 ### 7.4. CU06 — Solicitar pruebas diagnósticas justificadas indicando prioridad
 
 #### Datos generales
@@ -2010,7 +2011,7 @@ actualizada de todas las clases propias del servidor CU06.
 
 **Evidencia de JaCoCo — Servicio:**
 
-<!-- INSERTAR CAPTURA ACTUALIZADA DE SERVICIOSOLICITUDESMEDICO -->
+<img width="924" height="183" alt="image" src="https://github.com/user-attachments/assets/4563a8ad-fc83-4446-8c29-fdf9ee855b2c" />
 
 ##### Estado del servidor
 
@@ -2214,12 +2215,11 @@ principal queda fuera de su cobertura automatizada.
 
 **Evidencia de JaCoCo — Vista:**
 
-<!-- INSERTAR CAPTURA DE VISTASOLICITUDAPRUEBADIAGNOSTICA -->
+<img width="858" height="364" alt="image" src="https://github.com/user-attachments/assets/a8f4c2fb-df3a-445e-ae96-f12cf0a3f49c" />
 
 **Evidencia de JaCoCo — Controlador:**
 
-<!-- INSERTAR CAPTURA DE CONTROLADORSOLICITUDESMEDICO -->
-
+<img width="943" height="254" alt="image" src="https://github.com/user-attachments/assets/25ce6ecb-be3a-44c9-82d2-d6510c215a9b" />
 ##### Pruebas de integración cliente-servidor
 
 Las pruebas de integración se encuentran en:
@@ -2316,23 +2316,23 @@ Se ha comprobado manualmente:
 
 **Evidencia — Área inicial del médico:**
 
-<!-- INSERTAR CAPTURA DEL ÁREA MÉDICA -->
+<img width="395" height="314" alt="Captura de pantalla 2026-12-03 221951" src="https://github.com/user-attachments/assets/280cd474-8352-419c-b6f2-faf9257c7f63" />
 
 **Evidencia — Formulario de solicitud de pruebas diagnósticas:**
 
-<!-- INSERTAR CAPTURA DEL FORMULARIO VACÍO -->
+<img width="410" height="326" alt="Captura de pantalla 2026-12-03 222003" src="https://github.com/user-attachments/assets/f53d27ee-83c1-44e6-8b93-4ec5c97478e9" />
 
 **Evidencia — Introducción de los datos de la solicitud:**
 
-<!-- INSERTAR CAPTURA DEL FORMULARIO COMPLETO -->
+<img width="401" height="313" alt="Captura de pantalla 2026-12-03 222053" src="https://github.com/user-attachments/assets/a3d8a97b-299d-4f02-82f0-7e0f1b970bf9" />
 
 **Evidencia — Confirmación de registro:**
 
-<!-- INSERTAR CAPTURA DEL REGISTRO SATISFACTORIO -->
+<img width="399" height="311" alt="Captura de pantalla 2026-12-03 222102" src="https://github.com/user-attachments/assets/9a9bb73d-e697-4c3f-b200-79df15bcd4da" />
 
 **Evidencia — Validación de campos obligatorios:**
 
-<!-- INSERTAR CAPTURA DEL MENSAJE DE ERROR -->
+<img width="394" height="310" alt="Captura de pantalla 2026-12-03 222128" src="https://github.com/user-attachments/assets/d8511217-0b5c-49bc-ae3a-02082afb32e0" />
 
 Las restantes comprobaciones manuales diseñadas quedan
 pendientes de confirmación individual.
