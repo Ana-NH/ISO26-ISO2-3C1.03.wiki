@@ -443,139 +443,21 @@ y la integración en develop mediante el PR #81.
 
 **Observaciones:**
 
-Se ha refactorizado el servicio de solicitud de pruebas
-diagnósticas y se ha implementado el cliente mediante
-Java Swing y arquitectura MVC, siguiendo los principios
-SOLID y la inyección de dependencias mediante constructor.
+Se ha refactorizado el servicio de solicitud de pruebas diagnósticas y se ha implementado el cliente mediante Java Swing y arquitectura MVC, reutilizando la autenticación y navegación común de CU00.
 
-Se ha reutilizado la autenticación y la navegación común
-de CU00, incorporando la opción de solicitar pruebas
-diagnósticas al área del médico.
+La integración utiliza contratos compartidos y los servicios reales del servidor en una misma JVM, conforme a D-0012 y D-0013.
 
-La interfaz permite introducir el DNI del paciente, el
-código del tipo de prueba, la indicación clínica, la
-justificación y la prioridad de la solicitud.
+La verificación global del 03/12/2026 mediante `mvn clean verify` con Java 21 ha finalizado con BUILD SUCCESS y 975 pruebas superadas, sin fallos, errores ni omisiones. Se han superado las 130 pruebas asociadas a CU06 y los objetivos de cobertura de líneas y ramas.
 
-La integración utiliza contratos compartidos y los
-servicios reales del servidor en una misma JVM,
-conforme a las decisiones arquitectónicas D-0012 y D-0013.
+Se ha realizado una demostración gráfica del caso de uso y se ha utilizado ChatGPT y Codex como herramientas de asistencia durante el desarrollo y la documentación.
 
-Durante la implementación del cliente se han ampliado
-las pruebas del servicio original de 36 a 40 ejecuciones
-y se han incorporado las pruebas del adaptador, de la
-vista, del controlador, de la navegación, de la
-composición y de la integración cliente-servidor.
+Respecto a la replanificación del 30/11/2026, se ha producido una desviación temporal de un día, puesto que la finalización prevista de la iteración 1 era el 02/12/2026 y el cliente CU06 se ha integrado el 03/12/2026.
 
-Se han aplicado las técnicas de clases de equivalencia,
-análisis de valores límite, Each-Use, Pairwise, conjetura
-de errores y pruebas de regresión.
+Los resultados y las evidencias se encuentran en la página [[Informes de pruebas]].
 
-Las pruebas Pairwise del servicio y de integración
-cubren los 16 pares posibles de sus factores.
-Las pruebas Pairwise del controlador cubren los
-48 pares posibles de los factores seleccionados.
+El servidor se ha integrado mediante el PR #70 y el cliente mediante el PR #87, fusionado por adrianarodriguez22. La integración continua ha finalizado correctamente y la issue #78 se encuentra cerrada.
 
-La verificación global del 03/12/2026 mediante
-`mvn clean verify`, con Java 21, ha finalizado con
-BUILD SUCCESS y 975 pruebas superadas, sin fallos,
-errores ni omisiones.
-
-La integración continua mediante GitHub Actions ha
-confirmado estos resultados, con un tiempo total
-de ejecución de 22,331 segundos.
-
-La cobertura específica del cliente corresponde a
-las clases VistaSolicitudPruebaDiagnostica y
-ControladorSolicitudesMedico, incluyendo SwingWorker.
-
-La cobertura específica del servidor indicada
-corresponde a ServicioSolicitudesMedico en la
-ejecución seleccionada de las pruebas ampliadas.
-
-Los resultados globales de ambos módulos superan
-los objetivos de cobertura de líneas y ramas
-establecidos en la planificación.
-
-La duplicación de código continúa pendiente de
-medición, por lo que todavía no se considera
-verificado el cumplimiento del objetivo inferior
-al 3 %.
-
-Se ha realizado una demostración gráfica del caso
-de uso, comprobando el acceso al área médica,
-la apertura del formulario, el registro satisfactorio
-de una solicitud y la validación del formulario vacío.
-
-Durante el desarrollo se detectó y corrigió un
-defecto relacionado con la pérdida o sustitución
-de la sesión médica durante una operación pendiente.
-
-Se han incorporado pruebas de regresión para
-comprobar que una respuesta anterior no modifica
-un formulario abierto posteriormente.
-
-Se ha utilizado ChatGPT y Codex como herramientas
-de asistencia durante el análisis, diseño,
-implementación, testing y documentación del caso
-de uso, bajo supervisión humana y conforme a D-005.
-
-La documentación de las pruebas de navegación
-y composición se completó después de su
-implementación. El diseño de las pruebas de
-integración se documentó antes de implementarlas.
-
-Respecto a la replanificación del 30/11/2026,
-se ha producido una desviación temporal de un
-día respecto a la fecha prevista de finalización
-de la iteración 1, establecida para el 02/12/2026,
-puesto que la implementación, verificación e
-integración del cliente CU06 finalizaron el
-03/12/2026.
-
-Las fechas previstas se conservan como referencia
-para el análisis posterior de las desviaciones.
-
-El esfuerzo previsto inicial del CU06 era de
-66,1 horas sin agente y 51,5 horas con agente,
-con unos costes inicialmente estimados de
-1.653 € y 1.288 €, respectivamente.
-
-El esfuerzo real y el coste correspondiente
-se registrarán tras consolidar las horas dedicadas
-a la refactorización del servidor y a la
-implementación y verificación del cliente,
-aplicando el coste establecido de 25 €/hora.
-
-Los resultados y las evidencias se encuentran
-en la página [Informes de pruebas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Informes-de-pruebas).
-
-La refactorización del servidor se encuentra
-integrada en develop mediante el PR #70.
-
-El cliente de CU06 se ha integrado en develop
-el 03/12/2026 mediante el PR #87, fusionado por
-adrianarodriguez22. El commit de fusión es
-`94b796b` y el workflow de integración continua
-ha finalizado correctamente.
-
-La issue #78 se encuentra cerrada.
-
-Se mantiene la versión 1.2.0-SNAPSHOT del cliente
-durante esta implementación, dejando el incremento
-de versión pendiente de coordinación con el equipo.
-
-La integración actual utiliza identidad médica
-y persistencia simuladas en el entorno de pruebas.
-La conexión con los sistemas hospitalarios reales,
-la persistencia permanente y la autorización
-efectiva del servidor quedan pendientes de
-integración.
-
-Quedan pendientes la medición de duplicación,
-la coordinación del versionado, la confirmación
-de la revisión humana independiente, las
-comprobaciones manuales restantes y la actualización
-del modelo compartido de Visual Paradigm.
+Quedan pendientes la medición de duplicación, la coordinación del versionado, el registro del esfuerzo y coste reales, la confirmación de la revisión independiente y la actualización del modelo compartido de Visual Paradigm.
 
 #### Seguimiento de CU14 — Gestionar las agendas diarias de los médicos
 
