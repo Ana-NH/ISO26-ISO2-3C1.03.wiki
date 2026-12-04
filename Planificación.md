@@ -396,7 +396,7 @@ y la integración en develop mediante el PR #81.
 | **Campo** | **Resultado** |
 |---|---|
 | Refactorización del servidor | Completada e integrada en develop |
-| Implementación del cliente | Completada |
+| Implementación del cliente | Completada e integrada en develop |
 | Rama del cliente | `feature/CU14-cliente` |
 | Versión del cliente | 1.6.0-SNAPSHOT |
 | Versión del servidor | 1.0.0-SNAPSHOT |
@@ -416,15 +416,18 @@ y la integración en develop mediante el PR #81.
 | Pull Request del servidor | [#73](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/73) |
 | Issue del cliente | [#85](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/85) |
 | Pull Request del cliente | [#89](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/89) |
+| Commit de fusión del cliente | `d80b829` |
+| Responsable de la fusión | LuciaVilloldo |
 | Fecha de inicio real del cliente | 03/12/2026 |
 | Fin de implementación y verificación del cliente | 04/12/2026 |
-| Fecha de finalización definitiva | Pendiente de fusión |
+| Fecha de integración definitiva | 04/12/2026 |
 | Esfuerzo previsto inicial del CU14 con agente | 35,6 h |
 | Esfuerzo previsto inicial del CU14 sin agente | 46,6 h |
 | Esfuerzo real | Pendiente de contabilización |
 | Coste real | Pendiente de contabilización |
-| Integración continua | Pendiente de comprobación |
-| Estado | Implementado y verificado, pendiente de revisión y fusión |
+| Integración continua | Superada |
+| Estado de la issue | Cerrada |
+| Estado | Integrado en develop, pendiente de completar las tareas documentales y de revisión restantes |
 
 **Observaciones:**
 
@@ -440,10 +443,10 @@ Los resultados globales definitivos superan los objetivos de cobertura estableci
 
 Se ha utilizado ChatGPT como herramienta de asistencia durante el desarrollo y la documentación del caso de uso.
 
-Respecto a la replanificación del 30/11/2026, se ha producido una desviación temporal, puesto que la finalización prevista de la iteración 1 era el 02/12/2026 y la implementación y verificación del cliente CU14 han finalizado el 04/12/2026.
-
-La actualización del modelo compartido de Visual Paradigm permanece pendiente.
+Respecto a la replanificación del 30/11/2026, se ha producido una desviación temporal, puesto que la finalización prevista de la iteración 1 era el 02/12/2026 y la implementación, verificación e integración del cliente CU14 han finalizado el 04/12/2026.
 
 Los resultados y las evidencias se encuentran en la página [Informes de pruebas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Informes-de-pruebas).
 
-La finalización definitiva queda pendiente de la revisión independiente, la confirmación del versionado, las comprobaciones de calidad restantes y la integración en develop mediante el PR #89.
+El cliente del CU14 se ha integrado en develop el 04/12/2026 mediante el PR #89, fusionado por LuciaVilloldo. El commit de fusión es `d80b829` y el workflow de integración continua ha finalizado correctamente.
+
+La issue #85 se encuentra cerrada. Quedan pendientes el registro del esfuerzo y coste real, la confirmación de la revisión humana independiente y del versionado con el equipo, y la actualización del modelo compartido de Visual Paradigm.
