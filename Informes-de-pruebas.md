@@ -2490,6 +2490,34 @@ que el estado inicial es PENDIENTE_CITACION.
 También se comprueba que las operaciones rechazadas
 no alteran las solicitudes existentes.
 
+##### Duplicación de código
+
+El 03/12/2026 se ha realizado una medición local de la
+duplicación del código Java de producción correspondiente
+al commit `88be251`, mediante Maven PMD Plugin 3.26.0
+(CPD), utilizando un umbral de 100 tokens.
+
+| Módulo | Archivos Java | Líneas duplicadas / Líneas no vacías | Duplicación | Cumplimiento |
+|---|---:|---:|---:|---|
+| Cliente | 12 | 0/1797 | 0,00 % | Sí |
+| Servidor | 49 | 0/1674 | 0,00 % | Sí |
+
+**Comando utilizado:**
+
+    mvn org.apache.maven.plugins:maven-pmd-plugin:3.26.0:cpd
+
+**Resultado:** BUILD SUCCESS.
+
+Ambos módulos cumplen el objetivo de duplicación inferior
+al 3 %. Los informes `target/cpd.xml` no registran bloques
+duplicados.
+
+La medición se ha realizado sobre una copia temporal del
+commit, sin modificar los POM ni el código fuente.
+
+La comprobación mediante SonarQube continúa pendiente,
+conforme al plan de calidad.
+
 ##### Cumplimiento de los criterios de calidad
 
 | Criterio | Objetivo | Resultado | Cumplimiento |
