@@ -1208,6 +1208,9 @@ La confirmación individual de los recorridos manuales MAN-01 a MAN-07, la revis
 | Servidor | 1302 | 1302 | 0 | 0 | 0 |
 | **Total** | **2007** | **2007** | **0** | **0** | **0** |
 
+<img width="217" height="206" alt="image" src="https://github.com/user-attachments/assets/c440b14f-636f-4815-9485-3582a197c05e" />
+
+
 - Línea base: 1866 pruebas.
 - Nuevas ejecuciones asociadas al servidor CU10: 141.
 - Padre y contratos: sin ejecuciones Surefire propias.
@@ -1219,12 +1222,18 @@ La confirmación individual de los recorridos manuales MAN-01 a MAN-07, la revis
 | Líneas | 3443/3618 | 95,16 % | 75 % | Sí |
 | Ramas | 1045/1244 | 84,00 % | 65 % | Sí |
 
+<img width="1128" height="211" alt="image" src="https://github.com/user-attachments/assets/9676dda8-3472-4fef-8055-ca6ae8b39504" />
+
+
 #### Cobertura global del servidor — 05/12/2026
 
 | Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
 |---|---:|---:|---:|---|
 | Líneas | 1524/1585 | 96,15 % | 75 % | Sí |
 | Ramas | 684/766 | 89,30 % | 65 % | Sí |
+
+<img width="1062" height="280" alt="image" src="https://github.com/user-attachments/assets/5a96a6dd-705c-44ff-b1bc-d6e4ef8229e4" />
+
 
 Ambos módulos superan los mínimos y el objetivo adicional de líneas superior al 80 %.
 
@@ -1243,6 +1252,8 @@ La medición no se repitió tras el cambio exclusivo de versiones Maven. No cons
 #### Integración continua
 
 [Build con Maven #104 — SUCCESS](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47578208992), correspondiente al PR [#108](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/108).
+<img width="530" height="213" alt="image" src="https://github.com/user-attachments/assets/28d23d4b-2df5-40b7-9477-f379fd7c82a8" />
+
 
 El servidor se integró en `develop` el 05/12/2026 a las 23:48:11 (Europe/Madrid), mediante el commit `3e0871d`. La fusión no acredita por sí sola una aprobación formal independiente.
 
@@ -1275,6 +1286,8 @@ Los resultados locales corresponden a la rama del servidor. Se conservan como hi
 | Cliente | 823 | 823 | 0 | 0 | 0 |
 | Servidor | 1307 | 1307 | 0 | 0 | 0 |
 | **Total** | **2130** | **2130** | **0** | **0** | **0** |
+<img width="182" height="200" alt="image" src="https://github.com/user-attachments/assets/e78cff2e-5ab5-4497-883b-e5cd7ea016cc" />
+
 
 - Pruebas previas: 2007.
 - Nuevas pruebas de cliente: 118.
@@ -1288,6 +1301,8 @@ Los resultados locales corresponden a la rama del servidor. Se conservan como hi
 |---|---:|---:|---:|---|
 | Líneas | 3843/4039 | 95,15 % | 75 % | Sí |
 | Ramas | 1212/1440 | 84,17 % | 65 % | Sí |
+<img width="1112" height="203" alt="image" src="https://github.com/user-attachments/assets/83dd25f4-07dd-4b99-8947-1cdd273c1160" />
+
 
 #### Cobertura global del servidor — 06/12/2026
 
@@ -1295,6 +1310,8 @@ Los resultados locales corresponden a la rama del servidor. Se conservan como hi
 |---|---:|---:|---:|---|
 | Líneas | 1524/1585 | 96,15 % | 75 % | Sí |
 | Ramas | 684/766 | 89,30 % | 65 % | Sí |
+<img width="1088" height="257" alt="image" src="https://github.com/user-attachments/assets/9e232af1-b33f-4f01-b7fc-318f850ebdf5" />
+
 
 Se generaron y cargaron ambos archivos `jacoco.exec` (57200 bytes en cliente y 62310 bytes en servidor). Ambos módulos superan los mínimos y el objetivo adicional de líneas superior al 80 %.
 
@@ -1314,6 +1331,8 @@ Se divide el número de líneas físicas únicas de los intervalos duplicados en
 #### Integración continua
 
 [Build con Maven #106 — SUCCESS](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47631898539), correspondiente al PR [#110](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/110) y al commit `feb3451`.
+<img width="562" height="215" alt="image" src="https://github.com/user-attachments/assets/bf42173f-e165-4523-8acf-7b44fd32c6b9" />
+
 
 #### Observaciones
 
@@ -3848,6 +3867,9 @@ Se han aplicado clases de equivalencia, análisis de valores límite, Each-Use, 
 | RealizacionPruebasCu10IntegracionTest | 3 | 0 | 0 | 0 |
 | **Total** | **141** | **0** | **0** | **0** |
 
+<img width="1073" height="137" alt="image" src="https://github.com/user-attachments/assets/f2d40b06-431b-4f2f-a5da-2aed453ccca6" />
+
+
 La trazabilidad detallada RF10–caso de prueba–JUnit se encuentra en el documento de pruebas del servidor. Las tres ejecuciones de integración están incluidas en las 141 nuevas pruebas y estas en las 2007 ejecuciones globales del apartado 5.12.
 
 #### Each-Use y Pairwise
@@ -3867,6 +3889,12 @@ Factores: estado de la cita, instante de registro, incidencias y estado activo/i
 | RepositorioPruebasRealizadas | 19/20 | 8/10 |
 | ConRealizacionPruebas | 6/6 | No aplica |
 | **Total de cuatro clases medidas** | **132/135 (97,78 %)** | **98/104 (94,23 %)** |
+<img width="1452" height="458" alt="image" src="https://github.com/user-attachments/assets/959c28d3-d36a-4d37-880a-029aae6ead69" />
+<img width="1500" height="246" alt="image" src="https://github.com/user-attachments/assets/6b742912-7115-43b5-b00d-5100b718240b" />
+<img width="1113" height="282" alt="image" src="https://github.com/user-attachments/assets/dfffa852-6234-4a1c-9cea-56691870429e" />
+<img width="1451" height="106" alt="image" src="https://github.com/user-attachments/assets/d8c65788-2ca6-4807-a3c5-07cdaca74d4b" />
+
+
 
 #### Consistencia, concurrencia e integración
 
@@ -3956,6 +3984,9 @@ El diseño contiene 63 casos automatizados previstos y cinco recorridos manuales
 | VistaRealizacionPruebasTest | Cliente | 3 | CP-S-01, CP-S-05, CP-S-06 |
 | RealizacionPruebasClienteCu10IntegracionTest | Servidor | 5 | CP-INT-01 a CP-INT-04 |
 | **Total** | | **123** | |
+<img width="1146" height="152" alt="image" src="https://github.com/user-attachments/assets/db630973-ea0b-41fb-9ff0-f1925d1a5fa6" />
+<img width="1138" height="52" alt="image" src="https://github.com/user-attachments/assets/0866014e-55cb-4072-a56c-d9a668b0baf8" />
+
 
 Cero fallos, errores y omisiones. Las 118 ejecuciones del módulo cliente y las cinco de integración están incluidas en las 2130 pruebas globales del apartado 5.13. CP-REG-01 se acredita mediante la ejecución del reactor completo.
 
@@ -4020,7 +4051,44 @@ Se ha incorporado el lanzador [DemoRealizacionPruebasCu10.java](https://github.c
 | MAN-04 | Fecha inválida, selección obsoleta y recuperación | Superado |
 | MAN-05 | Salida, limpieza de datos, cierre de sesión y restricción por rol | Superado |
 
-Los cinco recorridos han sido confirmados por la responsable. Las instrucciones y datos sintéticos se recogen en el documento de pruebas. Las capturas gráficas no se incluyen en esta revisión del informe.
+Los cinco recorridos han sido confirmados por la responsable. Las instrucciones y datos sintéticos se recogen en el documento de pruebas. 
+**Evidecia grafica - Aceeso desde el área de médico
+<img width="766" height="907" alt="image" src="https://github.com/user-attachments/assets/7ffa0f61-773d-4cb0-9602-9ccfd36e25f9" />
+
+**Evidencia gráfica — Consulta de citas asignadas:**
+<img width="765" height="827" alt="image" src="https://github.com/user-attachments/assets/af5e010a-3cff-4062-ae9b-73674ba32547" />
+**Evidencia gráfica — Diálogo de confirmación:**
+<img width="753" height="860" alt="image" src="https://github.com/user-attachments/assets/28a55ed5-8ed5-4171-b94f-e00f135059a4" />
+
+**Evidencia gráfica — Registro con incidencias:**
+<img width="763" height="865" alt="image" src="https://github.com/user-attachments/assets/e59dca9b-6b79-4527-919e-0f30a0c93769" />
+
+**Evidencia gráfica — Registro sin incidencias:**
+<img width="765" height="846" alt="image" src="https://github.com/user-attachments/assets/3b32d27a-06a6-4de8-aa26-7ae5b7077e73" />
+
+**Evidencia gráfica — Validación de fecha incorrecta:**
+<img width="606" height="837" alt="image" src="https://github.com/user-attachments/assets/1e4ee97d-4722-4149-ad73-e1b07d17084a" />
+
+
+**Evidencia gráfica — Rechazo de selección obsoleta:**
+Hacemos por la terminal la operación y al intentarla hacer de nuevo en la interfaz lo rechaza
+<img width="638" height="135" alt="image" src="https://github.com/user-attachments/assets/bc5c29ac-217d-4394-b7ec-9c78002a9d35" />
+
+<img width="592" height="801" alt="image" src="https://github.com/user-attachments/assets/4c03404c-9c6d-4311-bb2b-b137afa2dbf0" />
+
+**Evidencia gráfica — Limpieza del formulario:**
+Si no guardo algo, al salir se limpia
+<img width="613" height="872" alt="image" src="https://github.com/user-attachments/assets/1aee84ef-d26d-445d-87dc-249456903381" />
+<img width="615" height="867" alt="image" src="https://github.com/user-attachments/assets/1ebb8e65-4b96-4d90-abb5-472420aa015a" />
+
+
+**Evidencia gráfica — Cierre de sesión:**
+<img width="467" height="577" alt="image" src="https://github.com/user-attachments/assets/e944f98c-0a97-430d-b49b-e3ff3bf18230" />
+
+
+
+
+
 
 ##### Defectos detectados y corregidos
 
