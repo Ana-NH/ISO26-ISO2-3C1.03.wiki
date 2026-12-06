@@ -181,6 +181,8 @@ de los módulos en cada ejecución relevante.
 | 05/12/2026 | Servidor | 1.5.0-SNAPSHOT | feature/CU10-servidor (3713ec3) | 1302 | 0 | 0 | 0 | 96,15 % | 89,30 % |
 | 06/12/2026 | Cliente | 1.11.0-SNAPSHOT | feature/CU10-cliente (feb3451) | 823 | 0 | 0 | 0 | 95,15 % | 84,17 % |
 | 06/12/2026 | Servidor | 1.5.0-SNAPSHOT | feature/CU10-cliente (feb3451) | 1307 | 0 | 0 | 0 | 96,15 % | 89,30 % |
+| 06/12/2026 | Cliente | 1.11.0-SNAPSHOT | feature/CU09-servidor (a958783) | 823 | 0 | 0 | 0 | 95,15 % | 84,17 % |
+| 06/12/2026 | Servidor | 1.6.0-SNAPSHOT | feature/CU09-servidor (a958783) | 1421 | 0 | 0 | 0 | 95,35 % | 87,45 % |
 
 Los resultados de cada ejecución corresponden al estado del código existente en la rama indicada en el momento de realizar las pruebas.
 Las diferencias en el número de pruebas y en los porcentajes de cobertura entre ramas pueden deberse al desarrollo paralelo de los casos de uso.
@@ -1338,6 +1340,66 @@ Se divide el número de líneas físicas únicas de los intervalos duplicados en
 
 Los resultados globales locales se recogen en el [documento de pruebas del cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/feb3451250537be31336c090c75d58a0e15b43f2/docs/pruebas/CU10-casos-prueba-cliente.md). Los cinco recorridos manuales han sido confirmados por la responsable. El PR #110 está abierto para revisión, con CI satisfactoria y fusión pendiente en el momento de la comprobación.
 
+### 5.14. Evidencias globales del 06/12/2026 — CU09 Servidor
+
+**Rama** `feature/CU09-servidor` · **Base develop** `1b48cfa` · **Commit verificado** `a958783`.
+
+**Entorno local** Temurin 21.0.4, Maven 3.10.0, JaCoCo 0.8.16, PMD CPD 3.26.0 y PlantUML 1.2025.10.
+
+**Verificación local** `mvn -Djava.awt.headless=true clean verify` en el repositorio original. Resultado **BUILD SUCCESS**.
+
+| Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|---:|
+| Cliente | 823 | 823 | 0 | 0 | 0 |
+| Servidor | 1421 | 1421 | 0 | 0 | 0 |
+| **Total** | **2244** | **2244** | **0** | **0** | **0** |
+
+Tasa de éxito del 100 %. Respecto a las 2130 pruebas de la base se añadieron 114 ejecuciones, todas del servidor de CU09. La fecha de ejecución es el 06/12/2026. La etiqueta «Last Published: 1980-02-01» de Surefire pertenece al informe generado.
+
+#### Surefire — Cliente
+
+![Surefire — Cliente](evidencias/CU09/CU09-cliente-surefire.webp)
+
+#### Surefire — Servidor
+
+![Surefire — Servidor](evidencias/CU09/CU09-servidor-surefire.webp)
+
+#### Cobertura JaCoCo
+
+| Ámbito | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
+|---|---:|---:|---:|---:|
+| Cliente | 3843/4039 | 95,15 % | 1212/1440 | 84,17 % |
+| Servidor | 1926/2020 | 95,35 % | 899/1028 | 87,45 % |
+| Reactor instrumentado | 5769/6059 | 95,21 % | 2111/2468 | 85,53 % |
+| CU09 Servidor | 390/423 | 92,20 % | 215/262 | 82,06 % |
+
+Las líneas cubiertas se obtienen restando las líneas perdidas de las líneas totales. La primera columna porcentual de las capturas JaCoCo corresponde a instrucciones. Cliente y servidor superaron ambos umbrales bloqueantes de Maven, 75 % de líneas y 65 % de ramas, y el objetivo de líneas superior al 80 % del Plan de Calidad. Se generaron HTML y XML a partir de `jacoco.exec` en ambos módulos.
+
+#### JaCoCo — Cliente
+
+![JaCoCo — Cliente](evidencias/CU09/CU09-cliente-jacoco.png)
+
+#### JaCoCo — Servidor
+
+![JaCoCo — Servidor](evidencias/CU09/CU09-servidor-jacoco.png)
+
+#### Duplicación de código
+
+| Módulo | Líneas duplicadas/físicas | Duplicación PMD CPD | Grupos |
+|---|---:|---:|---:|
+| Contratos | 0/635 | 0 % | 0 |
+| Cliente | 38/7548 | 0,503 % | 1 |
+| Servidor | 0/5328 | 0 % | 0 |
+| **Reactor** | **38/13511** | **0,281 %** | **1** |
+
+Se ejecutó `mvn org.apache.maven.plugins:maven-pmd-plugin:3.26.0:cpd`. Para reproducir la medición se cuentan las líneas físicas de `*.java` en `src/main/java`, incluidos blancos y comentarios. Se forma la unión de pares (ruta, línea) de las ocurrencias de `target/cpd.xml`, desde `line` hasta `endline` inclusive, o hasta `line + duplication.lines - 1` cuando falta el extremo. El porcentaje es esa unión dividida por las líneas físicas del mismo ámbito, multiplicada por 100. Para el reactor se suman los numeradores y denominadores de los tres módulos.
+
+El único grupo es preexistente en cliente y abarca `VistaGestionIntegraciones.java:110–128` y `VistaGestionPacientes.java:114–132`. El valor cumple el objetivo de duplicación inferior al 3 % según CPD. La comprobación mediante SonarQube queda pendiente.
+
+#### Integración continua
+
+[Build con Maven #111 — SUCCESS](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47642127488) verificó el commit `a95878318e9ca8832259504cd3939cc5d151185a`. Los registros muestran Temurin Java 21 en el runner, 823 pruebas del cliente y 1421 del servidor, incluidas 114 específicas de CU09. El total de 2244 terminó con cero fallos, errores u omisiones, carga de `jacoco.exec` y controles bloqueantes superados en ambos módulos. El build concluyó con **BUILD SUCCESS** y acredita el funcionamiento de dcm4che en esa CI. La [PR #113](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/113) permanece abierta, con revisión y fusión pendientes.
+
 ## 6. Resumen de cobertura por caso de uso
 
 Los resultados se actualizarán conforme avance la
@@ -1359,7 +1421,7 @@ como responsables de cada caso de uso.
 | CU15 | — | — | — | — | — | — | Pendiente de verificar |
 | CU07 | — | — | — | — | — | — | Pendiente de verificar |
 | CU10 | 97,78 % | 94,23 % | 141/141 | 95,26 % | 85,63 % | 118/118 | Servidor integrado (#108); cliente verificado (#110), 5 pruebas adicionales de integración en servidor, 264 nuevas ejecuciones entre ambas etapas; MAN-01 a MAN-05 superados; CI satisfactoria; revisión y fusión del cliente pendientes |
-| CU09 | — | — | — | — | — | — | Pendiente de verificar |
+| CU09 | 92,20 % | 82,06 % | 114/114 | — | — | — | Servidor verificado y CI satisfactoria en PR #113 abierta; revisión y fusión pendientes; cliente CU09 pendiente. Véase [apartado 7.9](#79-cu09--crear-y-consultar-informes-e-im%C3%A1genes-m%C3%A9dicas) |
 | CU08 | — | — | — | — | — | — | Pendiente de verificar |
 | CU03 | — | — | — | — | — | — | Pendiente de verificar |
 | CU02 | — | — | — | — | — | — | Pendiente de verificar |
@@ -4110,6 +4172,61 @@ Se autorizaron dos puntos de inyección mínimos: `Predicate<CitaRealizacionDto>
 He utilizado Codex como asistencia durante el análisis, diseño, implementación, pruebas y documentación. El cliente está implementado, versionado y verificado localmente. El PR #110 está abierto para revisión, con CI satisfactoria. No se considera cerrada la integración del cliente hasta su fusión y aceptación.
 
 La integración se realiza en una misma JVM, con persistencia en memoria. Sigue pendiente conectar los proveedores reales de identidad profesional y catálogo. El contrato agrupa motivos de rechazo y no establece un plazo máximo de espera; una operación que no finaliza puede mantener bloqueado el registro. Una consulta posterior no acredita por sí sola el resultado de un registro incierto. Quedan pendientes de acreditación la revisión independiente, la actualización del modelo general de Visual Paradigm y el esfuerzo real.
+
+### 7.9. CU09 — Crear y consultar informes e imágenes médicas
+
+#### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Fecha de verificación | 06/12/2026 |
+| Requisito y actor | RF09 · Médico |
+| Fase, iteración y release objetivo | Construcción · iteración 4 replanificada · v0.4.0 |
+| Rama y base | `feature/CU09-servidor` · `1b48cfa` |
+| Versiones Maven | Servidor `1.6.0-SNAPSHOT` · contratos `0.6.0-SNAPSHOT` · cliente `1.11.0-SNAPSHOT` · padre `0.1.0-SNAPSHOT` |
+
+[Issue original #16](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/16) · [Issue servidor #112](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/112) · [PR #113](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/113) · [Diseño `2754ca2`](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/2754ca26dc7988f224058f0cfe06b4c85771823c) · [Implementación `a958783`](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/a95878318e9ca8832259504cd3939cc5d151185a) · [CI #111](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47642127488)
+
+#### Diseño y técnicas de prueba
+
+El catálogo contiene 51 casos dirigidos inicialmente diseñados. Surefire registró 94 invocaciones dirigidas y 20 filas Pairwise, para **114 ejecuciones superadas** con cero fallos, errores y omisiones. Las particiones de equivalencia separan identidades, permisos, entradas y estados válidos e inválidos. Los valores límite ejercitan texto, dimensiones, bytes, cuotas y plazos. Each-Use verifica cada nivel y Pairwise las combinaciones de dos factores. La concurrencia usa barreras deterministas. La inyección de fallos comprueba que las escrituras rechazadas conservan el estado. La integración usa los servicios reales del montaje sintético y la regresión ejecuta el reactor completo.
+
+#### Trazabilidad
+
+| Evidencia | Casos o familias del catálogo |
+|---|---|
+| Autenticación, autorización, identidad profesional canónica y listado de pruebas accesibles | A01–A06, B01–B04, PW-A |
+| Aislamiento de datos clínicos y acceso por identificadores ajenos | A05–A06, G02, J01, K03 |
+| Creación y consulta de informes, normalización, reintentos y disponibilidad derivada | C01–C04, D01–D02, E01–E02, K01, PW-R |
+| Incorporación y recuperación DICOM, procedencia, estructura y píxeles | F01–F02, G01–G03, H01–H05, J01–J02, O02, PW-D |
+| Límites, duplicados, consistencia y fallos de proveedor o persistencia | I01–I05, K01–K03, L01–L03, M01–M04 |
+| Expiración, revocación y sustitución de identidad antes de publicar | N01–N02 |
+| Integración CU00–CU06–CU10–CU09 y regresión | O01–O02, P01–P02 y reactor completo |
+
+#### Each-Use y Pairwise
+
+Each-Use cubrió **83/83 niveles (100 %)**. Los pares factibles se comprobaron sobre las filas superadas.
+
+| Matriz | Exhaustivas | Filas ejecutadas | Pares cubiertos |
+|---|---:|---:|---:|
+| PW-A | 24 | 12 | 26/26 |
+| PW-R | 8 | 4 | 12/12 |
+| PW-D | 8 | 4 | 12/12 |
+| **Total** | **40** | **20** | **50/50** |
+
+Cobertura Pairwise del 100 %. JaCoCo específico del servidor CU09 registró 390/423 líneas (92,20 %) y 215/262 ramas (82,06 %). Las cifras del reactor, CPD y las evidencias globales quedan en el [apartado 5.14](#514-evidencias-globales-del-06122026--cu09-servidor).
+
+#### Auditoría y diagramas
+
+Se endureció la validación de la longitud de metainformación Part 10 y se añadieron dos regresiones DICOM para los límites declarados incoherentes, además de la prueba de desempate por identificador con fechas iguales. El reactor final en el repositorio original pasó después del versionado, sin advertencias de compilación. `git diff --check` terminó correctamente durante la auditoría. Los ocho diagramas se elaboraron, validaron y renderizaron con PlantUML 1.2025.10.
+
+[Especificación de diseño](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a95878318e9ca8832259504cd3939cc5d151185a/docs/diagramas/CU09-diseno-servidor.md) · [Diagramas PlantUML](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a95878318e9ca8832259504cd3939cc5d151185a/docs/diagramas/CU09-diseno-servidor.puml) · [Catálogo de pruebas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a95878318e9ca8832259504cd3939cc5d151185a/docs/pruebas/CU09-casos-prueba.md)
+
+#### Observaciones y estado
+
+El servidor usa datos sintéticos, repositorios en memoria y un proveedor sintético sin conexión con hospitales reales. El perfil DICOM admitido se limita al subconjunto descrito en el diseño. La PR está publicada y la CI superada. El cliente CU09 y la publicación de la release v0.4.0 siguen pendientes.
+
+Quedan pendientes la ratificación de la política de autorización, la acreditación de una fuente profesional canónica real, la política para bajas e históricos y la ratificación del perfil y los límites DICOM. También quedan pendientes la aceptación de `dcm4che-core:5.34.3` y la ratificación de su licencia, la comprobación mediante SonarQube, la actualización de Visual Paradigm, el registro del esfuerzo real, la auditoría humana independiente, la aprobación y fusión de la PR y el desarrollo del cliente Swing de CU09.
 
 ## 8. Defectos detectados y acciones correctivas
 
