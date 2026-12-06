@@ -703,3 +703,131 @@ Los resultados y las limitaciones de calidad se recogen en el [apartado 7.7 de I
 ### Seguimiento del CU01 — Cliente
 
 Para el Issue #95, en Construcción, iteración 2, se ha implementado el cliente Swing de RF01 y completado su verificación local automatizada. Versiones del reactor: padre `0.1.0-SNAPSHOT`, contratos `0.2.0-SNAPSHOT`, cliente `1.8.0-SNAPSHOT` y servidor `1.2.0-SNAPSHOT`. La integración autenticada depende del PR #94. La release objetivo es `v0.2.0`. Quedan pendientes los recorridos manuales con capturas, PMD CPD, SonarQube, la validación y el renderizado con PlantUML, la revisión humana, la integración continua y la fusión.
+
+### 4.4. Iteración 4 — Construcción
+
+- Casos de uso: CU10, CU09, CU08 y CU03.
+- Release objetivo: v0.4.0.
+- Inicio previsto con agente: 04/12/2026.
+- Fin previsto con agente: 06/12/2026.
+- Esfuerzo previsto de la iteración: 129,4 h sin agente y 98,1 h con agente.
+- Coste previsto de la iteración: 3.235 € sin agente y 2.452,50 € con agente.
+
+#### Seguimiento de CU10 — Registrar la realización de la prueba e incidencias
+
+##### Datos generales
+
+| Campo | Resultado |
+|---|---|
+| Requisito funcional | RF10 |
+| Actor principal | Médico |
+| Fase / iteración | Construcción / 4 |
+| Release objetivo | v0.4.0 |
+| Rama del servidor | `feature/CU10-servidor` |
+| Rama del cliente | `feature/CU10-cliente` |
+| Versión final del servidor | 1.5.0-SNAPSHOT |
+| Versión final del cliente | 1.11.0-SNAPSHOT |
+| Versión de contratos | 0.5.0-SNAPSHOT |
+| Versión del padre | 0.1.0-SNAPSHOT |
+| Issue original | [#17](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/17) |
+| Issue del servidor | [#107](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/107) |
+| Pull Request del servidor | [#108](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/108) |
+| Issue del cliente | [#109](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/109) |
+| Pull Request del cliente | [#110](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/110) |
+| Inicio real del servidor | 05/12/2026 |
+| Fin de implementación y verificación del servidor | 05/12/2026 |
+| Integración del servidor en develop | 05/12/2026, 23:48:11 (Europe/Madrid) |
+| Commit de fusión del servidor | `3e0871d` |
+| Inicio real del cliente | 05/12/2026 |
+| Fin de implementación y verificación del cliente | 06/12/2026 |
+| Integración del cliente en develop | 06/12/2026, 10:39:21 (Europe/Madrid) |
+| Commit de fusión del cliente | `1b48cfa` |
+| Estado | Servidor y cliente integrados; seguimiento documental pendiente de completar |
+
+##### Seguimiento de actividades
+
+| Actividad | Servidor | Cliente |
+|---|---|---|
+| Identificación de requisitos y análisis | Completados | Completados |
+| Diseño | Completado | Completado |
+| Implementación | Completada | Completada |
+| Diseño e implementación de pruebas | Completados | Completados |
+| Verificación y regresión | Superadas | Superadas |
+| Diagramas PlantUML | 5 validados | 6 validados |
+| Actualización de Visual Paradigm | Pendiente | Pendiente |
+| Documentación de pruebas | Completada | Completada |
+| Informes de pruebas y evidencias en la Wiki | Actualizados según la responsable | Actualizados según la responsable |
+| Versionado Maven | Completado | Completado |
+| Integración continua | Superada | Superada |
+| Verificación gráfica | No aplica como actividad independiente del servidor | MAN-01 a MAN-05 superados |
+| Revisión humana independiente formal | Pendiente de confirmación | Pendiente de confirmación |
+| Integración en develop | Completada | Completada |
+
+##### Resultados de calidad
+
+| Indicador | Resultado | Cumplimiento |
+|---|---:|---|
+| Nuevas pruebas de la etapa servidor | 141/141 | Sí |
+| Nuevas pruebas de la etapa cliente | 123/123 (118 cliente y 5 integración) | Sí |
+| Total de nuevas ejecuciones asociadas a CU10 | 264/264 | Sí |
+| Pruebas globales al finalizar el servidor | 2007/2007 | Sí |
+| Pruebas globales al finalizar el cliente | 2130/2130 | Sí |
+| Fallos, errores y omitidas | 0 | Sí |
+| Cobertura específica de líneas del servidor CU10 | 97,78 % | Sí |
+| Cobertura específica de ramas del servidor CU10 | 94,23 % | Sí |
+| Cobertura específica de líneas del cliente CU10 | 95,26 % | Sí |
+| Cobertura específica de ramas del cliente CU10 | 85,63 % | Sí |
+| Cobertura global de líneas del servidor | 96,15 % | Sí |
+| Cobertura global de ramas del servidor | 89,30 % | Sí |
+| Cobertura global de líneas del cliente | 95,15 % | Sí |
+| Cobertura global de ramas del cliente | 84,17 % | Sí |
+| Pairwise servidor | 37/37 pares factibles | Sí |
+| Each-Use cliente | 12 factores ejercitados | Sí |
+| Pairwise cliente | 37/37 pares factibles | Sí |
+| Pruebas manuales del cliente | 5/5 | Sí |
+| Duplicación del servidor mediante PMD CPD | 0,00 % | Sí |
+| Duplicación del cliente mediante PMD CPD | 0,59 % | Sí |
+| Duplicación global ponderada mediante PMD CPD | 0,36 % | Sí |
+| SonarQube | Pendiente de comprobación | Pendiente |
+
+Los resultados globales corresponden a las verificaciones de las ramas de trabajo, antes de su fusión, y no a una nueva ejecución sobre el commit de fusión. Las cinco ejecuciones de integración de la etapa cliente se contabilizan en el módulo servidor y no se suman nuevamente al total global.
+
+##### Versionado e integración
+
+Se ha incrementado la versión del servidor de `1.4.0-SNAPSHOT` a `1.5.0-SNAPSHOT`, la de contratos de `0.4.0-SNAPSHOT` a `0.5.0-SNAPSHOT` y la del cliente de `1.10.0-SNAPSHOT` a `1.11.0-SNAPSHOT`. La referencia al cliente en las pruebas de integración del servidor se ha actualizado sin cambiar su versión final.
+
+La verificación final con Java 21.0.13.1 mediante `mvn -Djava.awt.headless=true clean verify` ha terminado con BUILD SUCCESS. Las ejecuciones de integración continua [#104](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47578208992) y [#106](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47631898539) han finalizado correctamente.
+
+La fusión de ambos pull requests no acredita por sí sola una revisión humana independiente formal. La versión de los módulos Maven no equivale a la publicación de la release v0.4.0.
+
+##### Seguimiento del esfuerzo y coste
+
+| Campo | Resultado |
+|---|---|
+| Esfuerzo inicial previsto de CU10 sin agente | 33,9 h |
+| Esfuerzo inicial previsto de CU10 con agente | 26,4 h |
+| Coste inicial publicado sin agente | 848 € |
+| Coste inicial publicado con agente | 659 € |
+| Esfuerzo real del servidor | Sin desglose individual |
+| Esfuerzo real del cliente | Sin desglose individual |
+| Esfuerzo real total de CU10 con agente | 26,4 h (estimación confirmada por la responsable) |
+| Coste real del servidor | Sin desglose individual |
+| Coste real del cliente | Sin desglose individual |
+| Coste real total de CU10 | 660 € |
+| Coste unitario | 25 €/h |
+| Desviación respecto al esfuerzo previsto con agente | 0 h (0 %) |
+| Desviación respecto al coste previsto publicado con agente | +1 € (+0,15 %) |
+
+Las estimaciones individuales proceden de la planificación inicial y se conservan como referencia histórica. La replanificación agrupa los cuatro casos de uso de la iteración 4 y no distribuye sus nuevas estimaciones por caso de uso ni por módulo. Según la responsable, el esfuerzo real total coincide con las 26,4 horas inicialmente previstas con agente. No se dispone de un desglose por servidor y cliente ni de un registro horario detallado. El coste real estimado se calcula como 26,4 × 25 = 660 €. La diferencia de 1 € respecto al coste publicado de 659 € se debe a la diferencia entre el importe histórico y el cálculo con las horas mostradas; no se modifica la referencia original. A igualdad de tarifa y horas previstas, no existe desviación de esfuerzo.
+
+##### Observaciones
+
+Se ha implementado el registro de realización de pruebas e incidencias clínicas opcionales mediante un servicio autenticado que comprueba la identidad del médico asignado, el estado de la cita y la coherencia de sus asociaciones. Se reutilizan las sesiones y los repositorios compartidos de citas, solicitudes y agendas. Las pruebas verifican la restauración ante fallos parciales y la concurrencia.
+
+El cliente Swing utiliza el patrón MVC y el contrato compartido de CU10. Permite consultar las citas propias por fecha, seleccionar una cita, confirmar el registro, gestionar errores y actualizar el listado. Se han comprobado el descarte de respuestas obsoletas, la limpieza del formulario y el cierre de sesión.
+
+He utilizado ChatGPT y Codex como asistencia para el análisis, diseño, implementación, pruebas y documentación. Los recorridos gráficos han sido comprobados personalmente. Los resultados y las evidencias se recogen en [[Informes de pruebas]].
+
+La integración utiliza una misma JVM y persistencia en memoria. Queda pendiente conectar los proveedores reales de identidad profesional y catálogo en la composición conjunta. También quedan pendientes la actualización del modelo general de Visual Paradigm, la comprobación mediante SonarQube, la confirmación de revisión independiente y el desglose del esfuerzo y coste por módulo.
+
+CU10 ha quedado integrado el 06/12/2026, coincidiendo con el día de finalización previsto con agente para la iteración 4. Esto no implica que la iteración completa haya finalizado: su cierre y la evaluación de la desviación temporal requieren completar e integrar los demás casos de uso previstos. La publicación de la release v0.4.0 no se da por realizada.
