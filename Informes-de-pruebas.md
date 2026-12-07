@@ -3856,8 +3856,21 @@ mediante GitHub Actions en el commit `ffaf2c3`.
 
 El PR #88 fue fusionado en develop por Maria-2506.
 
-Quedan pendientes de acreditar la revisión independiente,
-la medición de duplicación y el esfuerzo real invertido.
+El servidor y el cliente se encuentran implementados,
+verificados e integrados en develop.
+
+Se han incorporado las evidencias de Surefire, JaCoCo,
+demostración gráfica e integración continua.
+
+El esfuerzo real de la refactorización del servidor
+ha sido de 2 horas y el de la implementación del
+cliente de 4 horas, con un coste total de 150 €.
+
+El PR #88 fue fusionado por Maria-2506, con integración
+continua satisfactoria y sin aprobación formal registrada.
+
+La medición de duplicación no se ha acreditado para
+esta ejecución histórica.
 
 La actualización de Visual Paradigm se aplazó hasta
 el final del desarrollo por acuerdo del equipo.
