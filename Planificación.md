@@ -831,3 +831,144 @@ He utilizado ChatGPT y Codex como asistencia para el análisis, diseño, impleme
 La integración utiliza una misma JVM y persistencia en memoria. Queda pendiente conectar los proveedores reales de identidad profesional y catálogo en la composición conjunta. También quedan pendientes la actualización del modelo general de Visual Paradigm, la comprobación mediante SonarQube, la confirmación de revisión independiente y el desglose del esfuerzo y coste por módulo.
 
 CU10 ha quedado integrado el 06/12/2026, coincidiendo con el día de finalización previsto con agente para la iteración 4. Esto no implica que la iteración completa haya finalizado: su cierre y la evaluación de la desviación temporal requieren completar e integrar los demás casos de uso previstos. La publicación de la release v0.4.0 no se da por realizada.
+
+#### Seguimiento de CU08 — Consultar estado de solicitudes y agendas disponibles
+
+##### Datos generales
+
+| Campo | Resultado |
+|---|---|
+| Requisito funcional | RF08 |
+| Actor principal | Médico |
+| Fase / iteración | Construcción / 4 |
+| Release objetivo | v0.4.0 |
+| Rama del servidor | `feature/CU08-servidor` |
+| Rama del cliente | `feature/CU08-cliente` |
+| Versión del servidor | 1.6.0-SNAPSHOT |
+| Versión del cliente | 1.12.0-SNAPSHOT |
+| Versión de contratos | 0.6.0-SNAPSHOT |
+| Versión del padre | 0.1.0-SNAPSHOT |
+| Decisiones arquitectónicas | D-0012 y D-0013. Reutilización del mecanismo de sesiones de D-0014 |
+| Issue original | [#15](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/15) |
+| Issue del servidor | [#116](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/116) |
+| Pull Request del servidor | [#120](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/120) |
+| Issue del cliente | [#117](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/117) |
+| Pull Request del cliente | [#121](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/121) |
+| Inicio real del servidor | 06/12/2026 |
+| Fin de implementación y verificación del servidor | 06/12/2026 |
+| Integración del servidor en develop | 06/12/2026, 22:46:41 (Europe/Madrid) |
+| Commit de fusión del servidor | `0a2dde0` |
+| Inicio real del cliente | 06/12/2026 |
+| Fin de implementación y verificación del cliente | 06/12/2026 |
+| Integración del cliente en develop | 06/12/2026, 22:46:59 (Europe/Madrid) |
+| Commit de fusión del cliente | `c3d5adc` |
+| Estado | Servidor y cliente implementados, verificados e integrados en develop |
+
+##### Seguimiento de actividades
+
+| Actividad | Servidor | Cliente |
+|---|---|---|
+| Identificación de requisitos y análisis | Completados | Completados |
+| Diseño | Completado | Completado |
+| Implementación | Completada | Completada |
+| Diseño e implementación de pruebas | Completados | Completados |
+| Pruebas de integración | Superadas | Superadas |
+| Verificación y regresión | Superadas | Superadas |
+| Diagramas PlantUML | Elaborados | Elaborados |
+| Actualización de Visual Paradigm | Pendiente | Pendiente |
+| Documentación de pruebas | Completada | Completada |
+| Informes de pruebas y evidencias en la Wiki | Actualizados | Actualizados |
+| Versionado Maven | Actualizado | Conservado |
+| Integración continua | Superada | Superada |
+| Verificación gráfica | No aplica como actividad independiente | MAN01 a MAN08 superados |
+| Revisión humana independiente formal | Pendiente de confirmación | Pendiente de confirmación |
+| Integración en develop | Completada | Completada |
+
+##### Resultados de calidad
+
+| Indicador | Resultado | Cumplimiento |
+|---|---:|---|
+| Pruebas del servicio | 30/30 | Sí |
+| Pruebas del adaptador | 45/45 | Sí |
+| Pruebas de integración del servidor | 11/11 | Sí |
+| Total de pruebas específicas de la etapa servidor | 86/86 | Sí |
+| Pruebas específicas del módulo cliente | 184/184 | Sí |
+| Pruebas de integración cliente-servidor | 17/17 | Sí |
+| Total de pruebas específicas de la etapa cliente | 201/201 | Sí |
+| Total de ejecuciones específicas de CU08 | 287/287 | Sí |
+| Pruebas globales del módulo cliente | 1084/1084 | Sí |
+| Pruebas globales del módulo servidor | 1527/1527 | Sí |
+| Total de pruebas globales | 2611/2611 | Sí |
+| Fallos, errores y pruebas omitidas | 0 | Sí |
+| Cobertura de líneas del servicio CU08 | 100 % | Sí |
+| Cobertura de ramas del servicio CU08 | 100 % | Sí |
+| Cobertura de líneas del adaptador CU08 | 100 % | Sí |
+| Cobertura de ramas del adaptador CU08 | 100 % | Sí |
+| Cobertura específica de líneas del cliente CU08 | 97,86 % | Sí |
+| Cobertura específica de ramas del cliente CU08 | 82,26 % | Sí |
+| Cobertura global de líneas del servidor | 95,54 % | Sí |
+| Cobertura global de ramas del servidor | 87,60 % | Sí |
+| Cobertura global de líneas del cliente | 93,88 % | Sí |
+| Cobertura global de ramas del cliente | 81,33 % | Sí |
+| Pruebas manuales del cliente | 8/8 | Sí |
+| Duplicación del servidor mediante PMD CPD | 0,00 % | Sin duplicaciones detectadas |
+| Duplicación estimada del cliente mediante PMD CPD | 0,45 % | Una duplicación preexistente |
+| SonarQube | Pendiente de comprobación | Pendiente |
+
+Los resultados globales corresponden a las verificaciones realizadas en las ramas de trabajo antes de su fusión y no a una nueva ejecución sobre los commits de fusión. Las pruebas de integración cliente-servidor se contabilizan dentro del módulo servidor y no se suman nuevamente al total global.
+
+La cobertura específica del cliente corresponde a las tres clases principales del MVC, sin incluir las clases anidadas ni las clases compartidas con otros casos de uso.
+
+El análisis PMD CPD del cliente ha detectado una duplicación preexistente entre `VistaGestionIntegraciones` y `VistaGestionPacientes`, clases que no han sido modificadas durante el desarrollo del CU08. La ejecución de `cpd-check` ha finalizado con BUILD FAILURE debido a dicha duplicación. La comprobación oficial mediante SonarQube queda pendiente.
+
+##### Versionado e integración
+
+Durante el desarrollo del servidor se ha incrementado su versión de `1.5.0-SNAPSHOT` a `1.6.0-SNAPSHOT` y la del módulo de contratos de `0.5.0-SNAPSHOT` a `0.6.0-SNAPSHOT`.
+
+Tras incorporar los cambios de develop correspondientes al CU09, se han mantenido las versiones coincidentes de servidor y contratos. En el cliente se ha conservado la versión `1.12.0-SNAPSHOT`, evitando realizar un incremento adicional sin coordinación con el equipo.
+
+La verificación global del 06/12/2026 mediante `mvn clean verify`, utilizando Java 21 y Maven 3.9.16, ha finalizado con BUILD SUCCESS y 2611 pruebas superadas, sin fallos, errores ni omisiones.
+
+El servidor y el cliente se han integrado en develop mediante los PR #120 y #121, respectivamente. La fusión de ambos pull requests no acredita por sí sola la realización de una revisión humana independiente formal.
+
+La versión de los módulos Maven es independiente de la release del producto completo, manteniéndose `v0.4.0` como release objetivo de la iteración 4.
+
+##### Seguimiento del esfuerzo y coste
+
+| Campo | Resultado |
+|---|---|
+| Esfuerzo inicial previsto de CU08 sin agente | 27 h |
+| Esfuerzo inicial previsto de CU08 con agente | 21,7 h |
+| Coste inicial publicado sin agente | 675 € |
+| Coste inicial publicado con agente | 542 € |
+| Esfuerzo real aproximado del servidor | 1 h |
+| Esfuerzo real aproximado del cliente | 2 h |
+| Esfuerzo real total aproximado de CU08 | 3 h |
+| Coste real estimado del servidor | 25 € |
+| Coste real estimado del cliente | 50 € |
+| Coste real total estimado de CU08 | 75 € |
+| Coste unitario | 25 €/h |
+| Desviación respecto al esfuerzo previsto con agente | -18,7 h (-86,18 %) |
+| Desviación respecto al coste previsto con agente | -467 € (-86,16 %) |
+
+Las estimaciones individuales proceden de la planificación inicial y se conservan como referencia histórica. La replanificación agrupa los cuatro casos de uso de la iteración 4, sin establecer una distribución individual del esfuerzo por caso de uso ni por módulo.
+
+El esfuerzo real aproximado del CU08 ha sido de 3 horas, con un coste estimado de 75 €. Esto supone una reducción del esfuerzo del 86,18 % respecto a la previsión inicial con agente.
+
+Las estimaciones individuales proceden de la planificación inicial y se conservan como referencia histórica. La replanificación agrupa los cuatro casos de uso de la iteración 4, sin establecer una distribución individual del esfuerzo por caso de uso ni por módulo.
+
+##### Observaciones
+
+Se ha implementado la consulta del estado de las solicitudes de pruebas diagnósticas propias del médico autenticado y de los huecos disponibles de su agenda autorizada. Se han reutilizado los servicios, repositorios y mecanismos de autenticación existentes, evitando duplicar la lógica de negocio.
+
+El cliente se ha desarrollado mediante Java Swing y arquitectura MVC, reutilizando la autenticación y navegación común del CU00. Las consultas se realizan de forma asíncrona mediante SwingWorker, incorporando validación de fechas, gestión de errores, resultados vacíos y limpieza de la información al cambiar de sesión o abandonar la pantalla.
+
+Se han realizado ocho recorridos de demostración gráfica, documentados mediante diez capturas de pantalla.
+
+Se ha utilizado ChatGPT como herramienta de asistencia durante el análisis, diseño, implementación, pruebas y documentación del caso de uso.
+
+Los resultados y las evidencias se encuentran en la página [[Informes de pruebas]].
+
+La integración utiliza contratos compartidos y los servicios reales del servidor en una misma JVM. Queda pendiente conectar la fuente real de identidad profesional, actualizar el modelo compartido de Visual Paradigm, realizar la comprobación mediante SonarQube y confirmar la revisión humana independiente y el versionado con el equipo.
+
+El CU08 ha quedado integrado el 06/12/2026, coincidiendo con la fecha de finalización prevista con agente para la iteración 4. No se ha producido una desviación temporal respecto a dicha fecha para este caso de uso. Esto no implica que la iteración completa haya finalizado ni que se haya publicado la release v0.4.0.
