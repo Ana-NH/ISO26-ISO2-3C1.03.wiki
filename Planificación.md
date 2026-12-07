@@ -296,19 +296,43 @@ De esta manera, la replanificación permite adaptar el desarrollo a las circunst
 
 ## 4. Seguimiento real de las iteraciones
 
+### 4.0. Resumen global por iteración
+
+> **Notas:**
+> - **Inicio / Fin previsto (CA):** fechas de la replanificación del 30/11/2026 con agente (apartado 2.2), conservadas sin modificar como referencia para medir desviaciones.
+> - **Fin real:** fecha de fusión en `develop` del último PR de la iteración (o estado actual si sigue abierta).
+> - **Horas y coste reales:** acumulan únicamente los esfuerzos ya registrados en las fichas inferiores (marcados con *parcial* cuando faltan horas reales de algún CDU por consolidar). Tarifa base: 25 €/h.
+> - **Organización del equipo:** el equipo trabaja en subequipos y cada PR es revisado y fusionado por una integrante distinta de quien lo desarrolló.
+
+| Iteración | Fase | Casos de uso | Inicio previsto (CA) | Fin previsto (CA) | Inicio real | Fin real | Horas est. (HCA) | Horas reales | Coste est. (€) | Coste real (€) | Versión del módulo | Release | Estado |
+| :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: | :--- |
+| It0 | Inicio | — | 28/09/26 | 02/10/26 | 28/09/26 | 02/10/26 | 40,0 | 40,0 | 1.000,00 | 1.000,00 | — | — | Completada |
+| It1 | Elaboración | CU00, CU12, CU17, CU06, CU20, CU14 | 01/12/26 | 02/12/26 | 01/12/26 | 04/12/26 *(último PR reg.)* | 343,8 *(60,0 pend.)* | 4,5 *(parcial)* | 8.595,00 | 112,50 *(parcial)* | `servidor 1.0.0-SNAPSHOT` / `cliente 1.6.0-SNAPSHOT` | v0.1.0 *(pendiente en `main`)* | En cierre (pendiente publicar release) |
+| It2 | Construcción | CU13, CU01 | 02/12/26 | 03/12/26 | 04/12/26 | Pendiente cierre | 63,9 | Pendiente | 1.597,50 | Pendiente | `servidor 1.2.0-SNAPSHOT` / `cliente 1.8.0-SNAPSHOT` | v0.2.0 *(pendiente en `main`)* | Implementado (pendiente cierre/release) |
+| It3 | Construcción | CU15, CU07 | 03/12/26 | 04/12/26 | 04/12/26 | Pendiente consolidar | 63,8 | Pendiente | 1.595,00 | Pendiente | `servidor 1.4.0-SNAPSHOT` / `cliente 1.10.0-SNAPSHOT` | v0.3.0 *(pendiente en `main`)* | Integrado en `develop` (pendiente fichas y release) |
+| It4 | Construcción | CU10, CU09, CU08, CU03 | 04/12/26 | 06/12/26 | 05/12/26 | Pendiente PR CU03 | 98,1 | 29,4 *(parcial)* | 2.452,50 | 735,00 *(parcial)* | `servidor 1.6.0-SNAPSHOT` / `cliente 1.12.0-SNAPSHOT` | v0.4.0 *(pendiente en `main`)* | En curso (CU03 en revisión) |
+| It5 | Construcción | CU02, CU05, CU04 | 06/12/26 | 09/12/26 | — | Pendiente | 72,6 | — | 1.815,00 | — | — | v0.5.0 | Pendiente |
+| It6 | Construcción | CU18, CU19 | 09/12/26 | 10/12/26 | — | Pendiente | 63,8 | — | 1.595,00 | — | — | v0.6.0 | Pendiente |
+| It7 | Construcción | CU16, CU11, CU21 | 10/12/26 | 12/12/26 | — | Pendiente | 71,2 | — | 1.780,00 | — | — | v0.7.0 | Pendiente |
+| It8 | Transición | — | 12/12/26 | 13/12/26 | — | Pendiente | 80,0 | — | 2.000,00 | — | — | v1.0.0 | Pendiente |
+| **Total** | **4 fases** | **22 CDU** | **28/09/26** | **13/12/26** | **28/09/26** | **En curso** | **897,2** | **73,9 *(parcial)*** | **22.430,00** | **1.847,50 *(parcial)*** | — | **0/8 publicadas** | **En curso** |
+
+---
+
 ### 4.1. Iteración 1 — Elaboración
 
-- Casos de uso: CU00, CU12, CU17, CU06, CU20 y CU14.
-- Release objetivo: v0.1.0.
-- Inicio previsto tras la replanificación: 01/12/2026.
-- Fin previsto tras la replanificación: 02/12/2026.
+- **Casos de uso:** CU00, CU12, CU17, CU06, CU20 y CU14.
+- **Release objetivo:** v0.1.0.
+- **Inicio previsto tras la replanificación:** 01/12/2026.
+- **Fin previsto tras la replanificación:** 02/12/2026.
+- **Esfuerzo previsto de la iteración:** 445,8 h sin agente (11.145 €) / 343,8 h con agente (8.595 €). Esfuerzo pendiente al replanificar el 30/11/2026: 80,0 h SA / 60,0 h CA.
 
 #### Seguimiento de CU00 — Iniciar sesión en el sistema
 
 | Campo | Resultado |
 |---|---|
 | Refactorización del servidor | Completada e integrada en develop |
-| Implementación del cliente | Completada |
+| Implementación del cliente | Completada e integrada en develop |
 | Rama del cliente | `feature/CU00-cliente` |
 | Versión del cliente durante las pruebas | 1.0.0-SNAPSHOT |
 | Decisiones arquitectónicas | D-0012 y D-0013 |
@@ -319,29 +343,26 @@ De esta manera, la replanificación permite adaptar el desarrollo a las circunst
 | Cobertura de ramas del cliente | 97,50 % |
 | Issue de implementación | [#64](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/64) |
 | Issue de corrección | [#74](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/74) |
-| Fecha de inicio real | Pendiente de registrar |
-| Fecha de finalización real | Pendiente de fusión |
+| Esfuerzo previsto inicial del CU00 con agente | 42,7 h (1.069 €) |
+| Esfuerzo previsto inicial del CU00 sin agente | 55,8 h (1.394 €) |
+| Fecha de inicio real | 01/12/2026 |
+| Fecha de finalización real | Pendiente de confirmar fecha exacta de fusión |
 | Esfuerzo real | Pendiente de registrar |
 | Coste real | Pendiente de registrar |
-| Estado | Implementado y verificado, pendiente de revisión y fusión |
+| Estado | Integrado en develop; pendiente de consolidar esfuerzo real y publicación de v0.1.0 |
 
 **Observaciones:**
 
-Se ha refactorizado el servicio de autenticación SSO yse ha implementado el cliente mediante Java Swing, siguiendo una arquitectura MVC.
-Se ha incorporado un módulo de contratos compartidos y se ha verificado la integración simulada entre cliente y servidor.
+Se ha refactorizado el servicio de autenticación SSO y se ha implementado el cliente mediante Java Swing, siguiendo una arquitectura MVC. Se ha incorporado un módulo de contratos compartidos y se ha verificado la integración simulada entre cliente y servidor.
 
-Los resultados y las evidencias se encuentran en la página [[Informes de pruebas]].
-
-La release v0.1.0 se publicará cuando se hayan completado, revisado e integrado todos los casos de uso de la iteración.
-Las fechas previstas se conservan para permitir el análisis posterior de las desviaciones.
-
+Los resultados y las evidencias se encuentran en la página [[Informes de pruebas]]. La release v0.1.0 se publicará cuando se consolide el cierre de todos los casos de uso de la iteración. Las fechas previstas se conservan para permitir el análisis posterior de las desviaciones.
 
 #### Seguimiento de CU12 — Gestión de pacientes
 
 | Campo | Resultado |
 |---|---|
 | Refactorización del servidor | Completada e integrada en develop |
-| Implementación del cliente | Completada |
+| Implementación del cliente | Completada e integrada en develop |
 | Rama del cliente | `feature/CU12-cliente` |
 | Versión del cliente | 1.2.0-SNAPSHOT |
 | Decisiones arquitectónicas | D-0012 y D-0013 |
@@ -353,43 +374,64 @@ Las fechas previstas se conservan para permitir el análisis posterior de las de
 | Cobertura de líneas del cliente CU12 | 99,30 % |
 | Cobertura de ramas del cliente CU12 | 94,79 % |
 | Cobertura del servidor CU12 | 100 % de líneas y ramas |
-| Issue del servidor | #63 |
-| Pull Request del servidor | #65 |
-| Issue del cliente | #76 |
-| Pull Request del cliente | #81 |
+| Issue del servidor | [#63](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/63) |
+| Pull Request del servidor | [#65](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/65) |
+| Issue del cliente | [#76](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/76) |
+| Pull Request del cliente | [#81](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/81) |
 | Fecha de inicio real del cliente | 02/12/2026 |
 | Fin de implementación del cliente | 03/12/2026 |
-| Fecha de finalización definitiva | Pendiente de fusión |
-| Esfuerzo previsto inicial del CU12 con agente | 40,2 h |
-| Esfuerzo previsto inicial del CU12 sin agente | 51,2 h |
+| Fecha de finalización definitiva | 03/12/2026 |
+| Esfuerzo previsto inicial del CU12 con agente | 40,2 h (1.004 €) |
+| Esfuerzo previsto inicial del CU12 sin agente | 51,2 h (1.279 €) |
 | Esfuerzo real | Conforme a la planificación, según la desarrolladora; pendiente de desglose |
 | Coste real | Pendiente de consolidación |
 | Integración continua | Superada |
-| Estado | Implementado y verificado, pendiente de revisión y fusión |
+| Estado | Integrado en develop; pendiente de consolidación de esfuerzo y publicación de v0.1.0 |
 
 **Observaciones:**
 
-Se ha refactorizado el servicio de gestión de pacientes y se ha
-implementado el cliente mediante Java Swing y arquitectura MVC.
+Se ha refactorizado el servicio de gestión de pacientes y se ha implementado el cliente mediante Java Swing y arquitectura MVC. La integración utiliza contratos compartidos y los servicios reales del servidor en una misma JVM.
 
-La integración utiliza contratos compartidos y los servicios
-reales del servidor en una misma JVM.
+La verificación global del 03/12/2026 ha finalizado con BUILD SUCCESS y 859 pruebas superadas. La cobertura específica del cliente corresponde a sus tres clases principales, sin incluir las clases anidadas. La actualización de Visual Paradigm se aplaza hasta el final del desarrollo por acuerdo del equipo. Los resultados y las evidencias se encuentran en la página [[Informes de pruebas]].
 
-La verificación global del 03/12/2026 ha finalizado con
-BUILD SUCCESS y 859 pruebas superadas.
+#### Seguimiento de CU17 — Configurar parámetros del sistema
 
-La cobertura específica del cliente corresponde a sus tres
-clases principales, sin incluir las clases anidadas.
+##### Datos generales
 
-La actualización de Visual Paradigm se aplaza hasta el final
-del desarrollo por acuerdo del equipo.
+| Campo | Resultado |
+|---|---|
+| Requisito funcional | RF17 |
+| Actor principal | Administrador |
+| Fase / iteración | Elaboración / 1 |
+| Release objetivo | v0.1.0 |
+| Refactorización del servidor | Completada e integrada en develop |
+| Implementación del cliente | Completada e integrada en develop |
+| Rama del servidor | `bugfix/CU17-refactor-servicio` |
+| Rama del cliente | `feature/CU17-cliente` |
+| Componentes principales | `GestionParametrosSistema`, `VistaConfiguracionParametros`, `ControladorConfiguracionParametros` |
+| Decisiones arquitectónicas | D-0012 y D-0013 |
+| Inicio previsto (replanificación CA) | 01/12/2026 |
+| Fin previsto (replanificación CA) | 02/12/2026 |
+| Fecha de inicio y fin real | Pendiente de registrar fechas exactas de PR |
+| Integración continua | Superada (integrado en `develop`) |
+| Estado | Integrado en develop; pendiente de consolidar métricas de pruebas, esfuerzo real y publicación de v0.1.0 |
 
-Los resultados y las evidencias se encuentran en la página
-[[Informes de pruebas]].
+##### Seguimiento del esfuerzo y coste
 
-La finalización definitiva queda pendiente de la revisión
-independiente, las comprobaciones de calidad restantes
-y la integración en develop mediante el PR #81.
+| Campo | Resultado |
+|---|---|
+| Esfuerzo inicial previsto de CU17 sin agente | 69,6 h |
+| Esfuerzo inicial previsto de CU17 con agente | 53,2 h |
+| Coste inicial publicado sin agente | 1.739 € |
+| Coste inicial publicado con agente | 1.331 € |
+| Esfuerzo real total | Pendiente de registrar por la responsable |
+| Coste real estimado (25 €/h) | Pendiente de consolidar |
+
+##### Observaciones
+
+Se ha refactorizado el servicio de configuración de parámetros del sistema y se ha implementado la pantalla del cliente Swing MVC (`VistaConfiguracionParametros` y `ControladorConfiguracionParametros`), integrada en el área de `Rol.ADMINISTRADOR` de `NavegadorAplicacion` y conectada en `AplicacionCliente` mediante el contrato compartido `GestionParametrosSistema`.
+
+Quedan pendientes de consolidar en esta ficha las referencias exactas a los issues/PRs, los resultados detallados de pruebas y cobertura desde [[Informes de pruebas]] y el esfuerzo real invertido.
 
 #### Seguimiento de CU06 — Solicitar pruebas diagnósticas justificadas indicando prioridad
 
@@ -429,13 +471,9 @@ y la integración en develop mediante el PR #81.
 | Fecha de inicio registrado del cliente | 03/12/2026 |
 | Fin de implementación y verificación del cliente | 03/12/2026 |
 | Fecha de integración definitiva | 03/12/2026 |
-| Esfuerzo previsto inicial del CU06 con agente | 51,5 h |
-| Esfuerzo previsto inicial del CU06 sin agente | 66,1 h |
-| Esfuerzo real del servidor | Pendiente de registrar |
-| Esfuerzo real del cliente | Pendiente de registrar |
+| Esfuerzo previsto inicial del CU06 con agente | 51,5 h (1.288 €) |
+| Esfuerzo previsto inicial del CU06 sin agente | 66,1 h (1.653 €) |
 | Esfuerzo real total del CU06 | Pendiente de consolidación |
-| Coste real del servidor | Pendiente de calcular |
-| Coste real del cliente | Pendiente de calcular |
 | Coste real total del CU06 | Pendiente de calcular |
 | Integración continua | Superada |
 | Estado de la issue | Cerrada |
@@ -443,21 +481,19 @@ y la integración en develop mediante el PR #81.
 
 **Observaciones:**
 
-Se ha refactorizado el servicio de solicitud de pruebas diagnósticas y se ha implementado el cliente mediante Java Swing y arquitectura MVC, reutilizando la autenticación y navegación común de CU00.
+Se ha refactorizado el servicio de solicitud de pruebas diagnósticas y se ha implementado el cliente mediante Java Swing y arquitectura MVC, reutilizando la autenticación y navegación común de CU00. La integración utiliza contratos compartidos y los servicios reales del servidor en una misma JVM, conforme a D-0012 y D-0013.
 
-La integración utiliza contratos compartidos y los servicios reales del servidor en una misma JVM, conforme a D-0012 y D-0013.
+La verificación global del 03/12/2026 mediante `mvn clean verify` con Java 21 ha finalizado con BUILD SUCCESS y 975 pruebas superadas, sin fallos, errores ni omisiones. Se han superado las 130 pruebas asociadas a CU06 y los objetivos de cobertura de líneas y ramas. Se ha realizado una demostración gráfica del caso de uso y se ha utilizado ChatGPT y Codex como herramientas de asistencia durante el desarrollo y la documentación.
 
-La verificación global del 03/12/2026 mediante `mvn clean verify` con Java 21 ha finalizado con BUILD SUCCESS y 975 pruebas superadas, sin fallos, errores ni omisiones. Se han superado las 130 pruebas asociadas a CU06 y los objetivos de cobertura de líneas y ramas.
+Respecto a la replanificación del 30/11/2026, se ha producido una desviación temporal de un día, puesto que la finalización prevista de la iteración 1 era el 02/12/2026 y el cliente CU06 se ha integrado el 03/12/2026. Los resultados y las evidencias se encuentran en la página [[Informes de pruebas]].
 
-Se ha realizado una demostración gráfica del caso de uso y se ha utilizado ChatGPT y Codex como herramientas de asistencia durante el desarrollo y la documentación.
+El servidor se ha integrado mediante el PR #70 y el cliente mediante el PR #87, fusionado por adrianarodriguez22. Quedan pendientes la medición de duplicación, la coordinación del versionado, el registro del esfuerzo y coste reales, la confirmación de la revisión independiente y la actualización del modelo compartido de Visual Paradigm.
 
-Respecto a la replanificación del 30/11/2026, se ha producido una desviación temporal de un día, puesto que la finalización prevista de la iteración 1 era el 02/12/2026 y el cliente CU06 se ha integrado el 03/12/2026.
+#### Seguimiento de CU20 — Integrar el sistema con otros sistemas hospitalarios
 
-Los resultados y las evidencias se encuentran en la página [[Informes de pruebas]].
-
-El servidor se ha integrado mediante el PR #70 y el cliente mediante el PR #87, fusionado por adrianarodriguez22. La integración continua ha finalizado correctamente y la issue #78 se encuentra cerrada.
-
-Quedan pendientes la medición de duplicación, la coordinación del versionado, el registro del esfuerzo y coste reales, la confirmación de la revisión independiente y la actualización del modelo compartido de Visual Paradigm.
+- **Requisito funcional:** RF20 (Actor: Administrador) — **Release objetivo:** v0.1.0.
+- **Esfuerzo inicial previsto:** 76,5 h sin agente (1.911 €) / 60,6 h con agente (1.516 €).
+- **Estado:** Servidor y cliente (`VistaGestionIntegraciones`, `GestionIntegraciones`) integrados en `develop`. Pendiente de incorporar la ficha detallada con pruebas, cobertura, issues/PRs y esfuerzo real.
 
 #### Seguimiento de CU14 — Gestionar las agendas diarias de los médicos
 
@@ -476,7 +512,7 @@ Quedan pendientes la medición de duplicación, la coordinación del versionado,
 | Total pruebas CU14 | 254/254 superadas |
 | Cobertura de líneas del cliente CU14 | 94,89 % |
 | Cobertura de ramas del cliente CU14 | 84,91 % |
-| Cobertura del servidor CU14, anterior a la incorporación del adaptador | 100 % de líneas y 98,53 % de ramas |
+| Cobertura del servidor CU14 (anterior al adaptador) | 100 % de líneas y 98,53 % de ramas |
 | Cobertura global de líneas del módulo cliente | 95,75 % |
 | Cobertura global de ramas del módulo cliente | 84,73 % |
 | Duplicación global del módulo cliente mediante PMD CPD | 1,15 % |
@@ -489,12 +525,12 @@ Quedan pendientes la medición de duplicación, la coordinación del versionado,
 | Fecha de inicio real del cliente | 03/12/2026 |
 | Fin de implementación y verificación del cliente | 04/12/2026 |
 | Fecha de integración definitiva | 04/12/2026 |
-| Esfuerzo previsto inicial del CU14 con agente | 35,6 h |
-| Esfuerzo previsto inicial del CU14 sin agente | 46,6 h |
-| Esfuerzo real del servidor | 2 h |
+| Esfuerzo previsto inicial del CU14 con agente | 35,6 h (891 €) |
+| Esfuerzo previsto inicial del CU14 sin agente | 46,6 h (1.164 €) |
+| Esfuerzo real del servidor | 2,0 h |
 | Esfuerzo real del cliente | 2,5 h |
 | Esfuerzo real total del CU14 | 4,5 h |
-| Coste real del servidor | 50 € |
+| Coste real del servidor | 50,00 € |
 | Coste real del cliente | 62,50 € |
 | Coste real total del CU14 | 112,50 € |
 | Integración continua | Superada |
@@ -503,38 +539,33 @@ Quedan pendientes la medición de duplicación, la coordinación del versionado,
 
 **Observaciones:**
 
-Se ha refactorizado el servicio de gestión de agendas diarias de los médicos y se ha implementado el cliente mediante Java Swing y arquitectura MVC.
+Se ha refactorizado el servicio de gestión de agendas diarias de los médicos y se ha implementado el cliente mediante Java Swing y arquitectura MVC. La integración utiliza contratos compartidos y los servicios reales del servidor en una misma JVM, incorporando la gestión de agendas al área administrativa junto con el CU12.
 
-La integración utiliza contratos compartidos y los servicios reales del servidor en una misma JVM. Se ha reutilizado la autenticación y la navegación común del CU00, incorporando la gestión de agendas al área administrativa junto con el CU12.
+La verificación global del 04/12/2026 mediante `mvn clean verify`, con Java 21 y Maven 3.9.16, ha finalizado con BUILD SUCCESS y 1189 pruebas superadas, sin fallos, errores ni omisiones. Los resultados globales definitivos superan los objetivos de cobertura establecidos. La duplicación se ha comprobado mediante PMD CPD como medición local, quedando pendiente su comprobación mediante SonarQube.
 
-La verificación global del 04/12/2026 mediante `mvn clean verify`, con Java 21 y Maven 3.9.16, ha finalizado con BUILD SUCCESS y 1189 pruebas superadas, sin fallos, errores ni omisiones.
+Respecto a la replanificación del 30/11/2026, se ha producido una desviación temporal de dos días, puesto que la finalización prevista de la iteración 1 era el 02/12/2026 y la integración del cliente CU14 finalizó el 04/12/2026. Los resultados y las evidencias se encuentran en la página [Informes de pruebas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Informes-de-pruebas).
 
-La cobertura específica del cliente corresponde a las clases de vista, controlador y estado de presentación, incluyendo sus clases anidadas, obtenida en la ejecución previa de `mvn verify`.
+El cliente del CU14 se integró en develop el 04/12/2026 mediante el PR #89, fusionado por LuciaVilloldo (`d80b829`). El esfuerzo real aproximado ha sido de 4,5 horas, con un coste total de 112,50 € (25 €/h). Quedan pendientes la confirmación de la revisión humana independiente y del versionado con el equipo, la comprobación mediante SonarQube y la actualización del modelo compartido de Visual Paradigm.
 
-Los resultados globales definitivos superan los objetivos de cobertura establecidos. La duplicación se ha comprobado mediante PMD CPD como medición local, quedando pendiente su comprobación mediante SonarQube.
+---
 
-Se ha utilizado ChatGPT como herramienta de asistencia durante el desarrollo y la documentación del caso de uso.
+### 4.2. Iteración 2 — Construcción
 
-Respecto a la replanificación del 30/11/2026, se ha producido una desviación temporal, puesto que la finalización prevista de la iteración 1 era el 02/12/2026 y la implementación, verificación e integración del cliente CU14 han finalizado el 04/12/2026.
+- **Casos de uso:** CU13 y CU01.
+- **Release objetivo:** v0.2.0.
+- **Inicio previsto con agente:** 02/12/2026.
+- **Fin previsto con agente:** 03/12/2026.
+- **Esfuerzo previsto de la iteración:** 84,5 h sin agente (2.112,50 €) / 63,9 h con agente (1.597,50 €).
 
-Los resultados y las evidencias se encuentran en la página [Informes de pruebas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Informes-de-pruebas).
+#### Seguimiento de CU13 — Asignar, reprogramar y cancelar citas (04/12/2026)
 
-El cliente del CU14 se ha integrado en develop el 04/12/2026 mediante el PR #89, fusionado por LuciaVilloldo. El commit de fusión es `d80b829` y el workflow de integración continua ha finalizado correctamente.
-
-La issue #85 se encuentra cerrada. El esfuerzo real aproximado del CU14 ha sido de 4,5 horas, con un coste total de 112,50 €, calculado a partir del coste establecido de 25 €/hora.
-
-Quedan pendientes la confirmación de la revisión humana independiente y del versionado con el equipo, la comprobación mediante SonarQube y la actualización del modelo compartido de Visual Paradigm.
-
-### Seguimiento del CU13 — 04/12/2026
-
-#### Datos generales
+##### Datos generales
 
 | Campo | Valor |
 |---|---|
 | Caso de uso | CU13 — Asignar, reprogramar y cancelar citas |
 | Requisito funcional | RF13 |
-| Fase | Construcción |
-| Iteración | 2 |
+| Fase / iteración | Construcción / 2 |
 | Release objetivo | v0.2.0 |
 | Módulo | Servidor |
 | Versión inicial | 1.0.0-SNAPSHOT |
@@ -544,8 +575,10 @@ Quedan pendientes la confirmación de la revisión humana independiente y del ve
 | Pull Request | [#91](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/91) |
 | Fecha de inicio | 04/12/2026 |
 | Fecha de finalización de implementación y pruebas | 04/12/2026 |
+| Esfuerzo inicial previsto | 54,6 h SA (1.365 €) / 41,5 h CA (1.038 €) |
+| Esfuerzo real y coste real | Pendiente de registrar |
 
-#### Seguimiento de actividades
+##### Seguimiento de actividades
 
 | Actividad | Estado |
 |---|---|
@@ -563,155 +596,77 @@ Quedan pendientes la confirmación de la revisión humana independiente y del ve
 | Verificación local de la nueva versión | Superada |
 | Integración continua de la nueva versión | Pendiente de confirmación |
 | Revisión independiente | Pendiente |
-| Integración en develop | Pendiente |
-| Implementación del cliente | Pendiente |
+| Integración en develop | Completada (cliente y servidor presentes en `develop`) |
 
-#### Resultados de calidad
+##### Resultados de calidad
 
 | Indicador | Resultado | Cumplimiento |
 |---|---:|---|
 | Nuevas pruebas de CU13 | 102/102 | Sí |
 | Pruebas globales | 1291/1291 | Sí |
-| Fallos | 0 | Sí |
-| Errores | 0 | Sí |
-| Pruebas omitidas | 0 | Sí |
+| Fallos / Errores / Omitidas | 0 | Sí |
 | Cobertura de líneas CU13 | 96,72 % | Sí |
 | Cobertura de ramas CU13 | 91,00 % | Sí |
 | Cobertura Pairwise | 100 % | Sí |
 | Duplicación del servidor | 0,00 % | Sí |
 
-#### Versionado
+##### Versionado y observaciones
 
-Se ha incrementado la versión del módulo servidor de
-`1.0.0-SNAPSHOT` a `1.1.0-SNAPSHOT` debido a la incorporación
-de nueva funcionalidad correspondiente al CU13.
+Se incrementó la versión del módulo servidor de `1.0.0-SNAPSHOT` a `1.1.0-SNAPSHOT` en el commit `fb49be5`, verificando `mvn clean verify` con Java 21.0.13.1 (BUILD SUCCESS). Se reutilizaron los componentes de CU01, CU06, CU12 y CU14, incorporando persistencia compartida en memoria y restauración ante fallos parciales. Queda pendiente consolidar el seguimiento del cliente de CU13, la revisión independiente formal y el registro del esfuerzo real.
 
-El incremento se encuentra registrado en el commit `fb49be5`.
+#### Seguimiento de CU01 — Consultar y gestionar sus citas programadas
 
-Se ha repetido la ejecución de `mvn clean verify` con Java
-21.0.13.1, obteniendo BUILD SUCCESS y manteniendo los
-resultados de pruebas y cobertura anteriores.
-
-La versión del módulo servidor es independiente de la
-release del producto completo. Se mantiene `v0.2.0` como
-release objetivo de la iteración 2.
-
-#### Seguimiento del esfuerzo y coste
-
-El esfuerzo real y el coste correspondiente al CU13 se
-registrarán al completar el seguimiento de la iteración,
-diferenciando las actividades realizadas con y sin agente.
-
-#### Observaciones
-
-Se ha completado la implementación y verificación del
-servidor CU13, reutilizando los componentes existentes
-de CU01, CU06, CU12 y CU14.
-
-Se ha incorporado la persistencia compartida en memoria,
-la coordinación entre repositorios y la restauración
-de registros ante fallos parciales.
-
-Se han superado los objetivos globales de calidad
-establecidos para las pruebas, la cobertura y la
-duplicación de código.
-
-El servidor queda pendiente de revisión independiente
-e integración en develop mediante el PR #91.
-
-La siguiente actividad prevista es el desarrollo del
-cliente de CU13.
-
-### Seguimiento del CU01 — Servidor
-
-#### Datos generales
+##### Datos generales (Servidor)
 
 | Campo | Valor |
 |---|---|
-| Caso de uso | CU01 — Consultar y gestionar sus citas programadas |
 | Requisito funcional | RF01 |
-| Fase | Construcción |
-| Iteración | 2 |
+| Fase / iteración | Construcción / 2 |
 | Release objetivo | v0.2.0 |
 | Módulo | Servidor |
 | Versión inicial | 1.1.0-SNAPSHOT |
 | Versión actual | 1.2.0-SNAPSHOT |
 | Rama | `bugfix/CU01-refactor-servicio` |
 | Issue | [#82](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/82) |
-| Pull Request | Pendiente |
-| Fecha de inicio | Pendiente de registro |
-| Fecha de la verificación local | 04/12/2026 |
+| Fecha de verificación local | 04/12/2026 |
+| Esfuerzo inicial previsto | 33,9 h SA (848 €) / 26,4 h CA (659 €) |
+| Esfuerzo real y coste real | Pendiente de registrar |
 
-#### Seguimiento de actividades
-
-| Actividad | Estado |
-|---|---|
-| Identificación de requisitos | Completada |
-| Análisis | Completado |
-| Diseño funcional | Elaborado |
-| Implementación del servidor | Completada |
-| Diseño de pruebas | Completado |
-| Implementación de pruebas | Completada |
-| Verificación y regresión | Completadas |
-| Documentación de pruebas | Completada |
-| Diagramas PlantUML | Elaborados. Validación con el motor y renderizado de los siete diagramas pendientes |
-| Actualización de Visual Paradigm | Pendiente |
-| Incremento de versión del servidor | Completado |
-| Ratificación del versionado de contratos | Pendiente |
-| Verificación local de la nueva versión | Superada |
-| Integración continua de la nueva versión | Pendiente |
-| Revisión independiente | Pendiente |
-| Integración en develop | Pendiente |
-| Implementación del cliente | Pendiente |
-
-#### Resultados de calidad
+##### Resultados de calidad (Servidor)
 
 | Indicador | Resultado | Cumplimiento |
 |---|---:|---|
-| Pruebas globales | 1.466/1.466 | Sí |
-| Pruebas del cliente / servidor | 466 / 1.000 | Sí |
-| Fallos | 0 | Sí |
-| Errores | 0 | Sí |
-| Pruebas omitidas | 0 | Sí |
-| Cobertura de líneas del servidor | 95,08 % | Sí |
-| Cobertura de ramas del servidor | 89,03 % | Sí |
-| Cobertura de líneas del cliente | 96,10 % | Sí |
-| Cobertura de ramas del cliente | 85,28 % | Sí |
-| Cobertura Each-Use | 42/42 niveles | Sí |
-| Cobertura Pairwise | 63/63 pares en 23 filas | Sí |
-| Duplicación mediante PMD CPD | Pendiente de medición | Pendiente |
-| SonarQube | Pendiente de comprobación | Pendiente |
+| Pruebas globales | 1.466/1.466 (466 cliente / 1.000 servidor) | Sí |
+| Fallos / Errores / Omitidas | 0 | Sí |
+| Cobertura de líneas / ramas del servidor | 95,08 % / 89,03 % | Sí |
+| Cobertura de líneas / ramas del cliente | 96,10 % / 85,28 % | Sí |
+| Cobertura Each-Use / Pairwise | 42/42 niveles / 63/63 pares en 23 filas | Sí |
+| Duplicación (PMD CPD / SonarQube) | Pendiente de medición | Pendiente |
 
-#### Versionado
+##### Seguimiento del cliente (Issue #95) y observaciones
 
-Se ha incrementado la versión del módulo servidor de `1.1.0-SNAPSHOT` a `1.2.0-SNAPSHOT` por la incorporación de sesiones autenticadas junto con la refactorización de CU01. El incremento se encuentra registrado en `529b0f2`.
+Se incrementó la versión del servidor a `1.2.0-SNAPSHOT` (`529b0f2`) y la del cliente a `1.8.0-SNAPSHOT` (contratos `0.2.0-SNAPSHOT`, padre `0.1.0-SNAPSHOT`), reutilizando el repositorio de citas de CU13 y las sesiones vinculadas a CU00. Los resultados detallados se recogen en el [apartado 7.7 de Informes de pruebas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Informes-de-pruebas#77-cu01--consultar-y-gestionar-sus-citas-programadas). Quedan pendientes el registro de esfuerzo real, la comprobación con SonarQube y el cierre de la release `v0.2.0`.
 
-El reactor se ha verificado con contratos `0.2.0-SNAPSHOT`, cliente `1.7.0-SNAPSHOT` y padre `0.1.0-SNAPSHOT`. El versionado independiente de contratos queda pendiente de ratificación. La verificación con Java 21.0.4 y Maven terminó con BUILD SUCCESS. Se mantiene `v0.2.0` como release objetivo de la iteración 2.
+---
 
-#### Seguimiento del esfuerzo y coste
+### 4.3. Iteración 3 — Construcción
 
-El esfuerzo real y el coste quedan pendientes de registro.
+- **Casos de uso:** CU15 (Gestionar listas de espera) y CU07 (Prescribir pruebas de seguimiento periódico).
+- **Release objetivo:** v0.3.0.
+- **Inicio previsto con agente:** 03/12/2026.
+- **Fin previsto con agente:** 04/12/2026.
+- **Esfuerzo previsto de la iteración:** 82,2 h sin agente (2.055 €) / 63,8 h con agente (1.595 €).
+- **Estado:** Ambos casos de uso (`GestionListasEspera` y `GestionSeguimientoPeriodico`) se encuentran integrados en `develop`. Quedan pendientes de añadir sus fichas detalladas (pruebas, cobertura, fechas exactas de PR y esfuerzo real) y publicar la release `v0.3.0` en `main`.
 
-#### Observaciones
-
-El servidor de CU01 se ha verificado en su rama de trabajo. Reutiliza el repositorio de citas de CU13 y autentica al paciente mediante sesiones vinculadas a CU00 en una misma JVM.
-
-Quedan pendientes la ratificación de D-0014, los acuerdos con CU12 sobre el efecto de las bajas y con CU13 sobre el acceso administrativo al motivo de cambio. La revisión humana independiente, la integración continua, la fusión y la implementación del cliente CU01 siguen pendientes.
-
-Los resultados y las limitaciones de calidad se recogen en el [apartado 7.7 de Informes de pruebas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Informes-de-pruebas#77-cu01--consultar-y-gestionar-sus-citas-programadas).
-
-### Seguimiento del CU01 — Cliente
-
-Para el Issue #95, en Construcción, iteración 2, se ha implementado el cliente Swing de RF01 y completado su verificación local automatizada. Versiones del reactor: padre `0.1.0-SNAPSHOT`, contratos `0.2.0-SNAPSHOT`, cliente `1.8.0-SNAPSHOT` y servidor `1.2.0-SNAPSHOT`. La integración autenticada depende del PR #94. La release objetivo es `v0.2.0`. Quedan pendientes los recorridos manuales con capturas, PMD CPD, SonarQube, la validación y el renderizado con PlantUML, la revisión humana, la integración continua y la fusión.
+---
 
 ### 4.4. Iteración 4 — Construcción
 
-- Casos de uso: CU10, CU09, CU08 y CU03.
-- Release objetivo: v0.4.0.
-- Inicio previsto con agente: 04/12/2026.
-- Fin previsto con agente: 06/12/2026.
-- Esfuerzo previsto de la iteración: 129,4 h sin agente y 98,1 h con agente.
-- Coste previsto de la iteración: 3.235 € sin agente y 2.452,50 € con agente.
+- **Casos de uso:** CU10, CU09, CU08 y CU03.
+- **Release objetivo:** v0.4.0.
+- **Inicio previsto con agente:** 04/12/2026.
+- **Fin previsto con agente:** 06/12/2026.
+- **Esfuerzo previsto de la iteración:** 129,4 h sin agente (3.235 €) / 98,1 h con agente (2.452,50 €).
 
 #### Seguimiento de CU10 — Registrar la realización de la prueba e incidencias
 
@@ -759,7 +714,7 @@ Para el Issue #95, en Construcción, iteración 2, se ha implementado el cliente
 | Informes de pruebas y evidencias en la Wiki | Actualizados según la responsable | Actualizados según la responsable |
 | Versionado Maven | Completado | Completado |
 | Integración continua | Superada | Superada |
-| Verificación gráfica | No aplica como actividad independiente del servidor | MAN-01 a MAN-05 superados |
+| Verificación gráfica | No aplica | MAN-01 a MAN-05 superados |
 | Revisión humana independiente formal | Pendiente de confirmación | Pendiente de confirmación |
 | Integración en develop | Completada | Completada |
 
@@ -777,60 +732,38 @@ Para el Issue #95, en Construcción, iteración 2, se ha implementado el cliente
 | Cobertura específica de ramas del servidor CU10 | 94,23 % | Sí |
 | Cobertura específica de líneas del cliente CU10 | 95,26 % | Sí |
 | Cobertura específica de ramas del cliente CU10 | 85,63 % | Sí |
-| Cobertura global de líneas del servidor | 96,15 % | Sí |
-| Cobertura global de ramas del servidor | 89,30 % | Sí |
-| Cobertura global de líneas del cliente | 95,15 % | Sí |
-| Cobertura global de ramas del cliente | 84,17 % | Sí |
-| Pairwise servidor | 37/37 pares factibles | Sí |
+| Cobertura global de líneas / ramas del servidor | 96,15 % / 89,30 % | Sí |
+| Cobertura global de líneas / ramas del cliente | 95,15 % / 84,17 % | Sí |
+| Pairwise servidor / cliente | 37/37 pares factibles | Sí |
 | Each-Use cliente | 12 factores ejercitados | Sí |
-| Pairwise cliente | 37/37 pares factibles | Sí |
 | Pruebas manuales del cliente | 5/5 | Sí |
-| Duplicación del servidor mediante PMD CPD | 0,00 % | Sí |
-| Duplicación del cliente mediante PMD CPD | 0,59 % | Sí |
-| Duplicación global ponderada mediante PMD CPD | 0,36 % | Sí |
+| Duplicación mediante PMD CPD (servidor / cliente / global) | 0,00 % / 0,59 % / 0,36 % | Sí |
 | SonarQube | Pendiente de comprobación | Pendiente |
-
-Los resultados globales corresponden a las verificaciones de las ramas de trabajo, antes de su fusión, y no a una nueva ejecución sobre el commit de fusión. Las cinco ejecuciones de integración de la etapa cliente se contabilizan en el módulo servidor y no se suman nuevamente al total global.
 
 ##### Versionado e integración
 
-Se ha incrementado la versión del servidor de `1.4.0-SNAPSHOT` a `1.5.0-SNAPSHOT`, la de contratos de `0.4.0-SNAPSHOT` a `0.5.0-SNAPSHOT` y la del cliente de `1.10.0-SNAPSHOT` a `1.11.0-SNAPSHOT`. La referencia al cliente en las pruebas de integración del servidor se ha actualizado sin cambiar su versión final.
-
-La verificación final con Java 21.0.13.1 mediante `mvn -Djava.awt.headless=true clean verify` ha terminado con BUILD SUCCESS. Las ejecuciones de integración continua [#104](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47578208992) y [#106](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47631898539) han finalizado correctamente.
-
-La fusión de ambos pull requests no acredita por sí sola una revisión humana independiente formal. La versión de los módulos Maven no equivale a la publicación de la release v0.4.0.
+Se incrementó la versión del servidor a `1.5.0-SNAPSHOT`, contratos a `0.5.0-SNAPSHOT` y cliente a `1.11.0-SNAPSHOT`. La verificación final con Java 21.0.13.1 mediante `mvn -Djava.awt.headless=true clean verify` terminó con BUILD SUCCESS. Las ejecuciones de CI [#104](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47578208992) y [#106](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47631898539) finalizaron correctamente.
 
 ##### Seguimiento del esfuerzo y coste
 
 | Campo | Resultado |
 |---|---|
-| Esfuerzo inicial previsto de CU10 sin agente | 33,9 h |
-| Esfuerzo inicial previsto de CU10 con agente | 26,4 h |
-| Coste inicial publicado sin agente | 848 € |
-| Coste inicial publicado con agente | 659 € |
-| Esfuerzo real del servidor | Sin desglose individual |
-| Esfuerzo real del cliente | Sin desglose individual |
-| Esfuerzo real total de CU10 con agente | 26,4 h (estimación confirmada por la responsable) |
-| Coste real del servidor | Sin desglose individual |
-| Coste real del cliente | Sin desglose individual |
-| Coste real total de CU10 | 660 € |
-| Coste unitario | 25 €/h |
+| Esfuerzo inicial previsto de CU10 sin agente | 33,9 h (848 €) |
+| Esfuerzo inicial previsto de CU10 con agente | 26,4 h (659 €) |
+| Esfuerzo real total de CU10 con agente | 26,4 h (confirmado por la responsable; sin desglose servidor/cliente) |
+| Coste real total de CU10 (25 €/h) | 660,00 € |
 | Desviación respecto al esfuerzo previsto con agente | 0 h (0 %) |
-| Desviación respecto al coste previsto publicado con agente | +1 € (+0,15 %) |
-
-Las estimaciones individuales proceden de la planificación inicial y se conservan como referencia histórica. La replanificación agrupa los cuatro casos de uso de la iteración 4 y no distribuye sus nuevas estimaciones por caso de uso ni por módulo. Según la responsable, el esfuerzo real total coincide con las 26,4 horas inicialmente previstas con agente. No se dispone de un desglose por servidor y cliente ni de un registro horario detallado. El coste real estimado se calcula como 26,4 × 25 = 660 €. La diferencia de 1 € respecto al coste publicado de 659 € se debe a la diferencia entre el importe histórico y el cálculo con las horas mostradas; no se modifica la referencia original. A igualdad de tarifa y horas previstas, no existe desviación de esfuerzo.
+| Desviación respecto al coste previsto publicado con agente | +1 € (+0,15 %, por redondeo histórico) |
 
 ##### Observaciones
 
-Se ha implementado el registro de realización de pruebas e incidencias clínicas opcionales mediante un servicio autenticado que comprueba la identidad del médico asignado, el estado de la cita y la coherencia de sus asociaciones. Se reutilizan las sesiones y los repositorios compartidos de citas, solicitudes y agendas. Las pruebas verifican la restauración ante fallos parciales y la concurrencia.
+Se ha implementado el registro de realización de pruebas e incidencias clínicas opcionales mediante un servicio autenticado y cliente Swing MVC. Se ha utilizado ChatGPT y Codex como asistencia, comprobando personalmente los recorridos gráficos. Los resultados y evidencias se recogen en [[Informes de pruebas]]. CU10 quedó integrado el 06/12/2026, dentro de la fecha prevista para la iteración 4.
 
-El cliente Swing utiliza el patrón MVC y el contrato compartido de CU10. Permite consultar las citas propias por fecha, seleccionar una cita, confirmar el registro, gestionar errores y actualizar el listado. Se han comprobado el descarte de respuestas obsoletas, la limpieza del formulario y el cierre de sesión.
+#### Seguimiento de CU09 — Crear y consultar informes e imágenes médicas
 
-He utilizado ChatGPT y Codex como asistencia para el análisis, diseño, implementación, pruebas y documentación. Los recorridos gráficos han sido comprobados personalmente. Los resultados y las evidencias se recogen en [[Informes de pruebas]].
-
-La integración utiliza una misma JVM y persistencia en memoria. Queda pendiente conectar los proveedores reales de identidad profesional y catálogo en la composición conjunta. También quedan pendientes la actualización del modelo general de Visual Paradigm, la comprobación mediante SonarQube, la confirmación de revisión independiente y el desglose del esfuerzo y coste por módulo.
-
-CU10 ha quedado integrado el 06/12/2026, coincidiendo con el día de finalización previsto con agente para la iteración 4. Esto no implica que la iteración completa haya finalizado: su cierre y la evaluación de la desviación temporal requieren completar e integrar los demás casos de uso previstos. La publicación de la release v0.4.0 no se da por realizada.
+- **Requisito funcional:** RF09 (Actor: Médico) — **Release objetivo:** v0.4.0.
+- **Esfuerzo inicial previsto:** 54,6 h sin agente (1.365 €) / 41,5 h con agente (1.038 €).
+- **Estado:** Integrado en `develop` (`GestionInformesImagenes`). Pendiente de incorporar su ficha detallada con pruebas, cobertura, issues/PRs y esfuerzo real.
 
 #### Seguimiento de CU08 — Consultar estado de solicitudes y agendas disponibles
 
@@ -848,22 +781,15 @@ CU10 ha quedado integrado el 06/12/2026, coincidiendo con el día de finalizaci�
 | Versión del cliente | 1.12.0-SNAPSHOT |
 | Versión de contratos | 0.6.0-SNAPSHOT |
 | Versión del padre | 0.1.0-SNAPSHOT |
-| Decisiones arquitectónicas | D-0012 y D-0013. Reutilización del mecanismo de sesiones de D-0014 |
+| Decisiones arquitectónicas | D-0012, D-0013 y reutilización de sesiones de D-0014 |
 | Issue original | [#15](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/15) |
 | Issue del servidor | [#116](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/116) |
 | Pull Request del servidor | [#120](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/120) |
 | Issue del cliente | [#117](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/117) |
 | Pull Request del cliente | [#121](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/121) |
-| Inicio real del servidor | 06/12/2026 |
-| Fin de implementación y verificación del servidor | 06/12/2026 |
-| Integración del servidor en develop | 06/12/2026, 22:46:41 (Europe/Madrid) |
-| Commit de fusión del servidor | `0a2dde0` |
-| Responsable de la fusión del servidor | Ana-NH |
-| Inicio real del cliente | 06/12/2026 |
-| Fin de implementación y verificación del cliente | 06/12/2026 |
-| Integración del cliente en develop | 06/12/2026, 22:46:59 (Europe/Madrid) |
-| Commit de fusión del cliente | `c3d5adc` |
-| Responsable de la fusión del cliente | Ana-NH |
+| Inicio real del servidor y cliente | 06/12/2026 |
+| Integración del servidor en develop | 06/12/2026, 22:46:41 (commit `0a2dde0`, fusionado por Ana-NH) |
+| Integración del cliente en develop | 06/12/2026, 22:46:59 (commit `c3d5adc`, fusionado por Ana-NH) |
 | Estado | Servidor y cliente implementados, verificados e integrados en develop |
 
 ##### Seguimiento de actividades
@@ -882,7 +808,7 @@ CU10 ha quedado integrado el 06/12/2026, coincidiendo con el día de finalizaci�
 | Informes de pruebas y evidencias en la Wiki | Actualizados | Actualizados |
 | Versionado Maven | Actualizado | Conservado |
 | Integración continua | Superada | Superada |
-| Verificación gráfica | No aplica como actividad independiente | MAN01 a MAN08 superados |
+| Verificación gráfica | No aplica | MAN01 a MAN08 superados |
 | Revisión humana independiente formal | Pendiente de confirmación | Pendiente de confirmación |
 | Integración en develop | Completada | Completada |
 
@@ -890,87 +816,97 @@ CU10 ha quedado integrado el 06/12/2026, coincidiendo con el día de finalizaci�
 
 | Indicador | Resultado | Cumplimiento |
 |---|---:|---|
-| Pruebas del servicio | 30/30 | Sí |
-| Pruebas del adaptador | 45/45 | Sí |
-| Pruebas de integración del servidor | 11/11 | Sí |
-| Total de pruebas específicas de la etapa servidor | 86/86 | Sí |
-| Pruebas específicas del módulo cliente | 184/184 | Sí |
-| Pruebas de integración cliente-servidor | 17/17 | Sí |
-| Total de pruebas específicas de la etapa cliente | 201/201 | Sí |
+| Pruebas específicas de la etapa servidor | 86/86 (30 servicio, 45 adaptador, 11 integración) | Sí |
+| Pruebas específicas de la etapa cliente | 201/201 (184 cliente, 17 integración) | Sí |
 | Total de ejecuciones específicas de CU08 | 287/287 | Sí |
-| Pruebas globales del módulo cliente | 1084/1084 | Sí |
-| Pruebas globales del módulo servidor | 1527/1527 | Sí |
-| Total de pruebas globales | 2611/2611 | Sí |
+| Pruebas globales | 2611/2611 (1084 cliente, 1527 servidor) | Sí |
 | Fallos, errores y pruebas omitidas | 0 | Sí |
-| Cobertura de líneas del servicio CU08 | 100 % | Sí |
-| Cobertura de ramas del servicio CU08 | 100 % | Sí |
-| Cobertura de líneas del adaptador CU08 | 100 % | Sí |
-| Cobertura de ramas del adaptador CU08 | 100 % | Sí |
-| Cobertura específica de líneas del cliente CU08 | 97,86 % | Sí |
-| Cobertura específica de ramas del cliente CU08 | 82,26 % | Sí |
-| Cobertura global de líneas del servidor | 95,54 % | Sí |
-| Cobertura global de ramas del servidor | 87,60 % | Sí |
-| Cobertura global de líneas del cliente | 93,88 % | Sí |
-| Cobertura global de ramas del cliente | 81,33 % | Sí |
+| Cobertura de líneas / ramas servicio y adaptador CU08 | 100 % / 100 % | Sí |
+| Cobertura específica de líneas / ramas del cliente CU08 | 97,86 % / 82,26 % | Sí |
+| Cobertura global de líneas / ramas del servidor | 95,54 % / 87,60 % | Sí |
+| Cobertura global de líneas / ramas del cliente | 93,88 % / 81,33 % | Sí |
 | Pruebas manuales del cliente | 8/8 | Sí |
-| Duplicación del servidor mediante PMD CPD | 0,00 % | Sin duplicaciones detectadas |
-| Duplicación estimada del cliente mediante PMD CPD | 0,45 % | Una duplicación preexistente |
-| SonarQube | Pendiente de comprobación | Pendiente |
-
-Los resultados globales corresponden a las verificaciones realizadas en las ramas de trabajo antes de su fusión y no a una nueva ejecución sobre los commits de fusión. Las pruebas de integración cliente-servidor se contabilizan dentro del módulo servidor y no se suman nuevamente al total global.
-
-La cobertura específica del cliente corresponde a las tres clases principales del MVC, sin incluir las clases anidadas ni las clases compartidas con otros casos de uso.
-
-El análisis PMD CPD del cliente ha detectado una duplicación preexistente entre `VistaGestionIntegraciones` y `VistaGestionPacientes`, clases que no han sido modificadas durante el desarrollo del CU08. La ejecución de `cpd-check` ha finalizado con BUILD FAILURE debido a dicha duplicación. La comprobación oficial mediante SonarQube queda pendiente.
-
-##### Versionado e integración
-
-Durante el desarrollo del servidor se ha incrementado su versión de `1.5.0-SNAPSHOT` a `1.6.0-SNAPSHOT` y la del módulo de contratos de `0.5.0-SNAPSHOT` a `0.6.0-SNAPSHOT`.
-
-Tras incorporar los cambios de develop correspondientes al CU09, se han mantenido las versiones coincidentes de servidor y contratos. En el cliente se ha conservado la versión `1.12.0-SNAPSHOT`, evitando realizar un incremento adicional sin coordinación con el equipo.
-
-La verificación global del 06/12/2026 mediante `mvn clean verify`, utilizando Java 21 y Maven 3.9.16, ha finalizado con BUILD SUCCESS y 2611 pruebas superadas, sin fallos, errores ni omisiones.
-
-El servidor y el cliente se han integrado en develop mediante los PR #120 y #121, respectivamente. La fusión de ambos pull requests no acredita por sí sola la realización de una revisión humana independiente formal.
-
-La versión de los módulos Maven es independiente de la release del producto completo, manteniéndose `v0.4.0` como release objetivo de la iteración 4.
+| Duplicación mediante PMD CPD (servidor / cliente) | 0,00 % / 0,45 % *(duplicación preexistente)* | Pendiente SonarQube |
 
 ##### Seguimiento del esfuerzo y coste
 
 | Campo | Resultado |
 |---|---|
-| Esfuerzo inicial previsto de CU08 sin agente | 27 h |
-| Esfuerzo inicial previsto de CU08 con agente | 21,7 h |
-| Coste inicial publicado sin agente | 675 € |
-| Coste inicial publicado con agente | 542 € |
-| Esfuerzo real aproximado del servidor | 1 h |
-| Esfuerzo real aproximado del cliente | 2 h |
-| Esfuerzo real total aproximado de CU08 | 3 h |
-| Coste real estimado del servidor | 25 € |
-| Coste real estimado del cliente | 50 € |
-| Coste real total estimado de CU08 | 75 € |
-| Coste unitario | 25 €/h |
+| Esfuerzo inicial previsto de CU08 sin agente | 27,0 h (675 €) |
+| Esfuerzo inicial previsto de CU08 con agente | 21,7 h (542 €) |
+| Esfuerzo real aproximado del servidor | 1,0 h (25,00 €) |
+| Esfuerzo real aproximado del cliente | 2,0 h (50,00 €) |
+| Esfuerzo real total aproximado de CU08 | 3,0 h (75,00 €) |
 | Desviación respecto al esfuerzo previsto con agente | -18,7 h (-86,18 %) |
-| Desviación respecto al coste previsto con agente | -467 € (-86,16 %) |
-
-Las estimaciones individuales proceden de la planificación inicial y se conservan como referencia histórica. La replanificación agrupa los cuatro casos de uso de la iteración 4, sin establecer una distribución individual del esfuerzo por caso de uso ni por módulo.
-
-El esfuerzo real aproximado del CU08 ha sido de 3 horas, con un coste estimado de 75 €. Esto supone una reducción del esfuerzo del 86,18 % respecto a la previsión inicial con agente.
-
-Las estimaciones individuales proceden de la planificación inicial y se conservan como referencia histórica. La replanificación agrupa los cuatro casos de uso de la iteración 4, sin establecer una distribución individual del esfuerzo por caso de uso ni por módulo.
+| Desviación respecto al coste previsto con agente | -467,00 € (-86,16 %) |
 
 ##### Observaciones
 
-Se ha implementado la consulta del estado de las solicitudes de pruebas diagnósticas propias del médico autenticado y de los huecos disponibles de su agenda autorizada. Se han reutilizado los servicios, repositorios y mecanismos de autenticación existentes, evitando duplicar la lógica de negocio.
+Se ha implementado la consulta del estado de solicitudes propias del médico autenticado y de huecos disponibles de su agenda autorizada, con cliente Swing MVC asíncrono (`SwingWorker`) y ocho recorridos gráficos documentados. El análisis PMD CPD del cliente detectó una duplicación preexistente entre `VistaGestionIntegraciones` y `VistaGestionPacientes` ajena a CU08. Los resultados y evidencias se recogen en [[Informes de pruebas]]. Integrado el 06/12/2026 sin desviación temporal respecto a la fecha prevista de la iteración 4.
 
-El cliente se ha desarrollado mediante Java Swing y arquitectura MVC, reutilizando la autenticación y navegación común del CU00. Las consultas se realizan de forma asíncrona mediante SwingWorker, incorporando validación de fechas, gestión de errores, resultados vacíos y limpieza de la información al cambiar de sesión o abandonar la pantalla.
+#### Seguimiento de CU03 — Consultar su historial de pruebas realizadas
 
-Se han realizado ocho recorridos de demostración gráfica, documentados mediante diez capturas de pantalla.
+##### Datos generales
 
-Se ha utilizado ChatGPT como herramienta de asistencia durante el análisis, diseño, implementación, pruebas y documentación del caso de uso.
+| Campo | Resultado |
+|---|---|
+| Requisito funcional | RF03 |
+| Actor principal | Paciente |
+| Fase / iteración | Construcción / 4 |
+| Release objetivo | v0.4.0 |
+| Rama del servidor | `bugfix/CU03-refactor-servicio` |
+| Rama del cliente | `feature/CU03-cliente` |
+| Versión del servidor | 1.6.0-SNAPSHOT |
+| Versión del cliente | 1.12.0-SNAPSHOT |
+| Versión de contratos | 0.6.0-SNAPSHOT |
+| Versión del padre | 0.1.0-SNAPSHOT |
+| Decisiones arquitectónicas | D-009, D-0011, D-0012 y D-0013 |
+| Issue del servidor | [#122](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/122) |
+| Issue del cliente | [#123](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/123) |
+| Inicio real | 06/12/2026 |
+| Fin de implementación y verificación | 07/12/2026 |
+| Fecha de integración en develop | Pendiente de revisión independiente y fusión |
+| Estado | Implementado y verificado localmente; pendiente de revisión independiente y fusión |
 
-Los resultados y las evidencias se encuentran en la página [[Informes de pruebas]].
+##### Seguimiento de actividades
 
-La integración utiliza contratos compartidos y los servicios reales del servidor en una misma JVM. Queda pendiente conectar la fuente real de identidad profesional, actualizar el modelo compartido de Visual Paradigm, realizar la comprobación mediante SonarQube y confirmar la revisión humana independiente y el versionado con el equipo.
+| Actividad | Servidor | Cliente |
+|---|---|---|
+| Identificación de requisitos y análisis | Completados | Completados |
+| Diseño (diagramas PlantUML) | Completado | Completado (`CU03-diseno-cliente.puml`) |
+| Implementación | Completada | Completada |
+| Diseño e implementación de pruebas | Completados | Completados (`CU03-casos-prueba-cliente.md`) |
+| Pruebas de integración cliente-servidor | Superadas | Superadas (`HistorialPruebasCu03IntegracionTest`) |
+| Verificación y regresión (`mvn clean verify`) | Superadas | Superadas |
+| Demostración gráfica | No aplica | Implementada (`DemoHistorialPruebasCu03`) |
+| Actualización de Visual Paradigm | Pendiente | Pendiente |
+| Revisión humana independiente y fusión | Pendiente | Pendiente |
 
-El CU08 ha quedado integrado el 06/12/2026, coincidiendo con la fecha de finalización prevista con agente para la iteración 4. No se ha producido una desviación temporal respecto a dicha fecha para este caso de uso. Esto no implica que la iteración completa haya finalizado ni que se haya publicado la release v0.4.0.
+##### Resultados de calidad
+
+| Indicador | Resultado | Cumplimiento |
+|---|---:|---|
+| Verificación global (`mvn clean verify`) | BUILD SUCCESS (0 fallos, 0 errores, 0 omitidos) | Sí |
+| Cobertura de líneas del cliente CU03 (`VistaHistorialPruebasPaciente`) | 100 % (136/136) | Sí |
+| Cobertura de líneas del cliente CU03 (`ControladorHistorialPruebasPaciente`) | 93,59 % (73/78) | Sí |
+| Cobertura total de líneas del cliente CU03 | 97,66 % (209/214) | Sí |
+| Pruebas unitarias y navegación del cliente | Superadas (`VistaHistorialPruebasPacienteTest`, `ControladorHistorialPruebasPacienteTest`, `NavegadorHistorialPruebasPacienteTest`) | Sí |
+| Pruebas de integración cliente-servidor | Superadas (`HistorialPruebasCu03IntegracionTest`) | Sí |
+| SonarQube | Pendiente de comprobación | Pendiente |
+
+##### Seguimiento del esfuerzo y coste
+
+| Campo | Resultado |
+|---|---|
+| Esfuerzo inicial previsto de CU03 sin agente | 25,9 h (646 €) |
+| Esfuerzo inicial previsto de CU03 con agente | 20,5 h (511 €) |
+| Esfuerzo real total | Pendiente de registrar al cerrar los PRs |
+| Coste real estimado (25 €/h) | Pendiente de consolidar |
+
+##### Observaciones
+
+Se ha refactorizado el servicio de CU03 sustituyendo el mock por `GestionHistorialPruebasPacienteService` sobre `LecturaPruebasRealizadas`, aplicando D-009 (aislamiento de pruebas por paciente) y D-0013 (autorización en servidor mediante `IdentidadPaciente` en `HistorialPruebasPacienteAdaptador`).
+
+En el cliente se ha implementado la pantalla Swing MVC (`VistaHistorialPruebasPaciente` y `ControladorHistorialPruebasPaciente`) integrada en el área de `Rol.PACIENTE` de `NavegadorAplicacion` conviviendo con CU01 mediante `accionesPaciente`, con ejecución asíncrona en `SwingWorker` y control de concurrencia.
+
+Respecto a la replanificación del 30/11/2026 (fin previsto de la iteración 4 el 06/12/2026), la finalización de la implementación y verificación se produce el 07/12/2026 (+1 día de desviación). Los resultados detallados y evidencias se recogen en [[Informes de pruebas]]. Quedan pendientes la revisión humana independiente, la fusión en `develop`, la coordinación del versionado y la publicación de la release `v0.4.0`.
