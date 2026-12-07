@@ -180,6 +180,8 @@ de los módulos en cada ejecución relevante.
 | 04/12/2026 | Cliente | 1.7.0-SNAPSHOT | feature/CU13-cliente (bf9ec75) | 466 | 0 | 0 | 0 | 96,10 % | 85,28 % |
 | 04/12/2026 | Servidor | 1.1.0-SNAPSHOT | feature/CU13-cliente (bf9ec75) | 897 | 0 | 0 | 0 | 94,72 % | 88,66 % |
 | 05/12/2026 | Servidor | 1.4.0-SNAPSHOT | feature/CU07-servidor (9835331) | 1154 | 0 | 0 | 0 | 95,55 % | 89,10 % |
+| 05/12/2026 | Servidor | 1.3.0-SNAPSHOT | feature/CU15-servidor | 1042 | 0 | 0 | 0 | 95,37 % | 89,18 % |
+| 05/12/2026 | Cliente | 1.8.0-SNAPSHOT | feature/CU15-cliente | 595 | 0 | 0 | 0 | 94,97 % | 83,45 % |
 | 05/12/2026 | Cliente | 1.10.0-SNAPSHOT | feature/CU07-cliente (db4ddef) | 705 | 0 | 0 | 0 | 95,16 % | 84,00 % |
 | 05/12/2026 | Servidor | 1.4.0-SNAPSHOT | feature/CU07-cliente (db4ddef) | 1161 | 0 | 0 | 0 | 95,55 % | 89,10 % |
 | 05/12/2026 | Cliente | 1.10.0-SNAPSHOT | feature/CU10-servidor (3713ec3) | 705 | 0 | 0 | 0 | 95,16 % | 84,00 % |
@@ -1926,6 +1928,142 @@ El diseño, la trazabilidad y los resultados detallados se encuentran registrado
 
 Los resultados de cobertura y duplicación corresponden a las ramas de trabajo de CU07 en el momento de su verificación local.
 
+### 5.17. Evidencias globales del 05/12/2026 — CU15 Servidor y cliente
+
+**Rama del servidor:** `feature/CU15-servidor`.
+
+**Commit de referencia del servidor:** `f98a25b`.
+
+**Rama del cliente:** `feature/CU15-cliente`.
+
+**Commit de documentación de pruebas del cliente:** `49510e5`.
+
+**Commit de actualización de versión del cliente:** `e7b449b`.
+
+**Versión del cliente durante la medición:** 1.8.0-SNAPSHOT.
+
+**Versión final del cliente:** 1.9.0-SNAPSHOT.
+
+**Versión del servidor:** 1.3.0-SNAPSHOT.
+
+**Versión de contratos:** 0.3.0-SNAPSHOT.
+
+**Release objetivo:** v0.3.0.
+
+**Comando:** `mvn clean verify`.
+
+**Resultado:** BUILD SUCCESS.
+
+**Java:** 21.0.13.1 (Temurin).
+
+**Maven:** 3.9.16.
+
+#### Surefire — Etapa del servidor
+
+| Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|---:|
+| Cliente | 525 | 525 | 0 | 0 | 0 |
+| Servidor | 1042 | 1042 | 0 | 0 | 0 |
+| **Total** | **1567** | **1567** | **0** | **0** | **0** |
+
+#### Surefire — Etapa del cliente
+
+| Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|---:|
+| Cliente | 595 | 595 | 0 | 0 | 0 |
+| Servidor | 1048 | 1048 | 0 | 0 | 0 |
+| **Total** | **1643** | **1643** | **0** | **0** | **0** |
+
+#### Resumen de ejecución
+
+- Casos de prueba diseñados para el servidor CU15: 34.
+- Ejecuciones específicas del servidor CU15, incluyendo pruebas parametrizadas: 38.
+- Nuevas pruebas específicas del módulo cliente CU15: 70.
+- Nuevas pruebas de integración cliente-servidor: 6.
+- Total de nuevas ejecuciones de la etapa cliente: 76.
+- Total de pruebas automatizadas asociadas a CU15: 114.
+- Total de pruebas globales ejecutadas y superadas al finalizar el cliente: 1643.
+- Fallos, errores y omitidas: 0.
+- Comprobaciones de la demostración gráfica superadas: 11/11.
+
+Las seis pruebas de integración cliente-servidor se ejecutan dentro del módulo servidor y están incluidas en sus 1048 ejecuciones.
+
+#### Cobertura global del servidor — 05/12/2026
+
+**Evidencia JaCoCo — Servidor:**
+
+<img width="1367" height="423" alt="Captura de pantalla 2026-12-05 115614" src="https://github.com/user-attachments/assets/dafed730-263d-49fe-ad1d-489e01993c6d" />
+
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---|
+| Líneas | 1173/1230 | 95,37 % | 75 % | Sí |
+| Ramas | 511/573 | 89,18 % | 65 % | Sí |
+
+Los resultados corresponden a la etapa de implementación del servidor CU15.
+
+#### Cobertura global del cliente — 05/12/2026
+
+**Evidencia JaCoCo — Cliente:**
+
+<img width="1372" height="332" alt="Captura de pantalla 2026-12-05 141503" src="https://github.com/user-attachments/assets/9f1b9857-4e96-43ab-ba89-f8366368eb9e" />
+
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---|
+| Líneas | 3094/3258 | 94,97 % | 75 % | Sí |
+| Ramas | 948/1136 | 83,45 % | 65 % | Sí |
+
+Ambos módulos superan los mínimos establecidos del 75 % de cobertura de líneas y del 65 % de cobertura de ramas, así como el objetivo adicional de cobertura de líneas superior al 80 %, en sus respectivas mediciones.
+
+#### Análisis de duplicación de código
+
+Se ha realizado un análisis local mediante Maven PMD Plugin 3.26.0, utilizando un umbral de 100 tokens.
+
+**Comando utilizado:**
+
+    mvn org.apache.maven.plugins:maven-pmd-plugin:3.26.0:cpd
+
+| Ámbito | Líneas contabilizadas | Líneas duplicadas | Duplicación | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---|---|
+| Módulo cliente | 5263 | 38 | 0,72 % | < 3 % | Sí |
+| Clases específicas del cliente CU15 | 613 | 0 | 0,00 % | < 3 % | Sí |
+
+El único bloque duplicado detectado en el cliente corresponde a código preexistente de las clases `VistaGestionIntegraciones` y `VistaGestionPacientes`, con 112 tokens y dos ocurrencias de 19 líneas.
+
+No se han detectado bloques duplicados en las tres clases específicas del cliente CU15.
+
+La medición se ha realizado sobre código Java de producción mediante CPD y no constituye una medición de SonarQube.
+
+#### Observaciones
+
+Durante la generación de los informes de cobertura se detectó una incidencia local relacionada con la extensión de los archivos de ejecución de JaCoCo, generados como `jacoco.exe` en lugar de `jacoco.exec`.
+
+Los informes se recuperaron indicando explícitamente el fichero de datos de ejecución a JaCoCo. Posteriormente se verificaron los controles de cobertura configurados en Maven, obteniendo el resultado `All coverage checks have been met`.
+
+No se modificaron los controles de calidad del proyecto para obtener estos resultados.
+
+Las pruebas de integración utilizan los componentes reales del cliente y del servidor, con repositorios en memoria y simulación del proveedor externo SSO. La composición se realiza dentro de una misma JVM.
+
+Tras incrementar la versión del cliente a 1.9.0-SNAPSHOT se realizó una nueva verificación mediante `mvn clean verify`, con resultado BUILD SUCCESS.
+
+Los resultados de cobertura se conservan como evidencias históricas de las respectivas etapas de implementación de CU15.
+
+#### Integración en develop
+
+La implementación del servidor y del cliente se encuentra integrada en develop mediante los PR #97 y #100, respectivamente.
+
+Se dispone de evidencia de las verificaciones locales satisfactorias y de la fusión de ambos PR. No se acredita una ejecución satisfactoria de integración continua ni una aprobación formal independiente mediante las evidencias disponibles.
+
+#### Documentación y trazabilidad
+
+- [Diseño de pruebas del servidor CU15](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/CU15-casos-prueba.md).
+- [Diseño y resultados de pruebas del cliente CU15](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/CU15-casos-prueba-cliente.md).
+- [Issue del servidor #22](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/22).
+- [Issue del cliente #98](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/98).
+- [PR del servidor #97](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/97).
+- [PR del cliente #100](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/100).
+
 ## 6. Resumen de cobertura por caso de uso
 
 Los resultados se actualizarán conforme avance la
@@ -1944,7 +2082,7 @@ como responsables de cada caso de uso.
 | CU14 | 100 % | 98,53 % | 114/114 | 94,89 % | 84,91 % | 119/119 | Servidor integrado; cliente verificado en rama de trabajo; integración simulada 21/21; verificación global superada el 04/12/2026; pendiente de revisión y fusión del cliente |
 | CU13 | 96,72 % | 91,00 % | 102/102 | 96,39 % | 85,47 % | 49/49 | Servidor integrado (#91); cliente verificado (#93); 23 pruebas adicionales en servidor durante la etapa cliente (incluidas 5 de integración); 174 nuevas pruebas en total; revisión y fusión del cliente y comprobaciones manuales pendientes |
 | CU01 | 100 % (servicio y adaptador) | 100 % (servicio y adaptador) | 103/103 | — | — | — | Servidor verificado localmente en su rama; CI, revisión y fusión pendientes; cliente pendiente. Véase [apartado 7.7](#77-cu01--consultar-y-gestionar-sus-citas-programadas) |
-| CU15 | — | — | — | — | — | — | Pendiente de verificar |
+| CU15 | 100 % | 93,75 % | 38/38 | 97,94 % | 89,58 % | 70/70 | Servidor y cliente integrados en develop (#97 y #100); integración cliente-servidor 6/6; 114 ejecuciones específicas superadas; 1643 pruebas globales superadas el 05/12/2026; 11/11 comprobaciones gráficas superadas; CI no acreditada |
 | CU07 | 96,55 % | 93,85 % | 106/106 | 95,58 % | 89,19 % | 110/110 | Servidor y cliente integrados en develop (#101 y #103); integración cliente-servidor 7/7; 223 ejecuciones específicas superadas; 1866 pruebas globales superadas; MAN-01 superado; CI satisfactoria |
 | CU10 | 97,78 % | 94,23 % | 141/141 | 95,26 % | 85,63 % | 118/118 | Servidor integrado (#108); cliente verificado (#110), 5 pruebas adicionales de integración en servidor, 264 nuevas ejecuciones entre ambas etapas; MAN-01 a MAN-05 superados; CI satisfactoria; revisión y fusión del cliente pendientes |
 | CU09 | 92,20 % | 82,06 % | 114/114 | — | — | — | Servidor verificado y CI satisfactoria en PR #113 abierta; revisión y fusión pendientes; cliente CU09 pendiente. Véase [apartado 7.9](#79-cu09--crear-y-consultar-informes-e-im%C3%A1genes-m%C3%A9dicas) |
@@ -5570,6 +5708,9 @@ y su Pull Request correspondiente.
 | 04/12/2026 | Cliente | CU13: fallo de un refresco descartaba también el listado recuperado correctamente | Refrescos independientes, conservación de resultados y avisos específicos; pruebas de regresión | [#92](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/92) | [#93](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/93) | Corregido en `e388e78`; verificado, pendiente de fusión |
 | 04/12/2026 | Cliente | CU13: mensaje residual al cambiar el DNI | Limpiar mensaje, datos y selecciones; prueba de regresión | [#92](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/92) | [#93](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/93) | Corregido en `e388e78`; verificado, pendiente de fusión |
 | 04/12/2026 | Pruebas cliente | CU13: aserciones incompletas NAV-02 y NAV-03 | Verificar destinos de salida y compatibilidad de las diez composiciones anteriores | [#92](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/92) | [#93](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/93) | Corregido en `e865072`; pruebas superadas |
+| 05/12/2026 | Configuración | CU15: generación de archivos de ejecución JaCoCo con extensión `.exe` en lugar de `.exec` | Generar los informes indicando explícitamente el fichero de datos y recuperar la extensión esperada para verificar los controles configurados en Maven | #22 y #98 (referencias de desarrollo) | #97 y #100 | Verificación superada mediante solución local; causa pendiente de determinar |
+| 05/12/2026 | Cliente | CU15: visualización parcial de identificadores y fechas debido al ancho de algunas columnas de las tablas Swing | Documentar como mejora visual no bloqueante | Pendiente de registrar | — | Pendiente; sin impacto funcional en los escenarios comprobados |
+| 05/12/2026 | Cliente | Duplicación preexistente entre VistaGestionIntegraciones y VistaGestionPacientes detectada mediante CPD
 | 05/12/2026 | Servidor | CU10: comparación temporal en cambios de horario y fallos de proveedores | Comparar instantes, rechazar horas locales ambiguas o inexistentes y tratar fallos antes de escribir | [#107](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/107) | [#108](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/108) | Corregido y verificado; integrado |
 | 05/12/2026 | Cliente | CU10: fallo al abrir confirmación deja estado bloqueado | Liberar confirmación vigente y conservar borrador | [#109](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/109) | [#110](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/110) | Corregido en `f84130b`; verificado |
 | 05/12/2026 | Cliente | CU10: respuesta de consulta incoherente | Rechazar respuesta completa antes de presentarla | [#109](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/109) | [#110](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/110) | Corregido en `f84130b`; verificado |
@@ -6196,6 +6337,488 @@ La integración continua de ambas Pull Requests y la regresión posterior a su f
 
 Quedan pendientes la actualización definitiva del modelo compartido de Visual Paradigm, el registro del esfuerzo real y la finalización de los criterios documentales de cierre correspondientes.
 
+### 7.12. CU15 — Gestionar listas de espera, prioridades y huecos de agenda
+
+#### Implementación y verificación del servidor — 05/12/2026
+
+##### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Fecha de verificación | 05/12/2026 |
+| Requisito funcional | RF15 |
+| Actor principal | Administrativo |
+| Módulo | Servidor |
+| Versión del servidor | 1.3.0-SNAPSHOT |
+| Versión de contratos | 0.3.0-SNAPSHOT |
+| Release objetivo | v0.3.0 |
+| Fase | Construcción |
+| Iteración | 3 |
+| Tipo de actuación | Implementación de nueva funcionalidad |
+| Rama | `feature/CU15-servidor` |
+| Contrato | `GestionListasEspera` |
+| Clases bajo prueba | `ServicioListasEspera`, `GestionListasEsperaAdaptador`, `ServicioSesiones` y `RepositorioSolicitudesEnMemoria` |
+| Clases de pruebas | `ServicioListasEsperaTest` y `GestionListasEsperaCu15IntegracionTest` |
+| Commit de referencia | `f98a25b` |
+| Issue | [#22](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/22) |
+| Pull Request | [#97](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/97) |
+| Integración continua | No acreditada |
+| Estado | Implementado, verificado e integrado en develop |
+
+##### Objetivo
+
+Verificar el funcionamiento de la implementación real del servicio de gestión de listas de espera, prioridades y huecos de agenda, garantizando el cumplimiento del requisito funcional RF15.
+
+Se pretende comprobar que el administrativo puede:
+
+- Consultar las solicitudes pendientes de citación.
+- Visualizar las solicitudes ordenadas por prioridad y, a igualdad de prioridad, por antigüedad.
+- Modificar la prioridad de una solicitud pendiente.
+- Consultar los huecos disponibles de la agenda de un médico para una fecha determinada.
+- Asignar un hueco disponible a una solicitud pendiente.
+- Comprobar la actualización de la lista de espera tras la asignación de una cita.
+
+También se verifica el control de acceso administrativo, la conservación de los datos ante operaciones incorrectas y la integración con CU13.
+
+##### Diseño de pruebas
+
+El diseño del servidor se encuentra en:
+
+`docs/diagramas/CU15-diseno-servidor.puml`
+
+El diseño de pruebas y su trazabilidad se encuentran en:
+
+`docs/pruebas/CU15-casos-prueba.md`
+
+Se han utilizado las siguientes técnicas:
+
+- Clases de equivalencia.
+- Análisis de valores límite.
+- Each-use.
+- Pairwise.
+- Escenarios normales y alternativos.
+- Conjetura de errores.
+- Pruebas de seguridad y autorización.
+- Pruebas de integración.
+- Pruebas de regresión.
+- Cobertura de líneas y ramas.
+
+Se han diseñado 34 casos de prueba, identificados desde CP-01 hasta CP-34, que se corresponden con 38 ejecuciones JUnit al considerar las pruebas parametrizadas.
+
+##### Clases de equivalencia
+
+| Parámetro | Clases válidas | Clases inválidas |
+|---|---|---|
+| Prioridad | URGENTE, PREFERENTE, ORDINARIO | Nula |
+| Identificador de solicitud | Existente y pendiente | Nulo, vacío, inexistente, no pendiente |
+| Sesión | Administrativa vigente | Ausente, expirada, revocada, otro rol |
+| Hueco | Disponible | Ocupado, inexistente |
+| Lista de espera | Vacía, una solicitud, varias solicitudes | Fallo del repositorio |
+
+##### Análisis de valores límite
+
+Se han comprobado listas con cero, uno y varios elementos, identificadores vacíos o en blanco y solicitudes con fechas iguales o consecutivas.
+
+No se establece una capacidad máxima de la lista de espera, puesto que el requisito funcional no define dicho límite.
+
+##### Each-use y Pairwise
+
+Se ha aplicado Each-use para comprobar las clases de equivalencia identificadas.
+
+Para el cambio de prioridad se han combinado el estado de la solicitud y la prioridad solicitada mediante la siguiente matriz Pairwise:
+
+| Estado de solicitud | URGENTE | PREFERENTE | ORDINARIO | Nula |
+|---|---|---|---|---|
+| Pendiente | CP-06 | CP-07 | CP-08 | CP-09 |
+| No pendiente | CP-10 | CP-11 | CP-12 | CP-13 |
+| Inexistente | CP-14 | CP-15 | CP-16 | CP-17 |
+
+Se han cubierto las 12 combinaciones de la matriz.
+
+Las comprobaciones de autorización y vigencia de la sesión se realizan separadamente en el adaptador.
+
+##### Trazabilidad de las pruebas
+
+| Casos de prueba | Operación o componente | Clase de pruebas |
+|---|---|---|
+| CP-01 a CP-05 | Consulta y ordenación de solicitudes pendientes | `ServicioListasEsperaTest` |
+| CP-06 a CP-17 | Cambio de prioridad y combinaciones Pairwise | `ServicioListasEsperaTest` |
+| CP-18 y CP-19 | Validación de identificadores | `ServicioListasEsperaTest` |
+| CP-20 y CP-21 | Consulta de huecos disponibles | `GestionListasEsperaCu15IntegracionTest` |
+| CP-22 a CP-24 | Asignación de huecos y conservación de datos | `GestionListasEsperaCu15IntegracionTest` |
+| CP-25 a CP-29 | Autorización y control de sesiones | `GestionListasEsperaCu15IntegracionTest` |
+| CP-30 | Fallo del repositorio | `ServicioListasEsperaTest` |
+| CP-31 | Reordenación tras modificar la prioridad | `ServicioListasEsperaTest` |
+| CP-32 | Cancelación de cita mediante CU13 y retorno a la lista | `GestionListasEsperaCu15IntegracionTest` |
+| CP-33 | Solicitudes con igual prioridad y fecha | `ServicioListasEsperaTest` |
+| CP-34 | Respuesta nula del repositorio | `ServicioListasEsperaTest` |
+
+##### Resultados de ejecución
+
+| Indicador | Resultado |
+|---|---:|
+| Casos de prueba diseñados | 34 |
+| Ejecuciones JUnit específicas | 38 |
+| Pruebas superadas | 38 |
+| Fallos | 0 |
+| Errores | 0 |
+| Omitidas | 0 |
+| Pruebas globales del servidor | 1042 |
+| Pruebas globales del cliente | 525 |
+| Total de pruebas globales | 1567 |
+| Resultado de Maven | BUILD SUCCESS |
+
+##### Cobertura del servidor CU15
+
+La cobertura específica se ha calculado a partir de las dos clases principales responsables del caso de uso: el servicio y el adaptador.
+
+| Clase | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
+|---|---:|---:|---:|---:|
+| ServicioListasEspera | 27/27 | 100 % | 12/12 | 100 % |
+| GestionListasEsperaAdaptador | 37/37 | 100 % | 3/4 | 75 % |
+| **Total CU15 servidor** | **64/64** | **100 %** | **15/16** | **93,75 %** |
+
+**Evidencia JaCoCo — ServicioListasEspera:**
+
+<!-- INSERTAR CAPTURA SERVICIO -->
+
+**Evidencia JaCoCo — GestionListasEsperaAdaptador:**
+
+<!-- INSERTAR CAPTURA ADAPTADOR -->
+
+##### Cumplimiento de los criterios de calidad del servidor
+
+| Criterio | Objetivo | Resultado | Cumplimiento |
+|---|---:|---:|---|
+| Pruebas superadas | 100 % | 38/38 | Sí |
+| Fallos | 0 | 0 | Sí |
+| Errores | 0 | 0 | Sí |
+| Omitidas | 0 | 0 | Sí |
+| Cobertura de líneas | 75 % | 100 % | Sí |
+| Cobertura de ramas | 65 % | 93,75 % | Sí |
+| Objetivo adicional de cobertura de líneas | > 80 % | 100 % | Sí |
+| Duplicación específica del servidor | < 3 % | No medida | Pendiente |
+| Verificación global | BUILD SUCCESS | BUILD SUCCESS | Sí |
+| Integración continua | Correcta | No acreditada | Pendiente de comprobación |
+
+##### Observaciones del servidor
+
+- Se ha implementado el servicio real de gestión de listas de espera.
+- La lista de espera se obtiene a partir de las solicitudes pendientes de citación, evitando mantener información duplicada.
+- La ordenación se realiza por prioridad y antigüedad.
+- Se ha utilizado la inyección de dependencias mediante el constructor.
+- Se reutilizan las operaciones de gestión de citas de CU13 para consultar y asignar huecos.
+- Se comprueba la autorización administrativa en las cuatro operaciones del adaptador.
+- Se verifica que las operaciones rechazadas no alteran los datos.
+- Se han conservado las pruebas de regresión existentes.
+- El diseño de pruebas se ha documentado antes de implementar las pruebas JUnit.
+- Se ha utilizado Codex como herramienta de asistencia al desarrollo.
+- El servidor se encuentra integrado en develop mediante el PR #97.
+
+#### Implementación y verificación del cliente — 05/12/2026
+
+##### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Fecha de verificación | 05/12/2026 |
+| Requisito funcional | RF15 |
+| Actor principal | Administrativo |
+| Módulo | Cliente |
+| Versión durante la medición | 1.8.0-SNAPSHOT |
+| Versión final del cliente | 1.9.0-SNAPSHOT |
+| Versión del servidor | 1.3.0-SNAPSHOT |
+| Versión de contratos | 0.3.0-SNAPSHOT |
+| Release objetivo | v0.3.0 |
+| Fase | Construcción |
+| Iteración | 3 |
+| Tipo de actuación | Implementación del cliente Swing |
+| Rama | `feature/CU15-cliente` |
+| Clases principales bajo prueba | `VistaGestionListasEspera`, `ControladorGestionListasEspera` y `EstadoGestionListasEspera` |
+| Componentes compartidos | `AplicacionCliente`, `ControladorAutenticacion` y `NavegadorAplicacion` |
+| Dependencia externa simulada | Proveedor SSO |
+| Commit de implementación | `9f81c94` |
+| Commit de pruebas unitarias | `761f5a6` |
+| Commit de integración | `5e1bc9c` |
+| Commit de documentación de pruebas | `49510e5` |
+| Commit final de versionado | `e7b449b` |
+| Issue | [#98](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/98) |
+| Pull Request | [#100](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/100) |
+| Integración continua | No acreditada |
+| Estado | Implementado, verificado e integrado en develop |
+
+##### Objetivo
+
+Verificar que el administrativo autenticado puede gestionar las listas de espera, modificar prioridades, consultar huecos disponibles y asignar citas mediante la interfaz gráfica Swing.
+
+Se pretende garantizar la correcta comunicación con el servidor mediante el contrato compartido `GestionListasEspera`, la validación de las entradas, la presentación de los resultados y mensajes de error, la actualización de las tablas y la navegación segura.
+
+También se comprueba que las operaciones asíncronas no bloquean la interfaz gráfica y que las respuestas correspondientes a sesiones o contextos anteriores no modifican indebidamente la vista actual.
+
+##### Diseño de pruebas del cliente
+
+El diseño del cliente se encuentra en:
+
+`docs/diagramas/CU15-diseno-cliente.puml`
+
+El diseño de pruebas, su trazabilidad y los resultados se encuentran en:
+
+`docs/pruebas/CU15-casos-prueba-cliente.md`
+
+Se han diseñado 76 casos de prueba correspondientes a:
+
+- 70 pruebas específicas del módulo cliente.
+- 6 pruebas de integración cliente-servidor.
+
+Se han utilizado las siguientes técnicas:
+
+- Clases de equivalencia.
+- Análisis de valores límite.
+- Each-use.
+- Pairwise.
+- Escenarios normales y alternativos.
+- Conjetura de errores.
+- Pruebas de navegación y autorización.
+- Pruebas de concurrencia y operaciones asíncronas.
+- Pruebas de integración y regresión.
+- Cobertura de líneas y ramas.
+
+##### Cobertura combinatoria Pairwise
+
+| Matriz | Parejas cubiertas | Resultado |
+|---|---:|---|
+| Identificador de médico y fecha | 4/4 | Completa |
+| Operación de escritura, resultado y estado del panel | 20/20 | Completa |
+| Recarga de datos tras la asignación | 4/4 | Completa |
+
+Las combinaciones Pairwise complementan las comprobaciones individuales de las clases de equivalencia mediante Each-use.
+
+##### Resultados de las pruebas del cliente
+
+| Clase de pruebas | Ejecuciones | Superadas |
+|---|---:|---:|
+| ControladorGestionListasEsperaTest | 53 | 53 |
+| AplicacionClienteGestionListasEsperaTest | 6 | 6 |
+| AutenticacionGestionListasEsperaTest | 3 | 3 |
+| VistaGestionListasEsperaTest | 5 | 5 |
+| EstadoGestionListasEsperaTest | 3 | 3 |
+| **Total** | **70** | **70** |
+
+No se han producido fallos, errores ni pruebas omitidas.
+
+##### Pruebas de integración cliente-servidor
+
+Las pruebas de integración se encuentran implementadas en:
+
+`GestionListasEsperaClienteCu15IntegracionTest`
+
+Se utilizan los componentes reales del cliente y del servidor, conectados mediante el contrato compartido, con repositorios en memoria y simulación del proveedor externo SSO.
+
+La composición se realiza dentro de una misma JVM, sin comunicación entre procesos independientes.
+
+Se comprueban las operaciones de consulta, modificación de prioridad, asignación de huecos, actualización de solicitudes, autorización y regresión con los servicios existentes.
+
+| Indicador | Resultado |
+|---|---:|
+| Casos de integración diseñados | 6 |
+| Casos ejecutados | 6 |
+| Casos superados | 6 |
+| Fallos | 0 |
+| Errores | 0 |
+| Omitidas | 0 |
+
+Las pruebas IT-01 a IT-06 se encuentran documentadas en `CU15-casos-prueba-cliente.md`.
+
+Estas seis ejecuciones se contabilizan dentro del módulo servidor.
+
+##### Resultados globales tras implementar el cliente
+
+| Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|---:|
+| Cliente | 595 | 595 | 0 | 0 | 0 |
+| Servidor | 1048 | 1048 | 0 | 0 | 0 |
+| **Total** | **1643** | **1643** | **0** | **0** | **0** |
+
+El comando `mvn clean verify` ha finalizado con BUILD SUCCESS.
+
+##### Cobertura específica del cliente CU15
+
+La cobertura se ha calculado conjuntamente para el controlador, la vista y el modelo de estado, incluyendo sus clases anidadas.
+
+| Indicador | Elementos cubiertos | Cobertura |
+|---|---:|---:|
+| Líneas | 380/388 | 97,94 % |
+| Ramas | 129/144 | 89,58 % |
+
+Cobertura por componente:
+
+| Componente | Cobertura de líneas | Cobertura de ramas |
+|---|---:|---:|
+| ControladorGestionListasEspera y clases anidadas | 97,18 % | 87,93 % |
+| VistaGestionListasEspera y clases anidadas | 98,76 % | 96,43 % |
+| EstadoGestionListasEspera y clases anidadas | 100 % | No aplica |
+| **Total CU15 cliente** | **97,94 %** | **89,58 %** |
+
+**Evidencia JaCoCo — ControladorGestionListasEspera:**
+
+<img width="1353" height="892" alt="Captura de pantalla 2026-12-05 141615" src="https://github.com/user-attachments/assets/357c0e17-304e-4915-bd15-a3ee41295630" />
+
+
+**Evidencia JaCoCo — VistaGestionListasEspera:**
+
+<img width="1362" height="895" alt="Captura de pantalla 2026-12-05 141710" src="https://github.com/user-attachments/assets/44f89a7b-f971-48b1-8432-600500bfe74c" />
+
+**Evidencia JaCoCo — EstadoGestionListasEspera:**
+
+<img width="1377" height="393" alt="Captura de pantalla 2026-12-05 141729" src="https://github.com/user-attachments/assets/91895d87-8412-4837-b779-309f2ff28b45" />
+
+##### Análisis de duplicación de código
+
+Se ha realizado un análisis local mediante Maven PMD Plugin 3.26.0 y CPD, con un umbral de 100 tokens.
+
+| Ámbito | Líneas contabilizadas | Líneas duplicadas | Duplicación |
+|---|---:|---:|---:|
+| Módulo cliente | 5263 | 38 | 0,72 % |
+| Clases específicas del cliente CU15 | 613 | 0 | 0,00 % |
+
+La duplicación detectada en el módulo cliente corresponde a código preexistente ajeno al CU15.
+
+No se han detectado bloques duplicados en las tres clases principales del cliente CU15.
+
+Los resultados cumplen el objetivo de duplicación inferior al 3 % según la métrica local utilizada. La comprobación oficial mediante SonarQube permanece pendiente.
+
+##### Cumplimiento de los criterios de calidad del cliente
+
+| Criterio | Objetivo | Resultado | Cumplimiento |
+|---|---|---|---|
+| Nuevas pruebas superadas | 100 % | 76/76 | Sí |
+| Fallos | 0 | 0 | Sí |
+| Errores | 0 | 0 | Sí |
+| Omitidas | 0 | 0 | Sí |
+| Cobertura de líneas | 75 % | 97,94 % | Sí |
+| Cobertura de ramas | 65 % | 89,58 % | Sí |
+| Objetivo adicional de cobertura de líneas | > 80 % | 97,94 % | Sí |
+| Duplicación global del cliente | < 3 % | 0,72 % | Sí |
+| Duplicación específica del cliente CU15 | < 3 % | 0,00 % | Sí |
+| Integración cliente-servidor | 100 % | 6/6 | Sí |
+| Verificación gráfica | 100 % | 11/11 | Sí |
+| Verificación global | BUILD SUCCESS | BUILD SUCCESS | Sí |
+| Revisión humana independiente | Realizada | No acreditada | Pendiente de confirmación |
+| Integración continua | Correcta | No acreditada | Pendiente de comprobación |
+
+##### Verificación gráfica
+
+Se ha implementado el lanzador de demostración:
+
+`DemoGestionListasEsperaCu15`
+
+El lanzador permite ejecutar la aplicación Swing en un entorno controlado de pruebas, utilizando datos ficticios y los componentes reales del servidor y del cliente.
+
+Se han realizado las siguientes comprobaciones manuales:
+
+| Comprobación | Resultado |
+|---|---|
+| Autenticación con un usuario administrativo | Superada |
+| Acceso a CU15 desde el área administrativa | Superada |
+| Visualización y ordenación de la lista de espera | Superada |
+| Cambio de prioridad y reordenación de solicitudes | Superada |
+| Rechazo de una fecha inexistente | Superada |
+| Consulta de huecos con médico y fecha válidos | Superada |
+| Rechazo de una operación con datos no válidos | Superada |
+| Actualización y recuperación de los datos de las tablas | Superada |
+| Asignación de cita y actualización de solicitud y hueco | Superada |
+| Regreso al área administrativa | Superada |
+| Cierre de sesión | Superada |
+| **Total** | **11/11** |
+
+**Evidencia gráfica — Acceso al área administrativa:**
+
+<img width="862" height="928" alt="Captura de pantalla 2026-12-05 140600" src="https://github.com/user-attachments/assets/e1019476-2d4f-490f-a6df-c5a79f9beeb4" />
+
+**Evidencia gráfica — Consulta de la lista de espera:**
+
+<img width="856" height="918" alt="Captura de pantalla 2026-12-05 140654" src="https://github.com/user-attachments/assets/84877e10-f18e-4947-81cc-cd09e5919b73" />
+
+**Evidencia gráfica — Cambio de prioridad:**
+
+<img width="862" height="923" alt="Captura de pantalla 2026-12-05 140754" src="https://github.com/user-attachments/assets/0b62e15d-9ae1-4ba3-93fa-13d82d86caf5" />
+
+**Evidencia gráfica — Validación de fecha:**
+
+<img width="860" height="917" alt="Captura de pantalla 2026-12-05 140850" src="https://github.com/user-attachments/assets/65c90982-fb42-4bd6-90df-918c5c7e3df8" />
+
+**Evidencia gráfica — Consulta de huecos disponibles:**
+
+<img width="862" height="928" alt="Captura de pantalla 2026-12-05 140922" src="https://github.com/user-attachments/assets/5b6361df-744c-47c0-9a72-31c5bc2a2828" />
+
+**Evidencia gráfica — Rechazo de una asignación incorrecta:**
+
+<img width="861" height="921" alt="Captura de pantalla 2026-12-05 140957" src="https://github.com/user-attachments/assets/dbf2aded-ed53-4597-bac2-b9dd14d7368f" />
+
+**Evidencia gráfica — Recuperación de los listados tras el rechazo de la operación:**
+
+<img width="857" height="917" alt="Captura de pantalla 2026-12-05 141032" src="https://github.com/user-attachments/assets/42a0714d-a53c-4826-868c-e4ca1783ca48" />
+
+**Evidencia gráfica — Asignación satisfactoria de cita:**
+
+<img width="860" height="927" alt="Captura de pantalla 2026-12-05 141059" src="https://github.com/user-attachments/assets/9ca3dcc3-30fd-4e6f-951a-a57077b6c196" />
+
+**Evidencia gráfica — Cierre de sesión:**
+
+<img width="862" height="923" alt="Captura de pantalla 2026-12-05 141130" src="https://github.com/user-attachments/assets/9516eb0b-dcce-4c91-928a-e8ef2c1aa8a7" />
+
+El lanzador de demostración se encuentra en el código de pruebas y queda fuera de los artefactos de producción.
+
+##### Defectos e incidencias
+
+Durante la verificación se detectó una incidencia local relacionada con la generación de los archivos de ejecución de JaCoCo con extensión `.exe` en lugar de `.exec`.
+
+Los informes se recuperaron utilizando explícitamente el fichero de datos generado y se verificaron posteriormente los controles de cobertura configurados en Maven.
+
+No se han modificado los umbrales de calidad ni la configuración del proyecto para obtener los resultados.
+
+No se han identificado defectos funcionales pendientes en los escenarios ejecutados. Durante la demostración se observó un detalle visual menor relacionado con el ancho de algunas columnas de las tablas, sin impedir la realización de las operaciones.
+
+##### Trazabilidad de commits del cliente
+
+- `9f81c94`: implementación del cliente Swing.
+- `761f5a6`: implementación de las pruebas unitarias.
+- `5e1bc9c`: pruebas de integración cliente-servidor y demostración gráfica.
+- `49510e5`: documentación de resultados de pruebas.
+- `e7b449b`: incremento de la versión del cliente a 1.9.0-SNAPSHOT.
+
+#### Documentación del diseño y las pruebas
+
+- [Diseño del servidor CU15](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/f98a25b/docs/diagramas/CU15-diseno-servidor.puml).
+- [Diseño de pruebas del servidor CU15](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/f98a25b/docs/pruebas/CU15-casos-prueba.md).
+- [Diseño del cliente CU15](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/e7b449b/docs/diagramas/CU15-diseno-cliente.puml).
+- [Diseño y resultados de pruebas del cliente CU15](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/49510e5/docs/pruebas/CU15-casos-prueba-cliente.md).
+
+#### Estado final del CU15
+
+El servidor y el cliente de CU15 se encuentran implementados, verificados e integrados en develop mediante los PR #97 y #100, respectivamente.
+
+| Indicador | Resultado |
+|---|---:|
+| Casos de prueba diseñados para el servidor | 34 |
+| Casos de prueba diseñados para la etapa cliente | 76 |
+| Total de casos de prueba automatizados diseñados | 110 |
+| Ejecuciones específicas del servidor | 38 |
+| Ejecuciones específicas del cliente | 70 |
+| Ejecuciones de integración cliente-servidor | 6 |
+| **Total de ejecuciones específicas superadas** | **114** |
+| Pruebas globales superadas | 1643 |
+| Comprobaciones gráficas superadas | 11/11 |
+| Fallos, errores y omitidas | 0 |
+
+Las coberturas globales y específicas superan los objetivos de calidad establecidos.
+
+El análisis local de duplicación del cliente también cumple el objetivo establecido.
+
+Los resultados corresponden a las verificaciones realizadas en las respectivas ramas de trabajo antes de su integración en develop.
+
+Quedan pendientes la actualización definitiva del modelo compartido de Visual Paradigm, el registro del esfuerzo y coste reales en la planificación, la comprobación oficial mediante SonarQube y la confirmación documental de la revisión humana independiente y de la integración continua.
+
 ## 9. Seguimiento de la calidad
 
 Los informes se actualizarán tras cada implementación,
@@ -6226,6 +6849,56 @@ El análisis CPD del servidor no ha detectado duplicaciones.
 En el cliente se ha identificado una duplicación preexistente
 ajena al CU08, con una duplicación estimada del 0,45 %,
 documentada en el informe de pruebas.
+
+**Actualización del 07/12/2026 — CU15:** servidor y cliente
+implementados, verificados e integrados en develop mediante
+las PR #97 y #100, respectivamente.
+
+Se han diseñado 110 casos de prueba automatizados y se han
+superado 114 ejecuciones específicas del CU15, incluyendo
+38 ejecuciones del servidor, 70 del cliente y 6 pruebas
+de integración cliente-servidor.
+
+La verificación global del 05/12/2026 ha finalizado con
+1643 pruebas superadas, sin fallos, errores ni omisiones.
+
+La cobertura específica del servidor alcanza el 100 %
+de líneas y el 93,75 % de ramas, considerando el servicio
+y el adaptador del CU15.
+
+La cobertura específica del cliente alcanza el 97,94 %
+de líneas y el 89,58 % de ramas, considerando la vista,
+el controlador, el modelo de estado y sus clases anidadas.
+
+Ambos módulos superan los objetivos de cobertura establecidos
+en el Plan de Gestión de la Calidad.
+
+Se han superado las 11 comprobaciones manuales de la
+demostración gráfica del cliente, documentadas mediante
+9 capturas de pantalla en el apartado 7.12.
+
+El análisis local mediante PMD CPD ha obtenido una duplicación
+global del módulo cliente del 0,72 % y una duplicación del
+0,00 % en las tres clases principales del cliente CU15.
+
+La duplicación detectada es preexistente y corresponde
+a clases ajenas al desarrollo del CU15.
+
+Durante la verificación se ha resuelto mediante una solución
+local la incidencia de generación de los archivos de
+ejecución de JaCoCo, sin modificar los controles de calidad
+configurados en el proyecto.
+
+Las versiones finales correspondientes al desarrollo del CU15
+son servidor 1.3.0-SNAPSHOT, cliente 1.9.0-SNAPSHOT y
+contratos 0.3.0-SNAPSHOT, dentro de la iteración 3 y con
+release objetivo v0.3.0.
+
+Quedan pendientes la actualización del modelo compartido
+de Visual Paradigm, el registro del esfuerzo y coste reales
+en la planificación, la comprobación oficial mediante
+SonarQube, la confirmación de la revisión humana independiente
+y la acreditación de la integración continua de ambos PR.
 
 La integración continua ha sido superada en ambas Pull Requests.
 El esfuerzo real aproximado ha sido de 3 horas, con un coste
