@@ -309,7 +309,7 @@ De esta manera, la replanificación permite adaptar el desarrollo a las circunst
 | It0 | Inicio | — | 28/09/26 | 02/10/26 | 28/09/26 | 02/10/26 | 40,0 | 40,0 | 1.000,00 | 1.000,00 | — | — | Completada |
 | It1 | Elaboración | CU00, CU12, CU17, CU06, CU20, CU14 | 01/12/26 | 02/12/26 | 01/12/26 | 04/12/26 *(último PR reg.)* | 343,8 *(60,0 pend.)* | 4,5 *(parcial)* | 8.595,00 | 112,50 *(parcial)* | `servidor 1.0.0-SNAPSHOT` / `cliente 1.6.0-SNAPSHOT` | v0.1.0 *(pendiente en `main`)* | En cierre (pendiente publicar release) |
 | It2 | Construcción | CU13, CU01 | 02/12/26 | 03/12/26 | 04/12/26 | Pendiente cierre | 63,9 | Pendiente | 1.597,50 | Pendiente | `servidor 1.2.0-SNAPSHOT` / `cliente 1.8.0-SNAPSHOT` | v0.2.0 *(pendiente en `main`)* | Implementado (pendiente cierre/release) |
-| It3 | Construcción | CU15, CU07 | 03/12/26 | 04/12/26 | 04/12/26 | Pendiente consolidar | 63,8 | Pendiente | 1.595,00 | Pendiente | `servidor 1.4.0-SNAPSHOT` / `cliente 1.10.0-SNAPSHOT` | v0.3.0 *(pendiente en `main`)* | Integrado en `develop` (pendiente fichas y release) |
+| It3 | Construcción | CU15, CU07 | 03/12/26 | 04/12/26 | 04/12/26 | 05/12/26 | 63,8 | Pendiente | 1.595,00 | Pendiente | `servidor 1.4.0-SNAPSHOT` / `cliente 1.10.0-SNAPSHOT` | v0.3.0 *(pendiente en `main`)* | Integrado en `develop` (pendiente consolidar esfuerzo, documentación y release) |
 | It4 | Construcción | CU10, CU09, CU08, CU03 | 04/12/26 | 06/12/26 | 05/12/26 | Pendiente PR CU03 | 98,1 | 29,4 *(parcial)* | 2.452,50 | 735,00 *(parcial)* | `servidor 1.6.0-SNAPSHOT` / `cliente 1.12.0-SNAPSHOT` | v0.4.0 *(pendiente en `main`)* | En curso (CU03 en revisión) |
 | It5 | Construcción | CU02, CU05, CU04 | 06/12/26 | 09/12/26 | — | Pendiente | 72,6 | — | 1.815,00 | — | — | v0.5.0 | Pendiente |
 | It6 | Construcción | CU18, CU19 | 09/12/26 | 10/12/26 | — | Pendiente | 63,8 | — | 1.595,00 | — | — | v0.6.0 | Pendiente |
@@ -806,9 +806,162 @@ Se incrementó la versión del servidor a `1.2.0-SNAPSHOT` (`529b0f2`) y la del 
 - **Inicio previsto con agente:** 03/12/2026.
 - **Fin previsto con agente:** 04/12/2026.
 - **Esfuerzo previsto de la iteración:** 82,2 h sin agente (2.055 €) / 63,8 h con agente (1.595 €).
-- **Estado:** Ambos casos de uso (`GestionListasEspera` y `GestionSeguimientoPeriodico`) se encuentran integrados en `develop`. Quedan pendientes de añadir sus fichas detalladas (pruebas, cobertura, fechas exactas de PR y esfuerzo real) y publicar la release `v0.3.0` en `main`.
+- **Estado:** Ambos casos de uso (`GestionListasEspera` y `GestionSeguimientoPeriodico`) se encuentran implementados, verificados e integrados en `develop`. La integración de la iteración finalizó el 05/12/2026, con una desviación temporal de un día respecto a la replanificación con agente. Quedan pendientes la consolidación del esfuerzo real, la ficha detallada de CU15, las tareas documentales restantes y la publicación de la release `v0.3.0` en `main`.
 
 ---
+
+#### Seguimiento de CU07 — Prescribir pruebas de seguimiento periódico
+
+##### Datos generales
+
+| Campo | Resultado |
+|---|---|
+| Requisito funcional | RF07 |
+| Actor principal | Médico |
+| Fase / iteración | Construcción / 3 |
+| Release objetivo | v0.3.0 |
+| Rama del servidor | `feature/CU07-servidor` |
+| Rama del cliente | `feature/CU07-cliente` |
+| Versión final del servidor | 1.4.0-SNAPSHOT |
+| Versión final del cliente | 1.10.0-SNAPSHOT |
+| Versión de contratos | 0.4.0-SNAPSHOT |
+| Versión del padre | 0.1.0-SNAPSHOT |
+| Decisiones arquitectónicas | D-0012 y D-0013 |
+| Issue original | [#14](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/14) |
+| Issue del servidor | [#99](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/99) |
+| Pull Request del servidor | [#101](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/101) |
+| Issue del cliente | [#102](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/102) |
+| Pull Request del cliente | [#103](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/103) |
+| Inicio previsto con agente | 03/12/2026 |
+| Fin previsto con agente | 04/12/2026 |
+| Inicio registrado del servidor | 05/12/2026 |
+| Fin de implementación y verificación del servidor | 05/12/2026 |
+| Integración del servidor en develop | 05/12/2026, 17:38:52 (Europe/Madrid) |
+| Commit de fusión del servidor | `bab1e09` |
+| Inicio registrado del cliente | 05/12/2026 |
+| Fin de implementación y verificación del cliente | 05/12/2026 |
+| Integración del cliente en develop | 05/12/2026, 20:19:22 (Europe/Madrid) |
+| Commit de fusión del cliente | `996627c` |
+| Responsable del desarrollo | Maria-2506 |
+| Responsable de ambas fusiones | LuciaVilloldo |
+| Estado | Servidor y cliente implementados, verificados e integrados en develop; cierre documental pendiente |
+
+##### Seguimiento de actividades
+
+| Actividad | Servidor | Cliente |
+|---|---|---|
+| Identificación de requisitos y análisis | Completados | Completados |
+| Diseño | Completado | Completado |
+| Implementación | Completada | Completada |
+| Diseño e implementación de pruebas | Completados | Completados |
+| Pruebas de integración | Superadas | Superadas |
+| Verificación y regresión | Superadas | Superadas |
+| Diagramas PlantUML | Elaborados | Elaborados |
+| Actualización de Visual Paradigm | Pendiente | Pendiente |
+| Documentación de pruebas | Completada | Completada |
+| Informes de pruebas y evidencias en la Wiki | En cierre | En cierre |
+| Versionado Maven | Completado | Completado |
+| Integración continua | Superada | Superada |
+| Verificación gráfica | No aplica de forma independiente | MAN-01 superado |
+| Revisión humana independiente formal | Pendiente de confirmación | Pendiente de confirmación |
+| Integración en develop | Completada | Completada |
+
+##### Resultados de calidad
+
+| Indicador | Resultado | Cumplimiento |
+|---|---:|---|
+| Casos de prueba diseñados del servidor | 58/58 | Sí |
+| Casos de prueba diseñados del cliente | 48/48, incluido MAN-01 | Sí |
+| Nuevas ejecuciones de la etapa servidor | 106/106 | Sí |
+| Nuevas ejecuciones de la etapa cliente | 117/117 (110 cliente y 7 integración) | Sí |
+| Total de ejecuciones automatizadas asociadas a CU07 | 223/223 | Sí |
+| Pruebas globales al finalizar el servidor | 1749/1749 | Sí |
+| Pruebas globales al finalizar el cliente | 1866/1866 (705 cliente y 1161 servidor) | Sí |
+| Fallos, errores y pruebas omitidas | 0 | Sí |
+| Cobertura específica de líneas del servidor CU07 | 96,55 % | Sí |
+| Cobertura específica de ramas del servidor CU07 | 93,85 % | Sí |
+| Cobertura específica de líneas del cliente CU07 | 95,58 % | Sí |
+| Cobertura específica de ramas del cliente CU07 | 89,19 % | Sí |
+| Cobertura global de líneas / ramas del servidor | 95,55 % / 89,10 % | Sí |
+| Cobertura global de líneas / ramas del cliente | 95,16 % / 84,00 % | Sí |
+| Pairwise servidor | 21/21 pares | Sí |
+| Pairwise cliente | 27/27 pares | Sí |
+| Pruebas manuales del cliente | 1/1 | Sí |
+| Duplicación mediante PMD CPD (servidor / cliente / global) | 0,00 % / 0,65 % / 0,40 % | Sí |
+| SonarQube | Pendiente de comprobación | Pendiente |
+
+##### Versionado e integración
+
+Se incrementó la versión del servidor de `1.3.0-SNAPSHOT` a `1.4.0-SNAPSHOT` y la del módulo contratos de `0.3.0-SNAPSHOT` a `0.4.0-SNAPSHOT`.
+
+Posteriormente, se incrementó la versión del cliente de `1.9.0-SNAPSHOT` a `1.10.0-SNAPSHOT`, actualizando también la dependencia del cliente en el POM del servidor y manteniendo su alcance `test`.
+
+La verificación final mediante `mvn clean verify -B`, utilizando Java 21.0.4 y Maven 3.9.16, terminó con BUILD SUCCESS.
+
+Las siguientes ejecuciones de integración continua finalizaron satisfactoriamente:
+
+- [CI #98 — Servidor CU07](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47540648062).
+- [CI #100 — Cliente CU07](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47552361207).
+- [CI #101 — Regresión posterior a la integración en develop](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47558915135).
+
+Ambas Pull Requests fueron fusionadas por LuciaVilloldo, integrante distinta de la responsable del desarrollo. No consta una aprobación formal registrada mediante el mecanismo de revisión de GitHub.
+
+##### Seguimiento del esfuerzo y coste
+
+| Campo | Resultado |
+|---|---|
+| Esfuerzo inicial previsto de CU07 sin agente | 43,1 h |
+| Esfuerzo inicial previsto de CU07 con agente | 33,9 h |
+| Coste inicial publicado sin agente | 1.078 € |
+| Coste inicial publicado con agente | 848 € |
+| Esfuerzo real del servidor | Pendiente de registrar |
+| Esfuerzo real del cliente | Pendiente de registrar |
+| Esfuerzo real total de CU07 | Pendiente de consolidar |
+| Coste real total de CU07 (25 €/h) | Pendiente de calcular |
+| Desviación respecto al esfuerzo previsto con agente | Pendiente de calcular |
+| Desviación respecto al coste previsto con agente | Pendiente de calcular |
+| Desviación temporal respecto al fin previsto | +1 día |
+
+##### Observaciones
+
+Se ha implementado el servicio real de prescripción de pruebas de seguimiento periódico, permitiendo al médico establecer un plan mediante la fecha inicial, el intervalo, la unidad de periodicidad y el número total de pruebas, junto con los datos clínicos de la solicitud.
+
+El servidor genera automáticamente las solicitudes correspondientes cuando se alcanzan las fechas previstas, utilizando un programador periódico y reutilizando los servicios y repositorios compartidos con CU06, CU13 y CU15.
+
+Se han incorporado mecanismos de validación, autorización médica, recuperación ante fallos e idempotencia de las ocurrencias de una misma prescripción.
+
+El cliente se ha desarrollado mediante Java 21, Swing, MVC, SOLID e inyección de dependencias, conforme a D-0012 y D-0013.
+
+Se han implementado `EstadoSeguimientoPeriodico`, `VistaSeguimientoPeriodico` y `ControladorSeguimientoPeriodico`, utilizando el contrato compartido `GestionSeguimientoPeriodico` y el adaptador `PrescripcionSeguimientoAdaptador`.
+
+La funcionalidad se encuentra integrada en la navegación común de CU00, restringida al rol médico y manteniendo la coexistencia con CU06. Las operaciones de registro se ejecutan de forma asíncrona mediante SwingWorker.
+
+Las pruebas de integración utilizan los componentes reales del cliente y del servidor en una misma JVM, con repositorios en memoria y dependencias externas controladas.
+
+Se han aplicado técnicas de clases de equivalencia, análisis de valores límite, Each-Use, Pairwise, concurrencia, integración y regresión.
+
+Durante la revisión de las pruebas se reforzaron las comprobaciones relacionadas con la concurrencia, autorización, recuperación ante fallos y ciclo de vida del programador periódico.
+
+La verificación final obtuvo 1866 pruebas globales superadas, sin fallos, errores ni omisiones. De ellas, 223 corresponden a las nuevas ejecuciones automatizadas de CU07.
+
+Se realizó la demostración gráfica MAN-01 con datos ficticios, comprobando el registro de una prescripción desde el área médica y la visualización de la solicitud generada automáticamente en la lista de espera de CU15.
+
+El análisis PMD CPD detectó únicamente un bloque de duplicación preexistente entre `VistaGestionIntegraciones` y `VistaGestionPacientes`, sin nuevos bloques asociados a CU07 dentro del alcance del análisis. Queda pendiente su comprobación mediante SonarQube.
+
+Se ha utilizado ChatGPT y Codex como herramientas de asistencia durante el desarrollo, las pruebas y la documentación, bajo supervisión humana.
+
+La documentación de diseño y pruebas se encuentra en:
+
+- `docs/diagramas/CU07-diseno-servidor.puml`
+- `docs/diagramas/CU07-diseno-cliente.puml`
+- `docs/pruebas/CU07-casos-prueba.md`
+- `docs/pruebas/CU07-casos-prueba-cliente.md`
+
+Los resultados detallados y las evidencias se recogen en [[Informes de pruebas]].
+
+Respecto a la replanificación del 30/11/2026, se registra una desviación temporal de un día, puesto que la finalización prevista de la iteración 3 era el 04/12/2026 y la integración definitiva de CU07 se produjo el 05/12/2026.
+
+Quedan pendientes la consolidación del esfuerzo y coste reales, la actualización del modelo compartido de Visual Paradigm, la finalización de las evidencias documentales, el cierre de las issues y la publicación de la release v0.3.0.
 
 ### 4.4. Iteración 4 — Construcción
 
