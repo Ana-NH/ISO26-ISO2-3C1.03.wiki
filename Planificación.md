@@ -858,10 +858,12 @@ CU10 ha quedado integrado el 06/12/2026, coincidiendo con el día de finalizaci�
 | Fin de implementación y verificación del servidor | 06/12/2026 |
 | Integración del servidor en develop | 06/12/2026, 22:46:41 (Europe/Madrid) |
 | Commit de fusión del servidor | `0a2dde0` |
+| Responsable de la fusión del servidor | Ana-NH |
 | Inicio real del cliente | 06/12/2026 |
 | Fin de implementación y verificación del cliente | 06/12/2026 |
 | Integración del cliente en develop | 06/12/2026, 22:46:59 (Europe/Madrid) |
 | Commit de fusión del cliente | `c3d5adc` |
+| Responsable de la fusión del cliente | Ana-NH |
 | Estado | Servidor y cliente implementados, verificados e integrados en develop |
 
 ##### Seguimiento de actividades
