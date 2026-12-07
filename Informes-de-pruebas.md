@@ -169,6 +169,8 @@ de los módulos en cada ejecución relevante.
 | 03/12/2026 | Servidor | 1.0.0-SNAPSHOT | feature/CU12-cliente | 683 | 0 | 0 | 0 | 91,40 % | 84,75 % |
 | 03/12/2026 | Cliente | 1.2.0-SNAPSHOT | feature/CU06-cliente | 257 | 0 | 0 | 0 | 96,91 % | 88,96 % |
 | 03/12/2026 | Servidor | 1.0.0-SNAPSHOT | feature/CU06-cliente | 718 | 0 | 0 | 0 | 91,78 % | 85,28 % |
+| 03/12/2026 | Cliente | 1.2.0-SNAPSHOT | feature/CU20-cliente | 298 | 0 | 0 | 0 | 95,95 % | 84,74 % |
+| 03/12/2026 | Servidor | 1.0.0-SNAPSHOT | feature/CU20-cliente | 743 | 0 | 0 | 0 | 92,40 % | 86,20 % |
 | 04/12/2026 | Cliente | 1.6.0-SNAPSHOT | feature/CU14-cliente | 417 | 0 | 0 | 0 | 95,75 % | 84,73 % |
 | 04/12/2026 | Servidor | 1.0.0-SNAPSHOT | feature/CU14-cliente | 772 | 0 | 0 | 0 | 92,60 % | 86,30 % |
 | 04/12/2026 | Cliente | 1.6.0-SNAPSHOT | feature/CU13-servidor | 417 | 0 | 0 | 0 | 95,74 % | 84,73 % |
@@ -789,6 +791,137 @@ el PR #87, fusionado el 03/12/2026.
 Se mantiene la versión 1.2.0-SNAPSHOT del cliente,
 pendiente de coordinación del versionado con el equipo.
 
+### 5.9. Evidencias globales del 03/12/2026 — CU20 Cliente
+
+**Rama:** `feature/CU20-cliente`.
+
+**Fase:** Elaboración.
+
+**Iteración:** 1.
+
+**Release objetivo:** v0.1.0.
+
+**Versión del cliente durante las pruebas:** 1.2.0-SNAPSHOT.
+
+**Versión del cliente entregada:** 1.5.0-SNAPSHOT.
+
+**Versión del servidor:** 1.0.0-SNAPSHOT.
+
+**Comando:** `mvn clean verify`.
+
+**Resultado:** BUILD SUCCESS.
+
+**Java:** 21.0.13.1 (Microsoft OpenJDK).
+
+**Maven:** 3.9.16.
+
+**Pull Request:** [#88](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/88).
+
+**Fecha de fusión:** 03/12/2026.
+
+#### Surefire — Cliente y servidor
+
+| Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|---:|
+| Cliente | 298 | 298 | 0 | 0 | 0 |
+| Servidor | 743 | 743 | 0 | 0 | 0 |
+| **Total** | **1041** | **1041** | **0** | **0** | **0** |
+
+#### JaCoCo — Cliente
+
+| Indicador | Cubiertas/Total | Cobertura | Mínimo | Cumple |
+|---|---:|---:|---:|---|
+| Líneas | 1562/1628 | 95,95 % | 75 % | Sí |
+| Ramas | 422/498 | 84,74 % | 65 % | Sí |
+
+#### JaCoCo — Servidor
+
+| Indicador | Cubiertas/Total | Cobertura | Mínimo | Cumple |
+|---|---:|---:|---:|---|
+| Líneas | 681/737 | 92,40 % | 75 % | Sí |
+| Ramas | 331/384 | 86,20 % | 65 % | Sí |
+
+#### JaCoCo — Contratos
+
+| Indicador | Cubiertas/Total | Cobertura |
+|---|---:|---:|
+| Líneas | 32/32 | 100 % |
+| Ramas | No aplicable | — |
+
+#### Cobertura global conjunta
+
+| Indicador | Cubiertas/Total | Cobertura | Objetivo | Cumple |
+|---|---:|---:|---:|---|
+| Líneas | 2275/2397 | 94,91 % | > 80 % | Sí |
+| Ramas | 753/882 | 85,37 % | 65 % | Sí |
+
+#### Resultados específicos del CU20
+
+| Tipo de prueba | Ejecutadas | Superadas |
+|---|---:|---:|
+| Pruebas preexistentes del servicio | 31 | 31 |
+| Pruebas del módulo cliente | 41 | 41 |
+| Pruebas del adaptador | 20 | 20 |
+| Pruebas de integración | 5 | 5 |
+| **Total CU20** | **97** | **97** |
+
+Se han implementado los 38 casos de prueba diseñados para
+la etapa cliente, dando lugar a 66 nuevas ejecuciones de
+pruebas, incluidas las variantes parametrizadas.
+
+#### Cumplimiento de los objetivos de calidad
+
+| Indicador | Objetivo | Resultado | Cumple |
+|---|---|---|---|
+| Compilación y verificación | BUILD SUCCESS | BUILD SUCCESS | Sí |
+| Fallos | 0 | 0 | Sí |
+| Errores | 0 | 0 | Sí |
+| Pruebas omitidas | 0 | 0 | Sí |
+| Cobertura global de líneas | > 80 % | 94,91 % | Sí |
+| Cobertura global de ramas | 65 % | 85,37 % | Sí |
+| Duplicación | < 3 % | No medida | Pendiente |
+| Integración continua | Superada | Pendiente de confirmar | Pendiente |
+
+#### Observaciones
+
+La verificación se realizó con Java 21 desde la raíz
+del proyecto multimódulo.
+
+La ejecución inicial de `mvn clean verify` finalizó
+correctamente, pero JaCoCo no generó los datos de ejecución
+necesarios para obtener los informes de cobertura.
+
+Se realizó una ejecución instrumentada adicional mediante
+el agente JaCoCo 0.8.16, sin modificar los POM ni reducir
+los controles de calidad establecidos.
+
+Los resultados de cobertura corresponden a la ejecución
+anterior al incremento de versión del cliente a
+1.5.0-SNAPSHOT.
+
+Tras actualizar la versión y sincronizar la rama con
+develop, se realizó una nueva verificación mediante
+`mvn clean verify`, con resultado BUILD SUCCESS.
+
+Las pruebas utilizan los servicios reales del servidor
+y dobles para las dependencias externas necesarias.
+No se realizan conexiones hospitalarias reales.
+
+La medición de duplicación permanece pendiente, en relación
+con la Issue #61.
+
+La implementación del cliente se encuentra registrada en
+la Issue #83 y en el PR #88, fusionado en develop el
+03/12/2026.
+
+#### Documentación y trazabilidad
+
+- [Diseño de pruebas del servidor CU20](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/CU20-casos-prueba.md).
+- [Diseño y resultados de pruebas del cliente CU20](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/CU20-casos-prueba-cliente.md).
+- [PR de refactorización del servidor #71](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/71).
+- [PR de corrección de integración #80](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/80).
+- [PR de implementación del cliente #88](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/88).
+
 ### 5.8. Evidencias globales del 04/12/2026 — CU13 Servidor
 
 **Rama:** `feature/CU13-servidor`
@@ -1082,8 +1215,6 @@ La revisión independiente y la fusión del PR #94 permanecen pendientes. El cli
 La cobertura específica de CU01 y sus limitaciones se recogen en el apartado 7.7.
 
 El control automático de ramas y el carácter bloqueante de los umbrales JaCoCo continúan pendientes de regularización.
-
-### 5.11. Evidencias globales del 04/12/2026 — CU01 Cliente
 
 ### 5.11. Evidencias globales del 04/12/2026 — CU01 Cliente
 
@@ -1560,7 +1691,7 @@ como responsables de cada caso de uso.
 | CU12 | 100 % | 100 % | 248/248 | 98,37 % | 95,10 % | 123/123 | Servidor integrado; cliente verificado en rama de trabajo; integración simulada 38/38; verificación global superada el 03/12/2026; pendiente de revisión y fusión del cliente |
 | CU17 | 98,70 % | 96,30 % | 29/29 | 98,85 % | 81,94 % | 16/16 | Servidor integrado; cliente verificado en rama de trabajo; integración simulada 2/2; pendiente de revisión y fusión del cliente |
 | CU06 | 90,24 % (servicio) | 88,89 % (servicio) | 52/52 | 97,86 % | 95,24 % | 65/65 | Servidor y cliente integrados en develop; integración simulada 13/13; verificación global superada el 03/12/2026 |
-| CU20 | — | — | — | — | — | — | Pendiente de verificar |
+| CU20 | 100 % | 100 % | 51/51 | 93,24 % | 75,97 % | 41/41 | Servidor y cliente integrados en develop; integración simulada 5/5; verificación global superada el 03/12/2026; PR #88 fusionado |
 | CU14 | 100 % | 98,53 % | 114/114 | 94,89 % | 84,91 % | 119/119 | Servidor integrado; cliente verificado en rama de trabajo; integración simulada 21/21; verificación global superada el 04/12/2026; pendiente de revisión y fusión del cliente |
 | CU13 | 96,72 % | 91,00 % | 102/102 | 96,39 % | 85,47 % | 49/49 | Servidor integrado (#91); cliente verificado (#93); 23 pruebas adicionales en servidor durante la etapa cliente (incluidas 5 de integración); 174 nuevas pruebas en total; revisión y fusión del cliente y comprobaciones manuales pendientes |
 | CU01 | 100 % (servicio y adaptador) | 100 % (servicio y adaptador) | 103/103 | — | — | — | Servidor verificado localmente en su rama; CI, revisión y fusión pendientes; cliente pendiente. Véase [apartado 7.7](#77-cu01--consultar-y-gestionar-sus-citas-programadas) |
@@ -3078,6 +3209,480 @@ manuales no confirmadas individualmente y la
 finalización de los criterios documentales
 correspondientes.
 
+### 7.4.1. CU20 — Integrar el sistema con otros sistemas hospitalarios
+
+#### Datos generales
+
+| Campo | Resultado |
+|---|---|
+| Caso de uso | CU20 |
+| Requisito funcional | RF20 |
+| Actor | Administrador |
+| Fase | Elaboración |
+| Iteración | 1 (replanificada) |
+| Release objetivo | v0.1.0 |
+| Decisiones arquitectónicas | D-0012 y D-0013 |
+| Issue original | #27 |
+| Issue de refactorización | #67 |
+| Issue del cliente | #83 |
+| Estado | Servidor y cliente integrados en develop |
+
+#### Refactorización del servidor — 01/12/2026
+
+##### Datos de identificación
+
+| Campo | Resultado |
+|---|---|
+| Módulo | servidor |
+| Tipo de actuación | Refactorización del servicio |
+| Versión | 1.0.0-SNAPSHOT |
+| Clase principal | ServicioIntegracionHospitalaria |
+| Dependencia externa | IntegracionHospitalaria |
+| Doble de pruebas | IntegracionHospitalariaDoble |
+| Issue | [#67](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/67) |
+| Pull Request | [#71](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/71) |
+| Fecha de fusión | 01/12/2026 |
+
+##### Objetivo
+
+Verificar el funcionamiento del servicio de integración
+con otros sistemas hospitalarios, garantizando la separación
+de responsabilidades y el cumplimiento de los requisitos
+del CU20.
+
+La refactorización sustituye la implementación simulada
+de la lógica de negocio por un servicio real, manteniendo
+la simulación únicamente en las dependencias externas.
+
+##### Clases implementadas
+
+**Modelo:**
+
+- ConfiguracionIntegracion.
+- ResultadoIntegracion.
+- TipoSistemaHospitalario.
+- EstandarInteroperabilidad.
+- EstadoIntegracion.
+
+**Servicio:**
+
+- ServicioIntegracionHospitalaria.
+
+**Integración externa:**
+
+- IntegracionHospitalaria.
+
+**Pruebas:**
+
+- ServicioIntegracionHospitalariaTest.
+- IntegracionHospitalariaDoble.
+
+##### Funcionalidades verificadas
+
+- Registro de configuraciones de integración.
+- Consulta de integraciones registradas.
+- Activación y verificación de conexiones.
+- Sincronización de datos.
+- Deshabilitación de integraciones.
+- Validación del rol ADMINISTRADOR.
+- Validación de identificadores y datos obligatorios.
+- Control de identificadores duplicados.
+- Tratamiento de integraciones inexistentes.
+- Gestión de estados y errores de conexión.
+- Protección de los datos mediante copias defensivas.
+
+##### Diseño de pruebas
+
+Se han aplicado las técnicas de clases de equivalencia,
+valores límite, Each-Use y Pairwise cuando procede.
+
+Se contemplan tanto los recorridos normales como los
+alternativos y las situaciones de error.
+
+El diseño y la trazabilidad de las pruebas se encuentran
+en el siguiente documento:
+
+[CU20-casos-prueba.md](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/CU20-casos-prueba.md).
+
+##### Resultados de la refactorización inicial
+
+| Indicador | Resultado |
+|---|---|
+| Pruebas ejecutadas | 34 |
+| Pruebas superadas | 34 |
+| Fallos | 0 |
+| Errores | 0 |
+| Cobertura del servicio declarada en el PR #71 | 100 % |
+
+Los resultados corresponden a la refactorización inicial
+registrada en el PR #71.
+
+##### Adaptaciones posteriores del servidor
+
+El PR #77, fusionado el 02/12/2026, adaptó el control
+de acceso del servicio para utilizar el enumerado
+común Rol de CU00.
+
+La verificación global registrada en dicho PR obtuvo
+499 pruebas superadas.
+
+Posteriormente, el enumerado Rol fue trasladado al
+módulo contratos, provocando un error de compilación
+en el servicio y sus pruebas.
+
+La incidencia se resolvió mediante el PR #80,
+fusionado el 03/12/2026, actualizando las importaciones
+correspondientes.
+
+La verificación posterior mediante `mvn clean verify`
+finalizó con BUILD SUCCESS.
+
+#### Implementación del cliente — 03/12/2026
+
+##### Datos generales
+
+| Campo | Resultado |
+|---|---|
+| Módulo | cliente |
+| Versión durante las pruebas | 1.2.0-SNAPSHOT |
+| Versión entregada | 1.5.0-SNAPSHOT |
+| Versión del servidor | 1.0.0-SNAPSHOT |
+| Tipo de actuación | Implementación de nueva funcionalidad |
+| Rama | feature/CU20-cliente |
+| Arquitectura | Java 21, Swing, MVC, SOLID e inyección de dependencias |
+| Issue | [#83](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/83) |
+| Pull Request | [#88](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/88) |
+| Fecha de ejecución | 03/12/2026 |
+| Fecha de fusión | 03/12/2026 |
+| Integración continua | Pendiente de confirmar en el histórico de GitHub Actions |
+
+##### Objetivo
+
+Verificar el funcionamiento del cliente de CU20,
+permitiendo al administrador gestionar las configuraciones
+de integración hospitalaria mediante una interfaz gráfica
+Swing integrada en la aplicación común.
+
+Se pretende garantizar:
+
+- La consulta de las integraciones existentes.
+- El registro de nuevas configuraciones.
+- La activación y verificación de conexiones.
+- La deshabilitación de integraciones.
+- La validación de los campos obligatorios.
+- La actualización del listado y de los estados.
+- El tratamiento de errores.
+- La navegación restringida al administrador.
+- La comunicación con el servicio real del servidor.
+- La ejecución asíncrona sin bloquear la interfaz gráfica.
+
+La sincronización de datos permanece como operación
+del servidor, sin incorporar una funcionalidad manual
+adicional no justificada por los requisitos.
+
+##### Clases bajo prueba
+
+**Cliente:**
+
+- EstadoGestionIntegraciones.
+- VistaGestionIntegraciones.
+- ControladorGestionIntegraciones.
+- NavegadorAplicacion.
+- AplicacionCliente.
+
+**Servidor:**
+
+- ServicioIntegracionHospitalaria.
+- GestionIntegracionesAdaptador.
+
+**Contratos compartidos:**
+
+- GestionIntegraciones.
+- ConfiguracionIntegracionDto.
+- IntegracionDto.
+- ResultadoIntegracionDto.
+- TipoSistemaHospitalarioDto.
+- EstandarInteroperabilidadDto.
+- EstadoIntegracionDto.
+
+##### Diseño de pruebas
+
+El diseño de pruebas se realizó antes de implementar
+las clases de prueba.
+
+Se han definido 38 casos de prueba, distribuidos
+de la siguiente manera:
+
+| Identificadores | Ámbito | Casos |
+|---|---|---:|
+| MOD-01 a MOD-05 | Modelo de presentación | 5 |
+| VIS-01 a VIS-05 | Vista Swing | 5 |
+| CTL-01 a CTL-15 | Controlador | 15 |
+| ADP-01 a ADP-05 | Adaptador | 5 |
+| INT-01 a INT-05 | Integración cliente-servidor | 5 |
+| NAV-01 a NAV-03 | Navegación y composición | 3 |
+| **Total** | | **38** |
+
+Se han aplicado las siguientes técnicas:
+
+- Clases de equivalencia.
+- Valores límite cuando procede.
+- Each-Use.
+- Pairwise.
+- Recorridos normales y alternativos.
+- Pruebas de errores y regresión.
+
+Se han considerado entradas válidas, nulas y vacías,
+diferentes roles, estados de integración, tipos de
+sistemas hospitalarios y estándares de interoperabilidad.
+
+##### Pruebas Each-Use y Pairwise
+
+Las pruebas contemplan los siguientes tipos de
+sistemas hospitalarios:
+
+- SSO.
+- HCE.
+- ADMISION.
+- RIS_PACS.
+
+Y los siguientes estándares:
+
+- DICOM.
+- HL7.
+- FHIR.
+- OIDC_SAML.
+
+La matriz del caso ADP-01 incluye las 16 combinaciones
+entre los cuatro tipos de sistemas y los cuatro
+estándares de interoperabilidad.
+
+También se verifican los diferentes estados de
+integración:
+
+- PENDIENTE.
+- ACTIVA.
+- ERROR_CONEXION.
+- DESHABILITADA.
+
+El diseño completo, las entradas, precondiciones,
+resultados esperados y correspondencia con JUnit
+se encuentran documentados en:
+
+[CU20-casos-prueba-cliente.md](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/CU20-casos-prueba-cliente.md).
+
+##### Clases de prueba implementadas
+
+| Módulo | Clase de prueba |
+|---|---|
+| Cliente | EstadoGestionIntegracionesTest |
+| Cliente | VistaGestionIntegracionesTest |
+| Cliente | ControladorGestionIntegracionesTest |
+| Cliente | NavegadorGestionIntegracionesTest |
+| Cliente | AplicacionClienteTest |
+| Servidor | GestionIntegracionesAdaptadorTest |
+| Servidor | GestionIntegracionesCu20IntegracionTest |
+
+Las pruebas de Swing se ejecutan respetando el Event
+Dispatch Thread (EDT), utilizando mecanismos de
+sincronización y esperas controladas.
+
+##### Resultados de Surefire
+
+| Tipo de prueba | Ejecutadas | Superadas | Fallos | Errores |
+|---|---:|---:|---:|---:|
+| Pruebas preexistentes del servicio | 31 | 31 | 0 | 0 |
+| Pruebas del módulo cliente | 41 | 41 | 0 | 0 |
+| Pruebas del adaptador | 20 | 20 | 0 | 0 |
+| Pruebas de integración | 5 | 5 | 0 | 0 |
+| **Total CU20** | **97** | **97** | **0** | **0** |
+
+Los 38 casos de prueba diseñados para la etapa cliente
+se encuentran implementados y verificados.
+
+La parametrización y las diferentes comprobaciones
+dan lugar a 66 nuevas ejecuciones de pruebas.
+
+Las 31 pruebas preexistentes del servicio se incluyen
+en el resultado final del CU20, sin volver a contabilizar
+las 34 ejecuciones históricas de la refactorización inicial.
+
+No se registraron pruebas omitidas.
+
+##### Cobertura JaCoCo específica del CU20
+
+| Ámbito | Líneas cubiertas/total | Cobertura de líneas | Ramas cubiertas/total | Cobertura de ramas |
+|---|---:|---:|---:|---:|
+| Cliente CU20 | 414/444 | 93,24 % | 117/154 | 75,97 % |
+| Servidor CU20 | 161/161 | 100 % | 50/50 | 100 % |
+| Contratos CU20 | 18/18 | 100 % | No aplicable | — |
+| **Total CU20** | **593/623** | **95,18 %** | **167/204** | **81,86 %** |
+
+La cobertura se calcula mediante la suma de los
+contadores de las clases asociadas al CU20.
+
+Las clases compartidas NavegadorAplicacion y
+AplicacionCliente se incluyen en la cobertura global,
+pero no en el cálculo específico del CU20.
+
+Las pruebas de navegación y composición correspondientes
+al CU20 sí se incluyen en el recuento de pruebas.
+
+Los resultados superan el objetivo conjunto de cobertura
+de líneas superior al 80 % y el mínimo de cobertura
+de ramas del 65 %.
+
+##### Pruebas de integración cliente-servidor
+
+Las pruebas de integración utilizan:
+
+- VistaGestionIntegraciones.
+- ControladorGestionIntegraciones.
+- GestionIntegraciones.
+- GestionIntegracionesAdaptador.
+- ServicioIntegracionHospitalaria.
+- IntegracionHospitalariaDoble.
+
+Se comprueba el funcionamiento conjunto de la vista,
+el controlador, el contrato compartido, el adaptador
+y el servicio real del servidor.
+
+La dependencia hospitalaria externa se sustituye por
+un doble de pruebas.
+
+La comunicación se realiza mediante contratos Java
+dentro de la misma JVM, sin conexiones reales con
+sistemas hospitalarios.
+
+| Indicador | Resultado |
+|---|---|
+| Pruebas ejecutadas | 5 |
+| Pruebas superadas | 5 |
+| Fallos | 0 |
+| Errores | 0 |
+| Resultado | Satisfactorio |
+
+##### Demostración gráfica
+
+Se ha implementado la clase
+`DemoGestionIntegracionesCu20`, ubicada en el entorno
+de pruebas del servidor.
+
+La demostración reutiliza la aplicación común de CU00,
+el servicio real de autenticación con su proveedor
+simulado y el servicio real de integración hospitalaria.
+
+Se han comprobado manualmente los siguientes recorridos:
+
+| Recorrido | Resultado |
+|---|---|
+| Inicio de sesión como administrador | Superado |
+| Acceso al área de gestión de integraciones | Superado |
+| Visualización del listado inicial | Superado |
+| Registro de una integración hospitalaria | Superado |
+| Activación y verificación de la integración | Superado |
+| Deshabilitación de la integración | Superado |
+
+Para la demostración se utilizaron los siguientes
+datos ficticios:
+
+| Campo | Valor |
+|---|---|
+| Identificador | HCE-PRUEBA-01 |
+| Tipo de sistema | HCE |
+| Estándar | FHIR |
+| Endpoint | https://hce.test/api |
+
+Se verificó la transición entre los estados PENDIENTE,
+ACTIVA y DESHABILITADA.
+
+Las capturas originales de la demostración quedan
+pendientes de incorporar como evidencias gráficas.
+
+##### Verificación global y regresión
+
+La ejecución de las pruebas globales obtuvo:
+
+| Módulo | Pruebas superadas |
+|---|---:|
+| Cliente | 298/298 |
+| Servidor | 743/743 |
+| **Total** | **1041/1041** |
+
+Fallos, errores y omisiones: 0.
+
+La verificación final mediante `mvn clean verify`
+con Java 21 obtuvo BUILD SUCCESS.
+
+Los resultados globales y la incidencia relacionada
+con JaCoCo se detallan en el apartado 5.8.1.
+
+##### Incidencias detectadas
+
+Durante el desarrollo se detectó una incidencia de
+compilación relacionada con el traslado del enumerado
+Rol al módulo contratos.
+
+La incidencia quedó resuelta mediante el PR #80.
+
+Durante la verificación de cobertura se detectó
+la ausencia de datos de ejecución de JaCoCo.
+
+Se realizó una ejecución instrumentada adicional
+para obtener los informes, sin modificar los POM
+ni reducir los controles establecidos.
+
+La medición de duplicación no se realizó durante
+esta verificación y queda vinculada a la Issue #61.
+
+##### Limitaciones
+
+- Integración cliente-servidor dentro de la misma JVM.
+- Configuraciones almacenadas en memoria.
+- Dependencias hospitalarias externas simuladas.
+- Ausencia de conexiones reales con SSO, HCE,
+  ADMISION o RIS_PACS.
+- La autorización se valida mediante el rol de la sesión
+  en el contexto de la arquitectura actual.
+- No se ha acreditado la duplicación inferior al 3 %
+  durante la ejecución histórica.
+- Actualización de Visual Paradigm aplazada por
+  acuerdo del equipo.
+
+##### Documentación y trazabilidad
+
+- [Diseño de pruebas del servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/CU20-casos-prueba.md).
+- [Diagrama de diseño del servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU20-diseno-servidor.puml).
+- [Diseño y resultados de pruebas del cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/CU20-casos-prueba-cliente.md).
+- [Issue de refactorización #67](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/67).
+- [Issue del cliente #83](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/83).
+- [PR del servidor #71](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/71).
+- [PR de adaptación del rol #77](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/77).
+- [PR de corrección #80](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/80).
+- [PR del cliente #88](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/88).
+
+##### Observaciones y estado
+
+Se ha utilizado GitHub Copilot como asistencia para
+la implementación, las pruebas y la documentación,
+con revisión humana del diseño, del código generado
+y de los resultados obtenidos.
+
+El servidor y el cliente se encuentran implementados,
+verificados localmente e integrados en develop.
+
+Se han superado los objetivos conjuntos de cobertura
+de líneas y ramas, con 97 pruebas específicas del
+CU20 y 1041 pruebas globales superadas.
+
+Quedan pendientes de acreditar las capturas originales,
+el resultado histórico de integración continua,
+la revisión independiente, la medición de duplicación
+y el esfuerzo real invertido.
+
+La actualización de Visual Paradigm se aplazó hasta
+el final del desarrollo por acuerdo del equipo.
+
 ### 7.5. CU14 — Gestionar las agendas diarias de los médicos
 
 #### Datos generales
@@ -4591,8 +5196,12 @@ y su Pull Request correspondiente.
 | 01/12/2026 | Configuración | Control de cobertura no bloqueante y ausencia de umbral automático de ramas | Regularizar la configuración JaCoCo | Pendiente de registrar | — | Pendiente |
 | 02/12/2026 | Servidor | Bloqueo de target e incompatibilidad de datos de ejecución de JaCoCo durante la verificación inicial de CU14 | Configurar Java 21 y ejecutar mvn clean verify desde la raíz del proyecto | #72 | [#73](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/73) | Resuelto |
 | 02/12/2026 | Cliente | CU00: mensaje residual de autenticación en curso tras un acceso correcto | Limpiar el mensaje al crear la sesión; prueba de regresión CPC46; rama `feature/CU00-cliente`, commit `a85fe71` | [#74](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/74) | Pendiente de apertura | Corregido y verificado; pendiente de revisión y fusión |
-| 02/12/2026 | Servidor | CU20: error de compilación por importación de `es.uclm.esi.iso2.modelo.Rol` tras incorporar el PR #77 | Coordinar la corrección del CU20 en develop y repetir `mvn clean verify` | Pendiente de registrar | [#77](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/77) (origen de la incidencia) | Resuelto en la verificación del 03/12/2026; BUILD SUCCESS |
+| 02/12/2026 | Servidor | CU20: error de compilación por importación de `es.uclm.esi.iso2.modelo.Rol` tras incorporar el PR #77 | Actualizar la importación de Rol al módulo contratos en el servicio y sus pruebas; ejecutar `mvn clean verify` | Sin Issue específica confirmada | [#80](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/80) | Resuelto e integrado en develop el 03/12/2026; BUILD SUCCESS |
 | 04/12/2026 | Servidor | CU13/CU14: referencias mutables expuestas por RepositorioAgendasMedicos | Copias defensivas al guardar y consultar; adaptación de la preparación de la prueba de CU14; regresión y pruebas específicas superadas | [#90](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/90) | [#91](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/91) | Corregido en `f618b72`; integrado mediante #91 |
+| 03/12/2026 | Cliente | CU20: posibilidad de solapamiento de operaciones asíncronas al salir y volver a entrar en la pantalla | Mantener el control de la tarea en ejecución, invalidar resultados obsoletos y evitar operaciones simultáneas; pruebas de regresión | #83 | [#88](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/88) | Corregido, verificado e integrado |
+| 03/12/2026 | Pruebas cliente | CU20: acceso a componentes Swing fuera del EDT durante una comprobación de CTL-04 | Ejecutar la aserción dentro del EDT y repetir las pruebas | #83 | [#88](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/88) | Corregido y verificado |
+| 03/12/2026 | Configuración | CU20: ausencia de datos de ejecución de JaCoCo tras `mvn clean verify` | Ejecutar las pruebas con instrumentación explícita del agente JaCoCo 0.8.16, sin modificar los POM | #61 (seguimiento general) | [#88](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/88) | Informes obtenidos; regularización general pendiente en el momento de la ejecución |
+| 03/12/2026 | Calidad | CU20: duplicación de código no medida durante la verificación | Incorporar la medición de duplicación y comprobar el objetivo inferior al 3 % | #61 | [#88](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/88) | Pendiente de acreditar en la verificación histórica |
 | 04/12/2026 | Servidor | CU13: restauración de citas con clave distinta del ID | Validación previa a la escritura en RepositorioCitas.restaurar; pruebas específicas y regresión superadas | [#90](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/90) | [#91](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/91) | Corregido en `f618b72`; integrado mediante #91 |
 | 04/12/2026 | Cliente | CU13: fallo de un refresco descartaba también el listado recuperado correctamente | Refrescos independientes, conservación de resultados y avisos específicos; pruebas de regresión | [#92](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/92) | [#93](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/93) | Corregido en `e388e78`; verificado, pendiente de fusión |
 | 04/12/2026 | Cliente | CU13: mensaje residual al cambiar el DNI | Limpiar mensaje, datos y selecciones; prueba de regresión | [#92](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/92) | [#93](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/93) | Corregido en `e388e78`; verificado, pendiente de fusión |
