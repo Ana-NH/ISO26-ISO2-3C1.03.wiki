@@ -2,7 +2,7 @@
 
 ## Matriz de trazabilidad
 
-| RF | Descripción | Actor | Caso de uso | Iteración | Release |
+| RF | Descripción | Actor | CdU | Iteración | Release |
 | :--- | :--- | :--- | :---: | :---: | :---: |
 | **RF00** | Iniciar sesión en el sistema | Todos | CU00 | It1 | v0.1.0 |
 | **RF01** | Consultar y gestionar sus citas programadas | Paciente | CU01 | It8 | v0.2.0 |
