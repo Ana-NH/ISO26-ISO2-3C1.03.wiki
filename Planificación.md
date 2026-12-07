@@ -309,13 +309,13 @@ De esta manera, la replanificación permite adaptar el desarrollo a las circunst
 | It0 | Inicio | — | 28/09/26 | 02/10/26 | 28/09/26 | 02/10/26 | 40,0 | 40,0 | 1.000,00 | 1.000,00 | — | — | Completada |
 | It1 | Elaboración | CU00, CU12, CU17, CU06, CU20, CU14 | 01/12/26 | 02/12/26 | 01/12/26 | 04/12/26 *(último PR reg.)* | 343,8 *(60,0 pend.)* | 4,5 *(parcial)* | 8.595,00 | 112,50 *(parcial)* | `servidor 1.0.0-SNAPSHOT` / `cliente 1.6.0-SNAPSHOT` | v0.1.0 *(pendiente en `main`)* | En cierre (pendiente publicar release) |
 | It2 | Construcción | CU13, CU01 | 02/12/26 | 03/12/26 | 04/12/26 | Pendiente cierre | 63,9 | Pendiente | 1.597,50 | Pendiente | `servidor 1.2.0-SNAPSHOT` / `cliente 1.8.0-SNAPSHOT` | v0.2.0 *(pendiente en `main`)* | Implementado (pendiente cierre/release) |
-| It3 | Construcción | CU15, CU07 | 03/12/26 | 04/12/26 | 04/12/26 | 05/12/26 *(pub. 07/12/26)* | 63,8 | Pendiente | 1.595,00 | Pendiente | `servidor 1.4.0` / `cliente 1.10.0` | [v0.3.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.3.0) | Publicada en `main` |
+| It3 | Construcción | CU15, CU07 | 03/12/26 | 04/12/26 | 04/12/26 | 05/12/26 *(pub. 07/12/26)* | 63,8 | 4,0 *(parcial)* | 1.595,00 | 100,00 *(parcial)* | `servidor 1.4.0` / `cliente 1.10.0` | [v0.3.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.3.0) | Publicada en `main` |
 | It4 | Construcción | CU10, CU09, CU08, CU03 | 04/12/26 | 06/12/26 | 05/12/26 | 07/12/26 *(pub. 07/12/26)* | 98,1 | Pendiente | 2.452,50 | Pendiente | `servidor 1.6.0` / `cliente 1.12.0` | [v0.4.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.4.0) | Publicada en `main` |
 | It5 | Construcción | CU02, CU05, CU04 | 06/12/26 | 09/12/26 | — | Pendiente | 72,6 | — | 1.815,00 | — | — | v0.5.0 | Pendiente |
 | It6 | Construcción | CU18, CU19 | 09/12/26 | 10/12/26 | — | Pendiente | 63,8 | — | 1.595,00 | — | — | v0.6.0 | Pendiente |
 | It7 | Construcción | CU16, CU11, CU21 | 10/12/26 | 12/12/26 | — | Pendiente | 71,2 | — | 1.780,00 | — | — | v0.7.0 | Pendiente |
 | It8 | Transición | — | 12/12/26 | 13/12/26 | — | Pendiente | 80,0 | — | 2.000,00 | — | — | v1.0.0 | Pendiente |
-| **Total** | **4 fases** | **22 CDU** | **28/09/26** | **13/12/26** | **28/09/26** | **En curso** | **897,2** | **73,9 *(parcial)*** | **22.430,00** | **1.847,50 *(parcial)*** | — | **0/8 publicadas** | **En curso** |
+| **Total** | **4 fases** | **22 CDU** | **28/09/26** | **13/12/26** | **28/09/26** | **En curso** | **897,2** | **77,9 *(parcial)*** | **22.430,00** | **1.947,50 *(parcial)*** | — | **0/8 publicadas** | **En curso** |
 
 ---
 
@@ -807,6 +807,235 @@ Se incrementó la versión del servidor a `1.2.0-SNAPSHOT` (`529b0f2`) y la del 
 - **Fin previsto con agente:** 04/12/2026.
 - **Esfuerzo previsto de la iteración:** 82,2 h sin agente (2.055 €) / 63,8 h con agente (1.595 €).
 - **Estado:** Ambos casos de uso (`GestionListasEspera` y `GestionSeguimientoPeriodico`) se encuentran implementados, verificados e integrados en `develop`. La integración de la iteración finalizó el 05/12/2026, con una desviación temporal de un día respecto a la replanificación con agente. Quedan pendientes la consolidación del esfuerzo real, la ficha detallada de CU15, las tareas documentales restantes y la publicación de la release `v0.3.0` en `main`.
+
+---
+
+#### Seguimiento de CU15 — Gestionar listas de espera, prioridades y huecos de agenda
+
+##### Datos generales
+
+| Campo | Resultado |
+|---|---|
+| Requisito funcional | RF15 |
+| Actor principal | Administrativo |
+| Fase / iteración | Construcción / 3 |
+| Release objetivo | v0.3.0 |
+| Rama del servidor | `feature/CU15-servidor` |
+| Rama del cliente | `feature/CU15-cliente` |
+| Versión final del servidor | 1.3.0-SNAPSHOT |
+| Versión final del cliente | 1.9.0-SNAPSHOT |
+| Versión de contratos | 0.3.0-SNAPSHOT |
+| Versión del padre | 0.1.0-SNAPSHOT |
+| Decisiones arquitectónicas | D-0012 y D-0013 |
+| Issue del servidor | [#22](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/22) |
+| Pull Request del servidor | [#97](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/97) |
+| Issue del cliente | [#98](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/98) |
+| Pull Request del cliente | [#100](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/100) |
+| Inicio previsto con agente | 03/12/2026 |
+| Fin previsto con agente | 04/12/2026 |
+| Fin de implementación y verificación del servidor | 05/12/2026 |
+| Integración del servidor en develop | 05/12/2026 |
+| Inicio registrado del cliente | 05/12/2026 |
+| Fin de implementación y verificación del cliente | 05/12/2026 |
+| Integración del cliente en develop | 05/12/2026 |
+| Responsable del desarrollo | adrianarodriguez22 |
+| Responsable de la fusión del cliente | LuciaVilloldo |
+| Inicio real del desarrollo | 05/12/2026, 11:00 |
+| Fin real del desarrollo | 05/12/2026, 15:00 |
+| Esfuerzo real con agente | 4 h |
+| Coste real con agente | 100 € |
+| Estado | Servidor y cliente implementados, verificados e integrados en develop; cierre documental pendiente |
+
+##### Seguimiento de actividades
+
+| Actividad | Fecha de realización | Estado | Evidencia |
+|---|---|---|---|
+| Análisis de requisitos y revisión del modelo de casos de uso | 05/12/2026 | Completada | RF15 e Issue #22 |
+| Diseño del servidor | 05/12/2026 | Completada | `CU15-diseno-servidor.puml` |
+| Implementación del contrato y servicio del servidor | 05/12/2026 | Completada | Rama `feature/CU15-servidor` |
+| Diseño de pruebas del servidor | 05/12/2026 | Completada | `CU15-casos-prueba.md` |
+| Implementación y ejecución de pruebas del servidor | 05/12/2026 | Completada | 34 casos diseñados y 38 ejecuciones superadas |
+| Verificación de calidad del servidor | 05/12/2026 | Completada localmente | Maven y JaCoCo |
+| Versionado e integración del servidor | 05/12/2026 | Completada | Servidor 1.3.0-SNAPSHOT, contratos 0.3.0-SNAPSHOT y PR #97 |
+| Análisis de requisitos y diseño del cliente | 05/12/2026 | Completada | Issue #98 y `CU15-diseno-cliente.puml` |
+| Implementación de la vista, controlador y modelo de estado | 05/12/2026 | Completada | Commit `9f81c94` |
+| Integración con la navegación y autenticación existentes | 05/12/2026 | Completada | Commit `9f81c94` |
+| Diseño e implementación de pruebas del cliente | 05/12/2026 | Completada | Commit `761f5a6` y 70 pruebas superadas |
+| Pruebas de integración cliente-servidor | 05/12/2026 | Completada | Commit `5e1bc9c` y 6 pruebas superadas |
+| Demostración gráfica del cliente Swing | 05/12/2026 | Completada | 11 comprobaciones manuales superadas |
+| Verificación global y pruebas de regresión | 05/12/2026 | Completada | 1643 pruebas superadas y BUILD SUCCESS |
+| Análisis de cobertura y duplicación del cliente | 05/12/2026 | Completada localmente | JaCoCo y PMD CPD |
+| Documentación de resultados de pruebas | 05/12/2026 | Completada | Commit `49510e5` |
+| Versionado del cliente | 05/12/2026 | Completada | Cliente 1.9.0-SNAPSHOT, commit `e7b449b` |
+| Integración del cliente en develop | 05/12/2026 | Completada | PR #100 |
+| Actualización del informe de pruebas de la Wiki | — | Pendiente de consolidación | Informe de pruebas |
+| Actualización de la planificación | — | En seguimiento | Planificación de la iteración 3 |
+| Actualización del modelo compartido de Visual Paradigm | — | Pendiente | Modelo UML del proyecto |
+| Verificación de calidad mediante SonarQube | — | Pendiente de acreditación | Controles de calidad del proyecto |
+| Publicación de la release | — | Pendiente | v0.3.0 |
+
+##### Resultados de calidad
+
+| Indicador | Servidor | Cliente |
+|---|---:|---:|
+| Casos de prueba diseñados | 34 | 76 |
+| Ejecuciones específicas superadas | 38/38 | 70/70 |
+| Cobertura de líneas específica de CU15 | 100 % | 97,94 % |
+| Cobertura de ramas específica de CU15 | 93,75 % | 89,58 % |
+| Cobertura global de líneas del módulo | 95,37 % | 94,97 % |
+| Cobertura global de ramas del módulo | 89,18 % | 83,45 % |
+| Duplicación global del módulo | No medida | 0,72 % |
+| Duplicación específica de CU15 | No medida | 0,00 % |
+| Fallos | 0 | 0 |
+| Errores | 0 | 0 |
+| Pruebas omitidas | 0 | 0 |
+
+| Indicador conjunto | Resultado |
+|---|---|
+| Total de casos de prueba automatizados diseñados | 110 |
+| Pruebas de integración cliente-servidor | 6/6 |
+| Total de ejecuciones específicas superadas | 114/114 |
+| Pruebas globales del servidor | 1048/1048 |
+| Pruebas globales del cliente | 595/595 |
+| Total de pruebas globales superadas | 1643/1643 |
+| Comprobaciones gráficas manuales | 11/11 |
+| Verificación global mediante `mvn clean verify` | BUILD SUCCESS |
+| Objetivo de cobertura de líneas superior al 80 % | Cumplido |
+| Objetivo de cobertura de ramas igual o superior al 65 % | Cumplido |
+| Objetivo de duplicación inferior al 3 % en el cliente | Cumplido mediante PMD CPD |
+| Integración continua | Pendiente de acreditación |
+| Verificación mediante SonarQube | Pendiente de acreditación |
+
+La implementación del CU15 cumple los objetivos de cobertura
+establecidos en el Plan de Gestión de la Calidad, tanto en
+el servidor como en el cliente.
+
+Las 76 pruebas diseñadas durante la etapa cliente incluyen
+70 pruebas específicas del cliente y 6 pruebas de integración
+cliente-servidor, ejecutadas desde el módulo servidor.
+
+La cobertura específica del servidor corresponde al servicio
+y al adaptador del CU15. La cobertura específica del cliente
+corresponde a la vista, el controlador, el modelo de estado
+y sus clases anidadas.
+
+Los resultados globales de cobertura corresponden a las
+mediciones realizadas en las respectivas ramas de desarrollo
+el 05/12/2026.
+
+El análisis local de duplicación del cliente mediante PMD CPD
+ha obtenido un resultado inferior al objetivo del 3 %,
+sin detectar duplicación en las tres clases principales
+del cliente CU15.
+
+La verificación gráfica ha permitido comprobar el funcionamiento
+de las cuatro operaciones principales del caso de uso,
+la validación de entradas, el tratamiento de errores,
+la actualización de los listados y la navegación.
+
+El detalle de los casos de prueba, las evidencias de ejecución,
+las capturas de cobertura y las capturas de la aplicación
+se recogen en el apartado correspondiente a CU15 del
+informe de pruebas de la Wiki.
+
+##### Versionado e integración
+
+Se incrementó la versión del servidor de `1.2.0-SNAPSHOT` a `1.3.0-SNAPSHOT` y la del módulo contratos de `0.2.0-SNAPSHOT` a `0.3.0-SNAPSHOT`, actualizando también la propiedad `contratos.version` del POM padre.
+
+Posteriormente, se incrementó la versión del cliente de `1.8.0-SNAPSHOT` a `1.9.0-SNAPSHOT`, actualizando también la dependencia del cliente en el POM del servidor y manteniendo su alcance `test`.
+
+La versión del POM padre se mantuvo en `0.1.0-SNAPSHOT`.
+
+La verificación final mediante `mvn clean verify`, utilizando Java 21 y Maven 3.9.16, terminó con BUILD SUCCESS y 1643 pruebas superadas, sin fallos, errores ni omisiones.
+
+La integración de ambos módulos se realizó mediante las siguientes Pull Requests:
+
+- [PR #97 — Implementación del servidor CU15](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/97).
+- [PR #100 — Implementación del cliente CU15](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/100).
+
+Los principales commits de referencia son:
+
+- `f98a25b`: referencia final de la rama del servidor.
+- `9f81c94`: implementación del cliente Swing.
+- `761f5a6`: implementación de las pruebas unitarias del cliente.
+- `5e1bc9c`: pruebas de integración cliente-servidor y demostración gráfica.
+- `49510e5`: documentación de los resultados de las pruebas.
+- `e7b449b`: incremento de la versión del cliente a 1.9.0-SNAPSHOT.
+
+Ambas Pull Requests se encuentran fusionadas en develop el 05/12/2026. La fusión del cliente fue realizada por LuciaVilloldo, integrante distinta de la responsable del desarrollo.
+
+No consta una aprobación formal registrada mediante el mecanismo de revisión de GitHub. Queda pendiente acreditar las ejecuciones de integración continua correspondientes a CU15.
+
+La funcionalidad queda integrada en develop para su incorporación a la release v0.3.0, correspondiente a la iteración 3 de la fase de Construcción.
+
+##### Seguimiento del esfuerzo y coste
+
+| Campo | Resultado |
+|---|---|
+| Esfuerzo inicial previsto de CU15 sin agente | 39,1 h |
+| Esfuerzo inicial previsto de CU15 con agente | 29,9 h |
+| Coste previsto sin agente (25 €/h) | 977,50 € |
+| Coste previsto con agente (25 €/h) | 747,50 € |
+| Esfuerzo real del servidor | Incluido en el esfuerzo total |
+| Esfuerzo real del cliente | Incluido en el esfuerzo total |
+| Esfuerzo real total de CU15 con agente | 4,0 h |
+| Coste real total de CU15 (25 €/h) | 100,00 € |
+| Desviación respecto al esfuerzo previsto con agente | -25,9 h (-86,62 %) |
+| Desviación respecto al coste previsto con agente | -647,50 € (-86,62 %) |
+| Desviación temporal respecto al fin previsto | +1 día |
+
+El desarrollo del servidor y del cliente se realizó el 05/12/2026, entre las 11:00 y las 15:00, con asistencia de ChatGPT y Codex bajo supervisión humana.
+
+El esfuerzo real se ha registrado de forma conjunta para ambos módulos, sin establecer un desglose individual de horas.
+
+Aunque se registra una desviación temporal de un día respecto a la fecha prevista de finalización, el esfuerzo efectivo de desarrollo ha sido inferior al estimado en la planificación con agente.
+
+##### Observaciones
+
+Se ha implementado el servicio real de gestión de listas de espera, prioridades y huecos de agenda, permitiendo al administrativo consultar las solicitudes pendientes, modificar su prioridad, consultar los huecos disponibles de un médico para una fecha determinada y asignar una cita.
+
+La lista de espera se obtiene a partir de las solicitudes pendientes, ordenadas por prioridad (URGENTE, PREFERENTE y ORDINARIO) y, dentro de una misma prioridad, por antigüedad de la solicitud.
+
+Se han reutilizado los servicios y repositorios compartidos con CU06, CU13 y CU14, evitando duplicar la lógica de gestión de solicitudes, citas y agendas.
+
+Se han incorporado mecanismos de validación, autorización del administrativo y comprobación de la vigencia de la sesión en las operaciones del servidor.
+
+El cliente se ha desarrollado mediante Java 21, Swing, MVC, SOLID e inyección de dependencias, conforme a D-0012 y D-0013.
+
+Se han implementado `EstadoGestionListasEspera`, `VistaGestionListasEspera` y `ControladorGestionListasEspera`, utilizando el contrato compartido `GestionListasEspera` y el adaptador `GestionListasEsperaAdaptador`.
+
+La funcionalidad se encuentra integrada en la navegación común de CU00, restringida al rol administrativo y manteniendo la coexistencia con las funcionalidades previamente implementadas.
+
+Las operaciones de comunicación con el servidor se ejecutan de forma asíncrona mediante SwingWorker, evitando bloquear el hilo de eventos de Swing y controlando las respuestas tardías y las operaciones simultáneas.
+
+Las pruebas de integración utilizan los componentes reales del cliente y del servidor en una misma JVM, con repositorios en memoria y dependencias externas controladas, incluyendo la simulación del sistema de autenticación.
+
+Se han aplicado técnicas de clases de equivalencia, análisis de valores límite, Each-Use, Pairwise, integración y regresión.
+
+La verificación final obtuvo 1643 pruebas globales superadas, sin fallos, errores ni omisiones. De ellas, 114 corresponden a las nuevas ejecuciones automatizadas de CU15.
+
+Se realizó una demostración gráfica con datos ficticios, comprobando satisfactoriamente 11 escenarios relacionados con el acceso administrativo, la consulta de solicitudes, el cambio de prioridad, la validación de fechas, la consulta de huecos, el tratamiento de errores, la asignación de citas y la navegación.
+
+El análisis PMD CPD detectó únicamente un bloque de duplicación preexistente entre `VistaGestionIntegraciones` y `VistaGestionPacientes`, sin nuevos bloques asociados a las clases principales del cliente CU15 dentro del alcance del análisis. Queda pendiente su comprobación mediante SonarQube.
+
+Durante la verificación de cobertura se detectó una incidencia en la extensión de los archivos de ejecución de JaCoCo, que se solventó mediante una solución local sin modificar los controles de calidad del proyecto. La causa de la incidencia queda pendiente de determinar.
+
+Se ha utilizado ChatGPT y Codex como herramientas de asistencia durante el desarrollo, las pruebas y la documentación, bajo supervisión humana.
+
+La documentación de diseño y pruebas se encuentra en:
+
+- `docs/diagramas/CU15-diseno-servidor.puml`
+- `docs/diagramas/CU15-diseno-cliente.puml`
+- `docs/pruebas/CU15-casos-prueba.md`
+- `docs/pruebas/CU15-casos-prueba-cliente.md`
+
+Los resultados detallados y las evidencias se recogen en [[Informes de pruebas]].
+
+Respecto a la replanificación del 30/11/2026, se registra una desviación temporal de un día, puesto que la finalización prevista de la iteración 3 era el 04/12/2026 y la integración de CU15 se produjo el 05/12/2026.
+
+El esfuerzo real registrado para CU15 es de 4 horas, con un coste de 100 €, inferior al esfuerzo y coste previstos en la planificación con agente.
+
+Quedan pendientes la actualización del modelo compartido de Visual Paradigm, la consolidación de las evidencias documentales, la acreditación de la integración continua y de la revisión independiente formal, la comprobación mediante SonarQube, el cierre de las issues #22 y #98 y la publicación de la release v0.3.0.
 
 ---
 
