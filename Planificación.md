@@ -491,10 +491,155 @@ El servidor se ha integrado mediante el PR #70 y el cliente mediante el PR #87, 
 
 #### Seguimiento de CU20 — Integrar el sistema con otros sistemas hospitalarios
 
-- **Requisito funcional:** RF20 (Actor: Administrador) — **Release objetivo:** v0.1.0.
-- **Esfuerzo inicial previsto:** 76,5 h sin agente (1.911 €) / 60,6 h con agente (1.516 €).
-- **Estado:** Servidor y cliente (`VistaGestionIntegraciones`, `GestionIntegraciones`) integrados en `develop`. Pendiente de incorporar la ficha detallada con pruebas, cobertura, issues/PRs y esfuerzo real.
+| **Campo** | **Resultado** |
+|---|---|
+| Requisito funcional | RF20 |
+| Actor | Administrador |
+| Refactorización del servidor | Completada e integrada en develop |
+| Implementación del cliente | Completada e integrada en develop |
+| Rama del cliente | `feature/CU20-cliente` |
+| Versión del cliente durante las pruebas | 1.2.0-SNAPSHOT |
+| Versión del cliente entregada | 1.5.0-SNAPSHOT |
+| Versión del servidor durante las pruebas | 1.0.0-SNAPSHOT |
+| Release objetivo | v0.1.0 |
+| Decisiones arquitectónicas | D-0012 y D-0013 |
+| Pruebas de la refactorización inicial del servidor | 34/34 superadas |
+| Pruebas del servicio en la verificación final del CU20 | 31/31 superadas |
+| Casos de prueba diseñados para la etapa cliente | 38/38 implementados |
+| Total pruebas del módulo cliente asociadas a CU20 | 41/41 superadas |
+| Pruebas del adaptador | 20/20 superadas |
+| Pruebas de integración | 5/5 superadas |
+| Nuevas ejecuciones de pruebas durante la etapa cliente | 66/66 superadas |
+| Total pruebas CU20 en la verificación final | 97/97 superadas |
+| Cobertura de líneas del cliente CU20 | 93,24 % |
+| Cobertura de ramas del cliente CU20 | 75,97 % |
+| Cobertura de líneas del servidor CU20 | 100 % |
+| Cobertura de ramas del servidor CU20 | 100 % |
+| Cobertura de líneas de los contratos CU20 | 100 % |
+| Cobertura conjunta de líneas CU20 | 95,18 % |
+| Cobertura conjunta de ramas CU20 | 81,86 % |
+| Pruebas globales del cliente | 298/298 superadas |
+| Pruebas globales del servidor | 743/743 superadas |
+| Total pruebas globales | 1041/1041 superadas |
+| Fallos, errores y omisiones | 0 |
+| Duplicación de código | No medida. Seguimiento en #61 |
+| Demostración gráfica | Realizada con datos ficticios |
+| Issue original | #27 |
+| Issue de refactorización del servidor | #67 |
+| Issue de implementación del cliente | #83 |
+| PR de implementación inicial | #48 |
+| PR de refactorización del servidor | #71 |
+| PR de adaptación del control de acceso | #77 |
+| PR de corrección de integración | #80 |
+| PR de implementación del cliente | #88 |
+| Inicio de la refactorización del servidor | Pendiente de consolidar |
+| Fecha de integración de la refactorización | 01/12/2026 |
+| Inicio real del desarrollo del cliente | 03/12/2026 |
+| Fin real del desarrollo del cliente | 03/12/2026 |
+| Fecha de integración del cliente | 03/12/2026 |
+| Esfuerzo inicial estimado sin agente | 76,5 h |
+| Esfuerzo inicial estimado con agente | 60,6 h |
+| Coste inicial estimado sin agente | 1.911 € |
+| Coste inicial estimado con agente | 1.516 € |
+| Esfuerzo real | Pendiente de consolidar |
+| Coste real | Pendiente de consolidar |
+| Verificación local | BUILD SUCCESS con Java 21 |
+| Integración continua | Pendiente de confirmar en el histórico de GitHub Actions |
+| Estado | Servidor y cliente implementados, verificados e integrados en develop |
 
+**Observaciones**
+
+Se ha refactorizado el servidor de CU20 mediante la
+implementación del servicio real `ServicioIntegracionHospitalaria`,
+separando el modelo, la lógica de negocio y las dependencias
+externas, siguiendo la decisión arquitectónica D-0012.
+
+El servicio permite registrar, consultar, activar, verificar,
+sincronizar y deshabilitar integraciones hospitalarias, manteniendo
+el control de acceso restringido al rol ADMINISTRADOR.
+
+El cliente se ha implementado mediante Java 21, Swing, MVC,
+SOLID e inyección de dependencias, siguiendo la decisión
+arquitectónica D-0013.
+
+Se han desarrollado `VistaGestionIntegraciones`,
+`ControladorGestionIntegraciones` y
+`EstadoGestionIntegraciones`, utilizando el contrato compartido
+`GestionIntegraciones` y el adaptador
+`GestionIntegracionesAdaptador`, conectado al servicio real
+del servidor.
+
+La funcionalidad se encuentra integrada en la navegación común
+de CU00, reutilizando la sesión y el área de administración.
+Las operaciones del cliente se ejecutan de forma asíncrona
+mediante SwingWorker.
+
+El cliente permite consultar, registrar, activar, verificar y
+deshabilitar integraciones hospitalarias. La sincronización
+permanece como operación del servidor, sin incorporar una
+funcionalidad manual adicional no justificada por los requisitos.
+
+Se han diseñado y ejecutado pruebas unitarias, de integración,
+navegación y composición, aplicando las técnicas de clases de
+equivalencia, valores límite, Each-Use y Pairwise cuando procede.
+
+Las pruebas de integración utilizan el servicio real del servidor,
+simulando únicamente las dependencias hospitalarias externas.
+No se realizan conexiones con sistemas hospitalarios reales
+ni se utilizan datos clínicos o credenciales reales.
+
+La verificación del 03/12/2026 obtuvo 1041 pruebas globales
+superadas, sin fallos, errores ni omisiones. De ellas, 97
+corresponden al CU20, incluyendo las pruebas preexistentes
+del servicio y las nuevas pruebas de la etapa cliente.
+
+Se han superado los objetivos conjuntos de cobertura de líneas
+y ramas. Las métricas corresponden a la ejecución instrumentada
+anterior al incremento de versión del cliente a 1.5.0-SNAPSHOT.
+La cobertura específica de CU20 se ha calculado mediante la suma
+de los contadores de las clases asociadas al caso de uso,
+excluyendo las clases compartidas de navegación y composición.
+
+Durante la verificación se detectó una incidencia en la
+generación de datos de ejecución de JaCoCo, resuelta mediante
+una ejecución instrumentada adicional sin modificar la
+configuración de Maven.
+
+La incidencia de compilación provocada por la reubicación del
+enumerado Rol al módulo contratos se resolvió mediante el PR #80.
+
+El servidor se integró mediante el PR #71, con las adaptaciones
+posteriores de los PR #77 y #80. El cliente se integró mediante
+el PR #88 el 03/12/2026.
+
+Respecto a la replanificación del 30/11/2026, se registra una
+desviación temporal de un día respecto al fin previsto de la
+iteración 1, establecido para el 02/12/2026.
+
+Se ha utilizado GitHub Copilot como herramienta de asistencia
+para la implementación y las pruebas, con revisión humana
+del diseño, del código generado y de los resultados.
+
+La documentación de diseño y pruebas se encuentra en:
+
+- `docs/diagramas/CU20-diseno-servidor.puml`
+- `docs/pruebas/CU20-casos-prueba.md`
+- `docs/pruebas/CU20-casos-prueba-cliente.md`
+
+Los resultados detallados y las evidencias se recogen en la
+página [[Informes de pruebas]].
+
+La actualización de Visual Paradigm se aplazó hasta el final
+del desarrollo por acuerdo del equipo.
+
+Quedan pendientes de consolidar el esfuerzo y coste reales,
+la confirmación de la revisión independiente, el resultado
+histórico de CI y la medición de duplicación.
+
+La presente ficha se incorpora retrospectivamente durante
+la iteración 4 y recoge los resultados correspondientes al
+desarrollo de CU20 en la iteración 1, sin modificar sus fechas
+históricas de ejecución e integración.
 #### Seguimiento de CU14 — Gestionar las agendas diarias de los médicos
 
 | **Campo** | **Resultado** |
