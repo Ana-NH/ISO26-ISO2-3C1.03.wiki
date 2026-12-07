@@ -1513,8 +1513,18 @@ SonarQube, cuyo análisis oficial permanece pendiente.
 - [Pull Request del cliente #121](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/121).
 - [Ejecución de GitHub Actions del cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47705259899).
 
-La integración definitiva y la comprobación final de CI
-quedan pendientes de confirmación.
+| Indicador | Servidor | Cliente |
+|---|---|---|
+| Integración continua | Superada | Superada |
+| Estado de la Pull Request | Merged | Merged |
+| Fecha de integración | 06/12/2026, 22:46:41 | 06/12/2026, 22:46:59 |
+| Responsable de la fusión | Ana-NH | Ana-NH |
+| Commit de fusión | `0a2dde0` | `c3d5adc` |
+| Revisión humana independiente formal | Pendiente de confirmación | Pendiente de confirmación |
+
+Ambas Pull Requests se han integrado correctamente en develop, primero la del servidor y posteriormente la del cliente, respetando las dependencias entre módulos.
+
+Las comprobaciones de integración continua han sido superadas en ambas Pull Requests. La revisión humana independiente formal continúa pendiente de confirmación.
 
 #### Observaciones
 
@@ -1558,7 +1568,7 @@ como responsables de cada caso de uso.
 | CU07 | — | — | — | — | — | — | Pendiente de verificar |
 | CU10 | 97,78 % | 94,23 % | 141/141 | 95,26 % | 85,63 % | 118/118 | Servidor integrado (#108); cliente verificado (#110), 5 pruebas adicionales de integración en servidor, 264 nuevas ejecuciones entre ambas etapas; MAN-01 a MAN-05 superados; CI satisfactoria; revisión y fusión del cliente pendientes |
 | CU09 | 92,20 % | 82,06 % | 114/114 | — | — | — | Servidor verificado y CI satisfactoria en PR #113 abierta; revisión y fusión pendientes; cliente CU09 pendiente. Véase [apartado 7.9](#79-cu09--crear-y-consultar-informes-e-im%C3%A1genes-m%C3%A9dicas) |
-| CU08 | 100 % (servicio y adaptador) | 100 % (servicio y adaptador) | 86/86 | 97,86 % | 82,26 % | 184/184 | Servidor y cliente verificados en sus ramas de trabajo; integración cliente-servidor 17/17; 287 pruebas específicas en total; 2611 pruebas globales superadas; MAN01 a MAN08 superados; PR #120 y #121 pendientes de integración definitiva |
+| CU08 | 100 % (servicio y adaptador) | 100 % (servicio y adaptador) | 86/86 | 97,86 % | 82,26 % | 184/184 | Servidor y cliente integrados en develop mediante PR #120 y #121; integración continua superada; integración cliente-servidor 17/17; 287 pruebas específicas en total; 2611 pruebas globales superadas; MAN01 a MAN08 superados; revisión independiente formal pendiente de confirmación |
 | CU03 | — | — | — | — | — | — | Pendiente de verificar |
 | CU02 | — | — | — | — | — | — | Pendiente de verificar |
 | CU05 | — | — | — | — | — | — | Pendiente de verificar |
@@ -4382,6 +4392,17 @@ Quedan pendientes la ratificación de la política de autorización, la acredita
 | Versión de contratos | 0.6.0-SNAPSHOT |
 | Commit del servidor | `1e2601e` |
 | Commit del cliente | `84333dc` |
+| Commit de fusión del servidor | `0a2dde0` |
+| Commit de fusión del cliente | `c3d5adc` |
+| Fecha de integración del servidor | 06/12/2026, 22:46:41 |
+| Fecha de integración del cliente | 06/12/2026, 22:46:59 |
+| Responsable de ambas fusiones | Ana-NH |
+| Integración continua | Superada en ambos módulos |
+| Esfuerzo real aproximado del servidor | 1 h |
+| Esfuerzo real aproximado del cliente | 2 h |
+| Esfuerzo real total aproximado | 3 h |
+| Coste real total estimado | 75 € |
+| Estado | Implementado, verificado e integrado en develop |
 
 - [Issue principal #15](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/15).
 - [Issue del servidor #116](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/116).
@@ -4522,7 +4543,8 @@ El conjunto completo de las diez capturas se encuentra en:
 #### Observaciones y estado
 
 Se han superado las 287 pruebas específicas asociadas
-al CU08 y las 2611 pruebas globales del sistema.
+al CU08 y las 2611 pruebas globales del sistema, sin fallos,
+errores ni pruebas omitidas.
 
 Las coberturas globales y específicas superan los objetivos
 establecidos en el Plan de Gestión de la Calidad.
@@ -4531,6 +4553,16 @@ Durante el desarrollo se han corregido incidencias relacionadas
 con la actualización de componentes Swing, el lanzamiento
 de consultas asíncronas y la ejecución de las pruebas.
 
+El servidor y el cliente se han integrado en develop el
+06/12/2026 mediante las PR #120 y #121, respectivamente.
+Ambas fusiones han sido realizadas por Ana-NH y las
+comprobaciones de integración continua han sido superadas.
+
+El esfuerzo real aproximado ha sido de 1 hora para el
+servidor y 2 horas para el cliente, con un total de 3 horas
+y un coste estimado de 75 €. Estos datos se encuentran
+registrados en la página [[Planificación]].
+
 La persistencia y los proveedores utilizados en las pruebas
 corresponden a un entorno simulado con datos sintéticos.
 Queda pendiente la acreditación de una fuente real de
@@ -4538,9 +4570,12 @@ identidad profesional.
 
 También quedan pendientes el análisis oficial de SonarQube,
 la actualización del modelo general de Visual Paradigm,
-el registro del esfuerzo real, la revisión independiente,
-la confirmación del versionado y la integración definitiva
-de las PR #120 y #121 en develop.
+la confirmación de la revisión humana independiente y
+la coordinación definitiva del versionado con el equipo.
+
+Los resultados de cobertura y pruebas corresponden a las
+verificaciones realizadas en las ramas de trabajo antes
+de su integración en develop.
 
 ## 8. Defectos detectados y acciones correctivas
 
@@ -4592,17 +4627,27 @@ humana del código, las pruebas y las evidencias obtenidas.
 
 **Actualización del 06/12/2026 — CU10:** servidor integrado mediante #108; cliente verificado con 2130 pruebas globales, 123 nuevas de la etapa cliente, cobertura y duplicación dentro de los objetivos y CI #106 satisfactoria. MAN-01 a MAN-05 confirmados. PR #110 abierto para revisión; fusión y aceptación independientes pendientes.
 
-**Actualización del 06/12/2026 — CU08:** servidor y cliente
-implementados y verificados en sus respectivas ramas de trabajo.
+**Actualización del 07/12/2026 — CU08:** servidor y cliente
+implementados, verificados e integrados en develop mediante
+las PR #120 y #121, fusionadas el 06/12/2026 por Ana-NH.
+
 Se han superado 287 pruebas específicas y 2611 pruebas globales,
 sin fallos, errores ni omisiones. Ambos módulos superan los
 objetivos de cobertura establecidos. Los ocho recorridos de
-demostración gráfica han sido superados y documentados.
+demostración gráfica han sido superados y documentados mediante
+diez capturas de pantalla.
 
 El análisis CPD del servidor no ha detectado duplicaciones.
 En el cliente se ha identificado una duplicación preexistente
-ajena al CU08, documentada en el informe de pruebas.
+ajena al CU08, con una duplicación estimada del 0,45 %,
+documentada en el informe de pruebas.
 
-Las PR #120 y #121 se encuentran publicadas. Quedan pendientes
-la revisión independiente, la integración definitiva en develop,
-la comprobación final de CI, SonarQube y Visual Paradigm.
+La integración continua ha sido superada en ambas Pull Requests.
+El esfuerzo real aproximado ha sido de 3 horas, con un coste
+estimado de 75 €, registrado en la planificación del proyecto.
+
+Quedan pendientes la confirmación de la revisión humana
+independiente, el análisis oficial mediante SonarQube,
+la actualización de Visual Paradigm, la acreditación de
+la fuente real de identidad profesional y la coordinación
+definitiva del versionado con el equipo.
