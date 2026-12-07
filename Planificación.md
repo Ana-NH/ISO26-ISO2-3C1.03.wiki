@@ -541,10 +541,15 @@ El servidor se ha integrado mediante el PR #70 y el cliente mediante el PR #87, 
 | Esfuerzo inicial estimado con agente | 60,6 h |
 | Coste inicial estimado sin agente | 1.911 € |
 | Coste inicial estimado con agente | 1.516 € |
-| Esfuerzo real | Pendiente de consolidar |
-| Coste real | Pendiente de consolidar |
+| Esfuerzo real de refactorización del servidor | 2 h |
+| Esfuerzo real de implementación del cliente | 4 h |
+| Esfuerzo real total de la actuación | 6 h |
+| Coste real de refactorización del servidor | 50 € |
+| Coste real de implementación del cliente | 100 € |
+| Coste real total de la actuación | 150 € |
 | Verificación local | BUILD SUCCESS con Java 21 |
-| Integración continua | Pendiente de confirmar en el histórico de GitHub Actions |
+| Integración continua | Superada mediante GitHub Actions (commit ffaf2c3, PR #88) |
+| Revisión independiente | PR #88 fusionado por Maria-2506, sin aprobación formal registrada |
 | Estado | Servidor y cliente implementados, verificados e integrados en develop |
 
 **Observaciones**
