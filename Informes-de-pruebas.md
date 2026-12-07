@@ -795,6 +795,10 @@ pendiente de coordinación del versionado con el equipo.
 
 **Rama:** `feature/CU20-cliente`.
 
+**Commit de referencia:** `a9d4480`.
+
+**Commit final de versionado:** `ffaf2c3`.
+
 **Fase:** Elaboración.
 
 **Iteración:** 1.
@@ -819,6 +823,8 @@ pendiente de coordinación del versionado con el equipo.
 
 **Fecha de fusión:** 03/12/2026.
 
+**Integración continua:** Superada mediante GitHub Actions con Java 21, en el commit `ffaf2c3` del PR #88.
+
 #### Surefire — Cliente y servidor
 
 | Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
@@ -827,51 +833,104 @@ pendiente de coordinación del versionado con el equipo.
 | Servidor | 743 | 743 | 0 | 0 | 0 |
 | **Total** | **1041** | **1041** | **0** | **0** | **0** |
 
-#### JaCoCo — Cliente
+**Evidencia de Surefire — Cliente:**
 
-| Indicador | Cubiertas/Total | Cobertura | Mínimo | Cumple |
+<img width="802" height="770" alt="Captura de pantalla 2026-12-07 141534" src="https://github.com/user-attachments/assets/f89846c5-bba1-4233-a815-82cf1da79515" />
+
+**Evidencia de Surefire — Servidor:**
+
+<img width="801" height="765" alt="Captura de pantalla 2026-12-07 141622" src="https://github.com/user-attachments/assets/85b55e36-11e4-4442-93c0-d6fec7c586a9" />
+
+Las capturas corresponden a los informes Surefire
+generados el 07/12/2026 durante la reproducción de
+la verificación del commit histórico `a9d4480`.
+
+#### Resumen de ejecución
+
+- Pruebas preexistentes del servicio CU20: 31.
+- Pruebas del módulo cliente CU20: 41.
+- Pruebas del adaptador del servidor CU20: 20.
+- Pruebas de integración cliente-servidor CU20: 5.
+- Total de nuevas ejecuciones asociadas al cliente CU20: 66.
+- Total de pruebas asociadas al CU20: 97.
+- Total de pruebas globales ejecutadas y superadas: 1041.
+- Fallos, errores y omitidas: 0.
+
+Se han implementado los 38 casos de prueba diseñados para
+la etapa cliente, dando lugar a 66 nuevas ejecuciones de
+pruebas, incluidas las variantes parametrizadas.
+
+Las pruebas del adaptador y de integración se ejecutan
+dentro del módulo servidor.
+
+#### Cobertura global del cliente — 03/12/2026
+
+<img width="1905" height="337" alt="Captura de pantalla 2026-12-07 134738" src="https://github.com/user-attachments/assets/ac7464d7-e1a9-4556-bbc7-9efdd5612df7" />
+
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
 |---|---:|---:|---:|---|
 | Líneas | 1562/1628 | 95,95 % | 75 % | Sí |
 | Ramas | 422/498 | 84,74 % | 65 % | Sí |
 
-#### JaCoCo — Servidor
+#### Cobertura global del servidor — 03/12/2026
 
-| Indicador | Cubiertas/Total | Cobertura | Mínimo | Cumple |
+<img width="1910" height="345" alt="Captura de pantalla 2026-12-07 134715" src="https://github.com/user-attachments/assets/55b536e0-b1c0-439a-ae2b-ec89e29bce61" />
+
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
 |---|---:|---:|---:|---|
 | Líneas | 681/737 | 92,40 % | 75 % | Sí |
 | Ramas | 331/384 | 86,20 % | 65 % | Sí |
 
-#### JaCoCo — Contratos
+#### Cobertura global del módulo contratos
 
-| Indicador | Cubiertas/Total | Cobertura |
+| Indicador | Elementos cubiertos | Cobertura |
 |---|---:|---:|
 | Líneas | 32/32 | 100 % |
 | Ramas | No aplicable | — |
 
 #### Cobertura global conjunta
 
-| Indicador | Cubiertas/Total | Cobertura | Objetivo | Cumple |
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
 |---|---:|---:|---:|---|
 | Líneas | 2275/2397 | 94,91 % | > 80 % | Sí |
 | Ramas | 753/882 | 85,37 % | 65 % | Sí |
 
-#### Resultados específicos del CU20
+#### Reproducción de las evidencias de cobertura — 03/12/2026
 
-| Tipo de prueba | Ejecutadas | Superadas |
-|---|---:|---:|
-| Pruebas preexistentes del servicio | 31 | 31 |
-| Pruebas del módulo cliente | 41 | 41 |
-| Pruebas del adaptador | 20 | 20 |
-| Pruebas de integración | 5 | 5 |
-| **Total CU20** | **97** | **97** |
+Las capturas de los informes JaCoCo del cliente y del
+servidor se han obtenido el correspondiente al
+03/12/2026.
 
-Se han implementado los 38 casos de prueba diseñados para
-la etapa cliente, dando lugar a 66 nuevas ejecuciones de
-pruebas, incluidas las variantes parametrizadas.
+Para reproducir los resultados se ha utilizado una
+copia independiente del repositorio, Java 21 y la
+instrumentación explícita del agente JaCoCo 0.8.16.
+
+La ejecución ha finalizado con BUILD SUCCESS.
+
+Los contadores de líneas y ramas de ambos módulos
+coinciden exactamente con los resultados registrados
+durante la verificación original del CU20.
+
+La reproducción se ha realizado sin modificar el
+código fuente, los POM ni las ramas del repositorio
+compartido.
+
+#### Resultado de Maven
+
+| Módulo | Versión durante la verificación | Resultado |
+|---|---|---|
+| radiodiagnostico | 0.1.0-SNAPSHOT | SUCCESS |
+| contratos | 0.1.0-SNAPSHOT | SUCCESS |
+| cliente | 1.2.0-SNAPSHOT | SUCCESS |
+| servidor | 1.0.0-SNAPSHOT | SUCCESS |
+
+**Resultado final:** BUILD SUCCESS.
 
 #### Cumplimiento de los objetivos de calidad
 
-| Indicador | Objetivo | Resultado | Cumple |
+| Indicador | Objetivo | Resultado | Cumplimiento |
 |---|---|---|---|
 | Compilación y verificación | BUILD SUCCESS | BUILD SUCCESS | Sí |
 | Fallos | 0 | 0 | Sí |
@@ -880,7 +939,19 @@ pruebas, incluidas las variantes parametrizadas.
 | Cobertura global de líneas | > 80 % | 94,91 % | Sí |
 | Cobertura global de ramas | 65 % | 85,37 % | Sí |
 | Duplicación | < 3 % | No medida | Pendiente |
-| Integración continua | Superada | Pendiente de confirmar | Pendiente |
+| Integración continua | Superada | SUCCESS | Sí |
+
+#### Integración continua
+
+**Flujo:** Build con Maven.
+
+**Commit verificado:** `ffaf2c3`.
+
+**Resultado:** SUCCESS.
+
+[Evidencia de integración continua — PR #88](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/88/checks).
+
+<img width="660" height="538" alt="Captura de pantalla 2026-12-07 142018" src="https://github.com/user-attachments/assets/c52d5b72-097c-41f0-81c6-ff4d36d4491a" />
 
 #### Observaciones
 
@@ -903,11 +974,16 @@ Tras actualizar la versión y sincronizar la rama con
 develop, se realizó una nueva verificación mediante
 `mvn clean verify`, con resultado BUILD SUCCESS.
 
+Ambos módulos superan los mínimos establecidos del 75 %
+de cobertura de líneas y del 65 % de ramas, así como el
+objetivo adicional del 80 % de cobertura de líneas.
+
 Las pruebas utilizan los servicios reales del servidor
 y dobles para las dependencias externas necesarias.
 No se realizan conexiones hospitalarias reales.
 
-La medición de duplicación permanece pendiente, en relación
+La medición de duplicación permanece pendiente de
+acreditar para esta ejecución histórica, en relación
 con la Issue #61.
 
 La implementación del cliente se encuentra registrada en
@@ -918,6 +994,7 @@ la Issue #83 y en el PR #88, fusionado en develop el
 
 - [Diseño de pruebas del servidor CU20](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/CU20-casos-prueba.md).
 - [Diseño y resultados de pruebas del cliente CU20](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/CU20-casos-prueba-cliente.md).
+- [Commit histórico de referencia](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/tree/a9d4480).
 - [PR de refactorización del servidor #71](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/71).
 - [PR de corrección de integración #80](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/80).
 - [PR de implementación del cliente #88](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/88).
@@ -3354,7 +3431,7 @@ finalizó con BUILD SUCCESS.
 | Pull Request | [#88](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/88) |
 | Fecha de ejecución | 03/12/2026 |
 | Fecha de fusión | 03/12/2026 |
-| Integración continua | Pendiente de confirmar en el histórico de GitHub Actions |
+| Integración continua | Superada mediante GitHub Actions (commit ffaf2c3) |
 
 ##### Objetivo
 
@@ -3564,24 +3641,27 @@ sistemas hospitalarios.
 
 ##### Demostración gráfica
 
-Se ha implementado la clase
-`DemoGestionIntegracionesCu20`, ubicada en el entorno
-de pruebas del servidor.
+**Fecha de ejecución:** 03/12/2026.
 
-La demostración reutiliza la aplicación común de CU00,
-el servicio real de autenticación con su proveedor
-simulado y el servicio real de integración hospitalaria.
+**Clase de demostración:** `DemoGestionIntegracionesCu20`.
 
-Se han comprobado manualmente los siguientes recorridos:
+La demostración se encuentra implementada en el entorno
+de pruebas del servidor, fuera del código de producción.
 
-| Recorrido | Resultado |
-|---|---|
-| Inicio de sesión como administrador | Superado |
-| Acceso al área de gestión de integraciones | Superado |
-| Visualización del listado inicial | Superado |
-| Registro de una integración hospitalaria | Superado |
-| Activación y verificación de la integración | Superado |
-| Deshabilitación de la integración | Superado |
+Se reutiliza la aplicación común de CU00, el servicio
+real de autenticación con su proveedor simulado y el
+servicio real de integración hospitalaria.
+
+| Caso | Descripción | Resultado |
+|---|---|---|
+| MAN01 | Inicio de sesión y acceso al área de administrador | Superado |
+| MAN02 | Acceso a la gestión de integraciones y visualización del listado inicial | Superado |
+| MAN03 | Registro de una integración hospitalaria | Superado |
+| MAN04 | Activación y verificación de la integración | Superado |
+| MAN05 | Deshabilitación de la integración | Superado |
+| MAN06 | Consulta y actualización del listado de integraciones | Superado |
+| MAN07 | Validación de campos obligatorios del formulario | Superado |
+| **Total** | **7 recorridos de demostración gráfica** | **7/7 superados** |
 
 Para la demostración se utilizaron los siguientes
 datos ficticios:
@@ -3596,8 +3676,97 @@ datos ficticios:
 Se verificó la transición entre los estados PENDIENTE,
 ACTIVA y DESHABILITADA.
 
-Las capturas originales de la demostración quedan
-pendientes de incorporar como evidencias gráficas.
+Los siete recorridos se han realizado utilizando la
+aplicación gráfica y los servicios reales del servidor,
+con datos sintéticos y dobles para las dependencias
+externas.
+
+##### Evidencias gráficas
+
+**MAN01 — Acceso al área de administrador:**
+
+<img width="633" height="956" alt="Captura de pantalla 2026-12-03 232852" src="https://github.com/user-attachments/assets/5eca0b68-7fbd-416e-978c-3b3d5f520bdb" />
+
+
+Se muestra el área inicial correspondiente al rol
+ADMINISTRADOR y la opción Gestionar integraciones.
+
+**MAN02 — Pantalla inicial de gestión de integraciones:**
+
+<img width="625" height="956" alt="Captura de pantalla 2026-12-03 232924" src="https://github.com/user-attachments/assets/0e034bcf-1f05-4b8c-badc-608218902d6b" />
+
+Se visualiza el formulario de registro, el listado
+inicial vacío y las operaciones disponibles.
+
+Las acciones de activación y deshabilitación permanecen
+deshabilitadas mientras no existe una integración
+seleccionada.
+
+**MAN03 — Registro de una integración hospitalaria:**
+
+<img width="621" height="958" alt="Captura de pantalla 2026-12-03 233014" src="https://github.com/user-attachments/assets/69a590f8-79e1-4998-9c4b-5146c17a375b" />
+
+Se registra una integración de tipo HCE con estándar
+FHIR. La integración aparece en el listado con estado
+PENDIENTE y se muestra el mensaje de confirmación
+del registro.
+
+**MAN04 — Activación y verificación de la integración:**
+
+<img width="620" height="956" alt="Captura de pantalla 2026-12-03 233056" src="https://github.com/user-attachments/assets/241de2f9-fb2c-40f0-bc83-2fb4088b4186" />
+
+Se verifica la conexión mediante la dependencia externa
+simulada y se actualiza el estado de la integración
+a ACTIVA.
+
+La interfaz muestra el mensaje de confirmación:
+«Conexión verificada y activada».
+
+**MAN05 — Deshabilitación de la integración:**
+
+<img width="612" height="947" alt="Captura de pantalla 2026-12-03 233122" src="https://github.com/user-attachments/assets/5322de3d-920d-4048-a2aa-5a0e8a1045db" />
+
+Se deshabilita la integración seleccionada y se
+actualiza su estado a DESHABILITADA.
+
+La interfaz muestra el mensaje de confirmación:
+«Integración deshabilitada y listado actualizado».
+
+**MAN06 — Consulta y actualización del listado:**
+
+<img width="610" height="932" alt="Captura de pantalla 2026-12-03 233154" src="https://github.com/user-attachments/assets/e05b62bf-aa4d-4e72-822e-d3f66ee8b4a3" />
+
+Se consulta nuevamente el listado de integraciones,
+comprobando que se mantiene el estado DESHABILITADA.
+
+La interfaz muestra el mensaje:
+«Listado de integraciones actualizado».
+
+**MAN07 — Validación de campos obligatorios:**
+
+<img width="607" height="940" alt="Captura de pantalla 2026-12-03 233212" src="https://github.com/user-attachments/assets/799b21e8-9d04-4297-9cd0-1febd53e6b41" />
+
+Se intenta registrar una integración sin completar
+los campos obligatorios del formulario.
+
+La interfaz muestra un mensaje de validación en rojo
+y no incorpora una nueva integración al listado.
+
+##### Resultado de la demostración
+
+| Indicador | Resultado |
+|---|---|
+| Recorridos manuales realizados | 7 |
+| Recorridos superados | 7 |
+| Recorridos fallidos | 0 |
+| Capturas de evidencias gráficas | 7 |
+| Resultado | Satisfactorio |
+
+Las capturas corresponden a la demostración original
+realizada el 03/12/2026.
+
+No se realizan conexiones reales con sistemas
+hospitalarios ni se utilizan datos personales reales.
 
 ##### Verificación global y regresión
 
@@ -3614,8 +3783,10 @@ Fallos, errores y omisiones: 0.
 La verificación final mediante `mvn clean verify`
 con Java 21 obtuvo BUILD SUCCESS.
 
-Los resultados globales y la incidencia relacionada
-con JaCoCo se detallan en el apartado 5.8.1.
+Los resultados globales, las evidencias de cobertura
+JaCoCo del cliente y del servidor y la incidencia
+relacionada con la instrumentación se detallan
+en el apartado 5.9.
 
 ##### Incidencias detectadas
 
@@ -3675,10 +3846,18 @@ Se han superado los objetivos conjuntos de cobertura
 de líneas y ramas, con 97 pruebas específicas del
 CU20 y 1041 pruebas globales superadas.
 
-Quedan pendientes de acreditar las capturas originales,
-el resultado histórico de integración continua,
-la revisión independiente, la medición de duplicación
-y el esfuerzo real invertido.
+Se han incorporado las siete capturas originales
+de la demostración gráfica del 03/12/2026, así como
+las evidencias de cobertura global JaCoCo del cliente
+y del servidor.
+
+La integración continua del cliente ha sido superada
+mediante GitHub Actions en el commit `ffaf2c3`.
+
+El PR #88 fue fusionado en develop por Maria-2506.
+
+Quedan pendientes de acreditar la revisión independiente,
+la medición de duplicación y el esfuerzo real invertido.
 
 La actualización de Visual Paradigm se aplazó hasta
 el final del desarrollo por acuerdo del equipo.
