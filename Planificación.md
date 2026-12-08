@@ -311,7 +311,7 @@ De esta manera, la replanificación permite adaptar el desarrollo a las circunst
 | It2 | Construcción | CU13, CU01 | 02/12/26 | 03/12/26 | 04/12/26 | Pendiente cierre | 63,9 | Pendiente | 1.597,50 | Pendiente | `servidor 1.2.0-SNAPSHOT` / `cliente 1.8.0-SNAPSHOT` | v0.2.0 *(pendiente en `main`)* | Implementado (pendiente cierre/release) |
 | It3 | Construcción | CU15, CU07 | 03/12/26 | 04/12/26 | 04/12/26 | 05/12/26 *(pub. 07/12/26)* | 63,8 | 4,0 *(parcial)* | 1.595,00 | 100,00 *(parcial)* | `servidor 1.4.0` / `cliente 1.10.0` | [v0.3.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.3.0) | Publicada en `main` |
 | It4 | Construcción | CU10, CU09, CU08, CU03 | 04/12/26 | 06/12/26 | 05/12/26 | 07/12/26 *(pub. 07/12/26)* | 98,1 | Pendiente | 2.452,50 | Pendiente | `servidor 1.6.0` / `cliente 1.12.0` | [v0.4.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.4.0) | Publicada en `main` |
-| It5 | Construcción | CU02, CU05, CU04 | 06/12/26 | 09/12/26 | — | Pendiente | 72,6 | — | 1.815,00 | — | — | v0.5.0 | Pendiente |
+| It5 | Construcción | CU02, CU05, CU04 | 06/12/26 | 09/12/26 | 07/12/26 | Pendiente cierre | 72,6 | Pendiente de consolidar | 1.815,00 | Pendiente de consolidar | `servidor 1.8.0-SNAPSHOT` / `cliente 1.15.0-SNAPSHOT` | v0.5.0 | En curso: CU02 y CU05 integrados; pendiente completar CU04 y publicar release |
 | It6 | Construcción | CU18, CU19 | 09/12/26 | 10/12/26 | — | Pendiente | 63,8 | — | 1.595,00 | — | — | v0.6.0 | Pendiente |
 | It7 | Construcción | CU16, CU11, CU21 | 10/12/26 | 12/12/26 | — | Pendiente | 71,2 | — | 1.780,00 | — | — | v0.7.0 | Pendiente |
 | It8 | Transición | — | 12/12/26 | 13/12/26 | — | Pendiente | 80,0 | — | 2.000,00 | — | — | v1.0.0 | Pendiente |
@@ -1442,3 +1442,286 @@ Se ha refactorizado el servicio de CU03 sustituyendo el mock por `GestionHistori
 En el cliente se ha implementado la pantalla Swing MVC (`VistaHistorialPruebasPaciente` y `ControladorHistorialPruebasPaciente`) integrada en el área de `Rol.PACIENTE` de `NavegadorAplicacion` conviviendo con CU01 mediante `accionesPaciente`, con ejecución asíncrona en `SwingWorker` y control de concurrencia.
 
 Respecto a la replanificación del 30/11/2026 (fin previsto de la iteración 4 el 06/12/2026), la finalización de la implementación y verificación se produce el 07/12/2026 (+1 día de desviación). Los resultados detallados y evidencias se recogen en [[Informes de pruebas]]. Quedan pendientes la revisión humana independiente, la fusión en `develop`, la coordinación del versionado y la publicación de la release `v0.4.0`.
+
+
+---
+
+### 4.5. Iteración 5 — Construcción
+
+- **Casos de uso:** CU02, CU05 y CU04.
+- **Release objetivo:** v0.5.0.
+- **Inicio previsto con agente:** 06/12/2026.
+- **Fin previsto con agente:** 09/12/2026.
+- **Esfuerzo previsto:** 96,1 h sin agente (2.402,50 €) / 72,6 h con agente (1.815,00 €).
+
+#### Seguimiento de CU05 — Consultar información sobre pruebas de seguimiento y revisiones periódicas
+
+##### Datos generales
+
+| Campo | Resultado |
+|---|---|
+| Requisito funcional | RF05 |
+| Actor principal | Paciente |
+| Fase / iteración | Construcción / 5 |
+| Release objetivo | v0.5.0 |
+| Responsable | Lucía Villoldo |
+| Rama del servidor | `feature/CU05-servidor` |
+| Rama del cliente | `feature/CU05-cliente` |
+| Versión inicial del servidor | 1.7.0-SNAPSHOT |
+| Versión final del servidor | 1.8.0-SNAPSHOT |
+| Versión inicial del cliente | 1.14.0-SNAPSHOT |
+| Versión final del cliente | 1.15.0-SNAPSHOT |
+| Versión de contratos | 0.8.0-SNAPSHOT |
+| Versión del padre | 0.5.0-SNAPSHOT |
+| Decisiones arquitectónicas | D-004, D-0012 y D-0013 |
+| Issue general | [#12](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/12) |
+| Issue servidor | [#141](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/141) |
+| PR servidor | [#142](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/142) |
+| Issue cliente | [#143](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/143) |
+| PR cliente | [#144](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/144) |
+| Fecha de inicio real | 08/12/2026 |
+| Integración del servidor | 08/12/2026, 11:22:54 (`10aa4a3`) |
+| Integración del cliente | 08/12/2026, 16:12:24 (`d37c4b8`) |
+| Fecha de finalización funcional | 08/12/2026 |
+| Estado | Servidor y cliente implementados, verificados e integrados en develop |
+
+##### Seguimiento de actividades
+
+| Actividad | Servidor | Cliente |
+|---|---|---|
+| Identificación de requisitos | Completada | Completada |
+| Análisis | Completado | Completado |
+| Diseño arquitectónico | Completado | Completado |
+| Contratos compartidos | Implementados | Reutilizados |
+| Implementación | Completada | Completada |
+| Diseño Each-Use | Completado | Completado |
+| Diseño Pairwise | Completado | Completado |
+| Implementación de pruebas | Completada | Completada |
+| Pruebas de concurrencia | Superadas | Superadas |
+| Pruebas de integración | Superadas | Superadas |
+| Pruebas de rendimiento | Ejecutadas | Consultas fuera del EDT verificadas |
+| Regresión completa | Superada | Superada |
+| Diagramas PlantUML | 5 validados | 7 validados |
+| Visual Paradigm | Pendiente | Pendiente |
+| Documentación de pruebas | Completada | Completada |
+| Demostración gráfica | No aplica | Completada |
+| Pruebas manuales | No aplica | 9/9 superadas |
+| Cobertura JaCoCo | Completada | Completada |
+| Duplicación PMD CPD | Completada | Completada |
+| SonarQube | Pendiente | Pendiente |
+| Versionado Maven | Completado | Completado |
+| Integración continua | Superada | Superada |
+| Revisión independiente formal | Aprobada por adrianarodriguez22 | Pendiente de acreditar formalmente |
+| Integración en develop | Completada | Completada |
+| Verificación posterior al merge | Superada | Superada |
+
+##### Resultados de calidad
+
+| Indicador | Resultado | Cumplimiento |
+|---|---:|---|
+| Nuevas ejecuciones JUnit etapa servidor | 177/177 | Sí |
+| Nuevas ejecuciones JUnit etapa cliente | 177/177 | Sí |
+| Total nuevas ejecuciones asociadas a CU05 | 354/354 | Sí |
+| Pruebas globales etapa servidor | 2948/2948 | Sí |
+| Pruebas globales etapa cliente | 3125/3125 | Sí |
+| Pruebas globales del módulo cliente | 1315/1315 | Sí |
+| Pruebas globales del módulo servidor | 1810/1810 | Sí |
+| Fallos, errores y omisiones | 0 | Sí |
+| Características Each-Use servidor | 23 | Sí |
+| Niveles Each-Use servidor | 140/140 | Sí |
+| Características Each-Use cliente | 38 | Sí |
+| Niveles Each-Use cliente | 147/147 | Sí |
+| Filas Pairwise servidor | 62/62 | Sí |
+| Filas Pairwise cliente | 90/90 | Sí |
+| Pares factibles servidor | 208/208 | Sí |
+| Pares factibles cliente | 363/363 | Sí |
+| Cobertura Pairwise de ambos módulos | 100 % | Sí |
+| Pruebas de concurrencia servidor | 7/7 | Sí |
+| Pruebas de concurrencia cliente | 10/10 | Sí |
+| Escenarios de integración servidor | 8/8 | Sí |
+| Escenarios de integración cliente | 8/8 | Sí |
+| Pruebas de rendimiento servidor | 3/3 | Sí |
+| Pruebas manuales cliente | 9/9 | Sí |
+| Cobertura líneas / ramas servicio CU05 | 100 % / 97,50 % | Sí |
+| Cobertura líneas / ramas modelo CU05 | 95,00 % / 85,71 % | Sí |
+| Cobertura líneas / ramas vista CU05 | 98,01 % / 86,11 % | Sí |
+| Cobertura líneas / ramas controlador CU05 | 95,43 % / 89,06 % | Sí |
+| Cobertura global líneas servidor | 96,07 % | Sí |
+| Cobertura global ramas servidor | 88,51 % | Sí |
+| Cobertura global líneas cliente | 94,51 % | Sí |
+| Cobertura global ramas cliente | 82,20 % | Sí |
+| Duplicación CPD servidor | 0,00 % | Sí |
+| Duplicación CPD cliente | 1,0226 % | Sí |
+| Duplicación CPD contratos | 0,00 % | Sí |
+| Duplicación global por líneas | 0,6385 % | Sí |
+| Duplicación global por tokens | 0,6393 % | Sí |
+| Nuevos bloques duplicados | 0 | Sí |
+| Defectos ERR03 y ERR04 corregidos | 2/2 | Sí |
+| SonarQube | Pendiente | Pendiente |
+
+Se han definido 128 comprobaciones únicas en la etapa
+servidor y 145 en la etapa cliente, incluyendo las nueve
+pruebas manuales. Estos recuentos se mantienen diferenciados
+del número de ejecuciones JUnit.
+
+Se han superado los objetivos de cobertura establecidos
+en el Plan de Gestión de la Calidad.
+
+La duplicación se ha medido mediante Maven PMD Plugin 3.26.0
+y PMD CPD 7.7.0, con un umbral de 100 tokens y analizando
+exclusivamente código Java productivo.
+
+Los porcentajes se calculan por módulos independientes,
+sin incluir posibles duplicaciones entre módulos.
+
+Los dos bloques duplicados detectados son preexistentes.
+CU05 no ha introducido nuevos bloques duplicados.
+
+##### Versionado e integración
+
+Durante la implementación del servidor se ha incrementado
+su versión de `1.7.0-SNAPSHOT` a `1.8.0-SNAPSHOT` y la
+versión de contratos de `0.7.0-SNAPSHOT` a `0.8.0-SNAPSHOT`.
+
+Posteriormente, se ha incrementado la versión del cliente
+de `1.14.0-SNAPSHOT` a `1.15.0-SNAPSHOT`, sincronizando
+la dependencia con alcance test del POM del servidor.
+
+El módulo padre conserva la versión `0.5.0-SNAPSHOT`.
+
+La verificación definitiva se ha realizado con Java 21:
+
+```powershell
+mvn "-Djava.awt.headless=true" clean verify
+```
+
+Resultado: BUILD SUCCESS en 2 min 26 s, con 3125 pruebas
+superadas y cumplimiento de los controles JaCoCo.
+
+Las ejecuciones de integración continua han finalizado
+satisfactoriamente:
+
+- [Build #145 — PR servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48029857504).
+- [Build #146 — Merge servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48039107869).
+- [Build #147 — PR cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48079470033).
+- [Build #148 — Merge cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48090677534).
+
+##### Seguimiento del esfuerzo y coste
+
+| Campo | Resultado |
+|---|---|
+| Esfuerzo inicial previsto sin agente | 23,6 h |
+| Coste inicial publicado sin agente | 589 € |
+| Esfuerzo inicial previsto con agente | 18,6 h |
+| Coste inicial previsto con agente | 465 € |
+| Esfuerzo previsto del servidor con agente | 10,6 h |
+| Esfuerzo previsto del cliente con agente | 8,0 h |
+| Esfuerzo real del servidor | 10,6 h |
+| Esfuerzo real del cliente | 8,0 h |
+| Esfuerzo real total de CU05 | 18,6 h |
+| Coste real del servidor | 265 € |
+| Coste real del cliente | 200 € |
+| Coste real total | 465 € |
+| Desviación respecto a HCA | 0 h (0 %) |
+| Desviación respecto a CCA | 0 € (0 %) |
+| Reducción de esfuerzo respecto a HSA | 5 h (21,19 %) |
+
+La distribución del esfuerzo estimado entre servidor
+y cliente corresponde a la organización de las tareas
+de CU05.
+
+El esfuerzo real ha sido confirmado por la ingeniera
+responsable y coincide con la estimación prevista
+con asistencia de agentes de IA.
+
+Se ha cumplido la estimación de esfuerzo y coste,
+sin desviaciones respecto a la planificación con agente.
+
+##### Seguimiento temporal
+
+La fecha prevista de finalización de la iteración 5
+es el 09/12/2026, según la replanificación del 30/11/2026.
+
+El servidor y el cliente de CU05 quedaron integrados
+en develop el 08/12/2026, un día antes de la fecha
+prevista de finalización de la iteración.
+
+El trabajo de CU05 se realizó el 08/12/2026,
+fecha inicialmente reservada como descanso.
+Se registra esta circunstancia sin modificar
+las fechas previstas de la replanificación.
+
+La iteración 5 continúa abierta hasta completar
+los restantes casos de uso y publicar la release v0.5.0.
+
+##### Observaciones
+
+Se ha implementado el servicio real de CU05 para
+permitir al paciente autenticado consultar sus
+prescripciones de seguimiento periódico y las
+ocurrencias asociadas.
+
+El servidor reutiliza las prescripciones de CU07,
+las citas de CU13 y los registros de realización de CU10,
+evitando duplicar la lógica de negocio.
+
+El acceso a los datos del paciente se controla mediante
+las sesiones autenticadas y la autorización del servidor.
+
+El cliente se ha desarrollado mediante Java 21,
+Swing, arquitectura MVC e inyección de dependencias.
+
+La pantalla Seguimientos permite consultar las
+prescripciones, visualizar sus ocurrencias y estados,
+navegar entre páginas, acceder directamente a un
+ordinal y actualizar la información.
+
+Las consultas se ejecutan mediante SwingWorker,
+fuera del EDT, descartando respuestas obsoletas
+de consultas o sesiones anteriores.
+
+Durante las pruebas se detectaron los defectos
+ERR03 y ERR04, relativos a los avisos de vigencia
+de la información y los mensajes de recuperación
+tras errores de paginación.
+
+Ambos defectos fueron corregidos en el commit
+`e08157a`, manteniendo las pruebas originales
+y superando posteriormente toda la regresión.
+
+Se ha realizado una demostración gráfica con el
+servidor real y datos sintéticos, incluyendo una
+reprogramación real de cita mediante CU13.
+
+La ingeniera responsable confirmó los nueve
+recorridos manuales MAN01–MAN09 el 08/12/2026.
+
+Se ha utilizado ChatGPT y Codex como asistencia
+durante el análisis, diseño, implementación,
+pruebas y documentación, con supervisión
+y aceptación humana.
+
+El PR del servidor #142 dispone de aprobación
+formal independiente.
+
+El PR del cliente #144 ha sido fusionado en develop
+y ha superado la integración continua, aunque no
+consta una aprobación formal registrada en GitHub.
+
+La documentación detallada se encuentra en:
+
+- `docs/diagramas/CU05-diseno-servidor.puml`.
+- `docs/diagramas/CU05-diseno-cliente.puml`.
+- `docs/pruebas/CU05-casos-prueba.md`.
+- `docs/pruebas/CU05-casos-prueba-cliente.md`.
+
+Los resultados de Surefire, JaCoCo, PMD CPD,
+integración continua y pruebas manuales se
+recogen en la página [[Informes de pruebas]].
+
+El servidor y el cliente de CU05 se encuentran
+implementados, verificados e integrados en develop.
+
+Quedan pendientes la acreditación formal de la revisión
+independiente del cliente y las comprobaciones globales
+de SonarQube y Visual Paradigm.
