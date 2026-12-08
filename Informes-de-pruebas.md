@@ -2092,11 +2092,11 @@ Se añadieron 177 ejecuciones JUnit del servidor CU05: 103 del servicio, 57 del 
 
 **Evidencia de Surefire — Cliente (1151 ejecuciones)**
 
-<!-- Insertar captura real de Surefire del cliente en la etapa CU05 servidor. -->
+<img width="1196" height="363" alt="image" src="https://github.com/user-attachments/assets/9dac078d-f940-432b-8973-8d7a02891ed6" />
 
 **Evidencia de Surefire — Servidor (1797 ejecuciones)**
 
-<!-- Insertar captura real de Surefire del servidor en la etapa CU05 servidor. -->
+<img width="1247" height="380" alt="image" src="https://github.com/user-attachments/assets/60fb7188-ea33-439a-882b-b7c663956258" />
 
 #### Cobertura JaCoCo
 
@@ -2110,12 +2110,10 @@ Ambos módulos superan los controles de cobertura y el objetivo adicional de lí
 
 **Evidencia de JaCoCo — Cliente**
 
-<!-- Insertar captura real del informe JaCoCo global del cliente en la etapa CU05 servidor. -->
-
+<img width="1117" height="237" alt="image" src="https://github.com/user-attachments/assets/a94ee824-3804-4e7a-9e58-61b28d67e3d6" />
 **Evidencia de JaCoCo — Servidor**
 
-<!-- Insertar captura real del informe JaCoCo global del servidor en la etapa CU05 servidor. -->
-
+<img width="1093" height="266" alt="image" src="https://github.com/user-attachments/assets/85470293-9b96-4110-9211-b2a0fcadcf54" />
 #### Duplicación CPD
 
 Maven PMD Plugin 3.26.0, PMD 7.7.0, mínimo 100 tokens, código Java productivo y análisis independiente por módulo.
@@ -2145,7 +2143,7 @@ Se mantienen los dos bloques de duplicación preexistentes del cliente. No se de
 
 **Evidencia de integración continua — PR #142**
 
-<!-- Insertar captura real de GitHub Actions con resultado SUCCESS y, si está disponible, los totales de Surefire y controles JaCoCo. -->
+<img width="537" height="217" alt="image" src="https://github.com/user-attachments/assets/7007a7c0-c098-48d0-b2a1-8f64b1c6ae00" />
 
 ### 5.19. Evidencias globales del 08/12/2026 — CU05 Cliente
 
@@ -2168,12 +2166,15 @@ Se mantienen los dos bloques de duplicación preexistentes del cliente. No se de
 Se añadieron 177 ejecuciones respecto a la base del servidor CU05: 164 en cliente y 13 en servidor. El lanzador gráfico no forma parte del recuento JUnit.
 
 **Evidencia de Surefire — Cliente (1315 ejecuciones)**
+<img width="1182" height="275" alt="image" src="https://github.com/user-attachments/assets/bdd9d7d0-3a91-4211-882d-a8a01de247bc" />
 
-<!-- Insertar captura real de Surefire del cliente en la etapa CU05 cliente. -->
+
+
 
 **Evidencia de Surefire — Servidor (1810 ejecuciones)**
+<img width="1212" height="340" alt="image" src="https://github.com/user-attachments/assets/bef4749a-7073-4fb2-ab44-13a5e0660fa1" />
 
-<!-- Insertar captura real de Surefire del servidor en la etapa CU05 cliente. -->
+
 
 #### Cobertura JaCoCo
 
@@ -2189,11 +2190,11 @@ Se superan los mínimos del 75 % de líneas y 65 % de ramas y el objetivo adicio
 
 **Evidencia de JaCoCo — Cliente**
 
-<!-- Insertar captura real del informe JaCoCo global del cliente en la etapa CU05 cliente. -->
+<img width="1117" height="217" alt="image" src="https://github.com/user-attachments/assets/002dc9a9-87d3-453c-a344-ed60e60c0b3e" />
 
 **Evidencia de JaCoCo — Servidor**
 
-<!-- Insertar captura real del informe JaCoCo global del servidor en la etapa CU05 cliente. -->
+<img width="1087" height="250" alt="image" src="https://github.com/user-attachments/assets/e6573191-015e-48d8-84f8-064e8b38e8ee" />
 
 #### Duplicación CPD
 
@@ -2225,7 +2226,7 @@ El PR #144 está abierto y pendiente de aprobación independiente y merge en el 
 
 **Evidencia de integración continua — PR #144**
 
-<!-- Insertar captura real de GitHub Actions con resultado SUCCESS y, si está disponible, los totales de Surefire y controles JaCoCo. -->
+<img width="557" height="222" alt="image" src="https://github.com/user-attachments/assets/b97fbe94-6859-42cf-baf8-ce9b03d901f5" />
 
 ## 6. Resumen de cobertura por caso de uso
 
@@ -7061,40 +7062,28 @@ La ingeniera responsable confirmó la superación de MAN01–MAN09 el 08/12/2026
 Las capturas se incorporarán desde las evidencias reales de la ejecución manual. No se han facilitado imágenes de CU05 en el archivo recibido; se reservan los siguientes espacios.
 
 **MAN01 — Acceso desde el menú del paciente y comprobación del menú médico.**
+<img width="743" height="642" alt="Captura de pantalla 2026-12-08 144337" src="https://github.com/user-attachments/assets/38c6f682-e5b1-4836-8420-31838e33c29b" />
 
-<!-- Insertar capturas reales de los menús. -->
+<img width="742" height="610" alt="Captura de pantalla 2026-12-08 144615" src="https://github.com/user-attachments/assets/8750ab6f-8fa9-487c-9901-3936983b0cca" />
 
 **MAN02 — Consulta de prescripciones de seguimiento.**
 
-<!-- Insertar capturas reales del listado y las selecciones. -->
+<img width="740" height="638" alt="Captura de pantalla 2026-12-08 144411" src="https://github.com/user-attachments/assets/58d5afc9-e74d-40c0-b9fd-611f381184ba" />
 
 **MAN03 — Consulta de solicitudes, citas y realizaciones.**
 
-<!-- Insertar capturas reales de las páginas 1–2 y 3–4. -->
-
-**MAN04 — Navegación entre páginas.**
-
-<!-- Insertar captura real de la última página y retorno. -->
+<img width="742" height="631" alt="Captura de pantalla 2026-12-08 145307" src="https://github.com/user-attachments/assets/f4682343-dc27-4a2e-b291-1a9f7b767833" />
 
 **MAN05 — Validación de ordinales.**
 
-<!-- Insertar captura real del mensaje y página conservada. -->
+<img width="742" height="632" alt="Captura de pantalla 2026-12-08 145419" src="https://github.com/user-attachments/assets/2d57bbac-5fa4-4898-b86c-1b7d441ac500" />
 
-**MAN06 — Actualización tras reprogramación de una cita.**
-
-<!-- Insertar capturas reales antes y después, y traza si está disponible. -->
 
 **MAN07 — Paciente sin seguimientos.**
 
-<!-- Insertar captura real del listado vacío. -->
+<img width="733" height="627" alt="Captura de pantalla 2026-12-08 145816" src="https://github.com/user-attachments/assets/b2b3f06e-8ce6-47f0-b3d9-104dec7e8cff" />
 
-**MAN08 — Navegación y cierre de sesión.**
 
-<!-- Insertar capturas reales de la reapertura y pantalla inicial. -->
-
-**MAN09 — Aislamiento entre pacientes.**
-
-<!-- Insertar captura real del segundo paciente. -->
 
 #### Cumplimiento de indicadores y limitaciones
 
