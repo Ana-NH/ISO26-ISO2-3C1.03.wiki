@@ -2090,6 +2090,14 @@ Se dispone de evidencia de las verificaciones locales satisfactorias y de la fus
 
 Se añadieron 177 ejecuciones JUnit del servidor CU05: 103 del servicio, 57 del adaptador y 17 de integración. Las 2771 ejecuciones de la base anterior se conservaron.
 
+**Evidencia de Surefire — Cliente (1151 ejecuciones)**
+
+<!-- Insertar captura real de Surefire del cliente en la etapa CU05 servidor. -->
+
+**Evidencia de Surefire — Servidor (1797 ejecuciones)**
+
+<!-- Insertar captura real de Surefire del servidor en la etapa CU05 servidor. -->
+
 #### Cobertura JaCoCo
 
 | Ámbito | Líneas | Ramas |
@@ -2099,6 +2107,14 @@ Se añadieron 177 ejecuciones JUnit del servidor CU05: 103 del servicio, 57 del 
 | Servicio de consulta CU05 | 102/102 (100 %) | 78/80 (97,50 %) |
 
 Ambos módulos superan los controles de cobertura y el objetivo adicional de líneas superior al 80 %.
+
+**Evidencia de JaCoCo — Cliente**
+
+<!-- Insertar captura real del informe JaCoCo global del cliente en la etapa CU05 servidor. -->
+
+**Evidencia de JaCoCo — Servidor**
+
+<!-- Insertar captura real del informe JaCoCo global del servidor en la etapa CU05 servidor. -->
 
 #### Duplicación CPD
 
@@ -2127,6 +2143,10 @@ Se mantienen los dos bloques de duplicación preexistentes del cliente. No se de
 - Revisión formal APPROVED por `adrianarodriguez22` el 08/12/2026 a las 11:22:14 (hora de Madrid).
 - PR #142 fusionado en `develop` el 08/12/2026 a las 11:22:54 (hora de Madrid).
 
+**Evidencia de integración continua — PR #142**
+
+<!-- Insertar captura real de GitHub Actions con resultado SUCCESS y, si está disponible, los totales de Surefire y controles JaCoCo. -->
+
 ### 5.19. Evidencias globales del 08/12/2026 — CU05 Cliente
 
 **Rama:** `feature/CU05-cliente`. **Commit final:** `a02a544`.
@@ -2147,6 +2167,14 @@ Se mantienen los dos bloques de duplicación preexistentes del cliente. No se de
 
 Se añadieron 177 ejecuciones respecto a la base del servidor CU05: 164 en cliente y 13 en servidor. El lanzador gráfico no forma parte del recuento JUnit.
 
+**Evidencia de Surefire — Cliente (1315 ejecuciones)**
+
+<!-- Insertar captura real de Surefire del cliente en la etapa CU05 cliente. -->
+
+**Evidencia de Surefire — Servidor (1810 ejecuciones)**
+
+<!-- Insertar captura real de Surefire del servidor en la etapa CU05 cliente. -->
+
 #### Cobertura JaCoCo
 
 | Ámbito | Líneas | Ramas |
@@ -2158,6 +2186,14 @@ Se añadieron 177 ejecuciones respecto a la base del servidor CU05: 164 en clien
 | Servidor global | 96,07 % | 88,51 % |
 
 Se superan los mínimos del 75 % de líneas y 65 % de ramas y el objetivo adicional de líneas superior al 80 %.
+
+**Evidencia de JaCoCo — Cliente**
+
+<!-- Insertar captura real del informe JaCoCo global del cliente en la etapa CU05 cliente. -->
+
+**Evidencia de JaCoCo — Servidor**
+
+<!-- Insertar captura real del informe JaCoCo global del servidor en la etapa CU05 cliente. -->
 
 #### Duplicación CPD
 
@@ -2186,6 +2222,10 @@ La dependencia del cliente con alcance `test` del servidor se sincroniza a `1.15
 [Build con Maven #147 — SUCCESS](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48079470033), correspondiente al PR #144: 1315 ejecuciones en cliente, 1810 en servidor, 0 fallos, 0 errores, 0 omisiones y ambos controles JaCoCo superados, según los registros de la ejecución remota.
 
 El PR #144 está abierto y pendiente de aprobación independiente y merge en el momento de esta actualización. No se acredita todavía la ejecución posterior al merge.
+
+**Evidencia de integración continua — PR #144**
+
+<!-- Insertar captura real de GitHub Actions con resultado SUCCESS y, si está disponible, los totales de Surefire y controles JaCoCo. -->
 
 ## 6. Resumen de cobertura por caso de uso
 
