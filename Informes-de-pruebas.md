@@ -205,6 +205,8 @@ de los módulos en cada ejecución relevante.
 | 08/12/2026 | Servidor | 1.8.0-SNAPSHOT | bugfix/CU04-refactor-servicio | 2018 | 0 | 0 | 0 | 97,22 % | 90,84 % |
 | 08/12/2026 | Cliente | 1.16.0-SNAPSHOT | feature/CU04-cliente (d456ad6) | 1485 | 0 | 0 | 0 | 94,32 % | 82,46 % |
 | 08/12/2026 | Servidor | 1.8.0-SNAPSHOT | feature/CU04-cliente (d456ad6) | 2038 | 0 | 0 | 0 | 97,22 % | 90,84 % |
+| 09/12/2026 | Cliente | 1.16.0 | release/0.5.0 (9d20e69) | 1485 | 0 | 0 | 0 | 94,32 % | 82,46 % |
+| 09/12/2026 | Servidor | 1.8.0 | release/0.5.0 (9d20e69) | 2038 | 0 | 0 | 0 | 97,22 % | 90,84 % |
 
 Los resultados de cada ejecución corresponden al estado del código existente en la rama indicada en el momento de realizar las pruebas.
 Las diferencias en el número de pruebas y en los porcentajes de cobertura entre ramas pueden deberse al desarrollo paralelo de los casos de uso.
@@ -2532,6 +2534,86 @@ Se han superado 398 pruebas automatizadas específicas del CU04 y 10 pruebas man
 
 El servidor se ha integrado mediante la PR #147 el 08/12/2026 y el cliente mediante la PR #148 el 09/12/2026.
 
+### 5.23. Evidencias globales del 09/12/2026 — Release v0.5.0 (Iteración 5)
+
+- **Fase:** Construcción.
+- **Iteración:** 5.
+- **Casos de uso incorporados:** CU02, CU05 y CU04.
+- **Rama de release:** `release/0.5.0`.
+- **Commit base de develop:** `807110b`.
+- **Commit de versionado definitivo:** `9d20e69`.
+- **Commit de integración en main:** `[HASH_MERGE]`.
+- **Issue de release:** #[ISSUE_IT5].
+- **Pull Request a main:** #[PR_MAIN].
+- **Pull Requests de retorno a develop:** #[PR_DEV1] (`release/0.5.0` → `develop`) y #[PR_DEV2] (`chore/version-0.6.0-SNAPSHOT` → `develop`).
+- **Etiqueta:** `v0.5.0`.
+- **Comando:** `mvn "-Djava.awt.headless=true" clean verify`.
+- **Resultado:** BUILD SUCCESS.
+
+#### Versiones definitivas publicadas (`main`)
+
+| Módulo | Versión de release (`v0.5.0`) | Siguiente versión en `develop` (`chore/version-0.6.0-SNAPSHOT`) |
+|---|---|---|
+| Padre (`radiodiagnostico`) | 0.5.0 | 0.6.0-SNAPSHOT |
+| Contratos | 0.8.0 | 0.9.0-SNAPSHOT |
+| Cliente | 1.16.0 | 1.17.0-SNAPSHOT |
+| Servidor | 1.8.0 | 1.9.0-SNAPSHOT |
+
+#### Surefire — Cliente y servidor
+
+| Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|---:|
+| Cliente | 1485 | 1485 | 0 | 0 | 0 |
+| Servidor | 2038 | 2038 | 0 | 0 | 0 |
+| **Total** | **3523** | **3523** | **0** | **0** | **0** |
+
+#### Cobertura JaCoCo
+
+| Ámbito | Líneas cubiertas | Ramas cubiertas |
+|---|---:|---:|
+| Cliente | 6292/6671 (94,32 %) | 2101/2548 (82,46 %) |
+| Servidor | 2376/2444 (97,22 %) | 1081/1190 (90,84 %) |
+| **Reactor** | **8668/9115 (95,10 %)** | **3182/3738 (85,13 %)** |
+
+Ambos módulos superan los mínimos establecidos (75 % de líneas y 65 % de ramas) y el objetivo adicional de cobertura de líneas superior al 80 %.
+
+#### Análisis de duplicación de código
+
+Medición local mediante Maven PMD Plugin 3.26.0 (`mvn org.apache.maven.plugins:maven-pmd-plugin:3.26.0:cpd`), con umbral de 100 tokens sobre líneas físicas de código Java de producción (`src/main/java`).
+
+| Módulo | Bloques | Líneas duplicadas / físicas | Duplicación | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---|---|
+| Contratos | 0 | 0/1079 | 0,00 % | < 3 % | Sí |
+| Cliente | 2 | 104/13306 | 0,78 % | < 3 % | Sí |
+| Servidor | 0 | 0/6799 | 0,00 % | < 3 % | Sí |
+| **Reactor** | **2** | **104/21184** | **0,49 %** | **< 3 %** | **Sí** |
+
+Los dos bloques detectados en el cliente son preexistentes y ajenos a los casos de uso de la Iteración 5. Esta medición local no sustituye la comprobación mediante SonarQube.
+
+#### Cumplimiento de los criterios de calidad
+
+| Criterio | Objetivo | Resultado | Cumplimiento |
+|---|---|---|---|
+| Pruebas superadas | 100 % | 3523/3523 | Sí |
+| Fallos, errores y omitidas | 0 | 0 | Sí |
+| Líneas cliente | > 80 % | 94,32 % | Sí |
+| Líneas servidor | > 80 % | 97,22 % | Sí |
+| Ramas cliente | ≥ 65 % | 82,46 % | Sí |
+| Ramas servidor | ≥ 65 % | 90,84 % | Sí |
+| Duplicación CPD | < 3 % | 0,49 % | Sí |
+| Integración continua | Correcta | SUCCESS | Sí |
+| Publicación de release | Realizada | v0.5.0 | Sí |
+
+#### Observaciones y trazabilidad
+
+La rama `release/0.5.0` se creó directamente desde `develop` (`807110b`) y modificó exclusivamente las versiones de los cuatro `pom.xml` para retirar `-SNAPSHOT` (`9d20e69`), sin incorporar funcionalidad adicional.
+
+Tras la aprobación independiente y la fusión en `main` con integración continua en verde, se creó la etiqueta anotada `v0.5.0` y se publicó la GitHub Release. A continuación se completó el retorno a `develop` en dos Pull Requests: integración directa de `release/0.5.0` y actualización a `0.6.0-SNAPSHOT` mediante `chore/version-0.6.0-SNAPSHOT`. Las ramas `release/0.5.0` y `chore/version-0.6.0-SNAPSHOT` se conservan sin borrar.
+
+- [Release v0.5.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.5.0).
+- [Issue #[ISSUE_IT5]](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/[ISSUE_IT5]).
+- [Pull Request a main #[PR_MAIN]](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/[PR_MAIN]).
+- Documentación de pruebas de la iteración: [CU02 servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/v0.5.0/docs/pruebas/CU02-casos-prueba.md), [CU02 cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/v0.5.0/docs/pruebas/CU02-casos-prueba-cliente.md), [CU05 servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/v0.5.0/docs/pruebas/CU05-casos-prueba.md), [CU05 cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/v0.5.0/docs/pruebas/CU05-casos-prueba-cliente.md), [CU04 servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/v0.5.0/docs/pruebas/CU04-casos-prueba.md) y [CU04 cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/v0.5.0/docs/pruebas/CU04-casos-prueba-cliente.md).
 
 ## 6. Resumen de cobertura por caso de uso
 
@@ -2557,9 +2639,9 @@ como responsables de cada caso de uso.
 | CU09 | 92,20 % | 82,06 % | 114/114 | 89,82 % | 73,84 % | 77/77 | Servidor y cliente integrados mediante PR #113 y #115; integración cliente-servidor 3/3; 194 ejecuciones nuevas entre ambas etapas; 2324 pruebas globales superadas; CI satisfactoria; publicado en v0.4.0; verificación manual parcialmente acreditada. Véase apartado 7.9. |
 | CU08 | 100 % (servicio y adaptador) | 100 % (servicio y adaptador) | 86/86 | 97,86 % | 82,26 % | 184/184 | Servidor y cliente integrados en develop mediante PR #120 y #121; integración continua superada; integración cliente-servidor 17/17; 287 pruebas específicas en total; 2611 pruebas globales superadas; MAN01 a MAN08 superados; revisión independiente formal pendiente de confirmación |
 | CU03 | — | — | — | — | — | — | Pendiente de verificar |
-| CU02 | — | — | — | — | — | — | Pendiente de verificar |
-| CU05 | 100 % (servicio) | 97,50 % (servicio) | 177/177 | Modelo 95,00 %; vista 98,01 %; controlador 95,43 % | Modelo 85,71 %; vista 86,11 %; controlador 89,06 % | 164/164 | Servidor integrado (#142); cliente verificado (#144), 13 ejecuciones adicionales en servidor durante la etapa cliente; 3125 pruebas globales; MAN01–MAN09 superados; CI satisfactoria; aprobación y merge del cliente pendientes |
-| CU04 | 100 % | 98,61 % | 208/208 | 95,29 % | 84,16 % | 190/190 | Servidor y cliente integrados en develop |
+| CU02 | — | — | — | — | — | — | Servidor y cliente implementados, integrados en develop y publicados en v0.5.0 (Iteración 5); desglose individual de cobertura pendiente de incorporar en el apartado 7 |
+| CU05 | 100 % (servicio) | 97,50 % (servicio) | 177/177 | Modelo 95,00 %; vista 98,01 %; controlador 95,43 % | Modelo 85,71 %; vista 86,11 %; controlador 89,06 % | 164/164 | Servidor (#142) y cliente (#144) integrados en develop y publicados en v0.5.0; 13 ejecuciones adicionales en servidor durante la etapa cliente; MAN01–MAN09 superados; CI satisfactoria |
+| CU04 | 100 % | 98,61 % | 208/208 | 95,29 % | 84,16 % | 190/190 | Servidor (#147) y cliente (#148) integrados en develop y publicados en v0.5.0; 398 pruebas específicas y 10 pruebas manuales superadas |
 | CU18 | — | — | — | — | — | — | Pendiente de verificar |
 | CU19 | — | — | — | — | — | — | Pendiente de verificar |
 | CU16 | — | — | — | — | — | — | Pendiente de verificar |
@@ -7685,3 +7767,10 @@ la actualización de Visual Paradigm, la confirmación documental
 de la revisión independiente, la coordinación definitiva del
 versionado con el equipo y la actualización de la planificación.
 
+**Actualización del 09/12/2026 — Release v0.5.0 (Iteración 5):** publicada oficialmente en `main` tras la integración de la PR #[PR_MAIN], cerrando el incremento de la Iteración 5 con los casos de uso CU02, CU05 y CU04 y las versiones definitivas sin `-SNAPSHOT` (`padre 0.5.0`, `contratos 0.8.0`, `cliente 1.16.0` y `servidor 1.8.0`).
+
+La verificación global en `release/0.5.0` (`9d20e69`) ha confirmado **3523 pruebas superadas** (`1485` en cliente y `2038` en servidor), con cero fallos, errores ni omisiones. La cobertura global JaCoCo alcanza el **94,32 % de líneas y 82,46 % de ramas** en el cliente, y el **97,22 % de líneas y 90,84 % de ramas** en el servidor (95,10 % de líneas y 85,13 % de ramas en el reactor).
+
+El análisis local de duplicación mediante PMD CPD 3.26.0 registra un **0,49 % global** (`0,00 %` en `contratos` y `servidor`, y `0,78 %` en `cliente` debido a dos bloques preexistentes), cumpliendo el objetivo inferior al 3 %. Tras publicar la etiqueta `v0.5.0`, se ha ejecutado el retorno a `develop` mediante los dos Pull Requests reglamentarios (`release/0.5.0` → `develop` y `chore/version-0.6.0-SNAPSHOT` → `develop`), dejando `develop` preparada en `0.6.0-SNAPSHOT` para el inicio de la Iteración 6 y conservando las ramas sin borrar.
+
+Queda pendiente incorporar en el apartado 7 el informe individual de CU02, completar las pruebas mediante SonarQube y actualizar el modelo compartido de Visual Paradigm.
