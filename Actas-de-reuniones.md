@@ -130,33 +130,72 @@
 - Asignación y desarrollo en paralelo de los casos de uso **CU04 al CU21** (Issues `#11` en adelante) entre las 6 integrantes siguiendo la guía del proyecto.
 - Actualización de la página *Informes de pruebas* de la Wiki con las tablas de casos de prueba y los resultados actualizados de Surefire y JaCoCo.
 
-## Acta 08 – 30/11/2026 (Reunión de seguimiento y refactorización).
-- **Asistentes:** Todo el equipo del grupo 3C1.03.
-- **Objetivo:** Revisar el estado del proyecto con la profesora y establecer las medidas correctivas necesarias.
+---
 
-### Temas tratados
+## Acta 08 - 30/11/2026 (Seguimiento con la profesora, auditoría de refactorización y protocolo de releases)
+**Asistentes:** Todo el equipo del grupo 3C1.03 (reunión de seguimiento con la profesora de la asignatura).
+**Objetivo:** Revisar el estado del proyecto con la profesora y establecer las medidas correctivas necesarias.
 
-- Separación de la lógica de negocio y las dependencias externas.
-- Uso de Mocks únicamente cuando sea necesario simular dependencias, especialmente servicios externos.
-- Diseño y ejecución de pruebas unitarias sobre los servicios reales.
-- Refactorización de los casos de uso existentes antes de continuar con nuevas funcionalidades.
-- Replanificación del proyecto y gestión de versiones y releases.
+### Orden del día:
+1. Revisión del estado actual del repositorio, la arquitectura del servidor y las pruebas desarrolladas hasta la fecha.
+2. Análisis de las observaciones y medidas correctivas solicitadas por la profesora sobre *mocks*, pruebas unitarias, ramas `bugfix/`, replanificación y publicación de *releases*.
+3. Definición de la estrategia de refactorización, reorganización interna del equipo y cierre ordenado de iteraciones.
 
-### Acuerdos adoptados
+### Decisiones tomadas (enlazadas a `DECISIONS.md`):
+- **Refactorización obligatoria previa a nuevas funcionalidades (`D-0012`):** Atendiendo a las indicaciones de la profesora, se acuerda detener temporalmente el desarrollo de nuevos casos de uso para auditar y refactorizar los casos ya implementados, sustituyendo los *mocks* con lógica de negocio por servicios reales con separación en capas (modelo, servicio y persistencia) e inyección de dependencias.
+- **Uso estricto de *Mocks* solo para dependencias externas (`D-0012`):** Los dobles de prueba y *mocks* quedan restringidos exclusivamente a simular sistemas externos (como el proveedor SSO o integraciones hospitalarias), prohibiendo que contengan lógica de negocio del caso de uso.
+- **Línea base previa a la refactorización:** Se congela como referencia histórica el estado de `develop` anterior a los cambios mediante el commit [`7f03df2`](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/7f03df2ff7cfac6c9a6b8d253ceb047baf4d30ca) y se formaliza el cambio arquitectónico en **`D-0012`** dentro de `DECISIONS.md`.
+- **Gestión de correcciones mediante ramas `bugfix/` e Issues:** Cada caso de uso existente que requiera refactorización se tramitará abriendo su correspondiente Issue de corrección y trabajando en una rama específica `bugfix/CUxx-refactor-servicio`, actualizando los diagramas y contratos afectados.
+- **Rigor en pruebas unitarias y cobertura:** Las pruebas se diseñarán y ejecutarán sobre los servicios reales aplicando las técnicas de testing vistas en teoría (clases de equivalencia, valores límite, *Each-Use*, *Pairwise* y conjetura de errores), registrando trazabilidad en `docs/pruebas/` y comprobando tanto cobertura de líneas como de ramas con JaCoCo.
+- **Replanificación conservando el plan original:** Se conserva íntegra la planificación inicial en la Wiki para evidenciar desviaciones y se incorpora la replanificación justificada de las iteraciones y entregas.
+- **Reorganización del equipo en tres subequipos:** Para abordar la refactorización y el posterior desarrollo de la parte cliente de forma coordinada y sin bloqueos, el equipo se organiza en **3 subequipos de 2 integrantes**.
+- **Cumplimiento estricto de iteraciones, versionado SemVer y cierre de *releases*:** Se acuerda respetar el orden secuencial de las iteraciones, mantener actualizadas las versiones de los módulos Maven (`padre`, `servidor`, `cliente` y contratos) y cerrar cada iteración mediante el flujo completo de *release* (rama `release/0.X.0` desde `develop`, retirada de `-SNAPSHOT`, Pull Request a `main` con CI en verde y aprobación independiente, creación de etiqueta anotada `v0.X.0`, publicación de GitHub Release y retorno a `develop` sin borrar las ramas).
+- **Revisión humana independiente obligatoria:** Ningún Pull Request podrá fusionarse sin revisión y aprobación explícita de otra integrante distinta de la autora, validando tanto el código como la salida asistida por IA.
 
-1. Registrar el estado del repositorio anterior a la refactorización mediante el SHA de develop.
-2. Documentar la decisión arquitectónica D-012 en DECISIONS.md.
-3. Auditar los casos de uso existentes, revisando sus servicios, interfaces, Mocks y tests.
-4. Realizar las correcciones necesarias mediante issues y ramas `bugfix`.
-5. Revisar los diagramas y contratos afectados.
-6. Aplicar las técnicas de testing estudiadas en teoría y comprobar la cobertura de líneas y ramas.
-7. Conservar la planificación inicial y justificar las desviaciones mediante la replanificación.
-8. Organizar el equipo en tres subequipos de dos integrantes.
-9. Respetar el orden de las iteraciones, actualizar las versiones de los módulos y publicar las releases correspondientes.
-10. Garantizar que cada PR sea revisado por otra integrante del equipo.
+### Compromisos y tareas (Issues asociados):
+- Registrar el SHA base [`7f03df2`](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/7f03df2ff7cfac6c9a6b8d253ceb047baf4d30ca) e incorporar la decisión arquitectónica **`D-0012`** en `DECISIONS.md`.
+- Auditar todos los casos de uso implementados hasta la fecha (`CU00`, `CU01`, `CU06`, `CU12`, `CU14`, `CU17`, `CU20`, etc.) y abrir los Issues y ramas `bugfix/` correspondientes para refactorizar sus servicios, tests y diagramas.
+- Actualizar la página de **[Planificación](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Planificación)** conservando el calendario original y detallando la replanificación por iteraciones.
+- Preparar la verificación global de calidad (Surefire, JaCoCo y medición de duplicación de código) y planificar el cierre de las *releases* conforme se completen las iteraciones.
 
-### Documentación asociada
+---
 
-- **Decisión:** [D-012](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/DECISIONS.md).
-- **SHA previo a la refactorización:** [`7f03df2`](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/7f03df2ff7cfac6c9a6b8d253ceb047baf4d30ca).
-- **Replanificación:** [Planificación del proyecto](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Planificación).
+## Acta 09 - 07/12/2026 (Regularización y cierre de las releases `v0.1.0` a `v0.4.0` y retorno a `develop`)
+**Asistentes:** Todo el equipo del grupo 3C1.03.
+
+### Orden del día:
+1. Revisión de la finalización de los casos de uso de las Iteraciones 1 a 4 (servidor y cliente Swing MVC sobre el módulo `contratos`, decisión `D-0013`).
+2. Publicación ordenada en `main` de las *releases* `v0.1.0`, `v0.2.0`, `v0.3.0` y `v0.4.0`.
+3. Normalización del flujo de retorno a `develop` en dos Pull Requests y medición de duplicación de código con PMD CPD.
+
+### Decisiones tomadas (enlazadas a `DECISIONS.md`):
+- Se ratifica la arquitectura cliente-servidor multimódulo mediante el módulo compartido `contratos` (`D-0013`) y la ejecución de la suite completa en entorno *headless* (`mvn "-Djava.awt.headless=true" clean verify`).
+- Se regulariza el histórico de entregas en `main` publicando secuencialmente **`v0.1.0`** (It1), **`v0.2.0`** (It2, `1.529` pruebas), **`v0.3.0`** (It3, `1.866` pruebas) y **`v0.4.0`** (It4, `2.640` pruebas, `94,01 %` líneas en cliente y `95,65 %` en servidor), conservando todas las ramas `release/*` sin borrar.
+- Se adopta PMD CPD (`maven-pmd-plugin:3.26.0:cpd`) para acreditar la métrica de duplicación de código (< 3 %) en los informes de calidad (`0,62 %` global en `v0.4.0`: `0,00 %` en `contratos` y `servidor`, `1,01 %` en `cliente`).
+- Se acuerda realizar el retorno hacia `develop` exclusivamente desde `release/0.4.0` en dos Pull Requests (`release/0.4.0` → `develop` y `chore/version-0.5.0-SNAPSHOT` → `develop`) para evitar conflictos retrospectivos con `v0.1.0`–`v0.3.0` y dejar `main` (`0.4.0`) y `develop` (`0.5.0-SNAPSHOT`) con versiones siempre distintas.
+- Se auditan las identidades Git del equipo y se corrige la configuración local de `user.name`/`user.email` que registraba commits locales bajo `GitHub Copilot`, quedando documentada la trazabilidad en la Wiki.
+
+### Compromisos y tareas (Issues asociados):
+- Cerrar las issues de *release* de las Iteraciones 1 a 4 y actualizar las tablas de `Planificación`, `Informes de pruebas` y `Calidad` en la Wiki.
+- Iniciar el desarrollo de la **Iteración 5** (`CU02`, `CU05` y `CU04`) sobre `develop` en versión `0.5.0-SNAPSHOT`.
+
+---
+
+## Acta 10 - 09/12/2026 (Cierre de la Iteración 5, publicación de `v0.5.0` y arranque de la Iteración 6)
+**Asistentes:** Todo el equipo del grupo 3C1.03.
+
+### Orden del día:
+1. Comprobación de la integración completa en `develop` de los casos de uso de la Iteración 5 (`CU02`, `CU05` y `CU04`).
+2. Ejecución del procedimiento completo de cierre de la *release* `v0.5.0` y retorno a `develop` en `0.6.0-SNAPSHOT`.
+3. Revisión de la documentación en la Wiki y arranque de la Iteración 6 (`CU18`, `CU19`, `CU16`).
+
+### Decisiones tomadas (enlazadas a `DECISIONS.md`):
+- Se valida la rama `release/0.5.0` (creada desde `807110b`, commit de versionado `9d20e69`) con versiones definitivas sin `-SNAPSHOT` (`padre 0.5.0`, `contratos 0.8.0`, `cliente 1.16.0`, `servidor 1.8.0`) y verificación global en verde: **3.523 / 3.523** pruebas (`1.485` cliente + `2.038` servidor), cobertura JaCoCo de **94,32 %** líneas / **82,46 %** ramas en cliente y **97,22 %** líneas / **90,84 %** ramas en servidor, y duplicación PMD CPD del **0,49 %** global (`0,00 %` en `contratos` y `servidor`, `0,78 %` en `cliente`).
+- Se aprueba y fusiona `release/0.5.0` en `main` mediante el [PR #151](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/151) con CI en verde y aprobación independiente, se crea la etiqueta anotada `v0.5.0` y se publica la [GitHub Release v0.5.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.5.0).
+- Se ejecuta el retorno reglamentario a `develop` en dos Pull Requests: [PR #152](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/152) (`release/0.5.0` → `develop`) y [PR #153](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/153) (`chore/version-0.6.0-SNAPSHOT` → `develop`), incrementando las versiones en desarrollo a `0.6.0-SNAPSHOT` (`contratos 0.9.0-SNAPSHOT`, `cliente 1.17.0-SNAPSHOT`, `servidor 1.9.0-SNAPSHOT`).
+- Se conservan sin borrar las ramas `release/0.5.0` y `chore/version-0.6.0-SNAPSHOT` conforme al procedimiento de gestión de configuración.
+
+### Compromisos y tareas (Issues asociados):
+- Cerrar la issue de *release* [#150](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/150) y mover su tarjeta a **Done** en el tablero Kanban.
+- Actualizar las páginas de `Planificación`, `Requisitos y casos de uso`, `Informes de pruebas` y `Calidad` de la Wiki con las métricas y enlaces de `v0.5.0`.
+- Iniciar el desarrollo de los casos de uso de la **Iteración 6** (`CU18`, `CU19`, `CU16`) partiendo de `develop` (`0.6.0-SNAPSHOT`) y completar los flecos pendientes antes de la entrega final del 15/12/2026 (autoevaluaciones individuales, informe individual de `CU02`, diagramas generales de casos de uso y consolidación del seguimiento de horas).
