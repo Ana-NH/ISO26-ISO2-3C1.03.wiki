@@ -2542,11 +2542,10 @@ El servidor se ha integrado mediante la PR #147 el 08/12/2026 y el cliente media
 - **Rama de release:** `release/0.5.0`.
 - **Commit base de develop:** `807110b`.
 - **Commit de versionado definitivo:** `9d20e69`.
-- **Commit de integración en main:** `[HASH_MERGE]`.
-- **Issue de release:** #[ISSUE_IT5].
-- **Pull Request a main:** #[PR_MAIN].
-- **Pull Requests de retorno a develop:** #[PR_DEV1] (`release/0.5.0` → `develop`) y #[PR_DEV2] (`chore/version-0.6.0-SNAPSHOT` → `develop`).
-- **Etiqueta:** `v0.5.0`.
+- **Issue de release:** [#150](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/150).
+- **Pull Request a main:** [#151](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/151).
+- **Pull Requests de retorno a develop:** [#152](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/152) (`release/0.5.0` → `develop`) y [#153](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/153) (`chore/version-0.6.0-SNAPSHOT` → `develop`).
+- **Etiqueta:** `v0.5.0` (creada sobre el merge del PR #151 en `main`).
 - **Comando:** `mvn "-Djava.awt.headless=true" clean verify`.
 - **Resultado:** BUILD SUCCESS.
 
@@ -2608,11 +2607,12 @@ Los dos bloques detectados en el cliente son preexistentes y ajenos a los casos 
 
 La rama `release/0.5.0` se creó directamente desde `develop` (`807110b`) y modificó exclusivamente las versiones de los cuatro `pom.xml` para retirar `-SNAPSHOT` (`9d20e69`), sin incorporar funcionalidad adicional.
 
-Tras la aprobación independiente y la fusión en `main` con integración continua en verde, se creó la etiqueta anotada `v0.5.0` y se publicó la GitHub Release. A continuación se completó el retorno a `develop` en dos Pull Requests: integración directa de `release/0.5.0` y actualización a `0.6.0-SNAPSHOT` mediante `chore/version-0.6.0-SNAPSHOT`. Las ramas `release/0.5.0` y `chore/version-0.6.0-SNAPSHOT` se conservan sin borrar.
+Tras la aprobación independiente y la fusión en `main` con integración continua en verde ([PR #151](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/151)), se creó la etiqueta anotada `v0.5.0` y se publicó la GitHub Release. A continuación se completó el retorno a `develop` en dos Pull Requests: integración directa de `release/0.5.0` ([PR #152](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/152)) y actualización a `0.6.0-SNAPSHOT` mediante `chore/version-0.6.0-SNAPSHOT` ([PR #153](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/153)). Las ramas `release/0.5.0` y `chore/version-0.6.0-SNAPSHOT` se conservan sin borrar.
 
 - [Release v0.5.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.5.0).
-- [Issue #[ISSUE_IT5]](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/[ISSUE_IT5]).
-- [Pull Request a main #[PR_MAIN]](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/[PR_MAIN]).
+- [Issue #150](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/150).
+- [Pull Request a main #151](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/151).
+- [Pull Request de retorno #152](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/152) y [Pull Request de versionado #153](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/153).
 - Documentación de pruebas de la iteración: [CU02 servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/v0.5.0/docs/pruebas/CU02-casos-prueba.md), [CU02 cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/v0.5.0/docs/pruebas/CU02-casos-prueba-cliente.md), [CU05 servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/v0.5.0/docs/pruebas/CU05-casos-prueba.md), [CU05 cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/v0.5.0/docs/pruebas/CU05-casos-prueba-cliente.md), [CU04 servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/v0.5.0/docs/pruebas/CU04-casos-prueba.md) y [CU04 cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/v0.5.0/docs/pruebas/CU04-casos-prueba-cliente.md).
 
 ## 6. Resumen de cobertura por caso de uso
@@ -7767,10 +7767,10 @@ la actualización de Visual Paradigm, la confirmación documental
 de la revisión independiente, la coordinación definitiva del
 versionado con el equipo y la actualización de la planificación.
 
-**Actualización del 09/12/2026 — Release v0.5.0 (Iteración 5):** publicada oficialmente en `main` tras la integración de la PR #[PR_MAIN], cerrando el incremento de la Iteración 5 con los casos de uso CU02, CU05 y CU04 y las versiones definitivas sin `-SNAPSHOT` (`padre 0.5.0`, `contratos 0.8.0`, `cliente 1.16.0` y `servidor 1.8.0`).
+**Actualización del 09/12/2026 — Release v0.5.0 (Iteración 5):** publicada oficialmente en `main` tras la integración de la [PR #151](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/151) (issue [#150](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/150)), cerrando el incremento de la Iteración 5 con los casos de uso CU02, CU05 y CU04 y las versiones definitivas sin `-SNAPSHOT` (`padre 0.5.0`, `contratos 0.8.0`, `cliente 1.16.0` y `servidor 1.8.0`).
 
-La verificación global en `release/0.5.0` (`9d20e69`) ha confirmado **3523 pruebas superadas** (`1485` en cliente y `2038` en servidor), con cero fallos, errores ni omisiones. La cobertura global JaCoCo alcanza el **94,32 % de líneas y 82,46 % de ramas** en el cliente, y el **97,22 % de líneas y 90,84 % de ramas** en el servidor (95,10 % de líneas y 85,13 % de ramas en el reactor).
+La verificación global en `release/0.5.0` (`9d20e69`) ha confirmado **3523 pruebas superadas** (`1485` en cliente y `2038` en servidor), con cero fallos, errores ni omisiones. La cobertura global JaCoCo alcanza el **94,32 % de líneas y 82,46 % de ramas** en el cliente, y el **97,22 % de líneas y 90,84 % de ramas** en el servidor (`95,10 %` de líneas y `85,13 %` de ramas en el reactor).
 
-El análisis local de duplicación mediante PMD CPD 3.26.0 registra un **0,49 % global** (`0,00 %` en `contratos` y `servidor`, y `0,78 %` en `cliente` debido a dos bloques preexistentes), cumpliendo el objetivo inferior al 3 %. Tras publicar la etiqueta `v0.5.0`, se ha ejecutado el retorno a `develop` mediante los dos Pull Requests reglamentarios (`release/0.5.0` → `develop` y `chore/version-0.6.0-SNAPSHOT` → `develop`), dejando `develop` preparada en `0.6.0-SNAPSHOT` para el inicio de la Iteración 6 y conservando las ramas sin borrar.
+El análisis local de duplicación mediante PMD CPD 3.26.0 registra un **0,49 % global** (`0,00 %` en `contratos` y `servidor`, y `0,78 %` en `cliente` debido a dos bloques preexistentes), cumpliendo el objetivo inferior al 3 %. Tras publicar la etiqueta `v0.5.0`, se ha ejecutado el retorno a `develop` mediante los dos Pull Requests reglamentarios ([PR #152](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/152) y [PR #153](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/153)), dejando `develop` preparada en `0.6.0-SNAPSHOT` para el inicio de la Iteración 6 y conservando las ramas sin borrar.
 
 Queda pendiente incorporar en el apartado 7 el informe individual de CU02, completar las pruebas mediante SonarQube y actualizar el modelo compartido de Visual Paradigm.
