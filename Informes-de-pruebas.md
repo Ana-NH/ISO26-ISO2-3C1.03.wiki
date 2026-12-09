@@ -201,6 +201,10 @@ de los módulos en cada ejecución relevante.
 | 08/12/2026 | Servidor | 1.8.0-SNAPSHOT | feature/CU05-servidor (4b2128fc) | 1797 | 0 | 0 | 0 | 96,07 % | 88,51 % |
 | 08/12/2026 | Cliente | 1.15.0-SNAPSHOT | feature/CU05-cliente (a02a544) | 1315 | 0 | 0 | 0 | 94,51 % | 82,20 % |
 | 08/12/2026 | Servidor | 1.8.0-SNAPSHOT | feature/CU05-cliente (a02a544) | 1810 | 0 | 0 | 0 | 96,07 % | 88,51 % |
+| 08/12/2026 | Cliente | 1.15.0-SNAPSHOT | bugfix/CU04-refactor-servicio | 1315 | 0 | 0 | 0 | 94,51 % | 82,20 % |
+| 08/12/2026 | Servidor | 1.8.0-SNAPSHOT | bugfix/CU04-refactor-servicio | 2018 | 0 | 0 | 0 | 97,22 % | 90,84 % |
+| 08/12/2026 | Cliente | 1.16.0-SNAPSHOT | feature/CU04-cliente (d456ad6) | 1485 | 0 | 0 | 0 | 94,32 % | 82,46 % |
+| 08/12/2026 | Servidor | 1.8.0-SNAPSHOT | feature/CU04-cliente (d456ad6) | 2038 | 0 | 0 | 0 | 97,22 % | 90,84 % |
 
 Los resultados de cada ejecución corresponden al estado del código existente en la rama indicada en el momento de realizar las pruebas.
 Las diferencias en el número de pruebas y en los porcentajes de cobertura entre ramas pueden deberse al desarrollo paralelo de los casos de uso.
@@ -2465,6 +2469,70 @@ La Issue #129 recoge la revisión humana como realizada, aunque su acreditación
 - [Pull Request #130](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/130).
 
 
+### 5.22. Evidencias globales del 08/12/2026 — CU04 Servidor y cliente
+
+**Ramas:** `bugfix/CU04-refactor-servicio` y `feature/CU04-cliente`.
+
+**Commit final de referencia:** `d456ad6`.
+
+**Versión del cliente:** 1.16.0-SNAPSHOT.
+
+**Versión del servidor:** 1.8.0-SNAPSHOT.
+
+**Versión de contratos:** 0.8.0-SNAPSHOT.
+
+**Comando:** `mvn clean verify`.
+
+**Resultado:** BUILD SUCCESS.
+
+**Fecha y hora:** 08/12/2026, 23:58:52.
+
+**Tiempo total de ejecución:** 3 minutos y 34 segundos.
+
+#### Surefire — Cliente y servidor
+
+| Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|---:|
+| Cliente | 1485 | 1485 | 0 | 0 | 0 |
+| Servidor | 2038 | 2038 | 0 | 0 | 0 |
+| **Total** | **3523** | **3523** | **0** | **0** | **0** |
+
+#### Cobertura global del cliente
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---|
+| Líneas | 6292/6671 | 94,32 % | 75 % | Sí |
+| Ramas | 2101/2548 | 82,46 % | 65 % | Sí |
+
+#### Cobertura global del servidor
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---|
+| Líneas | 2376/2444 | 97,22 % | 75 % | Sí |
+| Ramas | 1081/1190 | 90,84 % | 65 % | Sí |
+
+#### Análisis de duplicación
+
+El análisis local mediante PMD CPD no ha detectado duplicaciones en el servidor. En el cliente se han identificado dos bloques duplicados preexistentes, ajenos al CU04.
+
+La validación oficial mediante SonarQube permanece pendiente.
+
+#### Evidencias
+
+- [Surefire y regresión global](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/d456ad6/docs/pruebas/evidencias/CU04-cliente/QA01-surefire-regresion-global.png).
+- [JaCoCo cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/d456ad6/docs/pruebas/evidencias/CU04-cliente/QA02-jacoco-cliente.png).
+- [JaCoCo servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/d456ad6/docs/pruebas/evidencias/CU04-cliente/QA03-jacoco-servidor.png).
+- [Integración continua](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48185510077).
+
+#### Observaciones
+
+Ambos módulos superan los objetivos de cobertura de líneas y ramas establecidos.
+
+Se han superado 398 pruebas automatizadas específicas del CU04 y 10 pruebas manuales.
+
+El servidor se ha integrado mediante la PR #147 el 08/12/2026 y el cliente mediante la PR #148 el 09/12/2026.
+
+
 ## 6. Resumen de cobertura por caso de uso
 
 Los resultados se actualizarán conforme avance la
@@ -2491,7 +2559,7 @@ como responsables de cada caso de uso.
 | CU03 | — | — | — | — | — | — | Pendiente de verificar |
 | CU02 | — | — | — | — | — | — | Pendiente de verificar |
 | CU05 | 100 % (servicio) | 97,50 % (servicio) | 177/177 | Modelo 95,00 %; vista 98,01 %; controlador 95,43 % | Modelo 85,71 %; vista 86,11 %; controlador 89,06 % | 164/164 | Servidor integrado (#142); cliente verificado (#144), 13 ejecuciones adicionales en servidor durante la etapa cliente; 3125 pruebas globales; MAN01–MAN09 superados; CI satisfactoria; aprobación y merge del cliente pendientes |
-| CU04 | — | — | — | — | — | — | Pendiente de verificar |
+| CU04 | 100 % | 98,61 % | 208/208 | 95,29 % | 84,16 % | 190/190 | Servidor y cliente integrados en develop |
 | CU18 | — | — | — | — | — | — | Pendiente de verificar |
 | CU19 | — | — | — | — | — | — | Pendiente de verificar |
 | CU16 | — | — | — | — | — | — | Pendiente de verificar |
@@ -7362,6 +7430,54 @@ El entorno utiliza repositorios en memoria. Una lectura lenta puede retrasar la 
 - [PR #142](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/142) y [PR #144](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/144).
 - [CI servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48029857504) y [CI cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48079470033).
 
+### 7.14. CU04 — Comunicar incidencias y completar encuestas
+| Actividad | Servidor | Cliente |
+|---|---|---|
+| Requisitos y análisis | Completados | Completados |
+| Diseño | Completado | Completado |
+| Implementación | Completada | Completada |
+| Diseño e implementación de pruebas | Completados | Completados |
+| Pruebas específicas | 208/208 | 190/190, incluida integración |
+| Verificación y regresión | Superadas | Superadas |
+| Diagramas PlantUML | Elaborados | Elaborados |
+| Actualización de Visual Paradigm | Pendiente | Pendiente |
+| Documentación de pruebas | Completada | Completada |
+| Informes de pruebas y evidencias en la Wiki | Actualizados | Actualizados |
+| Versionado Maven | Conservado | Actualizado a 1.16.0-SNAPSHOT |
+| Integración continua | Superada | Superada |
+| Verificación gráfica | No aplica | 10/10 pruebas manuales |
+| Revisión humana independiente formal | Pendiente de confirmación | Pendiente de confirmación |
+| Integración en develop | Completada | Completada |
+| Fecha de integración | 08/12/2026 | 09/12/2026 |
+
+#### Seguimiento del esfuerzo y coste
+
+| Campo | Resultado |
+|---|---|
+| Esfuerzo real aproximado del servidor | 1 h (25 €) |
+| Esfuerzo real aproximado del cliente | 2 h (50 €) |
+| Esfuerzo real total aproximado del CU04 | 3 h (75 €) |
+
+#### Observaciones
+
+Se ha completado la refactorización del servidor del CU04
+y la implementación del cliente gráfico mediante Java Swing
+y arquitectura MVC.
+
+Se han superado 398 pruebas automatizadas específicas,
+10 pruebas manuales y la regresión global de 3523 pruebas.
+
+El servidor se integró el 08/12/2026 mediante la PR #147
+y el cliente el 09/12/2026 mediante la PR #148.
+
+Los resultados de calidad y las evidencias se encuentran
+recogidos en el apartado Informes de pruebas.
+
+Quedan pendientes las comprobaciones conjuntas mediante
+SonarQube, la actualización de Visual Paradigm y la
+confirmación definitiva del versionado y de la revisión
+independiente.
+
 ## 8. Defectos detectados y acciones correctivas
 
 Los defectos e incidencias detectados durante las pruebas
@@ -7410,6 +7526,7 @@ y su Pull Request correspondiente.
 | 06/12/2026 | Pruebas | CU01: advertencia relacionada con el uso de System.in en la demostración | Documentar la propiedad del recurso y limitar la supresión de la advertencia | #95 | #111 | Corregido e integrado |
 | 08/12/2026 | Cliente | CU05 ERR03: pérdida del aviso de información desactualizada | Separar vigencia de página y fase de interfaz; prueba de regresión superada | [#143](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/143) | [#144](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/144) | Corregido en `e08157a`; verificado |
 | 08/12/2026 | Cliente | CU05 ERR04: mensaje incorrecto tras salto directo fallido | Indicar Ir para repetir el salto; prueba de regresión superada | [#143](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/143) | [#144](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/144) | Corregido en `e08157a`; verificado |
+| 08/12/2026 | Cliente – CU04 | DEF-CU04-CLI-01: tratamiento incorrecto de IllegalArgumentException durante la consulta de incidencias y encuestas. | Diferenciación de las fases de consulta y registro en el controlador e incorporación de la prueba de regresión REG01. Tras la corrección se superaron las 87 pruebas del controlador. | #146 | #148 | Corregido, verificado e integrado en develop |
 
 ## 9. Seguimiento de la calidad
 
@@ -7523,3 +7640,48 @@ la fuente real de identidad profesional y la coordinación
 definitiva del versionado con el equipo.
 
 **Actualización del 08/12/2026 — CU05:** servidor integrado mediante el PR [#142](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/142) tras revisión formal aprobada; cliente verificado mediante el PR [#144](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/144), con CI #147 satisfactoria y aprobación independiente y merge pendientes. Se registran 354 ejecuciones JUnit nuevas entre ambas etapas (177 de servidor y 177 de cliente, incluidas las 13 de integración de la etapa cliente). La última regresión local y remota alcanza 3125 ejecuciones superadas, sin fallos, errores ni omisiones. Los nueve recorridos manuales del cliente fueron confirmados por la ingeniera el 08/12/2026. Los defectos ERR03 y ERR04 están corregidos. La cobertura global del cliente es 94,51 % de líneas y 82,20 % de ramas; la del servidor, 96,07 % y 88,51 %, respectivamente. La duplicación ponderada CPD es 0,6385 % por líneas y 0,6393 % por tokens, sin bloques nuevos detectados. Véanse los apartados 5.18, 5.19 y 7.13. Quedan pendientes las capturas de CU05 en esta página, la revisión independiente y fusión del cliente, SonarQube y los registros finales de planificación.
+
+
+**Actualización del 09/12/2026 — CU04:** servidor y cliente
+implementados, verificados e integrados en develop mediante
+las PR #147 y #148, fusionadas el 08/12/2026 y el 09/12/2026,
+respectivamente.
+
+Se han superado 398 pruebas automatizadas específicas del CU04,
+correspondientes a 208 pruebas del servidor, 170 pruebas unitarias
+del cliente y 20 pruebas de integración cliente-servidor.
+
+La última verificación global ha finalizado con 3523 pruebas
+superadas, sin fallos, errores ni omisiones.
+
+La cobertura específica del servidor CU04 alcanza el 100 %
+de líneas y el 98,61 % de ramas. La cobertura de las clases
+principales MVC del cliente alcanza el 95,29 % de líneas
+y el 84,16 % de ramas.
+
+La cobertura global del cliente es del 94,32 % de líneas
+y del 82,46 % de ramas, mientras que la del servidor es
+del 97,22 % y del 90,84 %, respectivamente.
+
+Se han superado las 10 pruebas manuales del cliente,
+incorporando 11 capturas de la aplicación y 6 capturas
+de los resultados de calidad.
+
+El análisis local mediante PMD CPD no ha detectado
+duplicaciones en el servidor. En el cliente se han identificado
+dos bloques duplicados preexistentes, ajenos al CU04.
+
+El defecto DEF-CU04-CLI-01 ha sido corregido y verificado
+mediante la prueba de regresión REG01.
+
+La integración continua ha sido superada en ambas Pull Requests.
+
+El esfuerzo real aproximado ha sido de 3 horas, correspondientes
+a 1 hora del servidor y 2 horas del cliente, con un coste
+total estimado de 75 €.
+
+Quedan pendientes la validación oficial mediante SonarQube,
+la actualización de Visual Paradigm, la confirmación documental
+de la revisión independiente, la coordinación definitiva del
+versionado con el equipo y la actualización de la planificación.
+
