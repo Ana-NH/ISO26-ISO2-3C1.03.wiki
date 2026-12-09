@@ -7661,8 +7661,6 @@ Las capturas se incorporarán desde las evidencias reales de la ejecución manua
 
 <img width="733" height="627" alt="Captura de pantalla 2026-12-08 145816" src="https://github.com/user-attachments/assets/b2b3f06e-8ce6-47f0-b3d9-104dec7e8cff" />
 
-
-
 #### Cumplimiento de indicadores y limitaciones
 
 | Característica | Indicador verificado | Resultado |
@@ -7797,6 +7795,52 @@ aplicados efectivamente y 22 pendientes de integración
 transversal.
 
 Se conservan las restricciones de titularidad existentes.
+
+##### Verificación gráfica
+
+Se ha implementado el lanzador de demostración:
+
+`DemoGestionRolesPermisosCu18`
+
+El lanzador permite ejecutar la aplicación Swing utilizando
+los componentes reales del cliente y del servidor CU18,
+con datos sintéticos y repositorios en memoria.
+
+Se han registrado las siguientes comprobaciones manuales:
+
+| Identificador | Comprobación | Resultado |
+|---|---|---|
+| MAN-01 | Inicio de sesión como administrador | Superada |
+| MAN-02 | Acceso a CU18 desde el área administrativa | Superada |
+| MAN-03 | Consulta y actualización de usuarios | Superada |
+| MAN-04 | Identificación de cuentas con etiquetas duplicadas | Superada |
+| MAN-05 | Cambio de rol y revocación de sesión | Superada |
+| MAN-06 | Cancelación de modificaciones | Superada |
+| MAN-07 | Consulta del catálogo de permisos | Superada |
+| MAN-08 | Retirada de permisos | Superada |
+| MAN-09 | Restitución de permisos | Superada |
+| MAN-10 | Protección de permisos y perfiles | Superada |
+| MAN-11 | Gestión de rechazos y conflictos | Superada |
+| MAN-12 | Navegación y cierre de sesión | Superada |
+| **Total** | | **12/12** |
+
+Resultados registrados según confirmación humana
+del 10/12/2026.
+
+<img width="622" height="866" alt="Captura de pantalla 2026-12-10 000430" src="https://github.com/user-attachments/assets/1a39a401-1cb7-46e8-9cee-a1617a6301ab" />
+
+<img width="607" height="831" alt="Captura de pantalla 2026-12-10 000509" src="https://github.com/user-attachments/assets/f81d257f-f81c-43c0-a8a7-9dff5e1f56d9" />
+<img width="627" height="852" alt="Captura de pantalla 2026-12-10 000531" src="https://github.com/user-attachments/assets/800f4f48-b740-4d63-ae00-a70fa0ad0fb6" />
+
+<img width="620" height="866" alt="Captura de pantalla 2026-12-10 000606" src="https://github.com/user-attachments/assets/02556b1f-aae8-4277-9f66-09a03099371b" />
+
+<img width="620" height="852" alt="Captura de pantalla 2026-12-10 000621" src="https://github.com/user-attachments/assets/2c878e60-54af-405f-bf29-9f6208c874d2" />
+
+<img width="628" height="858" alt="Captura de pantalla 2026-12-10 000715" src="https://github.com/user-attachments/assets/6b7e67b8-3c84-40f9-bfdb-1edbdcb3130e" />
+
+El lanzador de demostración se encuentra en el entorno
+de pruebas del servidor y queda fuera de los artefactos
+de producción.
 
 #### Resultados de pruebas
 
