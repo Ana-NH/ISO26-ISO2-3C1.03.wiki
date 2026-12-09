@@ -179,6 +179,8 @@ de los módulos en cada ejecución relevante.
 | 04/12/2026 | Servidor | 1.1.0-SNAPSHOT | feature/CU13-servidor (fb49be5) | 874 | 0 | 0 | 0 | 94,48 % | 88,47 % |
 | 04/12/2026 | Cliente | 1.7.0-SNAPSHOT | feature/CU13-cliente (bf9ec75) | 466 | 0 | 0 | 0 | 96,10 % | 85,28 % |
 | 04/12/2026 | Servidor | 1.1.0-SNAPSHOT | feature/CU13-cliente (bf9ec75) | 897 | 0 | 0 | 0 | 94,72 % | 88,66 % |
+| 04/12/2026 | Cliente | 1.8.0-SNAPSHOT | feature/CU01-cliente (6cc7778) | 525 | 0 | 0 | 0 | 93,59 % | 82,16 % |
+| 04/12/2026 | Servidor | 1.2.0-SNAPSHOT | feature/CU01-cliente (6cc7778) | 1004 | 0 | 0 | 0 | 95,08 % | 89,03 % |
 | 05/12/2026 | Servidor | 1.4.0-SNAPSHOT | feature/CU07-servidor (9835331) | 1154 | 0 | 0 | 0 | 95,55 % | 89,10 % |
 | 05/12/2026 | Servidor | 1.3.0-SNAPSHOT | feature/CU15-servidor | 1042 | 0 | 0 | 0 | 95,37 % | 89,18 % |
 | 05/12/2026 | Cliente | 1.8.0-SNAPSHOT | feature/CU15-cliente | 595 | 0 | 0 | 0 | 94,97 % | 83,45 % |
@@ -188,6 +190,8 @@ de los módulos en cada ejecución relevante.
 | 05/12/2026 | Servidor | 1.5.0-SNAPSHOT | feature/CU10-servidor (3713ec3) | 1302 | 0 | 0 | 0 | 96,15 % | 89,30 % |
 | 06/12/2026 | Cliente | 1.11.0-SNAPSHOT | feature/CU10-cliente (feb3451) | 823 | 0 | 0 | 0 | 95,15 % | 84,17 % |
 | 06/12/2026 | Servidor | 1.5.0-SNAPSHOT | feature/CU10-cliente (feb3451) | 1307 | 0 | 0 | 0 | 96,15 % | 89,30 % |
+| 06/12/2026 | Cliente | 1.12.0-SNAPSHOT | feature/CU09-cliente (0c3a715) | 900 | 0 | 0 | 0 | 93,98 % | 81,32 % |
+| 06/12/2026 | Servidor | 1.6.0-SNAPSHOT | feature/CU09-cliente (0c3a715) | 1424 | 0 | 0 | 0 | 95,38 % | 87,45 % |
 | 06/12/2026 | Cliente | 1.11.0-SNAPSHOT | feature/CU09-servidor (a958783) | 823 | 0 | 0 | 0 | 95,15 % | 84,17 % |
 | 06/12/2026 | Servidor | 1.6.0-SNAPSHOT | feature/CU09-servidor (a958783) | 1421 | 0 | 0 | 0 | 95,35 % | 87,45 % |
 | 06/12/2026 | Servidor | 1.6.0-SNAPSHOT | feature/CU08-servidor (1e2601e) | 1510 | 0 | 0 | 0 | 95,54 % | 87,60 % |
@@ -1288,19 +1292,13 @@ El análisis mediante SonarQube permanece pendiente.
 
 <img width="1252" height="467" alt="image" src="https://github.com/user-attachments/assets/ec8d36b9-01a5-4fe2-9abd-8fbc49a934b0" />
 
-#### Observaciones
+#### Actualización del estado — 07/12/2026
 
-Se han superado las 103 nuevas ejecuciones asociadas al desarrollo del servidor CU01 y la regresión existente.
+El servidor y el cliente de CU01 se encuentran integrados en develop desde el 05/12/2026. La PR #96 incorporó el cliente a la rama del servidor y la PR #94 integró el incremento conjunto en develop mediante el commit `a63a629`.
 
-Las pruebas incluyen transiciones de estado, titularidad de las citas, concurrencia, restauración ante fallos, sesiones autenticadas, expiración, revocación e integración con CU00 y CU13.
+CU01 forma parte de la release oficial [v0.2.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.2.0).
 
-Los resultados corresponden a la rama `bugfix/CU01-refactor-servicio`.
-
-La revisión independiente y la fusión del PR #94 permanecen pendientes. El cliente de CU01 todavía no se ha implementado.
-
-La cobertura específica de CU01 y sus limitaciones se recogen en el apartado 7.7.
-
-El control automático de ramas y el carácter bloqueante de los umbrales JaCoCo continúan pendientes de regularización.
+Se conservan los resultados históricos de esta ejecución.
 
 ### 5.11. Evidencias globales del 04/12/2026 — CU01 Cliente
 
@@ -1390,9 +1388,19 @@ La ejecución no pudo completarse debido a la indisponibilidad del plugin en la 
 
 El análisis mediante SonarQube permanece pendiente.
 
-#### Integración continua
+#### Integración continua y estado definitivo
 
-Pendiente de publicación del Pull Request del cliente y ejecución del workflow correspondiente.
+La integración conjunta del servidor y cliente de CU01 quedó completada el 05/12/2026 mediante las PR #96 y #94.
+
+La [CI #93](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47507232245), correspondiente al commit `a63a629`, confirmó las 1529 pruebas superadas, sin fallos, errores ni omisiones.
+
+El incremento se encuentra publicado en la release v0.2.0 desde el 07/12/2026.
+
+Posteriormente, la PR #111 incorporó una corrección de advertencias de la demostración de CU01, integrada en develop el 06/12/2026. Esta corrección no forma parte de v0.2.0, pero sí de v0.4.0.
+
+La medición de duplicación pendiente en la ejecución histórica se ha realizado posteriormente durante la preparación de v0.2.0, sin alterar los resultados originales.
+
+La confirmación individual de los recorridos MAN-01 a MAN-07, SonarQube y la actualización de Visual Paradigm quedan pendientes de acreditación.
 
 #### Observaciones
 
@@ -1618,7 +1626,13 @@ El único grupo es preexistente en cliente y abarca `VistaGestionIntegraciones.j
 
 #### Integración continua
 
-[Build con Maven #111 — SUCCESS](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47642127488) verificó el commit `a95878318e9ca8832259504cd3939cc5d151185a`. Los registros muestran Temurin Java 21 en el runner, 823 pruebas del cliente y 1421 del servidor, incluidas 114 específicas de CU09. El total de 2244 terminó con cero fallos, errores u omisiones, carga de `jacoco.exec` y controles bloqueantes superados en ambos módulos. El build concluyó con **BUILD SUCCESS** y acredita el funcionamiento de dcm4che en esa CI. La [PR #113](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/113) permanece abierta, con revisión y fusión pendientes.
+[Build con Maven #111 — SUCCESS](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47642127488) verificó el commit `a95878318e9ca8832259504cd3939cc5d151185a`. Los registros muestran Temurin Java 21 en el runner, 823 pruebas del cliente y 1421 del servidor, incluidas 114 específicas de CU09. El total de 2244 terminó con cero fallos, errores u omisiones, carga de `jacoco.exec` y controles bloqueantes superados en ambos módulos. El build concluyó con **BUILD SUCCESS** y acredita el funcionamiento de dcm4che en esa CI. La PR #113 se integró en develop el 06/12/2026 mediante el commit `e01e60e`.
+
+Posteriormente, el cliente Swing de CU09 se incorporó mediante la PR #115 y el commit de integración `1ac80fd`.
+
+Ambos módulos forman parte de la release oficial [v0.4.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.4.0), publicada el 07/12/2026.
+
+Los resultados de este apartado se conservan como evidencia histórica de la etapa servidor.
 
 ### 5.15. Evidencias globales del 06/12/2026 — CU08 Servidor y cliente
 
@@ -2228,6 +2242,229 @@ El PR #144 está abierto y pendiente de aprobación independiente y merge en el 
 
 <img width="557" height="222" alt="image" src="https://github.com/user-attachments/assets/b97fbe94-6859-42cf-baf8-ce9b03d901f5" />
 
+
+### 5.20. Evidencias globales del 06/12/2026 — CU09 Cliente
+
+- **Rama:** `feature/CU09-cliente`.
+- **Commit base:** `a958783`.
+- **Commit definitivo:** `0c3a715`.
+- **Fase:** Construcción.
+- **Iteración:** 4.
+- **Release objetivo:** v0.4.0.
+- **Versión del padre:** 0.1.0-SNAPSHOT.
+- **Versión de contratos:** 0.6.0-SNAPSHOT.
+- **Versión del servidor:** 1.6.0-SNAPSHOT.
+- **Versión del cliente:** 1.12.0-SNAPSHOT.
+- **Java:** Eclipse Temurin 21.0.4.
+- **Maven:** 3.10.0.
+- **Comando:** `mvn -Djava.awt.headless=true clean verify`.
+- **Resultado:** BUILD SUCCESS.
+- **Issue:** #114.
+- **Pull Request:** #115.
+
+#### Surefire — Cliente y servidor
+
+| Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|---:|
+| Cliente | 900 | 900 | 0 | 0 | 0 |
+| Servidor | 1424 | 1424 | 0 | 0 | 0 |
+| **Total** | **2324** | **2324** | **0** | **0** | **0** |
+
+**Evidencia de Surefire — Cliente:**
+
+**Evidencia de Surefire — Servidor:**
+
+#### Resumen de ejecución
+
+- Pruebas previas del servidor y cliente: 2244.
+- Nuevas ejecuciones del controlador CU09: 59.
+- Nuevas ejecuciones del visor DICOM: 18.
+- Nuevas pruebas de integración cliente-servidor: 3.
+- Total de nuevas ejecuciones de la etapa cliente: 80.
+- Total de ejecuciones específicas de CU09 entre ambas etapas: 194.
+- Total de pruebas globales superadas: 2324.
+- Fallos, errores y omitidas: 0.
+
+#### Cobertura global del cliente
+
+**Evidencia JaCoCo — Cliente:**
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---|
+| Líneas | 4462/4748 | 93,98 % | 75 % | Sí |
+| Ramas | 1537/1890 | 81,32 % | 65 % | Sí |
+
+#### Cobertura global del servidor
+
+**Evidencia JaCoCo — Servidor:**
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---|
+| Líneas | 1919/2012 | 95,38 % | 75 % | Sí |
+| Ramas | 899/1028 | 87,45 % | 65 % | Sí |
+
+#### Cobertura global conjunta
+
+| Indicador | Elementos cubiertos | Cobertura |
+|---|---:|---:|
+| Líneas | 6381/6760 | 94,39 % |
+| Ramas | 2436/2918 | 83,48 % |
+
+Ambos módulos superan los umbrales bloqueantes de JaCoCo y el objetivo adicional de cobertura de líneas superior al 80 %.
+
+#### Análisis de duplicación de código
+
+Medición local mediante PMD CPD 3.26.0.
+
+| Módulo | Líneas duplicadas / físicas | Duplicación | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---|
+| Contratos | 0/635 | 0,00 % | < 3 % | Sí |
+| Cliente | 38/8780 | 0,433 % | < 3 % | Sí |
+| Servidor | 0/5328 | 0,00 % | < 3 % | Sí |
+| **Reactor** | **38/14743** | **0,258 %** | **< 3 %** | **Sí** |
+
+La duplicación detectada es preexistente y corresponde a VistaGestionIntegraciones y VistaGestionPacientes.
+
+Se contabilizan líneas duplicadas únicas respecto a las líneas físicas Java de producción, incluyendo blancos y comentarios. Esta medición no equivale a SonarQube.
+
+#### Integración continua
+
+[Build con Maven #112 — SUCCESS](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47656442352), correspondiente al commit `0c3a715` de la PR #115.
+
+GitHub Actions confirmó las 2324 pruebas superadas y el cumplimiento de los controles JaCoCo.
+
+#### Observaciones
+
+Las verificaciones definitivas realizadas antes y después del versionado obtuvieron los mismos resultados.
+
+Se comprobó la diferencia entre la cobertura histórica del servidor y su reconstrucción posterior. La reconstrucción del commit `a958783` obtuvo 1918/2012 líneas cubiertas y la nueva integración elevó el numerador a 1919. La medición histórica de 1926/2020 líneas del apartado 5.14 se conserva sin modificaciones, al no disponer de los XML originales necesarios para explicar completamente la diferencia.
+
+El cliente permite crear y consultar informes médicos, incorporar imágenes DICOM sintéticas y visualizar sus píxeles mediante un visor Swing con ajuste proporcional y zoom.
+
+La PR #115 se integró en develop el 06/12/2026 mediante el commit `1ac80fd`.
+
+El servidor y cliente CU09 forman parte de la release v0.4.0, publicada el 07/12/2026.
+
+Las comprobaciones manuales individuales, la revisión independiente formal, SonarQube y Visual Paradigm quedan pendientes de acreditación.
+
+#### Documentación y trazabilidad
+
+- [Diseño del cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/0c3a715/docs/diagramas/CU09-diseno-cliente.md).
+- [Diagramas PlantUML](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/0c3a715/docs/diagramas/CU09-diseno-cliente.puml).
+- [Catálogo de pruebas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/0c3a715/docs/pruebas/CU09-casos-prueba-cliente.md).
+- [Issue #114](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/114).
+- [PR #115](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/115).
+- [Release v0.4.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.4.0).
+
+### 5.21. Evidencias globales del 07/12/2026 — Release v0.2.0
+
+- **Fase:** Construcción.
+- **Iteración:** 2.
+- **Casos de uso incorporados:** CU13 y CU01.
+- **Casos de uso acumulados:** 8.
+- **Rama:** `release/0.2.0`.
+- **Commit histórico:** `a63a629`.
+- **Commit de versionado:** `ea3521f`.
+- **Commit de conciliación:** `71330cb`.
+- **Commit de integración en main:** `2fc0199`.
+- **Issue:** #129.
+- **Pull Request:** #130.
+- **Etiqueta:** `v0.2.0`.
+- **Java:** Eclipse Temurin 21.0.4+7.
+- **Maven:** 3.10.0.
+- **Comando:** `mvn -Djava.awt.headless=true clean verify`.
+- **Resultado:** BUILD SUCCESS.
+
+#### Versiones definitivas
+
+| Módulo | Versión de release |
+|---|---|
+| Padre | 0.2.0 |
+| Contratos | 0.2.0 |
+| Servidor | 1.2.0 |
+| Cliente | 1.8.0 |
+
+#### Surefire — Cliente y servidor
+
+| Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|---:|
+| Cliente | 525 | 525 | 0 | 0 | 0 |
+| Servidor | 1004 | 1004 | 0 | 0 | 0 |
+| **Total** | **1529** | **1529** | **0** | **0** | **0** |
+
+**Evidencia Surefire — Cliente:**
+
+**Evidencia Surefire — Servidor:**
+
+Se realizaron tres verificaciones locales: antes del versionado, después del versionado y después de conciliar la rama con main.
+
+Las tres obtuvieron los mismos resultados.
+
+#### Cobertura JaCoCo
+
+**Evidencia JaCoCo — Cliente:**
+
+**Evidencia JaCoCo — Servidor:**
+
+| Ámbito | Líneas cubiertas | Ramas cubiertas |
+|---|---:|---:|
+| Cliente | 2641/2822 (93,59 %) | 792/964 (82,16 %) |
+| Servidor | 1083/1139 (95,08 %) | 487/547 (89,03 %) |
+| **Reactor** | **3724/3961 (94,02 %)** | **1279/1511 (84,65 %)** |
+
+Se conserva la configuración histórica de JaCoCo, con un mínimo del 75 % de líneas y `haltOnFailure=false`.
+
+Se ha comprobado expresamente el cumplimiento de los controles, la carga de los datos de ejecución y los contadores XML.
+
+#### Análisis de duplicación de código
+
+| Módulo | Líneas duplicadas / físicas | Duplicación |
+|---|---:|---:|
+| Contratos | 0/434 | 0,00 % |
+| Cliente | 38/5365 | 0,7083 % |
+| Servidor | 0/3211 | 0,00 % |
+| **Reactor** | **38/9010** | **0,4218 %** |
+
+Medición mediante PMD CPD 3.26.0, utilizando las líneas físicas Java de producción como denominador. No equivale a SonarQube.
+
+#### Cumplimiento de los criterios de calidad
+
+| Criterio | Objetivo | Resultado | Cumplimiento |
+|---|---|---|---|
+| Pruebas superadas | 100 % | 1529/1529 | Sí |
+| Fallos, errores y omitidas | 0 | 0 | Sí |
+| Líneas cliente | > 80 % | 93,59 % | Sí |
+| Líneas servidor | > 80 % | 95,08 % | Sí |
+| Ramas cliente | 65 % | 82,16 % | Sí |
+| Ramas servidor | 65 % | 89,03 % | Sí |
+| Duplicación CPD | < 3 % | 0,4218 % | Sí |
+| Integración continua | Correcta | SUCCESS | Sí |
+| Publicación de release | Realizada | v0.2.0 | Sí |
+
+#### Integración continua
+
+- [CI #131 — PR #130](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47830671181).
+- [CI #132 — main](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47831048660).
+
+Ambas ejecuciones finalizaron con BUILD SUCCESS, 1529 pruebas superadas y los controles JaCoCo satisfechos.
+
+#### Observaciones y estado
+
+La release se preparó recuperando el incremento histórico de la segunda iteración, sin incorporar funcionalidades posteriores.
+
+Se modificaron exclusivamente los cuatro POM mediante nueve sustituciones de versión. Los conflictos con main se resolvieron conservando el contenido de la release verificada.
+
+La etiqueta v0.1.0 permanece intacta.
+
+La PR #130 se integró en main el 07/12/2026. La publicación oficial de v0.2.0 se realizó el mismo día a las 14:41:43, hora española.
+
+La Issue #129 recoge la revisión humana como realizada, aunque su acreditación formal en la PR permanece pendiente de comprobación.
+
+- [Release v0.2.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.2.0).
+- [Issue #129](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/129).
+- [Pull Request #130](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/130).
+
+
 ## 6. Resumen de cobertura por caso de uso
 
 Los resultados se actualizarán conforme avance la
@@ -2245,11 +2482,11 @@ como responsables de cada caso de uso.
 | CU20 | 100 % | 100 % | 51/51 | 93,24 % | 75,97 % | 41/41 | Servidor y cliente integrados en develop; integración simulada 5/5; verificación global superada el 03/12/2026; PR #88 fusionado |
 | CU14 | 100 % | 98,53 % | 114/114 | 94,89 % | 84,91 % | 119/119 | Servidor integrado; cliente verificado en rama de trabajo; integración simulada 21/21; verificación global superada el 04/12/2026; pendiente de revisión y fusión del cliente |
 | CU13 | 96,72 % | 91,00 % | 102/102 | 96,39 % | 85,47 % | 49/49 | Servidor integrado (#91); cliente verificado (#93); 23 pruebas adicionales en servidor durante la etapa cliente (incluidas 5 de integración); 174 nuevas pruebas en total; revisión y fusión del cliente y comprobaciones manuales pendientes |
-| CU01 | 100 % (servicio y adaptador) | 100 % (servicio y adaptador) | 103/103 | — | — | — | Servidor verificado localmente en su rama; CI, revisión y fusión pendientes; cliente pendiente. Véase [apartado 7.7](#77-cu01--consultar-y-gestionar-sus-citas-programadas) |
+| CU01 | 100 % (servicio y adaptador) | 100 % (servicio y adaptador) | 103/103 | 90,48 % | 81,06 % | 59/59 | Servidor y cliente integrados mediante PR #94 y #96; 4 pruebas adicionales de integración cliente-servidor; 166 nuevas ejecuciones específicas entre ambas etapas; 1529 pruebas globales superadas; publicado en v0.2.0; comprobaciones manuales pendientes de acreditación. Véase apartado 7.7. |
 | CU15 | 100 % | 93,75 % | 38/38 | 97,94 % | 89,58 % | 70/70 | Servidor y cliente integrados en develop (#97 y #100); integración cliente-servidor 6/6; 114 ejecuciones específicas superadas; 1643 pruebas globales superadas el 05/12/2026; 11/11 comprobaciones gráficas superadas; CI no acreditada |
 | CU07 | 96,55 % | 93,85 % | 106/106 | 95,58 % | 89,19 % | 110/110 | Servidor y cliente integrados en develop (#101 y #103); integración cliente-servidor 7/7; 223 ejecuciones específicas superadas; 1866 pruebas globales superadas; MAN-01 superado; CI satisfactoria |
 | CU10 | 97,78 % | 94,23 % | 141/141 | 95,26 % | 85,63 % | 118/118 | Servidor integrado (#108); cliente verificado (#110), 5 pruebas adicionales de integración en servidor, 264 nuevas ejecuciones entre ambas etapas; MAN-01 a MAN-05 superados; CI satisfactoria; revisión y fusión del cliente pendientes |
-| CU09 | 92,20 % | 82,06 % | 114/114 | — | — | — | Servidor verificado y CI satisfactoria en PR #113 abierta; revisión y fusión pendientes; cliente CU09 pendiente. Véase [apartado 7.9](#79-cu09--crear-y-consultar-informes-e-im%C3%A1genes-m%C3%A9dicas) |
+| CU09 | 92,20 % | 82,06 % | 114/114 | 89,82 % | 73,84 % | 77/77 | Servidor y cliente integrados mediante PR #113 y #115; integración cliente-servidor 3/3; 194 ejecuciones nuevas entre ambas etapas; 2324 pruebas globales superadas; CI satisfactoria; publicado en v0.4.0; verificación manual parcialmente acreditada. Véase apartado 7.9. |
 | CU08 | 100 % (servicio y adaptador) | 100 % (servicio y adaptador) | 86/86 | 97,86 % | 82,26 % | 184/184 | Servidor y cliente integrados en develop mediante PR #120 y #121; integración continua superada; integración cliente-servidor 17/17; 287 pruebas específicas en total; 2611 pruebas globales superadas; MAN01 a MAN08 superados; revisión independiente formal pendiente de confirmación |
 | CU03 | — | — | — | — | — | — | Pendiente de verificar |
 | CU02 | — | — | — | — | — | — | Pendiente de verificar |
@@ -5087,8 +5324,24 @@ He utilizado Codex como asistencia para propuesta de diseño, implementación, p
 | Issue original | [#8](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/8) |
 | Issue del servidor | [#82](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/82) |
 | Issue del cliente | [#95](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/95) |
-| Pull Request del servidor | [#94](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/94) |
-| Pull Request del cliente | Pendiente |
+|| Pull Request del servidor | #94 |
+| Pull Request del cliente | #96 |
+| Integración en develop | 05/12/2026 |
+| Commit de integración | `a63a629` |
+| Release publicada | [v0.2.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.2.0) |
+| Fecha de publicación | 07/12/2026 |
+
+#### Actualización del estado definitivo
+
+El servidor y el cliente de CU01 se encuentran integrados en develop desde el 05/12/2026 y publicados en v0.2.0 desde el 07/12/2026.
+
+La corrección posterior de advertencias de la demostración, registrada mediante la PR #111, se integró el 06/12/2026 y forma parte de v0.4.0.
+
+La verificación de la release v0.2.0 ha confirmado 1529 pruebas superadas, sin fallos, errores ni omisiones, y una duplicación global del 0,4218 % mediante PMD CPD.
+
+Se conservan las métricas históricas de desarrollo.
+
+Quedan pendientes de acreditación individual los recorridos manuales MAN-01 a MAN-07, la revisión humana independiente formal, SonarQube, Visual Paradigm y los acuerdos arquitectónicos correspondientes.
 
 #### Objetivo
 
@@ -7133,6 +7386,7 @@ y su Pull Request correspondiente.
 | 04/12/2026 | Cliente | CU13: fallo de un refresco descartaba también el listado recuperado correctamente | Refrescos independientes, conservación de resultados y avisos específicos; pruebas de regresión | [#92](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/92) | [#93](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/93) | Corregido en `e388e78`; verificado, pendiente de fusión |
 | 04/12/2026 | Cliente | CU13: mensaje residual al cambiar el DNI | Limpiar mensaje, datos y selecciones; prueba de regresión | [#92](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/92) | [#93](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/93) | Corregido en `e388e78`; verificado, pendiente de fusión |
 | 04/12/2026 | Pruebas cliente | CU13: aserciones incompletas NAV-02 y NAV-03 | Verificar destinos de salida y compatibilidad de las diez composiciones anteriores | [#92](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/92) | [#93](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/93) | Corregido en `e865072`; pruebas superadas |
+| 04/12/2026 | Servidor | CU01: expiración de sesiones dependiente del reloj de pared | Incorporar una fuente temporal monotónica y pruebas de regresión | #82 | #94 | Corregido e integrado |
 | 05/12/2026 | Configuración | CU15: generación de archivos de ejecución JaCoCo con extensión `.exe` en lugar de `.exec` | Generar los informes indicando explícitamente el fichero de datos y recuperar la extensión esperada para verificar los controles configurados en Maven | #22 y #98 (referencias de desarrollo) | #97 y #100 | Verificación superada mediante solución local; causa pendiente de determinar |
 | 05/12/2026 | Cliente | CU15: visualización parcial de identificadores y fechas debido al ancho de algunas columnas de las tablas Swing | Documentar como mejora visual no bloqueante | Pendiente de registrar | — | Pendiente; sin impacto funcional en los escenarios comprobados |
 | 05/12/2026 | Cliente | Duplicación preexistente entre VistaGestionIntegraciones y VistaGestionPacientes detectada mediante CPD
@@ -7144,11 +7398,16 @@ y su Pull Request correspondiente.
 | 05/12/2026 | Cliente | CU10: excepción de factoría interpretada como error de campos | Tratar como fallo de composición y revocar referencia emitida | [#109](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/109) | [#110](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/110) | Corregido en `f84130b`; verificado |
 | 06/12/2026 | Pruebas cliente | CU10: espera de login dependiente de etiqueta cambiante | Corregir sincronización de la prueba | [#109](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/109) | [#110](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/110) | Resuelto; regresión superada |
 | 06/12/2026 | Compilación | CU10: resolución de tipos en compilación incremental del lanzador | Ejecutar `mvn -pl servidor -am clean test-compile` | [#109](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/109) | [#110](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/110) | Resuelto; BUILD SUCCESS |
+| 06/12/2026 | Servidor | CU09: aceptación de longitudes incoherentes en la metainformación DICOM Part 10 | Reforzar la validación e incorporar dos regresiones | #112 | #113 | Corregido e integrado |
+| 06/12/2026 | Servidor | CU09: ordenación de pruebas con fechas iguales | Incorporar desempate por identificador y prueba de regresión | #112 | #113 | Corregido e integrado |
+| 06/12/2026 | Cliente | CU09: riesgo de repetir una escritura incierta tras salir y reentrar | Mantener el bloqueo hasta reconciliar el estado mediante una lectura completa; incorporar regresión | #114 | #115 | Corregido e integrado |
+| 06/12/2026 | Cliente | CU09: mejoras de legibilidad y accesibilidad del visor | Mejorar fechas, tooltips, ordenación, origen y mnemónicos; incorporar regresión | #114 | #115 | Corregido e integrado |
 | 06/12/2026 | Cliente | CU08: modificación de componentes Swing durante la notificación de un DocumentListener | Diferir la actualización mediante SwingUtilities.invokeLater y comprobar la vigencia del contexto | #117 | [#121](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/121) | Corregido y verificado |
 | 06/12/2026 | Cliente | CU08: fallo al iniciar una consulta mediante SwingWorker | Liberar el estado de consulta, invalidar la operación y mostrar el mensaje correspondiente | #117 | [#121](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/121) | Corregido y verificado |
 | 06/12/2026 | Pruebas cliente | CU08: comprobación del fallo de lanzamiento de consultas asíncronas | Incorporar un mecanismo de ejecución inyectable y pruebas de regresión | #117 | [#121](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/121) | Pruebas superadas |
 | 06/12/2026 | Compilación | CU08: incidencias en la compilación incremental del entorno VS Code | Compilar mediante Maven y ejecutar el lanzador desde la terminal con las clases compiladas | #117 | [#121](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/121) | Verificación Maven y demostración superadas |
 | 06/12/2026 | Cliente | Duplicación preexistente entre VistaGestionIntegraciones y VistaGestionPacientes detectada mediante CPD | Documentar la incidencia y comunicarla al equipo sin modificar clases ajenas al CU08 | Pendiente de registrar como incidencia independiente | — | Pendiente |
+| 06/12/2026 | Pruebas | CU01: advertencia relacionada con el uso de System.in en la demostración | Documentar la propiedad del recurso y limitar la supresión de la advertencia | #95 | #111 | Corregido e integrado |
 | 08/12/2026 | Cliente | CU05 ERR03: pérdida del aviso de información desactualizada | Separar vigencia de página y fase de interfaz; prueba de regresión superada | [#143](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/143) | [#144](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/144) | Corregido en `e08157a`; verificado |
 | 08/12/2026 | Cliente | CU05 ERR04: mensaje incorrecto tras salto directo fallido | Indicar Ir para repetir el salto; prueba de regresión superada | [#143](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/143) | [#144](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/144) | Corregido en `e08157a`; verificado |
 
@@ -7166,8 +7425,20 @@ humana del código, las pruebas y las evidencias obtenidas.
 
 **Actualización del 04/12/2026 — CU13:** servidor integrado; cliente verificado en su rama con 1363 pruebas globales superadas, cobertura y duplicación dentro de los objetivos y CI #89 satisfactoria. Pendientes las comprobaciones manuales y la revisión independiente y fusión del cliente.
 
+**Actualización del 07/12/2026 — CU01:** servidor y cliente integrados mediante las PR #94 y #96. Se han superado 166 ejecuciones nuevas entre ambas etapas y 1529 pruebas globales. El incremento forma parte de v0.2.0. La corrección posterior de advertencias mediante la PR #111 se incluye en v0.4.0.
+
 **Actualización del 06/12/2026 — CU10:** servidor integrado mediante #108; cliente verificado con 2130 pruebas globales, 123 nuevas de la etapa cliente, cobertura y duplicación dentro de los objetivos y CI #106 satisfactoria. MAN-01 a MAN-05 confirmados. PR #110 abierto para revisión; fusión y aceptación independientes pendientes.
 
+**Actualización del 07/12/2026 — CU09:** servidor y cliente Swing implementados, verificados e integrados mediante las PR #113 y #115.
+Se han superado 194 ejecuciones nuevas entre ambas etapas: 114 del servidor, 77 del cliente y 3 de integración cliente-servidor.
+
+La verificación definitiva de la etapa cliente obtuvo 2324 pruebas superadas, sin fallos, errores ni omisiones.
+
+La cobertura específica histórica del servidor CU09 alcanza el 92,20 % de líneas y el 82,06 % de ramas. Las fuentes nuevas del cliente CU09 alcanzan el 89,82 % de líneas y el 73,84 % de ramas.
+
+La duplicación global medida mediante PMD CPD es del 0,258 %. La integración continua ha sido satisfactoria.
+
+CU09 forma parte de la release oficial v0.4.0, publicada el 07/12/2026.
 **Actualización del 07/12/2026 — CU08:** servidor y cliente
 implementados, verificados e integrados en develop mediante
 las PR #120 y #121, fusionadas el 06/12/2026 por Ana-NH.
@@ -7186,6 +7457,14 @@ documentada en el informe de pruebas.
 **Actualización del 07/12/2026 — CU15:** servidor y cliente
 implementados, verificados e integrados en develop mediante
 las PR #97 y #100, respectivamente.
+
+**Actualización del 07/12/2026 — Release v0.2.0:** publicada oficialmente tras la integración de la PR #130 en main.
+
+Se han superado las 1529 pruebas del incremento histórico antes y después del versionado y tras la conciliación con main. Las ejecuciones CI #131 y #132 confirmaron los resultados.
+
+La cobertura conjunta es del 94,02 % de líneas y del 84,65 % de ramas. La duplicación global mediante PMD CPD es del 0,4218 %.
+
+Se conserva la trazabilidad entre la planificación, las versiones Maven, los commits históricos y la etiqueta definitiva v0.2.0.
 
 Se han diseñado 110 casos de prueba automatizados y se han
 superado 114 ejecuciones específicas del CU15, incluyendo
