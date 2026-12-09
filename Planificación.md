@@ -311,7 +311,7 @@ De esta manera, la replanificación permite adaptar el desarrollo a las circunst
 | It2 | Construcción | CU13, CU01 | 02/12/26 | 03/12/26 | 04/12/26 | Pendiente cierre | 63,9 | Pendiente | 1.597,50 | Pendiente | `servidor 1.2.0-SNAPSHOT` / `cliente 1.8.0-SNAPSHOT` | v0.2.0 *(pendiente en `main`)* | Implementado (pendiente cierre/release) |
 | It3 | Construcción | CU15, CU07 | 03/12/26 | 04/12/26 | 04/12/26 | 05/12/26 *(pub. 07/12/26)* | 63,8 | 4,0 *(parcial)* | 1.595,00 | 100,00 *(parcial)* | `servidor 1.4.0` / `cliente 1.10.0` | [v0.3.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.3.0) | Publicada en `main` |
 | It4 | Construcción | CU10, CU09, CU08, CU03 | 04/12/26 | 06/12/26 | 05/12/26 | 07/12/26 *(pub. 07/12/26)* | 98,1 | Pendiente | 2.452,50 | Pendiente | `servidor 1.6.0` / `cliente 1.12.0` | [v0.4.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.4.0) | Publicada en `main` |
-| It5 | Construcción | CU02, CU05, CU04 | 06/12/26 | 09/12/26 | 07/12/26 | Pendiente cierre | 72,6 | Pendiente de consolidar | 1.815,00 | Pendiente de consolidar | `servidor 1.8.0-SNAPSHOT` / `cliente 1.15.0-SNAPSHOT` | v0.5.0 | En curso: CU02 y CU05 integrados; pendiente completar CU04 y publicar release |
+| It5 | Construcción | CU02, CU05, CU04 | 06/12/26 | 09/12/26 | 07/12/26 | 09/12/26 | 72,6 | 21,6 *(parcial)* | 1.815,00 | 540,00 *(parcial)* | `servidor 1.8.0-SNAPSHOT` / `cliente 1.16.0-SNAPSHOT` | v0.5.0 | CU02, CU05 y CU04 integrados en develop; pendiente publicar release y consolidar esfuerzo |
 | It6 | Construcción | CU18, CU19 | 09/12/26 | 10/12/26 | — | Pendiente | 63,8 | — | 1.595,00 | — | — | v0.6.0 | Pendiente |
 | It7 | Construcción | CU16, CU11, CU21 | 10/12/26 | 12/12/26 | — | Pendiente | 71,2 | — | 1.780,00 | — | — | v0.7.0 | Pendiente |
 | It8 | Transición | — | 12/12/26 | 13/12/26 | — | Pendiente | 80,0 | — | 2.000,00 | — | — | v1.0.0 | Pendiente |
@@ -1725,3 +1725,215 @@ implementados, verificados e integrados en develop.
 Quedan pendientes la acreditación formal de la revisión
 independiente del cliente y las comprobaciones globales
 de SonarQube y Visual Paradigm.
+
+
+#### Seguimiento de CU04 — Comunicar incidencias y completar encuestas
+
+##### Datos generales
+
+| **Campo** | **Resultado** |
+|---|---|
+| Requisito funcional | RF04 |
+| Actor principal | Paciente |
+| Fase / iteración | Construcción / 5 |
+| Release objetivo | v0.5.0 |
+| Responsable | Celia Zarcero de la Morena |
+| Rama del servidor | `bugfix/CU04-refactor-servicio` |
+| Rama del cliente | `feature/CU04-cliente` |
+| Versión del servidor | 1.8.0-SNAPSHOT |
+| Versión inicial del cliente | 1.15.0-SNAPSHOT |
+| Versión final del cliente | 1.16.0-SNAPSHOT |
+| Versión de contratos | 0.8.0-SNAPSHOT |
+| Versión del padre | 0.5.0-SNAPSHOT |
+| Decisiones arquitectónicas | D-004, D-010, D-0012 y D-0013 |
+| Issue general | [#11](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/11) |
+| Issue servidor | [#145](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/145) |
+| PR servidor | [#147](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/147) |
+| Issue cliente | [#146](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/146) |
+| PR cliente | [#148](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/148) |
+| Fecha de inicio real | 08/12/2026 |
+| Integración del servidor | 08/12/2026 (`b3f323c`) |
+| Integración del cliente | 09/12/2026 (`807110b`) |
+| Fecha de finalización funcional | 09/12/2026 |
+| Estado | Servidor y cliente implementados, verificados e integrados en develop |
+
+##### Seguimiento de actividades
+
+| **Actividad** | **Servidor** | **Cliente** |
+|---|---|---|
+| Identificación de requisitos | Completada | Completada |
+| Análisis | Completado | Completado |
+| Diseño arquitectónico | Completado | Completado |
+| Contratos compartidos | Implementados | Reutilizados |
+| Implementación | Completada | Completada |
+| Diseño Each-Use | Completado | Completado |
+| Diseño Pairwise | Completado | Completado |
+| Implementación de pruebas | Completada | Completada |
+| Pruebas de integración | Superadas | Superadas |
+| Regresión completa | Superada | Superada |
+| Diagramas PlantUML | Elaborados | Elaborados |
+| Visual Paradigm | Pendiente | Pendiente |
+| Documentación de pruebas | Completada | Completada |
+| Demostración gráfica | No aplica | Completada |
+| Pruebas manuales | No aplica | 10/10 superadas |
+| Cobertura JaCoCo | Completada | Completada |
+| Duplicación PMD CPD | Sin duplicaciones | Dos bloques preexistentes |
+| SonarQube | Pendiente | Pendiente |
+| Versionado Maven | Pendiente de coordinación definitiva | Incrementado a 1.16.0-SNAPSHOT |
+| Integración continua | Superada | Superada |
+| Revisión independiente formal | Pendiente de acreditar | Pendiente de acreditar |
+| Integración en develop | Completada | Completada |
+
+##### Resultados de calidad
+
+| **Indicador** | **Resultado** | **Cumplimiento** |
+|---|---|---|
+| Nuevas pruebas del servidor | 208/208 | Sí |
+| Pruebas unitarias del cliente | 170/170 | Sí |
+| Pruebas de integración cliente-servidor | 20/20 | Sí |
+| Total pruebas específicas del CU04 | 398/398 | Sí |
+| Pruebas globales etapa servidor | 3333/3333 | Sí |
+| Pruebas globales etapa cliente | 3523/3523 | Sí |
+| Pruebas globales del módulo cliente | 1485/1485 | Sí |
+| Pruebas globales del módulo servidor | 2038/2038 | Sí |
+| Fallos, errores y omisiones | 0 | Sí |
+| Each-Use servidor | 31/31 | Sí |
+| Each-Use aplicable al cliente | 33/33 | Sí |
+| Combinaciones Pairwise servidor | 16/16 | Sí |
+| Combinaciones Pairwise cliente | 21/21 | Sí |
+| Pruebas manuales cliente | 10/10 | Sí |
+| Evidencias gráficas | 17 | Sí |
+| Cobertura líneas / ramas servidor CU04 | 100 % / 98,61 % | Sí |
+| Cobertura líneas / ramas MVC cliente CU04 | 95,29 % / 84,16 % | Sí |
+| Cobertura global líneas / ramas cliente | 94,32 % / 82,46 % | Sí |
+| Cobertura global líneas / ramas servidor | 97,22 % / 90,84 % | Sí |
+| Duplicación PMD CPD servidor | Sin duplicaciones detectadas | Sí, análisis local |
+| Duplicación PMD CPD cliente | Dos bloques preexistentes ajenos al CU04 | Pendiente SonarQube |
+| Integración continua | SUCCESS | Sí |
+
+##### Versionado e integración
+
+Durante la implementación del cliente se ha incrementado
+su versión de `1.15.0-SNAPSHOT` a `1.16.0-SNAPSHOT`,
+actualizando también la dependencia con alcance test
+del POM del servidor.
+
+El servidor conserva la versión `1.8.0-SNAPSHOT`,
+los contratos la versión `0.8.0-SNAPSHOT` y el módulo
+padre la versión `0.5.0-SNAPSHOT`.
+
+La coordinación definitiva del versionado del servidor
+y los contratos queda pendiente de confirmación con el equipo.
+
+La verificación definitiva se ha realizado con Java 21
+mediante el comando:
+
+`mvn clean verify`
+
+Resultado: BUILD SUCCESS, con 3523 pruebas superadas
+y cumplimiento de los controles JaCoCo.
+
+El servidor y el cliente han sido integrados en develop
+mediante las PR #147 y #148, respectivamente.
+
+##### Seguimiento del esfuerzo y coste
+
+| **Campo** | **Resultado** |
+|---|---|
+| Esfuerzo inicial previsto sin agente | 33,9 h |
+| Coste inicial publicado sin agente | 848 € |
+| Esfuerzo inicial previsto con agente | 26,4 h |
+| Coste inicial publicado con agente | 659 € |
+| Esfuerzo real aproximado del servidor | 1 h |
+| Esfuerzo real aproximado del cliente | 2 h |
+| Esfuerzo real total aproximado del CU04 | 3 h |
+| Coste real del servidor | 25 € |
+| Coste real del cliente | 50 € |
+| Coste real total | 75 € |
+| Desviación respecto a HCA | -23,4 h (-88,64 %) |
+| Desviación respecto a CCA publicado | -584 € (-88,62 %) |
+| Reducción de esfuerzo respecto a HSA | 30,9 h (91,15 %) |
+
+El esfuerzo real aproximado ha sido confirmado por la
+ingeniera responsable. Se ha obtenido una reducción
+del esfuerzo y coste respecto a las estimaciones iniciales.
+
+La comparación se realiza tomando como referencia
+las estimaciones iniciales del CU04, conservadas en
+el apartado 1.2 de la planificación.
+
+##### Seguimiento temporal
+
+La fecha prevista de finalización de la iteración 5
+es el 09/12/2026, según la replanificación del 30/11/2026.
+
+El servidor del CU04 quedó integrado en develop
+el 08/12/2026 y el cliente el 09/12/2026.
+
+Por tanto, el CU04 se ha integrado dentro del plazo
+previsto para la iteración 5, sin desviación temporal
+respecto a su fecha de finalización.
+
+Parte del desarrollo se realizó el 08/12/2026,
+fecha inicialmente reservada como descanso.
+Se registra esta circunstancia sin modificar
+las fechas previstas de la replanificación.
+
+La publicación de la release v0.5.0 permanece pendiente.
+
+##### Observaciones
+
+Se ha refactorizado el servidor del CU04 mediante
+la implementación de servicios reales y repositorios
+en memoria, siguiendo la decisión arquitectónica D-0012.
+
+El cliente se ha desarrollado mediante Java 21,
+Swing, arquitectura MVC, SOLID e inyección de dependencias,
+siguiendo la decisión D-0013.
+
+La funcionalidad permite al paciente autenticado
+registrar incidencias, completar encuestas de satisfacción
+y consultar sus propios registros.
+
+Se ha reutilizado la autenticación y navegación del CU00.
+Las operaciones se ejecutan mediante SwingWorker,
+evitando bloquear la interfaz gráfica.
+
+Durante las pruebas del cliente se detectó el defecto
+DEF-CU04-CLI-01, relacionado con el tratamiento de
+excepciones durante la consulta de los registros.
+
+El defecto fue corregido y verificado mediante la prueba
+de regresión REG01, superando posteriormente las 87
+pruebas del controlador.
+
+Se ha realizado una demostración gráfica con los servicios
+reales del servidor y datos ficticios, superando 10 pruebas
+manuales documentadas mediante 11 capturas de pantalla.
+
+Se ha utilizado ChatGPT como herramienta de asistencia
+durante el análisis, diseño, implementación, pruebas
+y documentación.
+
+La documentación detallada se encuentra en:
+
+- `docs/diagramas/CU04-diseno-servidor.puml`.
+- `docs/diagramas/CU04-secuencias-servidor.puml`.
+- `docs/diagramas/CU04-diseno-cliente.puml`.
+- `docs/diagramas/CU04-secuencias-cliente.puml`.
+- `docs/pruebas/CU04-casos-prueba.md`.
+- `docs/pruebas/CU04-casos-prueba-cliente.md`.
+- `docs/pruebas/evidencias/CU04-cliente/`.
+
+Los resultados de Surefire, JaCoCo, PMD CPD,
+integración continua y pruebas manuales se recogen
+en la página [Informes de pruebas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Informes-de-pruebas).
+
+El servidor y el cliente del CU04 se encuentran
+implementados, verificados e integrados en develop.
+
+Quedan pendientes la acreditación documental de la
+revisión independiente, la validación oficial mediante
+SonarQube, la actualización de Visual Paradigm y la
+coordinación definitiva del versionado con el equipo.
+
