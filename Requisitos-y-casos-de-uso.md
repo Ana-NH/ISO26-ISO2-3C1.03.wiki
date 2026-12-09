@@ -6,9 +6,10 @@
 | :--- | :--- | :--- | :---: | :---: | :---: |
 | **RF00** | Iniciar sesión en el sistema | Todos | CU00 | It1 | v0.1.0 |
 | **RF01** | Consultar y gestionar sus citas programadas | Paciente | CU01 | It8 | v0.2.0 |
-| RF02 | **CU02** | Consultar notificaciones del paciente | Paciente | It5 | Construcción | Implementado (`v0.5.0`) · [Diseño servidor](../blob/main/docs/diagramas/CU02-diseno-servidor.puml) · [Diseño cliente](../blob/main/docs/diagramas/CU02-diseno-cliente.puml) || **RF03** | Consultar su historial de pruebas realizadas | Paciente | CU03 | It14 | v0.4.0 |
-| RF04 | **CU04** | Registrar incidencias y encuestas de satisfacción del paciente | Paciente | It5 | Construcción | Implementado (`v0.5.0`) · [Diseño servidor](../blob/main/docs/diagramas/CU04-diseno-servidor.puml) · [Diseño cliente](../blob/main/docs/diagramas/CU04-diseno-cliente.puml) · [Secuencias servidor](../blob/main/docs/diagramas/CU04-secuencias-servidor.puml) · [Secuencias cliente](../blob/main/docs/diagramas/CU04-secuencias-cliente.puml) |
-| RF05 | **CU05** | Consultar seguimiento periódico del paciente | Paciente | It5 | Construcción | Implementado (`v0.5.0`) · [Diseño servidor](../blob/main/docs/diagramas/CU05-diseno-servidor.puml) · [Diseño cliente](../blob/main/docs/diagramas/CU05-diseno-cliente.puml) |
+| **RF02** | Recibir notificaciones y recordatorios para las citas, informes y preparación previa | Paciente | CU02 | It15 | v0.5.0 |
+| **RF03** | Consultar su historial de pruebas realizadas | Paciente | CU03 | It14 | v0.4.0 |
+| **RF04** | Comunicar incidencias y completar encuestas | Paciente | CU04 | It17 | v0.5.0 |
+| **RF05** | Consultar información sobre pruebas de seguimiento y revisiones | Paciente | CU05 | It16 | v0.5.0 |
 | **RF06** | Solicitar pruebas diagnósticas justificadas indicando prioridad | Médico | CU06 | It4 | v0.1.0 |
 | **RF07** | Prescribir pruebas de seguimiento periódico | Médico | CU07 | It10 | v0.3.0 |
 | **RF08** | Consultar estado de solicitudes y agendas disponibles | Médico | CU08 | It13 | v0.4.0 |
