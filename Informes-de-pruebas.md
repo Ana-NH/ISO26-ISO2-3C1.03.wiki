@@ -2133,12 +2133,15 @@ Los resultados de este apartado se conservan como evidencia histórica de la eta
 | Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
 |---|---:|---:|---:|---:|---:|
 | Cliente | 900 | 900 | 0 | 0 | 0 |
-| Servidor | 1424 | 1424 | 0 | 0 | 0 |
+| Servidor | 142
+4 | 1424 | 0 | 0 | 0 |
 | **Total** | **2324** | **2324** | **0** | **0** | **0** |
 
 **Evidencia de Surefire — Cliente:**
+<img width="1326" height="456" alt="CU09-cliente-final-surefire" src="https://github.com/user-attachments/assets/7fbc99ea-308b-4a20-8935-c442c10e545f" />
 
 **Evidencia de Surefire — Servidor:**
+<img width="1777" height="942" alt="CU09-servidor-surefire" src="https://github.com/user-attachments/assets/8e50c40d-f4c9-43c3-817a-62e1644fc7bc" />
 
 #### Resumen de ejecución
 
@@ -2155,19 +2158,13 @@ Los resultados de este apartado se conservan como evidencia histórica de la eta
 
 **Evidencia JaCoCo — Cliente:**
 
-| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
-|---|---:|---:|---:|---|
-| Líneas | 4462/4748 | 93,98 % | 75 % | Sí |
-| Ramas | 1537/1890 | 81,32 % | 65 % | Sí |
+<img width="1125" height="295" alt="CU09-cliente-final-jacoco" src="https://github.com/user-attachments/assets/2cf54393-ba8a-4f9e-9f39-287097bcae95" />
 
 #### Cobertura global del servidor
 
 **Evidencia JaCoCo — Servidor:**
 
-| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
-|---|---:|---:|---:|---|
-| Líneas | 1919/2012 | 95,38 % | 75 % | Sí |
-| Ramas | 899/1028 | 87,45 % | 65 % | Sí |
+<img width="1122" height="262" alt="CU09-servidor-final-jacoco" src="https://github.com/user-attachments/assets/4330ac67-c40a-4d8a-b214-62ad8ee83451" />
 
 #### Cobertura global conjunta
 
