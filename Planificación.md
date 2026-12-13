@@ -795,7 +795,7 @@ Se incrementó la versión del módulo servidor de `1.0.0-SNAPSHOT` a `1.1.0-SNA
 
 ##### Seguimiento del cliente (Issue #95) y observaciones
 
-Se incrementó la versión del servidor a `1.2.0-SNAPSHOT` (`529b0f2`) y la del cliente a `1.8.0-SNAPSHOT` (contratos `0.2.0-SNAPSHOT`, padre `0.1.0-SNAPSHOT`), reutilizando el repositorio de citas de CU13 y las sesiones vinculadas a CU00. Los resultados detallados se recogen en el [apartado 7.7 de Informes de pruebas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Informes-de-pruebas#77-cu01--consultar-y-gestionar-sus-citas-programadas). Quedan pendientes el registro de esfuerzo real, la comprobación con SonarQube y el cierre de la release `v0.2.0`.
+Se incrementó la versión del servidor a `1.2.0-SNAPSHOT` (`529b0f2`) y la del cliente a `1.8.0-SNAPSHOT` (contratos `0.2.0-SNAPSHOT`, padre `0.1.0-SNAPSHOT`), reutilizando el repositorio de citas de CU13 y las sesiones vinculadas a CU00. Los resultados detallados se recogen en el [apartado 7.2 de Informes de pruebas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Informes-de-pruebas#72-cu01--consultar-y-gestionar-sus-citas-programadas). Quedan pendientes el registro de esfuerzo real, la comprobación con SonarQube y el cierre de la release `v0.2.0`.
 
 ---
 
