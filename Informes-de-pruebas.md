@@ -3098,15 +3098,6 @@ La revisión independiente queda pendiente de acreditación.
 - [Matrices Each-Use y Pairwise](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/tree/76864b3/docs/pruebas/CU18-matrices).
 - [Issue #149](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/149).
 - [Pull Request #154](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/154).
-
-#### Verificación documental de la ejecución local de servidor
-
-El paquete original de 3acc9b3 registra 1528/1528 pruebas de cliente y 2519/2519 de servidor, 4047/4047 en total. El equipo contrastó manualmente los recuentos y la cobertura de las tablas anteriores.
-
-**Reconstrucción documental del 13/12/2026** a partir de surefire.csv · jacoco-cliente.xml · jacoco-servidor.xml. No es una captura original.
-
-![Reconstrucción CU18 Servidor](evidencias/CU18/Reconstruccion-Servidor.svg)
-
 ### 5.42. Evidencias globales del 10/12/2026 — CU18 Cliente
 
 Rama feature/CU18-cliente · [#156](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/156) · [Actions #161](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48430647537/job/148756026081). Fin de Maven en Madrid el 10/12/2026 00:30:20. Cabecera bf7ffb4, checkout temporal de la PR 3c8b34a. Versiones del reactor según el registro de CI, contratos 0.9.0-SNAPSHOT, cliente 1.17.0-SNAPSHOT, servidor 1.9.0-SNAPSHOT.
