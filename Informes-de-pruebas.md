@@ -1,29 +1,4 @@
 # Informes de pruebas
-
-**Índice** · S = servidor · C = cliente
-
-**[1. Objetivo](#1-objetivo)**
-
-**[2. Herramientas y configuración](#2-herramientas-y-configuración)**<br>
-[2.1. Maven Surefire](#21-maven-surefire) · [2.2. JaCoCo](#22-jacoco) · [2.3. Maven Site](#23-maven-site) · [2.4. Generación de informes](#24-generación-de-informes) · [2.5. PMD CPD](#25-pmd-cpd)
-
-**[3. Criterios de calidad](#3-criterios-de-calidad)**<br>
-[3.1. Configuración actual de los controles](#31-configuración-actual-de-los-controles)
-
-**[4. Estrategia de pruebas](#4-estrategia-de-pruebas)**
-
-**[5. Histórico de resultados globales](#5-histórico-de-resultados-globales)**<br>
-[5.1 CU00 S](#51-evidencias-globales-del-01122026--cu00-servidor) · [5.2 CU12 S](#52-evidencias-globales-del-01122026--cu12-servidor) · [5.3 CU14 S](#53-evidencias-globales-del-02122026--cu14-servidor) · [5.4 CU17 S](#54-evidencias-globales-del-02122026--cu17-servidor) · [5.5 CU06 S](#55-evidencias-globales-del-02122026--cu06-servidor) · [5.6 CU20 S](#56-evidencias-globales-del-02122026--cu20-servidor) · [5.7 CU00 C](#57-evidencias-globales-del-02122026--cu00-cliente) · [5.8 CU12 C](#58-evidencias-globales-del-02122026--cu12-cliente) · [5.9 CU12 C](#59-evidencias-globales-del-03122026--cu12-cliente) · [5.10 CU06 C](#510-evidencias-globales-del-03122026--cu06-cliente) · [5.11 CU20 C](#511-evidencias-globales-del-03122026--cu20-cliente) · [5.12 CU17 C](#512-evidencias-globales-del-03122026--cu17-cliente) · [5.13 CU14 C](#513-evidencias-globales-del-04122026--cu14-cliente) · [5.14 CU13 S](#514-evidencias-globales-del-04122026--cu13-servidor) · [5.15 CU13 C](#515-evidencias-globales-del-04122026--cu13-cliente) · [5.16 CU01 S](#516-evidencias-globales-del-04122026--cu01-servidor) · [5.17 CU01 C](#517-evidencias-globales-del-04122026--cu01-cliente) · [5.18 CU10 S](#518-evidencias-globales-del-05122026--cu10-servidor) · [5.19 CU07 S](#519-evidencias-globales-del-05122026--cu07-servidor) · [5.20 CU07 C](#520-evidencias-globales-del-05122026--cu07-cliente) · [5.21 CU07 Conjunto](#521-evidencias-globales-del-05122026--cu07-resultados-conjuntos) · [5.22 CU15 S](#522-evidencias-globales-del-05122026--cu15-servidor) · [5.23 CU15 C](#523-evidencias-globales-del-05122026--cu15-cliente) · [5.24 CU15 Conjunto](#524-evidencias-globales-del-05122026--cu15-resultados-conjuntos) · [5.25 CU10 C](#525-evidencias-globales-del-06122026--cu10-cliente) · [5.26 CU09 S](#526-evidencias-globales-del-06122026--cu09-servidor) · [5.27 CU09 C](#527-evidencias-globales-del-06122026--cu09-cliente) · [5.28 CU08 S](#528-evidencias-globales-del-06122026--cu08-servidor) · [5.29 CU08 C](#529-evidencias-globales-del-06122026--cu08-cliente) · [5.30 CU08 Conjunto](#530-evidencias-globales-del-06122026--cu08-resultados-conjuntos) · [5.31 CU03 S](#531-evidencias-globales-del-06122026--cu03-servidor) · [5.32 Release v0.2.0](#532-evidencias-globales-del-07122026--release-v020) · [5.33 CU03 C](#533-evidencias-globales-del-07122026--cu03-cliente) · [5.34 CU02 S](#534-evidencias-globales-del-07122026--cu02-servidor) · [5.35 CU02 C](#535-evidencias-globales-del-08122026--cu02-cliente) · [5.36 CU05 S](#536-evidencias-globales-del-08122026--cu05-servidor) · [5.37 CU05 C](#537-evidencias-globales-del-08122026--cu05-cliente) · [5.38 CU04 S](#538-evidencias-globales-del-08122026--cu04-servidor) · [5.39 cierre conjunto](#539-evidencias-globales-del-08122026--cu04-cliente--cierre-conjunto) · [5.40 Release v0.5.0 (Iteración 5)](#540-evidencias-globales-del-09122026--release-v050-iteración-5) · [5.41 CU18 S](#541-evidencias-globales-del-09122026--cu18-servidor) · [5.42 CU18 C](#542-evidencias-globales-del-10122026--cu18-cliente) · [5.43 CU19 S](#543-evidencias-globales-del-10122026--cu19-servidor) · [5.44 CU19 C](#544-evidencias-globales-del-11122026--cu19-cliente) · [5.45 CU19](#545-resultados-conjuntos-del-10122026-y-11122026--cu19) · [5.46 CU16 S](#546-evidencias-globales-del-13122026--cu16-servidor)
-
-**[6. Resumen de cobertura por caso de uso](#6-resumen-de-cobertura-por-caso-de-uso)**
-
-**[7. Informes individuales por caso de uso](#7-informes-individuales-por-caso-de-uso)**<br>
-[7.1. CU00](#71-cu00--autenticación-sso) · [7.2. CU01](#72-cu01--consultar-y-gestionar-sus-citas-programadas) · [7.3. CU02](#73-cu02--recibir-notificaciones-y-recordatorios) · [7.4. CU03](#74-cu03--consultar-el-historial-de-pruebas-realizadas) · [7.5. CU04](#75-cu04--comunicar-incidencias-y-completar-encuestas) · [7.6. CU05](#76-cu05--consultar-información-sobre-pruebas-de-seguimiento-y-revisiones-periódicas) · [7.7. CU06](#77-cu06--solicitar-pruebas-diagnósticas-justificadas-indicando-prioridad) · [7.8. CU07](#78-cu07--prescribir-pruebas-de-seguimiento-periódico) · [7.9. CU08](#79-cu08--consultar-estado-de-solicitudes-y-agendas-disponibles) · [7.10. CU09](#710-cu09--crear-y-consultar-informes-e-imágenes-médicas) · [7.11. CU10](#711-cu10--registrar-la-realización-de-la-prueba-e-incidencias) · [7.12. CU12](#712-cu12--gestión-de-pacientes) · [7.13. CU13](#713-cu13--asignar-reprogramar-y-cancelar-citas) · [7.14. CU14](#714-cu14--gestionar-las-agendas-diarias-de-los-médicos) · [7.15. CU15](#715-cu15--gestionar-listas-de-espera-prioridades-y-huecos-de-agenda) · [7.16. CU16](#716-cu16--generar-informes-operativos) · [7.17. CU17](#717-cu17--configurar-parámetros-del-sistema) · [7.18. CU18](#718-cu18--gestionar-roles-y-permisos-de-usuarios) · [7.19. CU19](#719-cu19--auditar-actividades-y-accesos-a-datos-clínicos) · [7.20. CU20](#720-cu20--integrar-el-sistema-con-otros-sistemas-hospitalarios)
-
-**[8. Defectos detectados y acciones correctivas](#8-defectos-detectados-y-acciones-correctivas)**
-
-**[9. Seguimiento de la calidad](#9-seguimiento-de-la-calidad)**
-
 ## 1. Objetivo
 
 Esta página recoge los resultados de las pruebas realizadas
