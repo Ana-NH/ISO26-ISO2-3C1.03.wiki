@@ -312,7 +312,7 @@ De esta manera, la replanificación permite adaptar el desarrollo a las circunst
 | It3 | Construcción | CU15, CU07 | 03/12/26 | 04/12/26 | 04/12/26 | 05/12/26 *(pub. 07/12/26)* | 63,8 | 4,0 *(parcial)* | 1.595,00 | 100,00 *(parcial)* | `servidor 1.4.0` / `cliente 1.10.0` | [v0.3.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.3.0) | Publicada en `main` |
 | It4 | Construcción | CU10, CU09, CU08, CU03 | 04/12/26 | 06/12/26 | 05/12/26 | 07/12/26 *(pub. 07/12/26)* | 98,1 | Pendiente | 2.452,50 | Pendiente | `servidor 1.6.0` / `cliente 1.12.0` | [v0.4.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.4.0) | Publicada en `main` |
 | **It5** | Construcción | CU02, CU05, CU04 | `09/12/2026` | `padre 0.5.0`<br>`contratos 0.8.0`<br>`cliente 1.16.0`<br>`servidor 1.8.0` | [PR #151](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/151)<br>[Release v0.5.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.5.0) | Cerrada (`develop` en `0.6.0-SNAPSHOT`, PRs [#152](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/152) y [#153](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/153)) |
-| It6 | Construcción | CU18, CU19 | 09/12/26 | 10/12/26 | — | Pendiente | 63,8 | — | 1.595,00 | — | — | v0.6.0 | Pendiente |
+| It6 | Construcción | CU18, CU19 | 09/12/26 | 10/12/26 | 09/12/26 | 11/12/26 *(pub. 12/12/26)* | 63,8 | Pendiente de consolidar | 1.595,00 | Pendiente de consolidar | `servidor 1.10.0` / `cliente 1.18.0` | [v0.6.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.6.0) | Publicada en main; cierre documental pendiente |
 | It7 | Construcción | CU16, CU11, CU21 | 10/12/26 | 12/12/26 | — | Pendiente | 71,2 | — | 1.780,00 | — | — | v0.7.0 | Pendiente |
 | It8 | Transición | — | 12/12/26 | 13/12/26 | — | Pendiente | 80,0 | — | 2.000,00 | — | — | v1.0.0 | Pendiente |
 | **Total** | **4 fases** | **22 CDU** | **28/09/26** | **13/12/26** | **28/09/26** | **En curso** | **897,2** | **77,9 *(parcial)*** | **22.430,00** | **1.947,50 *(parcial)*** | — | **0/8 publicadas** | **En curso** |
@@ -1937,3 +1937,224 @@ revisión independiente, la validación oficial mediante
 SonarQube, la actualización de Visual Paradigm y la
 coordinación definitiva del versionado con el equipo.
 
+---
+
+### 4.6. Iteración 6 — Construcción
+
+- **Casos de uso:** CU18 (Gestionar roles y permisos de usuarios) y CU19 (Auditar actividades y accesos a datos clínicos).
+- **Release objetivo:** v0.6.0.
+- **Inicio previsto con agente:** 09/12/2026.
+- **Fin previsto con agente:** 10/12/2026.
+- **Esfuerzo previsto de la iteración:** 82,2 h sin agente (2.055 €) / 63,8 h con agente (1.595 €).
+- **Fin real de integración:** 11/12/2026.
+- **Publicación de la release:** 12/12/2026.
+- **Estado:** Ambos casos de uso se encuentran implementados e integrados en develop. La release v0.6.0 se encuentra publicada. Queda pendiente consolidar el esfuerzo y coste reales y completar las actividades documentales y de calidad restantes.
+
+
+#### Seguimiento de CU19 — Auditar actividades y accesos a datos clínicos
+
+##### Datos generales
+
+| Campo | Resultado |
+|---|---|
+| Requisito funcional | RF19 |
+| Actor principal | Administrador |
+| Fase / iteración | Construcción / 6 |
+| Release objetivo | v0.6.0 |
+| Rama del servidor | `feature/CU19-servidor` |
+| Rama del cliente | `feature/CU19-cliente` |
+| Versión final del servidor | 1.10.0-SNAPSHOT |
+| Versión final del cliente | 1.18.0-SNAPSHOT |
+| Versión de contratos | 0.10.0-SNAPSHOT |
+| Versión del padre | 0.6.0-SNAPSHOT |
+| Decisiones arquitectónicas | D-0012 y D-0013 |
+| Issue original | [#26](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/26) |
+| Issue del servidor | [#157](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/157) |
+| Pull Request del servidor | [#158](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/158) |
+| Issue del cliente | [#159](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/159) |
+| Pull Request del cliente | [#160](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/160) |
+| Inicio previsto con agente | 09/12/2026 |
+| Fin previsto con agente | 10/12/2026 |
+| Inicio registrado del servidor | 10/12/2026 |
+| Fin de implementación y verificación del servidor | 10/12/2026 |
+| Integración del servidor en develop | 10/12/2026, 20:27:22 (Europe/Madrid) |
+| Commit de fusión del servidor | `242b676` |
+| Inicio registrado del cliente | 10/12/2026 |
+| Fin de implementación y verificación del cliente | 11/12/2026 |
+| Integración del cliente en develop | 11/12/2026, 12:14:43 (Europe/Madrid) |
+| Commit de fusión del cliente | `0aff4b8` |
+| Responsable del desarrollo | Maria-2506 |
+| Responsable de ambas fusiones | adrianarodriguez22 |
+| Publicación de v0.6.0 | 12/12/2026 |
+| Estado | Servidor y cliente implementados, verificados, integrados en develop y publicados en v0.6.0 |
+
+##### Seguimiento de actividades
+
+| Actividad | Servidor | Cliente |
+|---|---|---|
+| Identificación de requisitos y análisis | Completados | Completados |
+| Diseño | Completado | Completado |
+| Implementación | Completada | Completada |
+| Diseño e implementación de pruebas | Completados | Completados |
+| Each-Use y Pairwise | Verificados | Verificados |
+| Pruebas de integración | Superadas | Superadas |
+| Verificación y regresión | Superadas | Superadas |
+| Diagramas PlantUML | Elaborados | Elaborados |
+| Actualización de Visual Paradigm | Pendiente | Pendiente |
+| Documentación de pruebas | Completada | Completada |
+| Informes de pruebas y evidencias en la Wiki | En cierre | En cierre |
+| Análisis de duplicación mediante PMD CPD | Completado | Completado |
+| Verificación mediante SonarQube | Pendiente | Pendiente |
+| Versionado Maven | Completado | Completado |
+| Integración continua | Superada | Superada |
+| Verificación gráfica | No aplica de forma independiente | MAN-01 a MAN-05 superados |
+| Revisión humana independiente formal | Pendiente de acreditar | Pendiente de acreditar |
+| Integración en develop | Completada | Completada |
+| Publicación en v0.6.0 | Completada | Completada |
+
+##### Resultados de calidad
+
+| Indicador | Resultado | Cumplimiento |
+|---|---|---|
+| Casos automatizados del servidor | 79/79 | Sí |
+| Casos automatizados del cliente | 33/33 | Sí |
+| Total de casos automatizados | 112/112 | Sí |
+| Invocaciones de la etapa servidor | 389/389 | Sí |
+| Invocaciones específicas del módulo cliente | 168/168 | Sí |
+| Invocaciones de integración cliente-servidor | 5/5 | Sí |
+| Total de invocaciones de la etapa cliente | 173/173 | Sí |
+| Total de invocaciones automatizadas de CU19 | 562/562 | Sí |
+| Pruebas globales al finalizar el servidor | 4556/4556 | Sí |
+| Pruebas globales al finalizar el cliente | 4729/4729 | Sí |
+| Fallos, errores y omitidas | 0 | Sí |
+| Cobertura específica de líneas del servidor CU19 | 99,33 % | Sí |
+| Cobertura específica de ramas del servidor CU19 | 98,96 % | Sí |
+| Cobertura específica de líneas del cliente CU19 | 93,82 % | Sí |
+| Cobertura específica de ramas del cliente CU19 | 87,50 % | Sí |
+| Cobertura global líneas / ramas servidor | 97,38 % / 90,79 % | Sí |
+| Cobertura global líneas / ramas cliente | 94,18 % / 82,88 % | Sí |
+| Each-Use de la matriz PW-01 del servidor | 6/6 niveles | Sí |
+| Pairwise del servidor | 8/8 pares | Sí |
+| Each-Use del cliente | 32/32 niveles | Sí |
+| Pairwise del cliente | 108/108 pares | Sí |
+| Pruebas manuales del cliente | 5/5 | Sí |
+| Duplicación PMD CPD servidor | 0,00 % | Sí |
+| Duplicación PMD CPD cliente | 1,178 % | Sí |
+| Duplicación PMD CPD global | 0,690 % | Sí |
+| Verificación local de Maven | BUILD SUCCESS | Sí |
+| Integración continua | SUCCESS | Sí |
+| SonarQube | Pendiente de comprobación | Pendiente |
+
+##### Versionado e integración
+
+Se incrementó la versión del servidor de `1.9.0-SNAPSHOT` a `1.10.0-SNAPSHOT` y la del módulo contratos de `0.9.0-SNAPSHOT` a `0.10.0-SNAPSHOT`, actualizando también la propiedad correspondiente del POM padre.
+
+Posteriormente, se incrementó la versión del cliente de `1.17.0-SNAPSHOT` a `1.18.0-SNAPSHOT`, actualizando la dependencia del cliente con alcance test presente en el POM del servidor.
+
+La versión del POM padre se mantuvo en `0.6.0-SNAPSHOT` durante el desarrollo de ambos módulos.
+
+La verificación final se realizó mediante:
+
+    mvn -B "-Djava.awt.headless=true" clean verify
+
+Resultado: BUILD SUCCESS, con 4729 pruebas superadas, cero fallos, errores u omisiones y cumplimiento de los controles JaCoCo.
+
+Los commits finales de versionado son:
+
+- `23737a2`: servidor y contratos.
+- `37fed87`: cliente.
+
+La integración se realizó mediante las PR #158 y #160.
+
+Las siguientes ejecuciones de integración continua finalizaron satisfactoriamente:
+
+- [CI #163 — Servidor CU19](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48627687055).
+- [CI #165 — Cliente CU19](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48679209820).
+
+Ambas Pull Requests fueron fusionadas por adrianarodriguez22, integrante distinta de la responsable del desarrollo.
+
+No consta una aprobación formal registrada mediante el mecanismo de revisión de GitHub.
+
+La release oficial [v0.6.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.6.0) fue publicada el 12/12/2026, con las siguientes versiones:
+
+- Padre: 0.6.0.
+- Contratos: 0.10.0.
+- Servidor: 1.10.0.
+- Cliente: 1.18.0.
+
+##### Seguimiento del esfuerzo y coste
+
+| Campo | Resultado |
+|---|---|
+| Esfuerzo inicial previsto de CU19 sin agente | 43,1 h |
+| Esfuerzo inicial previsto de CU19 con agente | 33,9 h |
+| Coste inicial publicado sin agente | 1.078 € |
+| Coste inicial publicado con agente | 848 € |
+| Esfuerzo real del servidor | Pendiente de registrar |
+| Esfuerzo real del cliente | Pendiente de registrar |
+| Esfuerzo real total de CU19 | Pendiente de consolidar |
+| Coste real total de CU19 (25 €/h) | Pendiente de calcular |
+| Desviación respecto al esfuerzo previsto con agente | Pendiente de calcular |
+| Desviación respecto al coste previsto con agente | Pendiente de calcular |
+| Desviación temporal respecto al fin previsto | +1 día |
+
+La comparación económica se realizará respecto a la estimación inicial individual de CU19, conservada en el apartado 1.2.
+
+El esfuerzo y coste reales se incorporarán una vez confirmados por la responsable.
+
+##### Seguimiento temporal
+
+La fecha prevista de finalización con agente de la iteración 6, según la replanificación del 30/11/2026, era el 10/12/2026.
+
+El servidor de CU19 quedó integrado en develop el 10/12/2026 y el cliente el 11/12/2026.
+
+Por tanto, se registra una desviación temporal de un día respecto al fin previsto para la integración.
+
+La release v0.6.0 se publicó el 12/12/2026.
+
+Se mantienen las fechas previstas originales para permitir el análisis de las desviaciones.
+
+##### Observaciones
+
+Se ha implementado el servicio real de auditoría de actividades y accesos a datos clínicos, permitiendo registrar las operaciones instrumentadas y consultar su resultado, identidad del actor, fecha y hora y certeza de los efectos.
+
+El desarrollo contribuye a los requisitos de seguridad incorporados mediante PC-01, especialmente a las subcaracterísticas de confidencialidad y responsabilidad de ISO/IEC 25010.
+
+Se han incorporado mecanismos de autorización, validación de eventos, protección de información sensible, recuperación ante fallos y control de concurrencia.
+
+La auditoría se ha integrado con las operaciones instrumentadas de CU00, CU01, CU07, CU09, CU18 y CU19.
+
+El cliente se ha desarrollado mediante Java 21, Swing, arquitectura MVC, SOLID e inyección de dependencias, conforme a D-0012 y D-0013.
+
+Se han implementado ModeloTablaAuditoria, VistaAuditoria y ControladorAuditoria, utilizando el contrato compartido GestionAuditoria.
+
+La funcionalidad se encuentra integrada en la autenticación y navegación comunes de CU00 y en el área de administración, manteniendo la coexistencia con CU18.
+
+Las consultas se ejecutan de manera asíncrona mediante SwingWorker. Se controla la vigencia de las activaciones y se descartan las respuestas obsoletas.
+
+Las pruebas utilizan los componentes reales del cliente y del servidor en una misma JVM, con repositorios en memoria y dependencias externas controladas.
+
+Se han aplicado técnicas de clases de equivalencia, valores límite, Each-Use, Pairwise, tablas de decisión, concurrencia, integración y regresión.
+
+La verificación final ha obtenido 4729 pruebas globales superadas, de las cuales 562 corresponden a las invocaciones automatizadas incorporadas para CU19.
+
+Se han confirmado cinco recorridos manuales con datos sintéticos, comprobando el acceso administrativo, la consulta y actualización del registro, la presentación de los datos, la navegación y el cierre durante una consulta retenida.
+
+El análisis PMD CPD ha obtenido un resultado global del 0,690 %, inferior al objetivo del 3 %. Se han documentado los bloques preexistentes y los cambios asociados a las clases compartidas.
+
+Se ha utilizado ChatGPT y Codex como herramientas de asistencia durante las disciplinas RADIT, bajo supervisión humana.
+
+La documentación de diseño y pruebas se encuentra en:
+
+- `docs/diagramas/CU19-diseno-servidor.md`
+- `docs/diagramas/CU19-diseno-servidor.puml`
+- `docs/diagramas/CU19-diseno-cliente.md`
+- `docs/diagramas/CU19-diseno-cliente.puml`
+- `docs/pruebas/CU19-casos-prueba.md`
+- `docs/pruebas/CU19-casos-prueba-cliente.md`
+
+Los resultados detallados y las evidencias se recogen en [[Informes de pruebas]].
+
+El registro permanece en memoria y la integración se realiza dentro de una misma JVM. La cobertura de las operaciones auditadas se limita al montaje instrumentado.
+
+Quedan pendientes la integración transversal de los restantes casos de uso mediante #106, la ratificación de D-0014, la comprobación mediante SonarQube, la actualización del modelo compartido de Visual Paradigm y la consolidación del esfuerzo y costes reales.
