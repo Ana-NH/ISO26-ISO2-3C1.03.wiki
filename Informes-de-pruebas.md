@@ -182,18 +182,18 @@ de los módulos en cada ejecución relevante.
 | 04/12/2026 | Cliente | 1.8.0-SNAPSHOT | feature/CU01-cliente (6cc7778) | 525 | 0 | 0 | 0 | 93,59 % | 82,16 % |
 | 04/12/2026 | Servidor | 1.2.0-SNAPSHOT | feature/CU01-cliente (6cc7778) | 1004 | 0 | 0 | 0 | 95,08 % | 89,03 % |
 | 05/12/2026 | Servidor | 1.4.0-SNAPSHOT | feature/CU07-servidor (9835331) | 1154 | 0 | 0 | 0 | 95,55 % | 89,10 % |
-| 05/12/2026 | Servidor | 1.3.0-SNAPSHOT | feature/CU15-servidor | 1042 | 0 | 0 | 0 | 95,37 % | 89,18 % |
-| 05/12/2026 | Cliente | 1.8.0-SNAPSHOT | feature/CU15-cliente | 595 | 0 | 0 | 0 | 94,97 % | 83,45 % |
 | 05/12/2026 | Cliente | 1.10.0-SNAPSHOT | feature/CU07-cliente (db4ddef) | 705 | 0 | 0 | 0 | 95,16 % | 84,00 % |
 | 05/12/2026 | Servidor | 1.4.0-SNAPSHOT | feature/CU07-cliente (db4ddef) | 1161 | 0 | 0 | 0 | 95,55 % | 89,10 % |
+| 05/12/2026 | Servidor | 1.3.0-SNAPSHOT | feature/CU15-servidor | 1042 | 0 | 0 | 0 | 95,37 % | 89,18 % |
+| 05/12/2026 | Cliente | 1.8.0-SNAPSHOT | feature/CU15-cliente | 595 | 0 | 0 | 0 | 94,97 % | 83,45 % |
 | 05/12/2026 | Cliente | 1.10.0-SNAPSHOT | feature/CU10-servidor (3713ec3) | 705 | 0 | 0 | 0 | 95,16 % | 84,00 % |
 | 05/12/2026 | Servidor | 1.5.0-SNAPSHOT | feature/CU10-servidor (3713ec3) | 1302 | 0 | 0 | 0 | 96,15 % | 89,30 % |
 | 06/12/2026 | Cliente | 1.11.0-SNAPSHOT | feature/CU10-cliente (feb3451) | 823 | 0 | 0 | 0 | 95,15 % | 84,17 % |
 | 06/12/2026 | Servidor | 1.5.0-SNAPSHOT | feature/CU10-cliente (feb3451) | 1307 | 0 | 0 | 0 | 96,15 % | 89,30 % |
-| 06/12/2026 | Cliente | 1.12.0-SNAPSHOT | feature/CU09-cliente (0c3a715) | 900 | 0 | 0 | 0 | 93,98 % | 81,32 % |
-| 06/12/2026 | Servidor | 1.6.0-SNAPSHOT | feature/CU09-cliente (0c3a715) | 1424 | 0 | 0 | 0 | 95,38 % | 87,45 % |
 | 06/12/2026 | Cliente | 1.11.0-SNAPSHOT | feature/CU09-servidor (a958783) | 823 | 0 | 0 | 0 | 95,15 % | 84,17 % |
 | 06/12/2026 | Servidor | 1.6.0-SNAPSHOT | feature/CU09-servidor (a958783) | 1421 | 0 | 0 | 0 | 95,35 % | 87,45 % |
+| 06/12/2026 | Cliente | 1.12.0-SNAPSHOT | feature/CU09-cliente (0c3a715) | 900 | 0 | 0 | 0 | 93,98 % | 81,32 % |
+| 06/12/2026 | Servidor | 1.6.0-SNAPSHOT | feature/CU09-cliente (0c3a715) | 1424 | 0 | 0 | 0 | 95,38 % | 87,45 % |
 | 06/12/2026 | Servidor | 1.6.0-SNAPSHOT | feature/CU08-servidor (1e2601e) | 1510 | 0 | 0 | 0 | 95,54 % | 87,60 % |
 | 06/12/2026 | Cliente | 1.12.0-SNAPSHOT | feature/CU08-cliente (84333dc) | 1084 | 0 | 0 | 0 | 93,88 % | 81,33 % |
 | 06/12/2026 | Servidor | 1.6.0-SNAPSHOT | feature/CU08-cliente (84333dc) | 1527 | 0 | 0 | 0 | 95,54 % | 87,60 % |
@@ -230,7 +230,7 @@ Los resultados globales definitivos se obtendrán tras integrar los cambios corr
 
 Sin evidencias de pruebas disponibles en esta ejecución.
 
-### Cobertura global del servidor — 01/12/2026
+#### Cobertura global del servidor — 01/12/2026
 
 | Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
 |---|---:|---:|---:|---|
@@ -280,7 +280,6 @@ Tests run: 69, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.082 s -- in e
 #### JaCoCo — Servidor
 
 <img width="1087" height="196" alt="image" src="https://github.com/user-attachments/assets/9c92952a-d713-413b-937d-d02d1a6d6c7f" />
-
 
 #### Cliente
 
@@ -616,105 +615,7 @@ Los resultados se han contrastado con Surefire y JaCoCo.
 El PR #81 queda pendiente de revisión independiente
 e integración en develop. La duplicación continúa sin medir.
 
-### 5.7. Evidencias globales del 04/12/2026 — CU14 Cliente
-
-**Rama:** `feature/CU14-cliente`
-
-**Commit de referencia de las pruebas:** `aeedd3f`
-
-**Commit de documentación definitiva:** `00521d9`
-
-**Versión del cliente:** 1.6.0-SNAPSHOT.
-
-**Versión del servidor:** 1.0.0-SNAPSHOT.
-
-**Comando:** `mvn clean verify`
-
-**Resultado:** BUILD SUCCESS.
-
-**Fecha y hora:** 04/12/2026, 02:26:11.
-
-**Java:** 21.0.4 (Eclipse Adoptium).
-
-**Maven:** 3.9.16.
-
-#### Surefire — Cliente y servidor
-
-| **Módulo** | **Ejecutadas** | **Superadas** | **Fallos** | **Errores** | **Omitidas** |
-|---|---:|---:|---:|---:|---:|
-| Cliente | 417 | 417 | 0 | 0 | 0 |
-| Servidor | 772 | 772 | 0 | 0 | 0 |
-| **Total** | **1189** | **1189** | **0** | **0** | **0** |
-
-#### Resumen de ejecución
-
-- Pruebas previas del cliente y servidor: 1041.
-- Nuevas pruebas unitarias del cliente CU14: 119.
-- Nuevas pruebas unitarias del adaptador del servidor CU14: 8.
-- Nuevas pruebas de integración cliente-servidor del CU14: 21.
-- Total de nuevas pruebas asociadas al CU14: 148.
-- Total de pruebas ejecutadas y superadas: 1189.
-- Fallos, errores y omitidas: 0.
-- Módulo contratos: sin pruebas ni informe JaCoCo propio.
-
-#### Cobertura global del cliente — 04/12/2026
-
-<img width="1357" height="280" alt="Captura de pantalla 2026-12-04 014818" src="https://github.com/user-attachments/assets/dfd18c41-2fe0-4431-9352-d77dd7a3e2d5" />
-
-
-| **Indicador** | **Elementos cubiertos** | **Cobertura** | **Objetivo** | **Cumplimiento** |
-|---|---:|---:|---:|---|
-| Líneas | 1959/2046 | 95,75 % | 75 % | Sí |
-| Ramas | 527/622 | 84,73 % | 65 % | Sí |
-
-#### Cobertura global del servidor — 04/12/2026
-
-<img width="1363" height="281" alt="Captura de pantalla 2026-12-04 014830" src="https://github.com/user-attachments/assets/da0a314a-0d50-4225-b021-c630a824256a" />
-
-
-| **Indicador** | **Elementos cubiertos** | **Cobertura** | **Objetivo** | **Cumplimiento** |
-|---|---:|---:|---:|---|
-| Líneas | 701/757 | 92,60 % | 75 % | Sí |
-| Ramas | 334/387 | 86,30 % | 65 % | Sí |
-
-Los resultados se han contrastado con los informes Surefire y JaCoCo. Ambos módulos superan los mínimos establecidos y el objetivo adicional del 80 % de cobertura de líneas.
-
-#### Análisis de duplicación de código
-
-Se ha realizado un análisis de duplicación mediante PMD CPD utilizando el siguiente comando:
-
-```
-mvn org.apache.maven.plugins:maven-pmd-plugin:3.26.0:cpd
-```
-
-| **Módulo** | **Líneas contabilizadas** | **Líneas duplicadas** | **Duplicación** | **Objetivo** | **Cumplimiento** |
-|---|---:|---:|---:|---:|---|
-| Cliente | 3295 | 38 | 1,15 % | Inferior al 3 % | Sí |
-| Servidor | 1842 | 0 | 0,00 % | Inferior al 3 % | Sí |
-| Contratos | 276 | 0 | 0,00 % | Inferior al 3 % | Sí |
-
-Los porcentajes se han calculado a partir de los informes CPD de cada módulo y del número de líneas no vacías del código Java de producción.
-
-Los tres módulos cumplen el objetivo de duplicación establecido en el Plan de Gestión de la Calidad según la métrica local utilizada.
-
-#### Observaciones
-
-Se han superado las 148 nuevas pruebas asociadas a la implementación del cliente CU14, así como las pruebas de regresión del resto del sistema.
-
-Las pruebas de integración utilizan los componentes reales del cliente y del servidor mediante los contratos compartidos, conforme a la decisión D-0013.
-
-Durante el desarrollo se produjo una incidencia en la fase de limpieza de Maven relacionada con la eliminación de los directorios `target`. La ejecución definitiva de `mvn clean verify` con Java 21 ha finalizado correctamente.
-
-Los resultados corresponden a la rama `feature/CU14-cliente`.
-
-El diseño de pruebas, los resultados y las evidencias gráficas se encuentran registrados en:
-
-- [CU14-casos-prueba-cliente.md](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/00521d9/docs/pruebas/CU14-casos-prueba-cliente.md).
-- [Evidencias gráficas del CU14](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/tree/00521d9/docs/pruebas/evidencias/CU14).
-
-La implementación se encuentra registrada en la Issue #85 y en el PR #89, pendiente de revisión independiente e integración en develop.
-
-### 5.8. Evidencias globales del 03/12/2026 — CU06 Cliente
+### 5.7. Evidencias globales del 03/12/2026 — CU06 Cliente
 
 **Rama:** `feature/CU06-cliente`
 
@@ -829,7 +730,7 @@ el PR #87, fusionado el 03/12/2026.
 Se mantiene la versión 1.2.0-SNAPSHOT del cliente,
 pendiente de coordinación del versionado con el equipo.
 
-### 5.9. Evidencias globales del 03/12/2026 — CU20 Cliente
+### 5.8. Evidencias globales del 03/12/2026 — CU20 Cliente
 
 **Rama:** `feature/CU20-cliente`.
 
@@ -1037,7 +938,105 @@ la Issue #83 y en el PR #88, fusionado en develop el
 - [PR de corrección de integración #80](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/80).
 - [PR de implementación del cliente #88](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/88).
 
-### 5.8. Evidencias globales del 04/12/2026 — CU13 Servidor
+### 5.9. Evidencias globales del 04/12/2026 — CU14 Cliente
+
+**Rama:** `feature/CU14-cliente`
+
+**Commit de referencia de las pruebas:** `aeedd3f`
+
+**Commit de documentación definitiva:** `00521d9`
+
+**Versión del cliente:** 1.6.0-SNAPSHOT.
+
+**Versión del servidor:** 1.0.0-SNAPSHOT.
+
+**Comando:** `mvn clean verify`
+
+**Resultado:** BUILD SUCCESS.
+
+**Fecha y hora:** 04/12/2026, 02:26:11.
+
+**Java:** 21.0.4 (Eclipse Adoptium).
+
+**Maven:** 3.9.16.
+
+#### Surefire — Cliente y servidor
+
+| **Módulo** | **Ejecutadas** | **Superadas** | **Fallos** | **Errores** | **Omitidas** |
+|---|---:|---:|---:|---:|---:|
+| Cliente | 417 | 417 | 0 | 0 | 0 |
+| Servidor | 772 | 772 | 0 | 0 | 0 |
+| **Total** | **1189** | **1189** | **0** | **0** | **0** |
+
+#### Resumen de ejecución
+
+- Pruebas previas del cliente y servidor: 1041.
+- Nuevas pruebas unitarias del cliente CU14: 119.
+- Nuevas pruebas unitarias del adaptador del servidor CU14: 8.
+- Nuevas pruebas de integración cliente-servidor del CU14: 21.
+- Total de nuevas pruebas asociadas al CU14: 148.
+- Total de pruebas ejecutadas y superadas: 1189.
+- Fallos, errores y omitidas: 0.
+- Módulo contratos: sin pruebas ni informe JaCoCo propio.
+
+#### Cobertura global del cliente — 04/12/2026
+
+<img width="1357" height="280" alt="Captura de pantalla 2026-12-04 014818" src="https://github.com/user-attachments/assets/dfd18c41-2fe0-4431-9352-d77dd7a3e2d5" />
+
+
+| **Indicador** | **Elementos cubiertos** | **Cobertura** | **Objetivo** | **Cumplimiento** |
+|---|---:|---:|---:|---|
+| Líneas | 1959/2046 | 95,75 % | 75 % | Sí |
+| Ramas | 527/622 | 84,73 % | 65 % | Sí |
+
+#### Cobertura global del servidor — 04/12/2026
+
+<img width="1363" height="281" alt="Captura de pantalla 2026-12-04 014830" src="https://github.com/user-attachments/assets/da0a314a-0d50-4225-b021-c630a824256a" />
+
+
+| **Indicador** | **Elementos cubiertos** | **Cobertura** | **Objetivo** | **Cumplimiento** |
+|---|---:|---:|---:|---|
+| Líneas | 701/757 | 92,60 % | 75 % | Sí |
+| Ramas | 334/387 | 86,30 % | 65 % | Sí |
+
+Los resultados se han contrastado con los informes Surefire y JaCoCo. Ambos módulos superan los mínimos establecidos y el objetivo adicional del 80 % de cobertura de líneas.
+
+#### Análisis de duplicación de código
+
+Se ha realizado un análisis de duplicación mediante PMD CPD utilizando el siguiente comando:
+
+```
+mvn org.apache.maven.plugins:maven-pmd-plugin:3.26.0:cpd
+```
+
+| **Módulo** | **Líneas contabilizadas** | **Líneas duplicadas** | **Duplicación** | **Objetivo** | **Cumplimiento** |
+|---|---:|---:|---:|---:|---|
+| Cliente | 3295 | 38 | 1,15 % | Inferior al 3 % | Sí |
+| Servidor | 1842 | 0 | 0,00 % | Inferior al 3 % | Sí |
+| Contratos | 276 | 0 | 0,00 % | Inferior al 3 % | Sí |
+
+Los porcentajes se han calculado a partir de los informes CPD de cada módulo y del número de líneas no vacías del código Java de producción.
+
+Los tres módulos cumplen el objetivo de duplicación establecido en el Plan de Gestión de la Calidad según la métrica local utilizada.
+
+#### Observaciones
+
+Se han superado las 148 nuevas pruebas asociadas a la implementación del cliente CU14, así como las pruebas de regresión del resto del sistema.
+
+Las pruebas de integración utilizan los componentes reales del cliente y del servidor mediante los contratos compartidos, conforme a la decisión D-0013.
+
+Durante el desarrollo se produjo una incidencia en la fase de limpieza de Maven relacionada con la eliminación de los directorios `target`. La ejecución definitiva de `mvn clean verify` con Java 21 ha finalizado correctamente.
+
+Los resultados corresponden a la rama `feature/CU14-cliente`.
+
+El diseño de pruebas, los resultados y las evidencias gráficas se encuentran registrados en:
+
+- [CU14-casos-prueba-cliente.md](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/00521d9/docs/pruebas/CU14-casos-prueba-cliente.md).
+- [Evidencias gráficas del CU14](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/tree/00521d9/docs/pruebas/evidencias/CU14).
+
+La implementación se encuentra registrada en la Issue #85 y en el PR #89, pendiente de revisión independiente e integración en develop.
+
+### 5.10. Evidencias globales del 04/12/2026 — CU13 Servidor
 
 **Rama:** `feature/CU13-servidor`
 
@@ -1130,7 +1129,7 @@ Se han superado las 102 nuevas pruebas asociadas al servidor CU13 y la regresió
 
 Los resultados corresponden a la rama `feature/CU13-servidor`, no a una ejecución posterior a su fusión en develop. La revisión independiente y la fusión del [PR #91](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/91) permanecen pendientes. El cliente de CU13 todavía no se ha implementado.
 
-La cobertura específica de CU13 y sus limitaciones se recogen en el apartado 7.6. El control automático de ramas y el carácter bloqueante de los umbrales JaCoCo continúan pendientes de regularización.
+La cobertura específica de CU13 y sus limitaciones se recogen en el apartado 7.11. El control automático de ramas y el carácter bloqueante de los umbrales JaCoCo continúan pendientes de regularización.
 
 #### Actualización del servidor — 04/12/2026
 
@@ -1140,7 +1139,7 @@ Se incrementó la versión del servidor a `1.1.0-SNAPSHOT` en el commit `fb49be5
 
 El PR #91 se integró en develop mediante el commit `7728b53`.
 
-### 5.9. Evidencias globales del 04/12/2026 — CU13 Cliente
+### 5.11. Evidencias globales del 04/12/2026 — CU13 Cliente
 
 **Rama:** `feature/CU13-cliente`.
 
@@ -1218,10 +1217,10 @@ Medición local PMD CPD sobre líneas no vacías del código Java de producción
 
 #### Observaciones
 
-Se han comprobado las nuevas consultas, el adaptador, Swing MVC, la navegación y la integración con los servicios reales de CU06, CU12 y CU14. Los resultados específicos se detallan en el apartado 7.6. El PR #93 está abierto, pendiente de revisión independiente y fusión. MAN-01 y MAN-02 están pendientes de confirmación humana.
+Se han comprobado las nuevas consultas, el adaptador, Swing MVC, la navegación y la integración con los servicios reales de CU06, CU12 y CU14. Los resultados específicos se detallan en el apartado 7.11. El PR #93 está abierto, pendiente de revisión independiente y fusión. MAN-01 y MAN-02 están pendientes de confirmación humana.
 
 
-### 5.10 Evidencias globales del 04/12/2026 — CU01 Servidor
+### 5.12. Evidencias globales del 04/12/2026 — CU01 Servidor
 
 **Rama:** `bugfix/CU01-refactor-servicio`
 
@@ -1344,7 +1343,7 @@ CU01 forma parte de la release oficial [v0.2.0](https://github.com/Ana-NH/ISO26-
 
 Se conservan los resultados históricos de esta ejecución.
 
-### 5.11. Evidencias globales del 04/12/2026 — CU01 Cliente
+### 5.13. Evidencias globales del 04/12/2026 — CU01 Cliente
 
 **Rama:** `feature/CU01-cliente`
 
@@ -1410,7 +1409,7 @@ Se conservan los resultados históricos de esta ejecución.
 | Líneas | 1083/1139 | 95,08 % | 75 % | Sí |
 | Ramas | 487/547 | 89,03 % | 65 % | Sí |
 
-La cobertura del servidor se mantiene respecto a la verificación anterior, documentada en el apartado 5.10.
+La cobertura del servidor se mantiene respecto a la verificación anterior, documentada en el apartado 5.12.
 
 Los resultados se han contrastado con los informes XML de Surefire y JaCoCo, según la verificación documentada en `docs/pruebas/CU01-casos-prueba-cliente.md`.
 
@@ -1475,13 +1474,13 @@ Las pruebas incluyen gestión de citas, autenticación, habilitación de accione
 
 Los resultados corresponden a la rama `feature/CU01-cliente`.
 
-La cobertura específica del cliente CU01 y las evidencias funcionales se recogen en el apartado 7.7.
+La cobertura específica del cliente CU01 y las evidencias funcionales se recogen en el apartado 7.2.
 
 La validación y el renderizado mediante PlantUML permanecen pendientes por falta de herramienta local y problemas de acceso a la distribución oficial.
 
 La confirmación individual de los recorridos manuales MAN-01 a MAN-07, la revisión independiente y la fusión permanecen pendientes.
 
-### 5.12. Evidencias globales del 05/12/2026 — CU10 Servidor
+### 5.14. Evidencias globales del 05/12/2026 — CU10 Servidor
 
 **Rama:** `feature/CU10-servidor`.
 
@@ -1556,293 +1555,7 @@ El servidor se integró en `develop` el 05/12/2026 a las 23:48:11 (Europe/Madrid
 
 Los resultados locales corresponden a la rama del servidor. Se conservan como histórico y se detallan en el [documento de pruebas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/3713ec3ffce9651068bdbf08ebffc8447ae59ed2/docs/pruebas/CU10-casos-prueba.md). Las pruebas utilizan servicios, sesiones y repositorios reales en memoria, con proveedores externos sintéticos.
 
-### 5.13. Evidencias globales del 06/12/2026 — CU10 Cliente
-
-**Rama:** `feature/CU10-cliente`.
-
-**Commit de referencia publicado:** `feb3451`.
-
-**Versiones:** padre 0.1.0-SNAPSHOT; contratos 0.5.0-SNAPSHOT; cliente 1.11.0-SNAPSHOT; servidor 1.5.0-SNAPSHOT.
-
-**Release objetivo:** v0.4.0.
-
-**Comando:** `mvn -Djava.awt.headless=true clean verify`.
-
-**Resultado:** BUILD SUCCESS.
-
-**Java:** 21.0.13.1 (Temurin).
-
-**Tiempo de ejecución local:** 1 min 25 s.
-
-#### Surefire — Cliente y servidor
-
-| Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
-|---|---:|---:|---:|---:|---:|
-| Cliente | 823 | 823 | 0 | 0 | 0 |
-| Servidor | 1307 | 1307 | 0 | 0 | 0 |
-| **Total** | **2130** | **2130** | **0** | **0** | **0** |
-<img width="182" height="200" alt="image" src="https://github.com/user-attachments/assets/e78cff2e-5ab5-4497-883b-e5cd7ea016cc" />
-
-
-- Pruebas previas: 2007.
-- Nuevas pruebas de cliente: 118.
-- Nuevas pruebas de integración ejecutadas en servidor: 5.
-- Total de nuevas ejecuciones de la etapa cliente: 123.
-- Total asociado a CU10 entre ambas etapas: 264 (141 + 123).
-
-#### Cobertura global del cliente — 06/12/2026
-
-| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
-|---|---:|---:|---:|---|
-| Líneas | 3843/4039 | 95,15 % | 75 % | Sí |
-| Ramas | 1212/1440 | 84,17 % | 65 % | Sí |
-<img width="1112" height="203" alt="image" src="https://github.com/user-attachments/assets/83dd25f4-07dd-4b99-8947-1cdd273c1160" />
-
-
-#### Cobertura global del servidor — 06/12/2026
-
-| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
-|---|---:|---:|---:|---|
-| Líneas | 1524/1585 | 96,15 % | 75 % | Sí |
-| Ramas | 684/766 | 89,30 % | 65 % | Sí |
-<img width="1088" height="257" alt="image" src="https://github.com/user-attachments/assets/9e232af1-b33f-4f01-b7fc-318f850ebdf5" />
-
-
-Se generaron y cargaron ambos archivos `jacoco.exec` (57200 bytes en cliente y 62310 bytes en servidor). Ambos módulos superan los mínimos y el objetivo adicional de líneas superior al 80 %.
-
-#### Análisis de duplicación de código
-
-Maven PMD Plugin 3.26.0, PMD 7.7.0, umbral de 100 tokens.
-
-| Módulo | Líneas contabilizadas | Líneas duplicadas | Duplicación | Objetivo | Cumplimiento |
-|---|---:|---:|---:|---|---|
-| Cliente | 6494 | 38 | 0,59 % | < 3 % | Sí |
-| Servidor | 3682 | 0 | 0,00 % | < 3 % | Sí |
-| Contratos | 445 | 0 | 0,00 % | < 3 % | Sí |
-| **Global ponderado** | **10621** | **38** | **0,36 %** | < 3 % | Sí |
-
-Se divide el número de líneas físicas únicas de los intervalos duplicados entre las líneas no vacías del código Java de producción. Se excluyen pruebas, código generado, `target` y coincidencias entre módulos. El único bloque detectado contiene 112 tokens y dos ocurrencias de 19 líneas en `VistaGestionIntegraciones` y `VistaGestionPacientes`. No constituye una medición de SonarQube.
-
-#### Integración continua
-
-[Build con Maven #106 — SUCCESS](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47631898539), correspondiente al PR [#110](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/110) y al commit `feb3451`.
-<img width="562" height="215" alt="image" src="https://github.com/user-attachments/assets/bf42173f-e165-4523-8acf-7b44fd32c6b9" />
-
-
-#### Observaciones
-
-Los resultados globales locales se recogen en el [documento de pruebas del cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/feb3451250537be31336c090c75d58a0e15b43f2/docs/pruebas/CU10-casos-prueba-cliente.md). Los cinco recorridos manuales han sido confirmados por la responsable. El PR #110 está abierto para revisión, con CI satisfactoria y fusión pendiente en el momento de la comprobación.
-
-### 5.14. Evidencias globales del 06/12/2026 — CU09 Servidor
-
-**Rama** `feature/CU09-servidor` · **Base develop** `1b48cfa` · **Commit verificado** `a958783`.
-
-**Entorno local** Temurin 21.0.4, Maven 3.10.0, JaCoCo 0.8.16, PMD CPD 3.26.0 y PlantUML 1.2025.10.
-
-**Verificación local** `mvn -Djava.awt.headless=true clean verify` en el repositorio original. Resultado **BUILD SUCCESS**.
-
-| Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
-|---|---:|---:|---:|---:|---:|
-| Cliente | 823 | 823 | 0 | 0 | 0 |
-| Servidor | 1421 | 1421 | 0 | 0 | 0 |
-| **Total** | **2244** | **2244** | **0** | **0** | **0** |
-
-Tasa de éxito del 100 %. Respecto a las 2130 pruebas de la base se añadieron 114 ejecuciones, todas del servidor de CU09. La fecha de ejecución es el 06/12/2026. La etiqueta «Last Published: 1980-02-01» de Surefire pertenece al informe generado.
-
-#### Surefire — Cliente
-
-![Surefire — Cliente](evidencias/CU09/CU09-cliente-surefire.webp)
-
-#### Surefire — Servidor
-
-![Surefire — Servidor](evidencias/CU09/CU09-servidor-surefire.webp)
-
-#### Cobertura JaCoCo
-
-| Ámbito | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
-|---|---:|---:|---:|---:|
-| Cliente | 3843/4039 | 95,15 % | 1212/1440 | 84,17 % |
-| Servidor | 1926/2020 | 95,35 % | 899/1028 | 87,45 % |
-| Reactor instrumentado | 5769/6059 | 95,21 % | 2111/2468 | 85,53 % |
-| CU09 Servidor | 390/423 | 92,20 % | 215/262 | 82,06 % |
-
-Las líneas cubiertas se obtienen restando las líneas perdidas de las líneas totales. La primera columna porcentual de las capturas JaCoCo corresponde a instrucciones. Cliente y servidor superaron ambos umbrales bloqueantes de Maven, 75 % de líneas y 65 % de ramas, y el objetivo de líneas superior al 80 % del Plan de Calidad. Se generaron HTML y XML a partir de `jacoco.exec` en ambos módulos.
-
-#### JaCoCo — Cliente
-
-![JaCoCo — Cliente](evidencias/CU09/CU09-cliente-jacoco.png)
-
-#### JaCoCo — Servidor
-
-![JaCoCo — Servidor](evidencias/CU09/CU09-servidor-jacoco.png)
-
-#### Duplicación de código
-
-| Módulo | Líneas duplicadas/físicas | Duplicación PMD CPD | Grupos |
-|---|---:|---:|---:|
-| Contratos | 0/635 | 0 % | 0 |
-| Cliente | 38/7548 | 0,503 % | 1 |
-| Servidor | 0/5328 | 0 % | 0 |
-| **Reactor** | **38/13511** | **0,281 %** | **1** |
-
-Se ejecutó `mvn org.apache.maven.plugins:maven-pmd-plugin:3.26.0:cpd`. Para reproducir la medición se cuentan las líneas físicas de `*.java` en `src/main/java`, incluidos blancos y comentarios. Se forma la unión de pares (ruta, línea) de las ocurrencias de `target/cpd.xml`, desde `line` hasta `endline` inclusive, o hasta `line + duplication.lines - 1` cuando falta el extremo. El porcentaje es esa unión dividida por las líneas físicas del mismo ámbito, multiplicada por 100. Para el reactor se suman los numeradores y denominadores de los tres módulos.
-
-El único grupo es preexistente en cliente y abarca `VistaGestionIntegraciones.java:110–128` y `VistaGestionPacientes.java:114–132`. El valor cumple el objetivo de duplicación inferior al 3 % según CPD. La comprobación mediante SonarQube queda pendiente.
-
-#### Integración continua
-
-[Build con Maven #111 — SUCCESS](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47642127488) verificó el commit `a95878318e9ca8832259504cd3939cc5d151185a`. Los registros muestran Temurin Java 21 en el runner, 823 pruebas del cliente y 1421 del servidor, incluidas 114 específicas de CU09. El total de 2244 terminó con cero fallos, errores u omisiones, carga de `jacoco.exec` y controles bloqueantes superados en ambos módulos. El build concluyó con **BUILD SUCCESS** y acredita el funcionamiento de dcm4che en esa CI. La PR #113 se integró en develop el 06/12/2026 mediante el commit `e01e60e`.
-
-Posteriormente, el cliente Swing de CU09 se incorporó mediante la PR #115 y el commit de integración `1ac80fd`.
-
-Ambos módulos forman parte de la release oficial [v0.4.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.4.0), publicada el 07/12/2026.
-
-Los resultados de este apartado se conservan como evidencia histórica de la etapa servidor.
-
-### 5.15. Evidencias globales del 06/12/2026 — CU08 Servidor y cliente
-
-**Rama del servidor:** `feature/CU08-servidor`.
-
-**Commit del servidor:** `1e2601e`.
-
-**Rama del cliente:** `feature/CU08-cliente`.
-
-**Commit del cliente:** `84333dc`.
-
-**Versión del cliente:** 1.12.0-SNAPSHOT.
-
-**Versión del servidor:** 1.6.0-SNAPSHOT.
-
-**Versión de contratos:** 0.6.0-SNAPSHOT.
-
-**Comando:** `mvn clean verify`.
-
-**Resultado:** BUILD SUCCESS.
-
-**Fecha y hora de la verificación final:** 06/12/2026, 22:24:12.
-
-**Java:** 21.0.4 (Eclipse Adoptium).
-
-**Maven:** 3.9.16.
-
-#### Surefire — Cliente y servidor
-
-| Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
-|---|---:|---:|---:|---:|---:|
-| Cliente | 1084 | 1084 | 0 | 0 | 0 |
-| Servidor | 1527 | 1527 | 0 | 0 | 0 |
-| **Total** | **2611** | **2611** | **0** | **0** | **0** |
-
-#### Resumen de ejecución
-
-- Nuevas pruebas del servicio CU08: 30.
-- Nuevas pruebas del adaptador del servidor CU08: 45.
-- Nuevas pruebas de integración del servidor CU08: 11.
-- Nuevas pruebas específicas del cliente CU08: 184.
-- Nuevas pruebas de integración cliente-servidor CU08: 17.
-- Total de pruebas específicas asociadas al CU08: 287.
-- Total de pruebas globales ejecutadas y superadas: 2611.
-- Fallos, errores y omitidas: 0.
-- Recorridos de demostración gráfica superados: 8.
-- Capturas de evidencias gráficas: 10.
-
-#### Cobertura global del cliente — 06/12/2026
-
-| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
-|---|---:|---:|---:|---|
-| Líneas | 4786/5098 | 93,88 % | 75 % | Sí |
-| Ramas | 1612/1982 | 81,33 % | 65 % | Sí |
-
-#### Cobertura global del servidor — 06/12/2026
-
-| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
-|---|---:|---:|---:|---|
-| Líneas | 1994/2087 | 95,54 % | 75 % | Sí |
-| Ramas | 911/1040 | 87,60 % | 65 % | Sí |
-
-Los resultados se han contrastado con los informes Surefire
-y JaCoCo. Ambos módulos superan los mínimos establecidos
-y el objetivo adicional de cobertura de líneas superior al 80 %.
-
-#### Análisis de duplicación de código
-
-Se ha realizado un análisis local mediante PMD CPD,
-utilizando Maven PMD Plugin 3.28.0 y CPD 7.17.0.
-
-| Módulo | Líneas contabilizadas | Líneas duplicadas | Duplicación estimada |
-|---|---:|---:|---:|
-| Cliente | 8402 | 38 | 0,45 % |
-| Servidor | — | 0 | 0,00 % |
-| Contratos | — | — | Pendiente |
-
-El análisis del servidor no ha detectado duplicaciones.
-
-En el cliente se ha detectado un grupo de duplicación
-preexistente entre VistaGestionIntegraciones.java
-(líneas 110–128) y VistaGestionPacientes.java
-(líneas 114–132).
-
-Ninguna de estas clases ha sido modificada durante
-el desarrollo del CU08.
-
-La estimación local del cliente se encuentra por debajo
-del objetivo del 3 %, aunque la ejecución de cpd-check
-finaliza con BUILD FAILURE debido a la duplicación detectada.
-
-Esta medición no constituye una comprobación mediante
-SonarQube, cuyo análisis oficial permanece pendiente.
-
-#### Resultado de Maven
-
-| Módulo | Versión | Resultado |
-|---|---|---|
-| radiodiagnostico | 0.1.0-SNAPSHOT | SUCCESS |
-| contratos | 0.6.0-SNAPSHOT | SUCCESS |
-| cliente | 1.12.0-SNAPSHOT | SUCCESS |
-| servidor | 1.6.0-SNAPSHOT | SUCCESS |
-
-**Resultado final:** BUILD SUCCESS.
-
-#### Integración continua
-
-- [Pull Request del servidor #120](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/120).
-- [Pull Request del cliente #121](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/121).
-- [Ejecución de GitHub Actions del cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47705259899).
-
-| Indicador | Servidor | Cliente |
-|---|---|---|
-| Integración continua | Superada | Superada |
-| Estado de la Pull Request | Merged | Merged |
-| Fecha de integración | 06/12/2026, 22:46:41 | 06/12/2026, 22:46:59 |
-| Responsable de la fusión | Ana-NH | Ana-NH |
-| Commit de fusión | `0a2dde0` | `c3d5adc` |
-| Revisión humana independiente formal | Pendiente de confirmación | Pendiente de confirmación |
-
-Ambas Pull Requests se han integrado correctamente en develop, primero la del servidor y posteriormente la del cliente, respetando las dependencias entre módulos.
-
-Las comprobaciones de integración continua han sido superadas en ambas Pull Requests. La revisión humana independiente formal continúa pendiente de confirmación.
-
-#### Observaciones
-
-Las pruebas de integración utilizan los componentes reales
-del cliente y del servidor mediante los contratos compartidos,
-simulando únicamente las dependencias externas necesarias.
-
-Se han comprobado la autenticación, la autorización,
-el aislamiento de los datos de cada médico, la consulta
-del estado de las solicitudes, la disponibilidad de agendas,
-la validación de fechas y la gestión de errores.
-
-Los resultados corresponden a las ramas de trabajo del CU08
-y no a una ejecución posterior a su integración en develop.
-
-La documentación detallada y las evidencias se encuentran en:
-
-- [CU08-casos-prueba.md](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/1e2601e/docs/pruebas/CU08-casos-prueba.md).
-- [CU08-casos-prueba-cliente.md](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/84333dc/docs/pruebas/CU08-casos-prueba-cliente.md).
-- [Evidencias gráficas del CU08](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/tree/84333dc/docs/pruebas/evidencias/CU08-cliente).
-
-### 5.16. Evidencias globales del 05/12/2026 — CU07 Servidor y cliente
+### 5.15. Evidencias globales del 05/12/2026 — CU07 Servidor y cliente
 
 **Rama del servidor:** `feature/CU07-servidor`.
 
@@ -2017,7 +1730,7 @@ El diseño, la trazabilidad y los resultados detallados se encuentran registrado
 
 Los resultados de cobertura y duplicación corresponden a las ramas de trabajo de CU07 en el momento de su verificación local.
 
-### 5.17. Evidencias globales del 05/12/2026 — CU15 Servidor y cliente
+### 5.16. Evidencias globales del 05/12/2026 — CU15 Servidor y cliente
 
 **Rama del servidor:** `feature/CU15-servidor`.
 
@@ -2153,168 +1866,150 @@ Se dispone de evidencia de las verificaciones locales satisfactorias y de la fus
 - [PR del servidor #97](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/97).
 - [PR del cliente #100](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/100).
 
-### 5.18. Evidencias globales del 08/12/2026 — CU05 Servidor
+### 5.17. Evidencias globales del 06/12/2026 — CU10 Cliente
 
-**Fase:** Construcción. **Iteración:** 5. **Release objetivo:** v0.5.0.
+**Rama:** `feature/CU10-cliente`.
 
-**Issue:** [#141](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/141). **Pull Request:** [#142](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/142).
+**Commit de referencia publicado:** `feb3451`.
 
-**Commit de referencia:** `4b2128fc`. **Commit de integración:** `10aa4a3`.
+**Versiones:** padre 0.1.0-SNAPSHOT; contratos 0.5.0-SNAPSHOT; cliente 1.11.0-SNAPSHOT; servidor 1.5.0-SNAPSHOT.
 
-**Comando local:** `mvn "-Dmaven.repo.local=$cu05Cache" -o "-Djava.awt.headless=true" clean verify` (caché temporal por incidencia de acceso a la caché Maven del entorno local).
+**Release objetivo:** v0.4.0.
 
-**Java:** 21. **Resultado:** BUILD SUCCESS. **Tiempo local:** 2 min 02 s.
+**Comando:** `mvn -Djava.awt.headless=true clean verify`.
 
-#### Surefire — Cliente y servidor
+**Resultado:** BUILD SUCCESS.
 
-| Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
-|---|---:|---:|---:|---:|---:|
-| Cliente | 1151 | 1151 | 0 | 0 | 0 |
-| Servidor | 1797 | 1797 | 0 | 0 | 0 |
-| **Total** | **2948** | **2948** | **0** | **0** | **0** |
+**Java:** 21.0.13.1 (Temurin).
 
-Se añadieron 177 ejecuciones JUnit del servidor CU05: 103 del servicio, 57 del adaptador y 17 de integración. Las 2771 ejecuciones de la base anterior se conservaron.
-
-**Evidencia de Surefire — Cliente (1151 ejecuciones)**
-
-<img width="1196" height="363" alt="image" src="https://github.com/user-attachments/assets/9dac078d-f940-432b-8973-8d7a02891ed6" />
-
-**Evidencia de Surefire — Servidor (1797 ejecuciones)**
-
-<img width="1247" height="380" alt="image" src="https://github.com/user-attachments/assets/60fb7188-ea33-439a-882b-b7c663956258" />
-
-#### Cobertura JaCoCo
-
-| Ámbito | Líneas | Ramas |
-|---|---:|---:|
-| Cliente global | 94,38 % | 81,60 % |
-| Servidor global | 96,07 % | 88,51 % |
-| Servicio de consulta CU05 | 102/102 (100 %) | 78/80 (97,50 %) |
-
-Ambos módulos superan los controles de cobertura y el objetivo adicional de líneas superior al 80 %.
-
-**Evidencia de JaCoCo — Cliente**
-
-<img width="1117" height="237" alt="image" src="https://github.com/user-attachments/assets/a94ee824-3804-4e7a-9e58-61b28d67e3d6" />
-**Evidencia de JaCoCo — Servidor**
-
-<img width="1093" height="266" alt="image" src="https://github.com/user-attachments/assets/85470293-9b96-4110-9211-b2a0fcadcf54" />
-#### Duplicación CPD
-
-Maven PMD Plugin 3.26.0, PMD 7.7.0, mínimo 100 tokens, código Java productivo y análisis independiente por módulo.
-
-| Módulo | Líneas duplicadas/analizadas | Tokens duplicados/analizados |
-|---|---:|---:|
-| Contratos | 0/777 | 0/1894 |
-| Cliente | 104/9376 | 568/53962 |
-| Servidor | 0/5342 | 0/27750 |
-| Global ponderado | 104/15495 (0,6712 %) | 568/83606 (0,6794 %) |
-
-Se mantienen los dos bloques de duplicación preexistentes del cliente. No se detectaron nuevos bloques atribuibles al servidor CU05. No se incluyen coincidencias entre módulos ni se trata de una medición SonarQube.
-
-#### Versionado e integración continua
-
-| Módulo | Versión |
-|---|---|
-| Padre | 0.5.0-SNAPSHOT |
-| Contratos | 0.8.0-SNAPSHOT |
-| Cliente | 1.14.0-SNAPSHOT |
-| Servidor | 1.8.0-SNAPSHOT |
-
-- [Build con Maven #145 — SUCCESS](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48029857504): 2948 ejecuciones, sin fallos, errores ni omisiones; controles JaCoCo superados.
-- [Build con Maven #146 — SUCCESS](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48039107869): ejecución posterior al merge.
-- Revisión formal APPROVED por `adrianarodriguez22` el 08/12/2026 a las 11:22:14 (hora de Madrid).
-- PR #142 fusionado en `develop` el 08/12/2026 a las 11:22:54 (hora de Madrid).
-
-**Evidencia de integración continua — PR #142**
-
-<img width="537" height="217" alt="image" src="https://github.com/user-attachments/assets/7007a7c0-c098-48d0-b2a1-8f64b1c6ae00" />
-
-### 5.19. Evidencias globales del 08/12/2026 — CU05 Cliente
-
-**Rama:** `feature/CU05-cliente`. **Commit final:** `a02a544`.
-
-**Issue:** [#143](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/143). **Pull Request:** [#144](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/144).
-
-**Comando local:** `mvn "-Djava.awt.headless=true" clean verify`.
-
-**Java:** 21. **Resultado:** BUILD SUCCESS. **Tiempo local:** 2 min 26 s (verificación tras actualizar la documentación).
+**Tiempo de ejecución local:** 1 min 25 s.
 
 #### Surefire — Cliente y servidor
 
 | Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
 |---|---:|---:|---:|---:|---:|
-| Cliente | 1315 | 1315 | 0 | 0 | 0 |
-| Servidor | 1810 | 1810 | 0 | 0 | 0 |
-| **Total** | **3125** | **3125** | **0** | **0** | **0** |
-
-Se añadieron 177 ejecuciones respecto a la base del servidor CU05: 164 en cliente y 13 en servidor. El lanzador gráfico no forma parte del recuento JUnit.
-
-**Evidencia de Surefire — Cliente (1315 ejecuciones)**
-<img width="1182" height="275" alt="image" src="https://github.com/user-attachments/assets/bdd9d7d0-3a91-4211-882d-a8a01de247bc" />
+| Cliente | 823 | 823 | 0 | 0 | 0 |
+| Servidor | 1307 | 1307 | 0 | 0 | 0 |
+| **Total** | **2130** | **2130** | **0** | **0** | **0** |
+<img width="182" height="200" alt="image" src="https://github.com/user-attachments/assets/e78cff2e-5ab5-4497-883b-e5cd7ea016cc" />
 
 
+- Pruebas previas: 2007.
+- Nuevas pruebas de cliente: 118.
+- Nuevas pruebas de integración ejecutadas en servidor: 5.
+- Total de nuevas ejecuciones de la etapa cliente: 123.
+- Total asociado a CU10 entre ambas etapas: 264 (141 + 123).
+
+#### Cobertura global del cliente — 06/12/2026
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---|
+| Líneas | 3843/4039 | 95,15 % | 75 % | Sí |
+| Ramas | 1212/1440 | 84,17 % | 65 % | Sí |
+<img width="1112" height="203" alt="image" src="https://github.com/user-attachments/assets/83dd25f4-07dd-4b99-8947-1cdd273c1160" />
 
 
-**Evidencia de Surefire — Servidor (1810 ejecuciones)**
-<img width="1212" height="340" alt="image" src="https://github.com/user-attachments/assets/bef4749a-7073-4fb2-ab44-13a5e0660fa1" />
+#### Cobertura global del servidor — 06/12/2026
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---|
+| Líneas | 1524/1585 | 96,15 % | 75 % | Sí |
+| Ramas | 684/766 | 89,30 % | 65 % | Sí |
+<img width="1088" height="257" alt="image" src="https://github.com/user-attachments/assets/9e232af1-b33f-4f01-b7fc-318f850ebdf5" />
 
 
+Se generaron y cargaron ambos archivos `jacoco.exec` (57200 bytes en cliente y 62310 bytes en servidor). Ambos módulos superan los mínimos y el objetivo adicional de líneas superior al 80 %.
+
+#### Análisis de duplicación de código
+
+Maven PMD Plugin 3.26.0, PMD 7.7.0, umbral de 100 tokens.
+
+| Módulo | Líneas contabilizadas | Líneas duplicadas | Duplicación | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---|---|
+| Cliente | 6494 | 38 | 0,59 % | < 3 % | Sí |
+| Servidor | 3682 | 0 | 0,00 % | < 3 % | Sí |
+| Contratos | 445 | 0 | 0,00 % | < 3 % | Sí |
+| **Global ponderado** | **10621** | **38** | **0,36 %** | < 3 % | Sí |
+
+Se divide el número de líneas físicas únicas de los intervalos duplicados entre las líneas no vacías del código Java de producción. Se excluyen pruebas, código generado, `target` y coincidencias entre módulos. El único bloque detectado contiene 112 tokens y dos ocurrencias de 19 líneas en `VistaGestionIntegraciones` y `VistaGestionPacientes`. No constituye una medición de SonarQube.
+
+#### Integración continua
+
+[Build con Maven #106 — SUCCESS](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47631898539), correspondiente al PR [#110](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/110) y al commit `feb3451`.
+<img width="562" height="215" alt="image" src="https://github.com/user-attachments/assets/bf42173f-e165-4523-8acf-7b44fd32c6b9" />
+
+
+#### Observaciones
+
+Los resultados globales locales se recogen en el [documento de pruebas del cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/feb3451250537be31336c090c75d58a0e15b43f2/docs/pruebas/CU10-casos-prueba-cliente.md). Los cinco recorridos manuales han sido confirmados por la responsable. El PR #110 está abierto para revisión, con CI satisfactoria y fusión pendiente en el momento de la comprobación.
+
+### 5.18. Evidencias globales del 06/12/2026 — CU09 Servidor
+
+**Rama** `feature/CU09-servidor` · **Base develop** `1b48cfa` · **Commit verificado** `a958783`.
+
+**Entorno local** Temurin 21.0.4, Maven 3.10.0, JaCoCo 0.8.16, PMD CPD 3.26.0 y PlantUML 1.2025.10.
+
+**Verificación local** `mvn -Djava.awt.headless=true clean verify` en el repositorio original. Resultado **BUILD SUCCESS**.
+
+| Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|---:|
+| Cliente | 823 | 823 | 0 | 0 | 0 |
+| Servidor | 1421 | 1421 | 0 | 0 | 0 |
+| **Total** | **2244** | **2244** | **0** | **0** | **0** |
+
+Tasa de éxito del 100 %. Respecto a las 2130 pruebas de la base se añadieron 114 ejecuciones, todas del servidor de CU09. La fecha de ejecución es el 06/12/2026. La etiqueta «Last Published: 1980-02-01» de Surefire pertenece al informe generado.
+
+#### Surefire — Cliente
+
+![Surefire — Cliente](evidencias/CU09/CU09-cliente-surefire.webp)
+
+#### Surefire — Servidor
+
+![Surefire — Servidor](evidencias/CU09/CU09-servidor-surefire.webp)
 
 #### Cobertura JaCoCo
 
-| Ámbito | Líneas | Ramas |
-|---|---:|---:|
-| Modelo CU05 | 95,00 % | 85,71 % |
-| Vista CU05 | 98,01 % | 86,11 % |
-| Controlador CU05 | 95,43 % | 89,06 % |
-| Cliente global | 94,51 % | 82,20 % |
-| Servidor global | 96,07 % | 88,51 % |
-
-Se superan los mínimos del 75 % de líneas y 65 % de ramas y el objetivo adicional de líneas superior al 80 %.
-
-**Evidencia de JaCoCo — Cliente**
-
-<img width="1117" height="217" alt="image" src="https://github.com/user-attachments/assets/002dc9a9-87d3-453c-a344-ed60e60c0b3e" />
-
-**Evidencia de JaCoCo — Servidor**
-
-<img width="1087" height="250" alt="image" src="https://github.com/user-attachments/assets/e6573191-015e-48d8-84f8-064e8b38e8ee" />
-
-#### Duplicación CPD
-
-Mismo procedimiento de CU05 servidor; medición local de código Java productivo por módulo.
-
-| Módulo | Líneas duplicadas/analizadas | % líneas | Tokens duplicados/analizados | % tokens |
+| Ámbito | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
 |---|---:|---:|---:|---:|
-| Contratos | 0/777 | 0,0000 % | 0/1894 | 0,0000 % |
-| Cliente | 104/10170 | 1,0226 % | 568/59208 | 0,9593 % |
-| Servidor | 0/5342 | 0,0000 % | 0/27750 | 0,0000 % |
-| **Global ponderado** | **104/16289** | **0,6385 %** | **568/88852** | **0,6393 %** |
+| Cliente | 3843/4039 | 95,15 % | 1212/1440 | 84,17 % |
+| Servidor | 1926/2020 | 95,35 % | 899/1028 | 87,45 % |
+| Reactor instrumentado | 5769/6059 | 95,21 % | 2111/2468 | 85,53 % |
+| CU09 Servidor | 390/423 | 92,20 % | 215/262 | 82,06 % |
 
-Los dos bloques detectados ya existían en la base `10aa4a3`: ControladorConfiguracionParametros (174–206) / ControladorHistorialPruebasPaciente (145–177), 172 tokens por copia; VistaGestionIntegraciones (110–128) / VistaGestionPacientes (114–132), 112 tokens por copia. No se detectan bloques nuevos ni eliminados. No se miden duplicaciones entre módulos. Se cumple el objetivo inferior al 3 % según CPD; SonarQube permanece pendiente.
+Las líneas cubiertas se obtienen restando las líneas perdidas de las líneas totales. La primera columna porcentual de las capturas JaCoCo corresponde a instrucciones. Cliente y servidor superaron ambos umbrales bloqueantes de Maven, 75 % de líneas y 65 % de ramas, y el objetivo de líneas superior al 80 % del Plan de Calidad. Se generaron HTML y XML a partir de `jacoco.exec` en ambos módulos.
 
-#### Versionado e integración continua
+#### JaCoCo — Cliente
 
-| Módulo | Versión final |
-|---|---|
-| Padre | 0.5.0-SNAPSHOT |
-| Contratos | 0.8.0-SNAPSHOT |
-| Cliente | 1.15.0-SNAPSHOT |
-| Servidor | 1.8.0-SNAPSHOT |
+![JaCoCo — Cliente](evidencias/CU09/CU09-cliente-jacoco.png)
 
-La dependencia del cliente con alcance `test` del servidor se sincroniza a `1.15.0-SNAPSHOT`.
+#### JaCoCo — Servidor
 
-[Build con Maven #147 — SUCCESS](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48079470033), correspondiente al PR #144: 1315 ejecuciones en cliente, 1810 en servidor, 0 fallos, 0 errores, 0 omisiones y ambos controles JaCoCo superados, según los registros de la ejecución remota.
+![JaCoCo — Servidor](evidencias/CU09/CU09-servidor-jacoco.png)
 
-El PR #144 está abierto y pendiente de aprobación independiente y merge en el momento de esta actualización. No se acredita todavía la ejecución posterior al merge.
+#### Duplicación de código
 
-**Evidencia de integración continua — PR #144**
+| Módulo | Líneas duplicadas/físicas | Duplicación PMD CPD | Grupos |
+|---|---:|---:|---:|
+| Contratos | 0/635 | 0 % | 0 |
+| Cliente | 38/7548 | 0,503 % | 1 |
+| Servidor | 0/5328 | 0 % | 0 |
+| **Reactor** | **38/13511** | **0,281 %** | **1** |
 
-<img width="557" height="222" alt="image" src="https://github.com/user-attachments/assets/b97fbe94-6859-42cf-baf8-ce9b03d901f5" />
+Se ejecutó `mvn org.apache.maven.plugins:maven-pmd-plugin:3.26.0:cpd`. Para reproducir la medición se cuentan las líneas físicas de `*.java` en `src/main/java`, incluidos blancos y comentarios. Se forma la unión de pares (ruta, línea) de las ocurrencias de `target/cpd.xml`, desde `line` hasta `endline` inclusive, o hasta `line + duplication.lines - 1` cuando falta el extremo. El porcentaje es esa unión dividida por las líneas físicas del mismo ámbito, multiplicada por 100. Para el reactor se suman los numeradores y denominadores de los tres módulos.
 
+El único grupo es preexistente en cliente y abarca `VistaGestionIntegraciones.java:110–128` y `VistaGestionPacientes.java:114–132`. El valor cumple el objetivo de duplicación inferior al 3 % según CPD. La comprobación mediante SonarQube queda pendiente.
 
-### 5.20. Evidencias globales del 06/12/2026 — CU09 Cliente
+#### Integración continua
+
+[Build con Maven #111 — SUCCESS](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47642127488) verificó el commit `a95878318e9ca8832259504cd3939cc5d151185a`. Los registros muestran Temurin Java 21 en el runner, 823 pruebas del cliente y 1421 del servidor, incluidas 114 específicas de CU09. El total de 2244 terminó con cero fallos, errores u omisiones, carga de `jacoco.exec` y controles bloqueantes superados en ambos módulos. El build concluyó con **BUILD SUCCESS** y acredita el funcionamiento de dcm4che en esa CI. La PR #113 se integró en develop el 06/12/2026 mediante el commit `e01e60e`.
+
+Posteriormente, el cliente Swing de CU09 se incorporó mediante la PR #115 y el commit de integración `1ac80fd`.
+
+Ambos módulos forman parte de la release oficial [v0.4.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.4.0), publicada el 07/12/2026.
+
+Los resultados de este apartado se conservan como evidencia histórica de la etapa servidor.
+
+### 5.19. Evidencias globales del 06/12/2026 — CU09 Cliente
 
 - **Rama:** `feature/CU09-cliente`.
 - **Commit base:** `a958783`.
@@ -2408,7 +2103,7 @@ GitHub Actions confirmó las 2324 pruebas superadas y el cumplimiento de los con
 
 Las verificaciones definitivas realizadas antes y después del versionado obtuvieron los mismos resultados.
 
-Se comprobó la diferencia entre la cobertura histórica del servidor y su reconstrucción posterior. La reconstrucción del commit `a958783` obtuvo 1918/2012 líneas cubiertas y la nueva integración elevó el numerador a 1919. La medición histórica de 1926/2020 líneas del apartado 5.14 se conserva sin modificaciones, al no disponer de los XML originales necesarios para explicar completamente la diferencia.
+Se comprobó la diferencia entre la cobertura histórica del servidor y su reconstrucción posterior. La reconstrucción del commit `a958783` obtuvo 1918/2012 líneas cubiertas y la nueva integración elevó el numerador a 1919. La medición histórica de 1926/2020 líneas del apartado 5.18 se conserva sin modificaciones, al no disponer de los XML originales necesarios para explicar completamente la diferencia.
 
 El cliente permite crear y consultar informes médicos, incorporar imágenes DICOM sintéticas y visualizar sus píxeles mediante un visor Swing con ajuste proporcional y zoom.
 
@@ -2426,6 +2121,149 @@ Las comprobaciones manuales individuales, la revisión independiente formal, Son
 - [Issue #114](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/114).
 - [PR #115](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/115).
 - [Release v0.4.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.4.0).
+
+### 5.20. Evidencias globales del 06/12/2026 — CU08 Servidor y cliente
+
+**Rama del servidor:** `feature/CU08-servidor`.
+
+**Commit del servidor:** `1e2601e`.
+
+**Rama del cliente:** `feature/CU08-cliente`.
+
+**Commit del cliente:** `84333dc`.
+
+**Versión del cliente:** 1.12.0-SNAPSHOT.
+
+**Versión del servidor:** 1.6.0-SNAPSHOT.
+
+**Versión de contratos:** 0.6.0-SNAPSHOT.
+
+**Comando:** `mvn clean verify`.
+
+**Resultado:** BUILD SUCCESS.
+
+**Fecha y hora de la verificación final:** 06/12/2026, 22:24:12.
+
+**Java:** 21.0.4 (Eclipse Adoptium).
+
+**Maven:** 3.9.16.
+
+#### Surefire — Cliente y servidor
+
+| Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|---:|
+| Cliente | 1084 | 1084 | 0 | 0 | 0 |
+| Servidor | 1527 | 1527 | 0 | 0 | 0 |
+| **Total** | **2611** | **2611** | **0** | **0** | **0** |
+
+#### Resumen de ejecución
+
+- Nuevas pruebas del servicio CU08: 30.
+- Nuevas pruebas del adaptador del servidor CU08: 45.
+- Nuevas pruebas de integración del servidor CU08: 11.
+- Nuevas pruebas específicas del cliente CU08: 184.
+- Nuevas pruebas de integración cliente-servidor CU08: 17.
+- Total de pruebas específicas asociadas al CU08: 287.
+- Total de pruebas globales ejecutadas y superadas: 2611.
+- Fallos, errores y omitidas: 0.
+- Recorridos de demostración gráfica superados: 8.
+- Capturas de evidencias gráficas: 10.
+
+#### Cobertura global del cliente — 06/12/2026
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---|
+| Líneas | 4786/5098 | 93,88 % | 75 % | Sí |
+| Ramas | 1612/1982 | 81,33 % | 65 % | Sí |
+
+#### Cobertura global del servidor — 06/12/2026
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---|
+| Líneas | 1994/2087 | 95,54 % | 75 % | Sí |
+| Ramas | 911/1040 | 87,60 % | 65 % | Sí |
+
+Los resultados se han contrastado con los informes Surefire
+y JaCoCo. Ambos módulos superan los mínimos establecidos
+y el objetivo adicional de cobertura de líneas superior al 80 %.
+
+#### Análisis de duplicación de código
+
+Se ha realizado un análisis local mediante PMD CPD,
+utilizando Maven PMD Plugin 3.28.0 y CPD 7.17.0.
+
+| Módulo | Líneas contabilizadas | Líneas duplicadas | Duplicación estimada |
+|---|---:|---:|---:|
+| Cliente | 8402 | 38 | 0,45 % |
+| Servidor | — | 0 | 0,00 % |
+| Contratos | — | — | Pendiente |
+
+El análisis del servidor no ha detectado duplicaciones.
+
+En el cliente se ha detectado un grupo de duplicación
+preexistente entre VistaGestionIntegraciones.java
+(líneas 110–128) y VistaGestionPacientes.java
+(líneas 114–132).
+
+Ninguna de estas clases ha sido modificada durante
+el desarrollo del CU08.
+
+La estimación local del cliente se encuentra por debajo
+del objetivo del 3 %, aunque la ejecución de cpd-check
+finaliza con BUILD FAILURE debido a la duplicación detectada.
+
+Esta medición no constituye una comprobación mediante
+SonarQube, cuyo análisis oficial permanece pendiente.
+
+#### Resultado de Maven
+
+| Módulo | Versión | Resultado |
+|---|---|---|
+| radiodiagnostico | 0.1.0-SNAPSHOT | SUCCESS |
+| contratos | 0.6.0-SNAPSHOT | SUCCESS |
+| cliente | 1.12.0-SNAPSHOT | SUCCESS |
+| servidor | 1.6.0-SNAPSHOT | SUCCESS |
+
+**Resultado final:** BUILD SUCCESS.
+
+#### Integración continua
+
+- [Pull Request del servidor #120](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/120).
+- [Pull Request del cliente #121](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/121).
+- [Ejecución de GitHub Actions del cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47705259899).
+
+| Indicador | Servidor | Cliente |
+|---|---|---|
+| Integración continua | Superada | Superada |
+| Estado de la Pull Request | Merged | Merged |
+| Fecha de integración | 06/12/2026, 22:46:41 | 06/12/2026, 22:46:59 |
+| Responsable de la fusión | Ana-NH | Ana-NH |
+| Commit de fusión | `0a2dde0` | `c3d5adc` |
+| Revisión humana independiente formal | Pendiente de confirmación | Pendiente de confirmación |
+
+Ambas Pull Requests se han integrado correctamente en develop, primero la del servidor y posteriormente la del cliente, respetando las dependencias entre módulos.
+
+Las comprobaciones de integración continua han sido superadas en ambas Pull Requests. La revisión humana independiente formal continúa pendiente de confirmación.
+
+#### Observaciones
+
+Las pruebas de integración utilizan los componentes reales
+del cliente y del servidor mediante los contratos compartidos,
+simulando únicamente las dependencias externas necesarias.
+
+Se han comprobado la autenticación, la autorización,
+el aislamiento de los datos de cada médico, la consulta
+del estado de las solicitudes, la disponibilidad de agendas,
+la validación de fechas y la gestión de errores.
+
+Los resultados corresponden a las ramas de trabajo del CU08
+y no a una ejecución posterior a su integración en develop.
+
+La documentación detallada y las evidencias se encuentran en:
+
+- [CU08-casos-prueba.md](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/1e2601e/docs/pruebas/CU08-casos-prueba.md).
+- [CU08-casos-prueba-cliente.md](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/84333dc/docs/pruebas/CU08-casos-prueba-cliente.md).
+- [Evidencias gráficas del CU08](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/tree/84333dc/docs/pruebas/evidencias/CU08-cliente).
 
 ### 5.21. Evidencias globales del 07/12/2026 — Release v0.2.0
 
@@ -2536,7 +2374,168 @@ La Issue #129 recoge la revisión humana como realizada, aunque su acreditación
 - [Pull Request #130](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/130).
 
 
-### 5.22. Evidencias globales del 08/12/2026 — CU04 Servidor y cliente
+### 5.22. Evidencias globales del 08/12/2026 — CU05 Servidor
+
+**Fase:** Construcción. **Iteración:** 5. **Release objetivo:** v0.5.0.
+
+**Issue:** [#141](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/141). **Pull Request:** [#142](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/142).
+
+**Commit de referencia:** `4b2128fc`. **Commit de integración:** `10aa4a3`.
+
+**Comando local:** `mvn "-Dmaven.repo.local=$cu05Cache" -o "-Djava.awt.headless=true" clean verify` (caché temporal por incidencia de acceso a la caché Maven del entorno local).
+
+**Java:** 21. **Resultado:** BUILD SUCCESS. **Tiempo local:** 2 min 02 s.
+
+#### Surefire — Cliente y servidor
+
+| Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|---:|
+| Cliente | 1151 | 1151 | 0 | 0 | 0 |
+| Servidor | 1797 | 1797 | 0 | 0 | 0 |
+| **Total** | **2948** | **2948** | **0** | **0** | **0** |
+
+Se añadieron 177 ejecuciones JUnit del servidor CU05: 103 del servicio, 57 del adaptador y 17 de integración. Las 2771 ejecuciones de la base anterior se conservaron.
+
+**Evidencia de Surefire — Cliente (1151 ejecuciones)**
+
+<img width="1196" height="363" alt="image" src="https://github.com/user-attachments/assets/9dac078d-f940-432b-8973-8d7a02891ed6" />
+
+**Evidencia de Surefire — Servidor (1797 ejecuciones)**
+
+<img width="1247" height="380" alt="image" src="https://github.com/user-attachments/assets/60fb7188-ea33-439a-882b-b7c663956258" />
+
+#### Cobertura JaCoCo
+
+| Ámbito | Líneas | Ramas |
+|---|---:|---:|
+| Cliente global | 94,38 % | 81,60 % |
+| Servidor global | 96,07 % | 88,51 % |
+| Servicio de consulta CU05 | 102/102 (100 %) | 78/80 (97,50 %) |
+
+Ambos módulos superan los controles de cobertura y el objetivo adicional de líneas superior al 80 %.
+
+**Evidencia de JaCoCo — Cliente**
+
+<img width="1117" height="237" alt="image" src="https://github.com/user-attachments/assets/a94ee824-3804-4e7a-9e58-61b28d67e3d6" />
+**Evidencia de JaCoCo — Servidor**
+
+<img width="1093" height="266" alt="image" src="https://github.com/user-attachments/assets/85470293-9b96-4110-9211-b2a0fcadcf54" />
+#### Duplicación CPD
+
+Maven PMD Plugin 3.26.0, PMD 7.7.0, mínimo 100 tokens, código Java productivo y análisis independiente por módulo.
+
+| Módulo | Líneas duplicadas/analizadas | Tokens duplicados/analizados |
+|---|---:|---:|
+| Contratos | 0/777 | 0/1894 |
+| Cliente | 104/9376 | 568/53962 |
+| Servidor | 0/5342 | 0/27750 |
+| Global ponderado | 104/15495 (0,6712 %) | 568/83606 (0,6794 %) |
+
+Se mantienen los dos bloques de duplicación preexistentes del cliente. No se detectaron nuevos bloques atribuibles al servidor CU05. No se incluyen coincidencias entre módulos ni se trata de una medición SonarQube.
+
+#### Versionado e integración continua
+
+| Módulo | Versión |
+|---|---|
+| Padre | 0.5.0-SNAPSHOT |
+| Contratos | 0.8.0-SNAPSHOT |
+| Cliente | 1.14.0-SNAPSHOT |
+| Servidor | 1.8.0-SNAPSHOT |
+
+- [Build con Maven #145 — SUCCESS](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48029857504): 2948 ejecuciones, sin fallos, errores ni omisiones; controles JaCoCo superados.
+- [Build con Maven #146 — SUCCESS](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48039107869): ejecución posterior al merge.
+- Revisión formal APPROVED por `adrianarodriguez22` el 08/12/2026 a las 11:22:14 (hora de Madrid).
+- PR #142 fusionado en `develop` el 08/12/2026 a las 11:22:54 (hora de Madrid).
+
+**Evidencia de integración continua — PR #142**
+
+<img width="537" height="217" alt="image" src="https://github.com/user-attachments/assets/7007a7c0-c098-48d0-b2a1-8f64b1c6ae00" />
+
+### 5.23. Evidencias globales del 08/12/2026 — CU05 Cliente
+
+**Rama:** `feature/CU05-cliente`. **Commit final:** `a02a544`.
+
+**Issue:** [#143](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/143). **Pull Request:** [#144](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/144).
+
+**Comando local:** `mvn "-Djava.awt.headless=true" clean verify`.
+
+**Java:** 21. **Resultado:** BUILD SUCCESS. **Tiempo local:** 2 min 26 s (verificación tras actualizar la documentación).
+
+#### Surefire — Cliente y servidor
+
+| Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|---:|
+| Cliente | 1315 | 1315 | 0 | 0 | 0 |
+| Servidor | 1810 | 1810 | 0 | 0 | 0 |
+| **Total** | **3125** | **3125** | **0** | **0** | **0** |
+
+Se añadieron 177 ejecuciones respecto a la base del servidor CU05: 164 en cliente y 13 en servidor. El lanzador gráfico no forma parte del recuento JUnit.
+
+**Evidencia de Surefire — Cliente (1315 ejecuciones)**
+<img width="1182" height="275" alt="image" src="https://github.com/user-attachments/assets/bdd9d7d0-3a91-4211-882d-a8a01de247bc" />
+
+
+
+
+**Evidencia de Surefire — Servidor (1810 ejecuciones)**
+<img width="1212" height="340" alt="image" src="https://github.com/user-attachments/assets/bef4749a-7073-4fb2-ab44-13a5e0660fa1" />
+
+
+
+#### Cobertura JaCoCo
+
+| Ámbito | Líneas | Ramas |
+|---|---:|---:|
+| Modelo CU05 | 95,00 % | 85,71 % |
+| Vista CU05 | 98,01 % | 86,11 % |
+| Controlador CU05 | 95,43 % | 89,06 % |
+| Cliente global | 94,51 % | 82,20 % |
+| Servidor global | 96,07 % | 88,51 % |
+
+Se superan los mínimos del 75 % de líneas y 65 % de ramas y el objetivo adicional de líneas superior al 80 %.
+
+**Evidencia de JaCoCo — Cliente**
+
+<img width="1117" height="217" alt="image" src="https://github.com/user-attachments/assets/002dc9a9-87d3-453c-a344-ed60e60c0b3e" />
+
+**Evidencia de JaCoCo — Servidor**
+
+<img width="1087" height="250" alt="image" src="https://github.com/user-attachments/assets/e6573191-015e-48d8-84f8-064e8b38e8ee" />
+
+#### Duplicación CPD
+
+Mismo procedimiento de CU05 servidor; medición local de código Java productivo por módulo.
+
+| Módulo | Líneas duplicadas/analizadas | % líneas | Tokens duplicados/analizados | % tokens |
+|---|---:|---:|---:|---:|
+| Contratos | 0/777 | 0,0000 % | 0/1894 | 0,0000 % |
+| Cliente | 104/10170 | 1,0226 % | 568/59208 | 0,9593 % |
+| Servidor | 0/5342 | 0,0000 % | 0/27750 | 0,0000 % |
+| **Global ponderado** | **104/16289** | **0,6385 %** | **568/88852** | **0,6393 %** |
+
+Los dos bloques detectados ya existían en la base `10aa4a3`: ControladorConfiguracionParametros (174–206) / ControladorHistorialPruebasPaciente (145–177), 172 tokens por copia; VistaGestionIntegraciones (110–128) / VistaGestionPacientes (114–132), 112 tokens por copia. No se detectan bloques nuevos ni eliminados. No se miden duplicaciones entre módulos. Se cumple el objetivo inferior al 3 % según CPD; SonarQube permanece pendiente.
+
+#### Versionado e integración continua
+
+| Módulo | Versión final |
+|---|---|
+| Padre | 0.5.0-SNAPSHOT |
+| Contratos | 0.8.0-SNAPSHOT |
+| Cliente | 1.15.0-SNAPSHOT |
+| Servidor | 1.8.0-SNAPSHOT |
+
+La dependencia del cliente con alcance `test` del servidor se sincroniza a `1.15.0-SNAPSHOT`.
+
+[Build con Maven #147 — SUCCESS](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48079470033), correspondiente al PR #144: 1315 ejecuciones en cliente, 1810 en servidor, 0 fallos, 0 errores, 0 omisiones y ambos controles JaCoCo superados, según los registros de la ejecución remota.
+
+El PR #144 está abierto y pendiente de aprobación independiente y merge en el momento de esta actualización. No se acredita todavía la ejecución posterior al merge.
+
+**Evidencia de integración continua — PR #144**
+
+<img width="557" height="222" alt="image" src="https://github.com/user-attachments/assets/b97fbe94-6859-42cf-baf8-ce9b03d901f5" />
+
+
+### 5.24. Evidencias globales del 08/12/2026 — CU04 Servidor y cliente
 
 **Ramas:** `bugfix/CU04-refactor-servicio` y `feature/CU04-cliente`.
 
@@ -2599,7 +2598,7 @@ Se han superado 398 pruebas automatizadas específicas del CU04 y 10 pruebas man
 
 El servidor se ha integrado mediante la PR #147 el 08/12/2026 y el cliente mediante la PR #148 el 09/12/2026.
 
-### 5.23. Evidencias globales del 09/12/2026 — Release v0.5.0 (Iteración 5)
+### 5.25. Evidencias globales del 09/12/2026 — Release v0.5.0 (Iteración 5)
 
 - **Fase:** Construcción.
 - **Iteración:** 5.
@@ -2680,7 +2679,7 @@ Tras la aprobación independiente y la fusión en `main` con integración contin
 - [Pull Request de retorno #152](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/152) y [Pull Request de versionado #153](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/153).
 - Documentación de pruebas de la iteración: [CU02 servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/v0.5.0/docs/pruebas/CU02-casos-prueba.md), [CU02 cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/v0.5.0/docs/pruebas/CU02-casos-prueba-cliente.md), [CU05 servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/v0.5.0/docs/pruebas/CU05-casos-prueba.md), [CU05 cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/v0.5.0/docs/pruebas/CU05-casos-prueba-cliente.md), [CU04 servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/v0.5.0/docs/pruebas/CU04-casos-prueba.md) y [CU04 cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/v0.5.0/docs/pruebas/CU04-casos-prueba-cliente.md).
 
-### 5.24. Evidencias globales del 09/12/2026 — CU18 Servidor
+### 5.26. Evidencias globales del 09/12/2026 — CU18 Servidor
 
 **Rama:** `feature/CU18-servidor`.
 
@@ -2853,7 +2852,7 @@ independiente y fusión en develop.
 - [Issue #149](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/149).
 - [Pull Request #154](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/154).
 
-### 5.25. Evidencias globales del 10/12/2026 y 11/12/2026 — CU19 Servidor y cliente
+### 5.27. Evidencias globales del 10/12/2026 y 11/12/2026 — CU19 Servidor y cliente
 
 **Rama del servidor:** `feature/CU19-servidor`.
 
@@ -3074,28 +3073,27 @@ como responsables de cada caso de uso.
 | CU | Líneas servidor | Ramas servidor | Pruebas servidor | Líneas cliente | Ramas cliente | Pruebas cliente | Estado |
 |---|---:|---:|---:|---:|---:|---:|---|
 | CU00 | 100 % | 100 % | 28/28 | 88,78 % | 97,50 % | 53/53 | Servidor integrado; cliente verificado en rama de trabajo; integración simulada 6/6; pendiente de fusión del cliente |
-| CU12 | 100 % | 100 % | 248/248 | 98,37 % | 95,10 % | 123/123 | Servidor integrado; cliente verificado en rama de trabajo; integración simulada 38/38; verificación global superada el 03/12/2026; pendiente de revisión y fusión del cliente |
-| CU17 | 98,70 % | 96,30 % | 29/29 | 98,85 % | 81,94 % | 16/16 | Servidor integrado; cliente verificado en rama de trabajo; integración simulada 2/2; pendiente de revisión y fusión del cliente |
-| CU06 | 90,24 % (servicio) | 88,89 % (servicio) | 52/52 | 97,86 % | 95,24 % | 65/65 | Servidor y cliente integrados en develop; integración simulada 13/13; verificación global superada el 03/12/2026 |
-| CU20 | 100 % | 100 % | 51/51 | 93,24 % | 75,97 % | 41/41 | Servidor y cliente integrados en develop; integración simulada 5/5; verificación global superada el 03/12/2026; PR #88 fusionado |
-| CU14 | 100 % | 98,53 % | 114/114 | 94,89 % | 84,91 % | 119/119 | Servidor integrado; cliente verificado en rama de trabajo; integración simulada 21/21; verificación global superada el 04/12/2026; pendiente de revisión y fusión del cliente |
-| CU13 | 96,72 % | 91,00 % | 102/102 | 96,39 % | 85,47 % | 49/49 | Servidor integrado (#91); cliente verificado (#93); 23 pruebas adicionales en servidor durante la etapa cliente (incluidas 5 de integración); 174 nuevas pruebas en total; revisión y fusión del cliente y comprobaciones manuales pendientes |
-| CU01 | 100 % (servicio y adaptador) | 100 % (servicio y adaptador) | 103/103 | 90,48 % | 81,06 % | 59/59 | Servidor y cliente integrados mediante PR #94 y #96; 4 pruebas adicionales de integración cliente-servidor; 166 nuevas ejecuciones específicas entre ambas etapas; 1529 pruebas globales superadas; publicado en v0.2.0; comprobaciones manuales pendientes de acreditación. Véase apartado 7.7. |
-| CU15 | 100 % | 93,75 % | 38/38 | 97,94 % | 89,58 % | 70/70 | Servidor y cliente integrados en develop (#97 y #100); integración cliente-servidor 6/6; 114 ejecuciones específicas superadas; 1643 pruebas globales superadas el 05/12/2026; 11/11 comprobaciones gráficas superadas; CI no acreditada |
-| CU07 | 96,55 % | 93,85 % | 106/106 | 95,58 % | 89,19 % | 110/110 | Servidor y cliente integrados en develop (#101 y #103); integración cliente-servidor 7/7; 223 ejecuciones específicas superadas; 1866 pruebas globales superadas; MAN-01 superado; CI satisfactoria |
-| CU10 | 97,78 % | 94,23 % | 141/141 | 95,26 % | 85,63 % | 118/118 | Servidor integrado (#108); cliente verificado (#110), 5 pruebas adicionales de integración en servidor, 264 nuevas ejecuciones entre ambas etapas; MAN-01 a MAN-05 superados; CI satisfactoria; revisión y fusión del cliente pendientes |
-| CU09 | 92,20 % | 82,06 % | 114/114 | 89,82 % | 73,84 % | 77/77 | Servidor y cliente integrados mediante PR #113 y #115; integración cliente-servidor 3/3; 194 ejecuciones nuevas entre ambas etapas; 2324 pruebas globales superadas; CI satisfactoria; publicado en v0.4.0; verificación manual parcialmente acreditada. Véase apartado 7.9. |
-| CU08 | 100 % (servicio y adaptador) | 100 % (servicio y adaptador) | 86/86 | 97,86 % | 82,26 % | 184/184 | Servidor y cliente integrados en develop mediante PR #120 y #121; integración continua superada; integración cliente-servidor 17/17; 287 pruebas específicas en total; 2611 pruebas globales superadas; MAN01 a MAN08 superados; revisión independiente formal pendiente de confirmación |
-| CU03 | — | — | — | — | — | — | Pendiente de verificar |
+| CU01 | 100 % (servicio y adaptador) | 100 % (servicio y adaptador) | 103/103 | 90,48 % | 81,06 % | 59/59 | Servidor y cliente integrados mediante PR #94 y #96; 4 pruebas adicionales de integración cliente-servidor; 166 nuevas ejecuciones específicas entre ambas etapas; 1529 pruebas globales superadas; publicado en v0.2.0; comprobaciones manuales pendientes de acreditación. Véase apartado 7.2. |
 | CU02 | — | — | — | — | — | — | Servidor y cliente implementados, integrados en develop y publicados en v0.5.0 (Iteración 5); desglose individual de cobertura pendiente de incorporar en el apartado 7 |
-| CU05 | 100 % (servicio) | 97,50 % (servicio) | 177/177 | Modelo 95,00 %; vista 98,01 %; controlador 95,43 % | Modelo 85,71 %; vista 86,11 %; controlador 89,06 % | 164/164 | Servidor (#142) y cliente (#144) integrados en develop y publicados en v0.5.0; 13 ejecuciones adicionales en servidor durante la etapa cliente; MAN01–MAN09 superados; CI satisfactoria |
+| CU03 | — | — | — | — | — | — | Pendiente de verificar |
 | CU04 | 100 % | 98,61 % | 208/208 | 95,29 % | 84,16 % | 190/190 | Servidor (#147) y cliente (#148) integrados en develop y publicados en v0.5.0; 398 pruebas específicas y 10 pruebas manuales superadas |
+| CU05 | 100 % (servicio) | 97,50 % (servicio) | 177/177 | Modelo 95,00 %; vista 98,01 %; controlador 95,43 % | Modelo 85,71 %; vista 86,11 %; controlador 89,06 % | 164/164 | Servidor (#142) y cliente (#144) integrados en develop y publicados en v0.5.0; 13 ejecuciones adicionales en servidor durante la etapa cliente; MAN01–MAN09 superados; CI satisfactoria |
+| CU06 | 90,24 % (servicio) | 88,89 % (servicio) | 52/52 | 97,86 % | 95,24 % | 65/65 | Servidor y cliente integrados en develop; integración simulada 13/13; verificación global superada el 03/12/2026 |
+| CU07 | 96,55 % | 93,85 % | 106/106 | 95,58 % | 89,19 % | 110/110 | Servidor y cliente integrados en develop (#101 y #103); integración cliente-servidor 7/7; 223 ejecuciones específicas superadas; 1866 pruebas globales superadas; MAN-01 superado; CI satisfactoria |
+| CU08 | 100 % (servicio y adaptador) | 100 % (servicio y adaptador) | 86/86 | 97,86 % | 82,26 % | 184/184 | Servidor y cliente integrados en develop mediante PR #120 y #121; integración continua superada; integración cliente-servidor 17/17; 287 pruebas específicas en total; 2611 pruebas globales superadas; MAN01 a MAN08 superados; revisión independiente formal pendiente de confirmación |
+| CU09 | 92,20 % | 82,06 % | 114/114 | 89,82 % | 73,84 % | 77/77 | Servidor y cliente integrados mediante PR #113 y #115; integración cliente-servidor 3/3; 194 ejecuciones nuevas entre ambas etapas; 2324 pruebas globales superadas; CI satisfactoria; publicado en v0.4.0; verificación manual parcialmente acreditada. Véase apartado 7.8. |
+| CU10 | 97,78 % | 94,23 % | 141/141 | 95,26 % | 85,63 % | 118/118 | Servidor integrado (#108); cliente verificado (#110), 5 pruebas adicionales de integración en servidor, 264 nuevas ejecuciones entre ambas etapas; MAN-01 a MAN-05 superados; CI satisfactoria; revisión y fusión del cliente pendientes |
+| CU11 | — | — | — | — | — | — | Pendiente de verificar |
+| CU12 | 100 % | 100 % | 248/248 | 98,37 % | 95,10 % | 123/123 | Servidor integrado; cliente verificado en rama de trabajo; integración simulada 38/38; verificación global superada el 03/12/2026; pendiente de revisión y fusión del cliente |
+| CU13 | 96,72 % | 91,00 % | 102/102 | 96,39 % | 85,47 % | 49/49 | Servidor integrado (#91); cliente verificado (#93); 23 pruebas adicionales en servidor durante la etapa cliente (incluidas 5 de integración); 174 nuevas pruebas en total; revisión y fusión del cliente y comprobaciones manuales pendientes |
+| CU14 | 100 % | 98,53 % | 114/114 | 94,89 % | 84,91 % | 119/119 | Servidor integrado; cliente verificado en rama de trabajo; integración simulada 21/21; verificación global superada el 04/12/2026; pendiente de revisión y fusión del cliente |
+| CU15 | 100 % | 93,75 % | 38/38 | 97,94 % | 89,58 % | 70/70 | Servidor y cliente integrados en develop (#97 y #100); integración cliente-servidor 6/6; 114 ejecuciones específicas superadas; 1643 pruebas globales superadas el 05/12/2026; 11/11 comprobaciones gráficas superadas; CI no acreditada |
+| CU16 | — | — | — | — | — | — | Pendiente de verificar |
+| CU17 | 98,70 % | 96,30 % | 29/29 | 98,85 % | 81,94 % | 16/16 | Servidor integrado; cliente verificado en rama de trabajo; integración simulada 2/2; pendiente de revisión y fusión del cliente |
 | CU18 | 96,90 % (15 nuevas fuentes) | 85,34 % (15 nuevas fuentes) | 481/481 | 92,15 % | 83,48 % | 118/118 (incluidas 13 de integración) | Servidor y cliente implementados, verificados e integrados en develop mediante PR #154 y #156; 43 pruebas adicionales de regresión del cliente CU01; 4165 pruebas globales superadas; Each-Use y Pairwise al 100 %; CI satisfactoria; 12/12 pruebas manuales registradas como superadas |
 | CU19 | 99,33 % (clases nuevas del servidor) | 98,96 % (clases nuevas del servidor) | 389/389 | 93,82 % (MVC nuevo) | 87,50 % (MVC nuevo) | 168/168 | Servidor y cliente integrados en develop mediante PR #158 y #160; integración cliente-servidor 5/5; 562 ejecuciones automatizadas específicas superadas; 4729 pruebas globales superadas; MAN-01 a MAN-05 superados; CI satisfactoria. Véase apartado 7.16. |
-| CU16 | — | — | — | — | — | — | Pendiente de verificar |
-| CU11 | — | — | — | — | — | — | Pendiente de verificar |
+| CU20 | 100 % | 100 % | 51/51 | 93,24 % | 75,97 % | 41/41 | Servidor y cliente integrados en develop; integración simulada 5/5; verificación global superada el 03/12/2026; PR #88 fusionado |
 | CU21 | — | — | — | — | — | — | Pendiente de verificar |
-
 
 La cobertura global de cada módulo se obtiene
 directamente de JaCoCo y no mediante la media
@@ -3410,462 +3408,471 @@ cambios de develop, la verificación limpia con JDK 21 y
 la revisión independiente y fusión de la Pull Request.
 
 
-### 7.2. CU12 — Gestión de pacientes
+### 7.2. CU01 — Consultar y gestionar sus citas programadas
 
 #### Datos generales
 
 | Campo | Valor |
 |---|---|
-| Fecha | 01/12/2026 |
-| Requisito funcional | RF12 |
-| Módulo | Servidor |
-| Versión durante las pruebas | 1.0.0-SNAPSHOT |
-| Release objetivo | v0.1.0 |
-| Fase | Elaboración |
-| Iteración | 1 |
-| Tipo de actuación | Refactorización |
-| Rama | `bugfix/CU12-refactor-servicio` |
-| Decisión arquitectónica | D-0012 |
-| Clases bajo prueba | `GestionPacientesAdministrativoImpl`, `Paciente` y `RepositorioPacientes` |
-| Clases de pruebas | `GestionPacientesAdministrativoTest`, `PacienteTest` y `RepositorioPacientesTest` |
-| Dependencia externa simulada | Ninguna |
-| Commit de diseño | `d1745bd` |
-| Commit de implementación | `f24484f` |
-| Commit de diseño de pruebas | `b280b0c` |
-| Commit de implementación de pruebas | `d88be41` |
-| Issue | [#63](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/63) |
-| Pull Request | [#65](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/65) |
+| Fecha de la verificación | 04/12/2026 |
+| Requisito funcional | RF01 |
+| Actor | Paciente |
+| Módulos | Servidor y cliente |
+| Versión del servidor | `1.2.0-SNAPSHOT` |
+| Versión del cliente | `1.8.0-SNAPSHOT` |
+| Versión de contratos | `0.2.0-SNAPSHOT` |
+| Release objetivo | v0.2.0 |
+| Fase | Construcción |
+| Iteración | 2 |
+| Tipo de actuación | Refactorización del servidor, sesiones autenticadas e implementación del cliente Swing MVC |
+| Rama del servidor | `bugfix/CU01-refactor-servicio` |
+| Rama del cliente | `feature/CU01-cliente` |
+| Decisiones arquitectónicas | D-0011, D-0012, D-0013 y propuesta D-0014 |
+| Issue original | [#8](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/8) |
+| Issue del servidor | [#82](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/82) |
+| Issue del cliente | [#95](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/95) |
+|| Pull Request del servidor | #94 |
+| Pull Request del cliente | #96 |
+| Integración en develop | 05/12/2026 |
+| Commit de integración | `a63a629` |
+| Release publicada | [v0.2.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.2.0) |
+| Fecha de publicación | 07/12/2026 |
+
+#### Actualización del estado definitivo
+
+El servidor y el cliente de CU01 se encuentran integrados en develop desde el 05/12/2026 y publicados en v0.2.0 desde el 07/12/2026.
+
+La corrección posterior de advertencias de la demostración, registrada mediante la PR #111, se integró el 06/12/2026 y forma parte de v0.4.0.
+
+La verificación de la release v0.2.0 ha confirmado 1529 pruebas superadas, sin fallos, errores ni omisiones, y una duplicación global del 0,4218 % mediante PMD CPD.
+
+Se conservan las métricas históricas de desarrollo.
+
+Quedan pendientes de acreditación individual los recorridos manuales MAN-01 a MAN-07, la revisión humana independiente formal, SonarQube, Visual Paradigm y los acuerdos arquitectónicos correspondientes.
 
 #### Objetivo
 
-Verificar el funcionamiento del servicio real de gestión de pacientes, comprobando las operaciones de alta, modificación, baja lógica y consulta por DNI.
+Verificar que el paciente autenticado puede consultar sus propias citas, confirmarlas, solicitar un cambio y cancelarlas cuando su estado lo permite. Comprobar la conservación del motivo mientras la petición de cambio está pendiente y del histórico al cancelar.
 
-Se pretende garantizar el cumplimiento del contrato original del CU12, la validación de los datos obligatorios, la conservación de la información ante operaciones incorrectas y la ausencia de regresiones tras la refactorización.
+Comprobar la identidad resuelta por el servidor, la vigencia y revocación de las sesiones, y la consistencia entre citas, solicitudes y huecos de agenda al operar con CU13.
 
 #### Diseño de pruebas
 
-El diseño del servidor se encuentra en:
+El diseño del servidor y el diseño de pruebas se encuentran en:
 
-`docs/diagramas/CU12-diseno-servidor.puml`
+- [CU01-diseno-servidor.puml](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/529b0f2/docs/diagramas/CU01-diseno-servidor.puml).
+- [CU01-casos-prueba.md](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/529b0f2/docs/pruebas/CU01-casos-prueba.md).
 
-El diseño de pruebas y su trazabilidad se encuentran en:
-
-`docs/pruebas/CU12-casos-prueba.md`
-
-Se han utilizado las siguientes técnicas:
-
-- Clases de equivalencia.
-- Análisis de valores límite.
-- Each-use.
-- Pairwise binario.
-- Escenarios normales y alternativos.
-- Pruebas de regresión.
-- Cobertura de líneas y ramas.
-
-Se han cubierto los casos CP-01 a CP-40 y las combinaciones PW-01 a PW-08 mediante 108 ejecuciones de pruebas.
-
-Las ocho combinaciones Pairwise se han ejecutado tanto para el alta como para la modificación de pacientes.
-
-La matriz Pairwise cubre las 60 combinaciones binarias de validez correspondientes a las 15 parejas de parámetros. Al distinguir todas las clases de equivalencia, la matriz cubre 60 de las 200 combinaciones posibles.
-
-Las entradas nulas, vacías y en blanco se comprueban adicionalmente mediante Each-use.
+Se han utilizado clases de equivalencia, análisis de valores límite, Each-Use, Pairwise, transiciones de estado, inyección de fallos, pruebas de concurrencia, integración y regresión.
 
 #### Trazabilidad de las pruebas
 
 | Casos de prueba | Operación o componente | Clase de pruebas |
 |---|---|---|
-| CP-01 a CP-10 | Alta de pacientes | GestionPacientesAdministrativoTest |
-| CP-11 a CP-20 | Modificación de pacientes | GestionPacientesAdministrativoTest |
-| CP-21 a CP-24 | Baja lógica | GestionPacientesAdministrativoTest |
-| CP-25 a CP-28 | Consulta de pacientes | GestionPacientesAdministrativoTest |
-| PW-01 a PW-08 | Pairwise de alta y modificación | GestionPacientesAdministrativoTest |
-| CP-29 a CP-35 y CP-40 | Entidad Paciente | PacienteTest |
-| CP-36 a CP-39 | Repositorio de pacientes | RepositorioPacientesTest |
+| CON-*, VAL-*, TR-*, OWN-*, PW-* | Consultas, validaciones, transiciones, titularidad y matriz Pairwise | GestionCitasPacienteServiceTest |
+| AUT-*, SES-01 a SES-08, SES-10 a SES-13 | Autorización en el adaptador y ciclo de vida de sesiones | CitasPacienteAdaptadorTest, ServicioSesionesTest |
+| CC-*, FAL-* | Contención de monitores y restauración ante fallos | ConcurrenciaCitasPacienteTest, GestionCitasPacienteServiceTest |
+| MOD-* y escenarios históricos | Modelo de citas y 51 pruebas históricas trazadas | CitaTest, GestionCitasPacienteMockTest y escenarios trasladados a GestionCitasPacienteServiceTest |
+| INT-01 a INT-06, SES-09 | Integración entre servicios reales y compatibilidad con CU13 | GestionCitasPacienteIntegracionTest, GestionCitasClienteCu13IntegracionTest y suites de servicio |
+| REG-* | Regresión | Suites existentes y reactor Maven |
 
-Los identificadores de los casos de prueba se incluyen en las anotaciones `@DisplayName` y en los nombres de las invocaciones parametrizadas de JUnit.
+#### Cobertura Each-Use y Pairwise
 
-#### Resultados de Surefire
+| Matriz | Combinaciones ejecutadas | Pares cubiertos | Cobertura de pares |
+|---|---:|---:|---:|
+| PW — Mutaciones de citas del paciente | 23 | 63/63 | 100 % |
 
-| Indicador | Resultado |
+Se han verificado **42/42 niveles Each-Use**, incluidos los de referencia de sesión inválida y revocada. La prueba de cobertura Pairwise comprueba los pares aplicables sobre las mismas filas que ejecutan las pruebas parametrizadas.
+
+#### Resultados de Surefire — Servidor CU01
+
+| Clase de pruebas | Nuevas ejecuciones | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|
+| GestionCitasPacienteServiceTest | 48 | 0 | 0 | 0 |
+| CitasPacienteAdaptadorTest | 8 | 0 | 0 | 0 |
+| ConcurrenciaCitasPacienteTest | 15 | 0 | 0 | 0 |
+| ServicioSesionesTest | 24 | 0 | 0 | 0 |
+| GestionCitasPacienteIntegracionTest | 7 | 0 | 0 | 0 |
+| Ampliación de regresión CU13 | 1 | 0 | 0 | 0 |
+| **Total** | **103** | **0** | **0** | **0** |
+
+| Módulo | Pruebas superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|
+| Cliente | 466 | 0 | 0 | 0 |
+| Servidor | 1000 | 0 | 0 | 0 |
+| **Total del reactor** | **1466** | **0** | **0** | **0** |
+
+#### Resultados de JaCoCo — Servidor CU01
+
+| Alcance | Líneas cubiertas | Ramas cubiertas |
+|---|---:|---:|
+| Cliente global (regresión) | 96,10 % | 85,28 % |
+| Servidor global | 95,08 % | 89,03 % |
+| Servicio de citas del paciente y adaptador | 100 % | 100 % |
+| Servicio de sesiones y su clase anidada | 95,31 % | 88,46 % |
+
+Las evidencias gráficas correspondientes al cierre del servidor se encuentran en el apartado 5.12.
+
+#### Consistencia, concurrencia y restauración
+
+| Escenario | Resultado |
 |---|---|
-| Pruebas ejecutadas | 108 |
-| Pruebas superadas | 108 |
-| Fallos | 0 |
-| Errores | 0 |
-| Pruebas omitidas | 0 |
-| Tiempo de ejecución acumulado de las tres clases de pruebas | 0,206 s |
+| Mutaciones del paciente frente a reprogramación o cancelación de CU13 | Superado |
+| Dos peticiones de cambio o dos cancelaciones simultáneas | Superado |
+| Fallos antes y después de escribir en los repositorios | Superado |
+| Operación admitida antes de expirar o revocar la sesión | Superado |
+| Llamada posterior a la expiración o revocación | Denegada antes del acceso a citas |
 
-Resultados por clase:
+Las pruebas de concurrencia comprueban la espera efectiva en el monitor esperado. Las pruebas de restauración comparan las instantáneas de la cita, la solicitud y el hueco, incluido el motivo pendiente.
 
-| Clase de pruebas | Ejecutadas | Fallos | Errores | Omitidas |
-|---|---:|---:|---:|---:|
-| GestionPacientesAdministrativoTest | 69 | 0 | 0 | 0 |
-| PacienteTest | 35 | 0 | 0 | 0 |
-| RepositorioPacientesTest | 4 | 0 | 0 | 0 |
-| **Total CU12** | **108** | **0** | **0** | **0** |
+#### Integración entre servicios y regresión
 
-Evidencia de Surefire:
-
-<img width="1016" height="53" alt="image" src="https://github.com/user-attachments/assets/dfe2f169-d359-4d53-a9a5-5948008be1ba" />
-
-
-#### Resultados de JaCoCo
-
-| Indicador | Elementos cubiertos | Cobertura |
+| Caso | Descripción | Resultado |
 |---|---|---|
-| Líneas | 109/109 | 100 % |
-| Ramas | 58/58 | 100 % |
-| Métodos | 28/28 | 100 % |
-| Clases | 3/3 | 100 % |
+| INT-01 e INT-02 | Alta, solicitud, agenda y asignación por los servicios existentes. Consulta, confirmación y cambio en CU01 y reprogramación en CU13 | Superado |
+| INT-03, INT-04 e INT-06 | Cancelación desde ambos servicios, histórico y nueva asignación de la solicitud | Superado |
+| SES-07 y SES-09 | Apertura de sesión con CU00, aislamiento entre pacientes y repositorios compartidos con CU13 | Superado |
+| REG-02 | Actualización del cliente Swing existente de CU13 tras operaciones del paciente | Superado |
 
-Cobertura por clase:
-
-| Clase | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
-|---|---:|---:|---:|---:|
-| GestionPacientesAdministrativoImpl | 47/47 | 100 % | 14/14 | 100 % |
-| Paciente | 55/55 | 100 % | 44/44 | 100 % |
-| RepositorioPacientes | 7/7 | 100 % | No aplica | No aplica |
-| **Total CU12** | **109/109** | **100 %** | **58/58** | **100 %** |
-
-El repositorio no contiene estructuras condicionales que generen ramas contabilizadas por JaCoCo.
-
-Evidencia de JaCoCo — Servicio:
-
-<img width="1103" height="125" alt="image" src="https://github.com/user-attachments/assets/fc4b7e76-d569-44bb-92a5-0f0af4ccd4bf" />
-
-
-Evidencia de JaCoCo — Modelo:
-
-<img width="953" height="126" alt="image" src="https://github.com/user-attachments/assets/30cb7926-6a94-4fd4-93cc-6ec32475d8e8" />
-
-
-Evidencia de JaCoCo — Persistencia:
-<img width="1042" height="117" alt="image" src="https://github.com/user-attachments/assets/7e07cbfa-0d46-46ea-b4e9-5cebd501b9e7" />
+La integración utiliza servicios internos reales en una JVM y un doble del proveedor SSO externo. Las ejecuciones de integración están incluidas en los resultados de Surefire.
 
 #### Cumplimiento de los criterios de calidad
 
 | Criterio | Objetivo | Resultado | Cumplimiento |
 |---|---|---|---|
-| Pruebas superadas | 100 % | 100 % | Sí |
-| Fallos | 0 | 0 | Sí |
-| Errores | 0 | 0 | Sí |
-| Pruebas omitidas | 0 | 0 | Sí |
-| Cobertura de líneas | 75 % | 100 % | Sí |
-| Cobertura de ramas | 65 % | 100 % | Sí |
-| Objetivo de cobertura de líneas | > 80 % | 100 % | Sí |
-| Duplicación | < 3 % | No medida | Pendiente |
+| Verificación local | BUILD SUCCESS | BUILD SUCCESS | Sí |
+| Fallos, errores y omisiones | 0 | 0 | Sí |
+| Cobertura de líneas del servidor | > 80 % | 95,08 % | Sí |
+| Cobertura de ramas del servidor | ≥ 65 % | 89,03 % | Sí |
+| Duplicación mediante PMD CPD | < 3 % | Pendiente | Pendiente |
+| Análisis mediante SonarQube | Evidencia registrada | Pendiente | Pendiente |
+| Integración continua | Correcta |[Build con Maven #91 — SUCCESS](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47430322914) | Si|
+| Revisión humana independiente | Realizada | Pendiente | Pendiente |
+
+PMD CPD 3.26.0 no pudo resolverse desde la caché Maven y falló el acceso a Maven Central mediante el proxy. Los siete bloques PlantUML pasaron la comprobación estructural. La validación con el motor, el renderizado y la actualización de Visual Paradigm quedan pendientes.
+
+#### Defectos detectados y corregidos
+
+Se corrigió la expiración de sesiones ante saltos del reloj de pared con una fuente monotónica. Las regresiones verifican retrocesos y adelantos, límites de expiración, revocación y el cruce del límite del contador. También se reforzaron las comprobaciones de contención y las aserciones del segundo paciente.
+
+#### Trazabilidad de commits
+
+- `ceacac6`: diseño del servidor y casos de prueba.
+- `e3f99bb`: servicio real de CU01 e integración con CU13.
+- `0ad60df`: refuerzo de concurrencia y trazabilidad.
+- `734a663`: sesiones autenticadas compatibles con CU00.
+- `6dbc478`: expiración monotónica.
+- `529b0f2`: versiones y verificación definitiva.
+
+#### Observaciones y estado del servidor
+
+El servidor está implementado y verificado en la rama `bugfix/CU01-refactor-servicio`. La persistencia y el registro de sesiones son en memoria y la integración se ha comprobado en una JVM.
+
+La integración continua del PR #94 ha finalizado correctamente.
+
+El cliente de CU01 también se encuentra implementado y verificado localmente en la rama `feature/CU01-cliente`.
+
+Quedan pendientes la ratificación de D-0014 y del versionado independiente de contratos, el acuerdo con CU12 sobre las bajas y el acuerdo con CU13 sobre el acceso administrativo al motivo de cambio.
+
+La revisión humana independiente y la fusión en `develop` siguen pendientes.
+
+#### Implementación y verificación del cliente — 04/12/2026
+
+Issue #95 · `feature/CU01-cliente` · Cliente `1.8.0-SNAPSHOT` · Dependencia PR #94
+
+La pantalla **Mis citas** permite consultar las citas propias y su histórico, confirmar una cita programada, solicitar un cambio con motivo obligatorio y cancelar previa confirmación. La sesión de CU00 vincula el contrato de citas a la identidad verificada por el servidor en el ensamblaje en una JVM. El cliente limpia el estado al abandonar el panel, ignora las respuestas obsoletas y vuelve a inicio de sesión cuando el servidor deniega el acceso de la sesión vigente.
+
+Las 63 ejecuciones nuevas abarcan controlador de citas (49), autenticación Swing (10) e integración real (4). Se verificaron 38/38 niveles Each-Use, 36/36 pares PW-A en 24 filas y 33/33 pares PW-R en 12 filas. Incluyen verificación del cambio de usuario con respuesta retenida y de la visibilidad desde CU13 de los cambios realizados por el paciente. La regresión completa del reactor terminó correctamente.
+
+##### Resultados de Surefire — Cliente CU01
+
+| Alcance | Nuevas ejecuciones | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|
+| Controlador y pruebas del cliente de citas | 49 | 0 | 0 | 0 |
+| Autenticación Swing | 10 | 0 | 0 | 0 |
+| Integración con servicios reales | 4 | 0 | 0 | 0 |
+| **Total** | **63** | **0** | **0** | **0** |
+
+| Módulo | Pruebas superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|
+| Cliente | 525 | 0 | 0 | 0 |
+| Servidor | 1004 | 0 | 0 | 0 |
+| **Total del reactor** | **1529** | **0** | **0** | **0** |
+
+##### Resultados de JaCoCo — Cliente CU01
+
+| Alcance | Líneas cubiertas | Ramas cubiertas |
+|---|---:|---:|
+| Cliente global | 93,59 % | 82,16 % |
+| Servidor global | 95,08 % | 89,03 % |
+| Vista, estado y controlador de CU01 | 90,48 % | 81,06 % |
+
+Las evidencias gráficas de Surefire y JaCoCo se encuentran en el apartado 5.13.
+
+##### Cobertura Each-Use y Pairwise — Cliente
+
+| Técnica | Combinaciones ejecutadas | Elementos cubiertos | Cobertura |
+|---|---:|---:|---:|
+| Each-Use | — | 38/38 niveles | 100 % |
+| Pairwise PW-A | 24 | 36/36 pares | 100 % |
+| Pairwise PW-R | 12 | 33/33 pares | 100 % |
+
+##### Trazabilidad de commits del cliente
+
+- `b7910eb`: implementación Swing MVC, integración autenticada, diseño y pruebas.
+- `6cc7778`: actualización de la versión del cliente a `1.8.0-SNAPSHOT`.
+
+La cobertura global de cliente corresponde a la regresión del cliente existente. Contratos carece de informe JaCoCo propio.
+
+##### Recorridos manuales y capturas
+
+| Caso | Recorrido | Estado | Espacio para capturas |
+|---|---|---|---|
+| MAN-01 | Listado propio e histórico | Pendiente | `CU01-cliente-01-listado.png` |
+| MAN-02 | Confirmación y refresco | Pendiente | `CU01-cliente-02-confirmada.png` |
+| MAN-03 | Motivo obligatorio y solicitud de cambio | Pendiente | `CU01-cliente-03-motivo-obligatorio.png`, `CU01-cliente-04-cambio-solicitado.png` |
+| MAN-04 | Rechazo de la confirmación y cancelación efectiva | Pendiente | `CU01-cliente-05-confirmacion-cancelacion.png`, `CU01-cliente-06-historico.png` |
+| MAN-05 | Listado vacío, teclado, tamaño y retorno al área paciente | Pendiente | `CU01-cliente-07-sin-citas.png`, `CU01-cliente-08-area-paciente.png` |
+| MAN-06 | Expiración, respuesta tardía y segundo paciente | Pendiente | `CU01-cliente-09-sesion-finalizada.png`, `CU01-cliente-10-segundo-paciente.png` |
+| MAN-07 | Visibilidad de estados desde CU13 | Pendiente | `CU01-cliente-11-regresion-cu13.png` |
+
+Incorporar cada captura después de confirmar el resultado del recorrido correspondiente. Las instrucciones y los datos de la demo figuran en [el catálogo de pruebas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/feature/CU01-cliente/docs/pruebas/CU01-casos-prueba-cliente.md).
+
+SonarQube sigue pendiente de comprobación, al igual que la revisión humana independiente, la integración continua y la fusión.
+
+##### Interfaz gráfica del cliente CU01
+
+**Consulta de citas propias e histórico**
+
+La interfaz muestra las citas del paciente autenticado,
+su fecha y hora, el tipo de prueba y su estado.
+Las acciones permanecen deshabilitadas cuando no
+hay ninguna cita seleccionada.
+
+<img width="860" height="702" alt="image" src="https://github.com/user-attachments/assets/1da34cb2-9afe-4399-b09f-5860eacc5360" />
+
+**Solicitud de cambio de cita**
+
+Al seleccionar una cita susceptible de cambio,
+la aplicación permite introducir el motivo mediante
+un diálogo específico.
+
+<img width="857" height="722" alt="image" src="https://github.com/user-attachments/assets/03ae126b-10eb-4a9b-9b9d-0dbe492bc955" />
+
+### 7.3. CU04 — Comunicar incidencias y completar encuestas
+| Actividad | Servidor | Cliente |
+|---|---|---|
+| Requisitos y análisis | Completados | Completados |
+| Diseño | Completado | Completado |
+| Implementación | Completada | Completada |
+| Diseño e implementación de pruebas | Completados | Completados |
+| Pruebas específicas | 208/208 | 190/190, incluida integración |
+| Verificación y regresión | Superadas | Superadas |
+| Diagramas PlantUML | Elaborados | Elaborados |
+| Actualización de Visual Paradigm | Pendiente | Pendiente |
+| Documentación de pruebas | Completada | Completada |
+| Informes de pruebas y evidencias en la Wiki | Actualizados | Actualizados |
+| Versionado Maven | Conservado | Actualizado a 1.16.0-SNAPSHOT |
+| Integración continua | Superada | Superada |
+| Verificación gráfica | No aplica | 10/10 pruebas manuales |
+| Revisión humana independiente formal | Pendiente de confirmación | Pendiente de confirmación |
+| Integración en develop | Completada | Completada |
+| Fecha de integración | 08/12/2026 | 09/12/2026 |
+
+#### Seguimiento del esfuerzo y coste
+
+| Campo | Resultado |
+|---|---|
+| Esfuerzo real aproximado del servidor | 1 h (25 €) |
+| Esfuerzo real aproximado del cliente | 2 h (50 €) |
+| Esfuerzo real total aproximado del CU04 | 3 h (75 €) |
 
 #### Observaciones
 
-- Se ha sustituido el Mock del caso de uso por un servicio real.
-- Se ha conservado el contrato original de GestionPacientesAdministrativo.
-- Se han separado las responsabilidades en los paquetes modelo, servicio y persistencia.
-- Se ha incorporado la inyección del repositorio mediante el constructor del servicio.
-- No se necesitan Mocks adicionales, puesto que no existen dependencias externas directas en la implementación actual.
-- El repositorio comienza vacío y los datos ficticios se preparan explícitamente en las pruebas.
-- Se conservan los escenarios de prueba anteriores.
-- Se comprueba que las operaciones rechazadas no alteran los datos almacenados.
-- El diseño de pruebas se ha documentado antes de implementar los tests.
-- Se han aplicado las técnicas Each-use y Pairwise binario.
-- Se ha utilizado Codex como herramienta de asistencia en sustitución de Copilot.
-- Durante la primera ejecución se detectó una advertencia de JaCoCo relacionada con las clases compiladas anteriormente. Se resolvió mediante `mvn clean verify`.
-- La verificación se ha realizado con JDK 25.0.1 y Maven 3.9.16, utilizando release 21. Queda pendiente comprobar la ejecución con JDK 21.
-- La cobertura global del servidor en esta rama alcanza el 78,25 % de líneas y el 67,65 % de ramas, superando los mínimos establecidos.
-- No se ha comprobado la persistencia permanente en una base de datos.
-- No se ha verificado la autorización administrativa ni la integración con CU00.
-- La actualización del modelo general de Visual Paradigm queda pendiente de confirmación por parte de la integrante responsable.
+Se ha completado la refactorización del servidor del CU04
+y la implementación del cliente gráfico mediante Java Swing
+y arquitectura MVC.
 
-#### Estado
+Se han superado 398 pruebas automatizadas específicas,
+10 pruebas manuales y la regresión global de 3523 pruebas.
 
-Pruebas unitarias del servicio superadas.
+El servidor se integró el 08/12/2026 mediante la PR #147
+y el cliente el 09/12/2026 mediante la PR #148.
 
-La ejecución de `mvn clean verify`, realizada el 01/12/2026 a las 19:42:04, ha finalizado con BUILD SUCCESS.
+Los resultados de calidad y las evidencias se encuentran
+recogidos en el apartado Informes de pruebas.
 
-El servicio real del CU12 alcanza el 100 % de cobertura de líneas y ramas contabilizadas.
+Quedan pendientes las comprobaciones conjuntas mediante
+SonarQube, la actualización de Visual Paradigm y la
+confirmación definitiva del versionado y de la revisión
+independiente.
 
-Pendiente de revisión humana independiente e integración en develop mediante Pull Request.
+### 7.4. CU05 — Consultar información sobre pruebas de seguimiento y revisiones periódicas
 
-La parte cliente, la autorización administrativa, la persistencia permanente y la integración efectiva con otros componentes quedan fuera del alcance de esta verificación.
+#### Datos generales
 
-#### Actualización del estado del servidor — 02/12/2026
-
-El servicio refactorizado de CU12 se ha integrado en develop
-mediante el PR #65. Las 108 pruebas originales se han superado
-nuevamente en la ejecución del apartado 5.5 con JDK 21.
-Se conserva el informe del 01/12/2026 como evidencia histórica.
-
-#### Implementación y verificación del cliente — 02/12/2026
-
-##### Datos generales
-
-| Campo | Valor |
-|---|---|
-| Fecha | 02/12/2026 |
-| Requisito funcional | RF12 |
-| Módulo | Cliente e integración cliente-servidor |
-| Versión del cliente durante las pruebas | 1.1.0-SNAPSHOT |
-| Versión del servidor durante las pruebas | 1.0.0-SNAPSHOT |
-| Release objetivo | v0.1.0 |
-| Fase | Elaboración |
-| Iteración | 1 |
-| Tipo de actuación | Implementación de nueva funcionalidad |
-| Rama | `feature/CU12-cliente` |
-| Decisiones arquitectónicas | D-0012 y D-0013 |
-| Clases bajo prueba | `VistaGestionPacientes`, `ControladorGestionPacientes`, `EstadoGestionPacientes`, `NavegadorAplicacion` y `GestionPacientesAdaptador` |
-| Dependencia externa simulada | Proveedor SSO |
-| Issue | [#76](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/76) |
-| Commit de referencia de las pruebas | `1234f6b` |
-| Pull Request | Pendiente de confirmación de apertura |
-
-##### Objetivo
-
-Verificar el funcionamiento del cliente de gestión de pacientes,
-la validación de entradas, la delegación al servicio real del
-servidor, el tratamiento de errores y la integración con la sesión
-y la navegación de CU00.
-
-Se comprueban las operaciones de consulta, alta, modificación
-y baja lógica de pacientes por parte del personal administrativo.
-
-##### Diseño de pruebas
-
-El diseño y la trazabilidad se encuentran en:
-
-    docs/pruebas/CU12-casos-prueba-cliente.md
-
-Se han utilizado las siguientes técnicas:
-
-- Clases de equivalencia.
-- Análisis de valores límite.
-- Each-use.
-- Pairwise.
-- Transiciones de estado.
-- Pruebas de asincronía y navegación.
-- Pruebas de regresión.
-- Cobertura de líneas y ramas.
-
-| Matriz Pairwise | Filas | Parejas cubiertas | Cobertura |
-|---|---:|---:|---:|
-| PW-SA — Alta desde Swing | 27 | 219/219 | 100 % |
-| PW-SM — Modificación desde Swing | 18 | 114/114 | 100 % |
-| PW-CA — Alta mediante contrato | 31 | 257/257 | 100 % |
-| PW-CM — Modificación mediante contrato | 31 | 257/257 | 100 % |
-
-Los porcentajes corresponden a las parejas aplicables según
-las clases de equivalencia y restricciones del diseño. No
-representan la cobertura de código medida por JaCoCo.
-
-##### Trazabilidad de las pruebas
-
-| Casos de prueba | Componente | Clase de pruebas |
+| Elemento | Servidor | Cliente |
 |---|---|---|
-| MOD | Estado de presentación | EstadoGestionPacientesTest |
-| VIS | Vista Swing | VistaGestionPacientesTest |
-| CTL, EU-SW, EU-LIM y PW-SM | Controlador y validación del formulario | ControladorGestionPacientesTest |
-| NAV-01 a NAV-06 | Navegación | NavegadorGestionPacientesTest |
-| ADP, EU-CT, PW-CA y PW-CM | Contrato y adaptador | GestionPacientesAdaptadorTest |
-| INT-01 a INT-06 y PW-SA | Integración cliente-servidor | GestionPacientesCu12IntegracionTest |
+| Requisito | RF05 | RF05 |
+| Actor | Paciente | Paciente |
+| Fase / iteración | Construcción / 5 | Construcción / 5 |
+| Release objetivo | v0.5.0 | v0.5.0 |
+| Issue | [#141](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/141) | [#143](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/143) |
+| PR | [#142](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/142) | [#144](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/144) |
+| Versión | 1.8.0-SNAPSHOT | 1.15.0-SNAPSHOT |
+| Fecha de verificación | 08/12/2026 | 08/12/2026 |
+| Estado | Integrado en develop; revisión formal aprobada | Verificación local y CI superadas; revisión independiente y merge pendientes |
 
-Los casos NAV-07 a NAV-09 quedan pendientes de la coordinación
-de los cambios en la composición común de la aplicación.
+Issue general: [#12](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/12).
 
-##### Resultados de Surefire
+#### Implementación y verificación del servidor
 
-| Clase de pruebas | Ejecutadas | Fallos | Errores | Omitidas |
-|---|---:|---:|---:|---:|
-| EstadoGestionPacientesTest | 11 | 0 | 0 | 0 |
-| VistaGestionPacientesTest | 13 | 0 | 0 | 0 |
-| ControladorGestionPacientesTest | 89 | 0 | 0 | 0 |
-| NavegadorGestionPacientesTest | 10 | 0 | 0 | 0 |
-| **Total cliente CU12** | **123** | **0** | **0** | **0** |
-| GestionPacientesAdaptadorTest | 140 | 0 | 0 | 0 |
-| GestionPacientesCu12IntegracionTest | 38 | 0 | 0 | 0 |
-| **Total nuevas pruebas CU12** | **301** | **0** | **0** | **0** |
+Se implementa `ConsultaSeguimientoPaciente` mediante el servicio real de consulta y un adaptador vinculado a la sesión autenticada. Se devuelven únicamente los planes del paciente, los datos de periodicidad y una página de ocurrencias desde un ordinal válido. El servidor calcula las fechas teóricas a partir de la fecha de inicio del plan y relaciona solicitudes, citas vigentes y realizaciones acreditadas mediante los repositorios compartidos de CU07, CU13 y CU10. La ausencia de información vinculada no implica por sí sola un estado clínico. Se utiliza una lectura coordinada por página, sin prometer una instantánea global entre páginas. El máximo predeterminado es 100 ocurrencias por página y es configurable en composición. La autorización se realiza en el servidor en cada operación.
 
-Pruebas nuevas superadas: 301/301 (263 unitarias y 38 de integración).
+| Indicador | Resultado |
+|---|---:|
+| Características Each-Use | 23 |
+| Niveles Each-Use | 140 |
+| Casos dirigidos | 48 |
+| Filas Pairwise | 62 |
+| Pares factibles cubiertos | 208/208 (100 %) |
+| Escenarios de integración independientes | 8 |
+| Comprobaciones concurrentes | 7 |
+| Comprobaciones de rendimiento | 3 |
+| Comprobaciones únicas de diseño | 128 |
+| Ejecuciones JUnit nuevas | 177/177 |
 
-Junto con las 108 pruebas originales del servidor, el total de
-pruebas asociadas a CU12 asciende a 409/409. Las pruebas del
-adaptador y de integración se ejecutan en el módulo servidor.
+INT09 agrupa comprobaciones concurrentes ya contabilizadas; no incrementa el número de casos únicos.
 
-Las evidencias numéricas se encuentran en el apartado 5.5 y en
-el documento de diseño y resultados de pruebas del cliente.
+| Matriz | Filas | Pares factibles cubiertos |
+|---|---:|---:|
+| P1 | 41 | 89/89 |
+| P2 | 14 | 88/88 |
+| P3 | 7 | 31/31 |
+| **Total** | **62** | **208/208** |
 
-##### Resultados de JaCoCo
+Se verifican autorización, aislamiento, valores límite de ordinal, periodos, integridad de vínculos y coordinación de repositorios. El servicio alcanza 102/102 líneas y 78/80 ramas. Los resultados globales y la CI se recogen en el apartado 5.22.
 
-| Alcance | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
-|---|---:|---:|---:|---:|
-| Clases propias del cliente CU12 | 301/306 | 98,37 % | 97/102 | 95,10 % |
-| Servidor CU12, incluido el adaptador | 128/128 | 100 % | 58/58 | 100 % |
+##### Eficiencia de desempeño del servidor
 
-La cobertura específica del cliente corresponde a sus clases
-propias de vista, controlador y estado de presentación. La del
-servidor incluye adaptador, servicio, entidad y repositorio.
-Los resultados globales por módulo se recogen en el apartado 5.5.
+La medición local se realizó en Windows con i7-13620H, tres JVM, 20 calentamientos y 100 muestras por combinación, utilizando tamaños de página de 1, 100 y 300. Para una página de 100 ocurrencias sin solicitudes se registró un p95 de 10,5–18,3 µs y aproximadamente 17,6 kB de asignaciones JVM; con vínculos enriquecidos, 41,5–46,5 µs y 69,5 kB. Con 100000 citas adicionales, el p95 registrado fue de 1,36–2,38 ms. No son mediciones de tráfico de red, SLA ni de carga concurrente representativa de producción. La búsqueda de citas bajo coordinación compartida es un riesgo de escalabilidad que conviene vigilar.
 
-##### Pruebas de integración cliente-servidor
+#### Implementación y verificación del cliente
 
-Las pruebas se encuentran en `GestionPacientesCu12IntegracionTest`,
-dentro de `servidor/src/test/java/es/uclm/esi/iso2/integracion/cu12/`.
+La pantalla Swing **Seguimientos** permite consultar prescripciones propias y ocurrencias, mostrar fechas teóricas, estados de solicitudes, citas vigentes y realizaciones acreditadas, navegar por páginas, acceder directamente a ordinales válidos y actualizar el resultado.
 
-| Caso | Descripción | Resultado |
-|---|---|---|
-| INT-01 | Recorrido de consulta, alta, modificación, baja y consulta final | Superado |
-| INT-02 | Rechazo de altas duplicadas | Superado |
-| INT-03 | Restricción gráfica de acceso según el rol | Superado |
-| INT-04 | Cancelación de baja | Superado |
-| INT-05 | Rechazo de modificación de ficha dada de baja en servidor | Superado |
-| INT-06 | Limpieza de datos al navegar y reautenticar | Superado |
-| PW-SA | 27 combinaciones de alta desde Swing | 27/27 |
+La arquitectura MVC separa `EstadoConsultaSeguimientoPaciente`, `VistaConsultaSeguimientoPaciente` y `ControladorConsultaSeguimientoPaciente`. Se reutilizan la autenticación y navegación comunes. El cliente no envía el DNI, no calcula fechas teóricas ni interpreta estados clínicos; conserva una sola página y un historial de ordinales. La paginación depende del servidor. Se realizan lecturas mediante SwingWorker fuera del EDT y actualizaciones de Swing en el EDT. Las consultas y sus resultados se vinculan a la identidad de sesión, activación y petición para evitar exponer datos de otro paciente. Una denegación de la sesión vigente activa el cierre común; las denegaciones de sesiones anteriores no afectan a la nueva sesión.
 
-Se han ejecutado 11 pruebas correspondientes a INT-01 a INT-06,
-incluidas sus variantes, y 27 pruebas parametrizadas de PW-SA.
+| Indicador | Resultado |
+|---|---:|
+| Características Each-Use | 38 |
+| Niveles Each-Use ejercitados | 147 |
+| Casos dirigidos superados | 28 |
+| Filas Pairwise superadas | 90 |
+| Pares factibles cubiertos | 363/363 (100 %) |
+| Casos de concurrencia superados | 10 |
+| Escenarios de integración superados | 8 |
+| Comprobaciones automatizadas superadas | 136 |
+| Recorridos manuales superados | 9 |
+| Comprobaciones únicas de diseño | 145 |
+| Ejecuciones JUnit nuevas | 177/177 |
 
-Se utilizan los componentes reales del cliente y del servidor,
-con repositorio en memoria, proveedor SSO simulado y confirmación
-de baja controlada. La composición se realiza en una misma JVM
-mediante contratos Java compartidos y dependencia Maven de alcance
-`test` desde servidor hacia cliente.
+| Matriz | Filas superadas | Pares factibles cubiertos |
+|---|---:|---:|
+| P1 — Presentación | 19/19 | 72/72 |
+| P2 — Paginación | 20/20 | 119/119 |
+| P3 — Estados y errores | 34/34 | 115/115 |
+| P4 — Sesión y concurrencia | 17/17 | 57/57 |
+| **Total** | **90/90** | **363/363** |
 
-Las 38 pruebas están incluidas en las 686 ejecuciones del módulo
-servidor del apartado 5.5.
+Las matrices se comprueban enumerando los pares factibles. Las pruebas de concurrencia emplean sincronización determinista. Las pruebas de integración utilizan el servidor real y sus repositorios compartidos, con dobles limitados a las dependencias externas y a la observación controlada. Se comprueba la evolución del seguimiento tras emisión, asignación, reprogramación y realización; también la revocación y el aislamiento de sesiones.
 
-##### Cumplimiento de los criterios de calidad del cliente
+##### Defectos detectados y corregidos
 
-| Criterio | Objetivo | Resultado | Cumplimiento |
+| Defecto | Causa | Corrección | Estado |
 |---|---|---|---|
-| Pruebas ejecutadas superadas | 100 % | 301/301 | Sí |
-| Fallos | 0 | 0 | Sí |
-| Errores | 0 | 0 | Sí |
-| Pruebas omitidas | 0 | 0 | Sí |
-| Cobertura de líneas | 75 % | 98,37 % | Sí |
-| Cobertura de ramas | 65 % | 95,10 % | Sí |
-| Objetivo de cobertura de líneas | > 80 % | 98,37 % | Sí |
-| Duplicación | < 3 % | No medida | Pendiente |
-| Verificación global tras actualizar develop | BUILD SUCCESS | Bloqueada por CU20 | Pendiente |
-| Revisión independiente | Realizada | Pendiente | Pendiente |
+| ERR03 | La fase ENTRADA_INVALIDA ocultaba la advertencia de una página desactualizada | Marca de vigencia independiente de la fase | Corregido y verificado |
+| ERR04 | Tras un salto fallido sin página confirmada, el mensaje recomendaba Actualizar, que consulta el ordinal 1 | Indicar Ir para repetir el salto sin modificar Actualizar ni el historial | Corregido y verificado |
 
-Los resultados de las pruebas ejecutadas no implican que se hayan
-completado todos los casos diseñados ni todos los criterios de cierre.
+Los dos defectos fueron identificados durante el diseño y reproducidos mediante pruebas originales, que fallaron en la primera ejecución. La construcción ordinaria terminó entonces en BUILD FAILURE; la ejecución diagnóstica con `maven.test.failure.ignore=true` no se considera aceptación. El commit `e08157a` corrigió ambos defectos sin alterar las expectativas. Las reproducciones originales, las 177 ejecuciones nuevas y la regresión ordinaria posterior pasaron. Véanse los resultados definitivos del apartado 5.23 y la tabla de defectos del apartado 8.
 
-##### Verificación gráfica
+##### Demostración gráfica y recorridos manuales
 
-Se ha implementado `DemoGestionPacientesCu12` en el entorno de
-pruebas para ejecutar el cliente Swing con el servicio real de
-CU12. Se ha realizado la demostración manual de la gestión de
-pacientes y se dispone de una captura de la interfaz.
-<img width="502" height="453" alt="image" src="https://github.com/user-attachments/assets/77301ba3-f17b-44f7-a9e5-b560b7a0d04d" />
+Lanzador: `servidor/src/test/java/es/uclm/esi/iso2/integracion/cu05/DemoConsultaSeguimientoPacienteCu05.java`.
+
+El montaje utiliza los servicios reales de CU07, CU13, CU10 y CU05, sesiones autenticadas, repositorios compartidos, datos sintéticos, reloj clínico fijado al 05/03/2026 a las 08:00 (Madrid) y dos ocurrencias por página. Se emplean tres perfiles de paciente y un perfil médico. La demostración permite una reprogramación real de CU13 observada desde CU05.
+
+```powershell
+mvn -pl servidor -am clean test-compile
+$cp = 'servidor\target\test-classes;servidor\target\classes;cliente\target\classes;contratos\target\classes'
+& "$env:JAVA_HOME\bin\java.exe" '-Djava.awt.headless=false' -cp $cp es.uclm.esi.iso2.integracion.cu05.DemoConsultaSeguimientoPacienteCu05
+```
+
+La ingeniera responsable confirmó la superación de MAN01–MAN09 el 08/12/2026. La aceptación manual no se atribuye al agente.
+
+| Caso | Recorrido | Resultado |
+|---|---|---|
+| MAN01 | Acceso al menú según rol | Superado |
+| MAN02 | Consulta y selección de prescripciones | Superado |
+| MAN03 | Consulta de solicitudes, citas y realizaciones | Superado |
+| MAN04 | Navegación paginada y salto directo | Superado |
+| MAN05 | Validación de ordinales | Superado |
+| MAN06 | Actualización tras reprogramación real, conservando el plan y ordinal | Superado |
+| MAN07 | Paciente sin seguimientos | Superado |
+| MAN08 | Navegación y cierre de sesión | Superado |
+| MAN09 | Aislamiento entre pacientes | Superado |
+
+##### Evidencias gráficas de CU05
+
+Las capturas se incorporarán desde las evidencias reales de la ejecución manual. No se han facilitado imágenes de CU05 en el archivo recibido; se reservan los siguientes espacios.
+
+**MAN01 — Acceso desde el menú del paciente y comprobación del menú médico.**
+<img width="743" height="642" alt="Captura de pantalla 2026-12-08 144337" src="https://github.com/user-attachments/assets/38c6f682-e5b1-4836-8420-31838e33c29b" />
+
+<img width="742" height="610" alt="Captura de pantalla 2026-12-08 144615" src="https://github.com/user-attachments/assets/8750ab6f-8fa9-487c-9901-3936983b0cca" />
+
+**MAN02 — Consulta de prescripciones de seguimiento.**
+
+<img width="740" height="638" alt="Captura de pantalla 2026-12-08 144411" src="https://github.com/user-attachments/assets/58d5afc9-e74d-40c0-b9fd-611f381184ba" />
+
+**MAN03 — Consulta de solicitudes, citas y realizaciones.**
+
+<img width="742" height="631" alt="Captura de pantalla 2026-12-08 145307" src="https://github.com/user-attachments/assets/f4682343-dc27-4a2e-b291-1a9f7b767833" />
+
+**MAN05 — Validación de ordinales.**
+
+<img width="742" height="632" alt="Captura de pantalla 2026-12-08 145419" src="https://github.com/user-attachments/assets/2d57bbac-5fa4-4898-b86c-1b7d441ac500" />
 
 
-Los casos MAN-01 a MAN-06 quedan pendientes de registro individual
-de sus resultados. El lanzador y el proveedor simulado quedan
-fuera de los artefactos de producción.
+**MAN07 — Paciente sin seguimientos.**
 
-##### Trazabilidad de commits
+<img width="733" height="627" alt="Captura de pantalla 2026-12-08 145816" src="https://github.com/user-attachments/assets/b2b3f06e-8ce6-47f0-b3d9-104dec7e8cff" />
 
-- `12eddee`: adaptación de contratos compartidos.
-- `c462d1c`: implementación del cliente Swing.
-- `8421674`: integración en la navegación común.
-- `806435d`: diseño de pruebas del cliente.
-- `0f845ea`: implementación de pruebas unitarias.
-- `1234f6b`: pruebas de integración cliente-servidor y demostración.
-- `a423191`: actualización de diagramas del cliente.
+#### Cumplimiento de indicadores y limitaciones
 
-##### Observaciones y estado
+| Característica | Indicador verificado | Resultado |
+|---|---|---|
+| Adecuación funcional | Pruebas del alcance de RF05 | Superadas |
+| Fiabilidad | Regresión completa | 3125/3125, sin fallos, errores ni omisiones |
+| Seguridad | Autorización y aislamiento | Superadas en los escenarios probados |
+| Compatibilidad | Integración con CU07, CU13 y CU10 | Superada |
+| Mantenibilidad | JaCoCo y duplicación CPD | Objetivos medidos superados |
+| Capacidad de interacción | Pruebas manuales | 9/9 |
+| Eficiencia de desempeño | Paginación, consultas fuera del EDT y mediciones locales del servidor | Verificada en el entorno de pruebas |
 
-El cliente de CU12 se encuentra implementado y verificado mediante
-pruebas unitarias y de integración simulada. La última ejecución
-completa del 02/12/2026 obtuvo 862 pruebas superadas con Java 21.
-La nueva ejecución de `mvn clean verify` del 03/12/2026, tras
-resolver la incidencia de CU20, obtuvo 859 pruebas globales
-superadas (apartado 5.6). Se mantienen las coberturas globales;
-las cifras específicas de CU12 de este informe corresponden
-a la ejecución del 02/12/2026.
+El entorno utiliza repositorios en memoria. Una lectura lenta puede retrasar la última intención de la misma activación, aunque las acciones de salida permanecen disponibles. Estos resultados no certifican un entorno sanitario de producción. SonarQube y Visual Paradigm quedan sin marcar como completados. La aprobación y el merge del cliente se actualizarán cuando consten en GitHub. La release v0.5.0 corresponde al conjunto de la iteración 5, no exclusivamente a CU05.
 
-Se ha utilizado Codex como herramienta de asistencia, con revisión
-parcial del código y verificación de los resultados. El diseño de
-pruebas se documentó antes de implementar los tests. La elaboración
-de los diagramas se aplazó hasta el final de la implementación por
-acuerdo del equipo.
+#### Documentación y trazabilidad
 
-Se ha generado `docs/diagramas/CU12-diseno-cliente.puml`. Queda
-pendiente validar su renderizado y actualizar el modelo compartido
-de Visual Paradigm.
+- [Diseño servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/4b2128fc916de418980a06ab30458b245f291c17/docs/diagramas/CU05-diseno-servidor.puml) — cinco bloques PlantUML validados.
+- [Diseño de pruebas servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/4b2128fc916de418980a06ab30458b245f291c17/docs/pruebas/CU05-casos-prueba.md).
+- [Diseño cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a02a544604d1359d3798d4bfc433d6742dd92d55/docs/diagramas/CU05-diseno-cliente.puml) — siete diagramas renderizados y validados.
+- [Diseño y resultados de pruebas cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a02a544604d1359d3798d4bfc433d6742dd92d55/docs/pruebas/CU05-casos-prueba-cliente.md).
+- [Demostración gráfica](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a02a544604d1359d3798d4bfc433d6742dd92d55/servidor/src/test/java/es/uclm/esi/iso2/integracion/cu05/DemoConsultaSeguimientoPacienteCu05.java).
+- [PR #142](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/142) y [PR #144](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/144).
+- [CI servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48029857504) y [CI cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48079470033).
 
-La integración simulada no acredita la conexión con el SSO real,
-la comunicación de red entre procesos independientes, la persistencia
-permanente ni la autorización efectiva del servidor.
-
-Quedan pendientes NAV-07 a NAV-09, la medición de duplicación,
-las comprobaciones manuales individualizadas, la revisión independiente,
-la comprobación de los resultados específicos de CU12 en la nueva
-ejecución y la fusión del cliente en develop. No se considera cerrado el caso de uso.
-
-### 7.3. CU17 — Configurar parámetros del sistema
-
-#### Refactorización del servidor — 02/12/2026
-- **Fecha:** 02/12/2026. **Módulo / versión:** `servidor` / `1.0.0-SNAPSHOT`.
-- **Rama y commit:** `bugfix/CU17-refactor-servicio` (`3d15a3d`). **Issue/PR:** #68 (original #24) / [PR #69].
-- **RF, decisión y diseño:** RF17 · D-0012 · `docs/diagramas/CU17-diseno-servidor.puml`.
-- **Clases bajo prueba y tests:** `ParametroSistema` (`ParametroSistemaTest`), `RepositorioParametrosSistema` (`RepositorioParametrosSistemaTest`), `GestionParametrosSistemaImpl` (`GestionParametrosSistemaTest`).
-- **Técnicas y trazabilidad:** `docs/pruebas/CU17-casos-prueba.md` (`CP-01` a `CP-13`).
-- **Surefire (CU17):** 25 ejecutadas, 25 superadas, 0 fallos, 0 errores, 0 omitidas (Global módulo `servidor`: 403 ejecutadas, 403 superadas, 0 fallos, 0 errores, 0 omitidas).
-- **JaCoCo (CU17):** líneas 76/77 (98,70 %), ramas 52/54 (96,30 %) (Global módulo `servidor`: líneas 371/428 — 86,68 %, ramas 190/246 — 77,24 %).
-- **Evidencias:** [Insertar capturas de Surefire y JaCoCo del CU17 y global].
-- **Incidencias y limitaciones:** Persistencia en memoria sin BD real (D-006/D-012).
-- **Estado:** Integrado en `develop`, alcance de servidor verificado.
-
-#### Implementación y verificación del cliente — 03/12/2026
-
-##### Datos generales
-
-| Campo | Valor |
-|---|---|
-| Fecha | 03/12/2026 |
-| Requisito funcional | RF17 |
-| Módulo | Cliente e integración cliente-servidor (`contratos`, `cliente`, `servidor`) |
-| Versión del cliente durante las pruebas | 1.2.0-SNAPSHOT |
-| Versión del servidor durante las pruebas | 1.0.0-SNAPSHOT |
-| Release objetivo | v0.1.0 |
-| Fase / Iteración | Elaboración · Iteración 1 |
-| Tipo de actuación | Implementación de nueva funcionalidad |
-| Rama | `feature/CU17-cliente` |
-| Decisiones arquitectónicas | D-0012 y D-0013 |
-| Clases bajo prueba | `VistaConfiguracionParametros`, `ControladorConfiguracionParametros`, `NavegadorAplicacion` y `GestionParametrosSistemaAdaptador` |
-| Issue | [#84](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/84) |
-| Commit verificado | `b34d19f` |
-| Pull Request | [PR #86] |
-
-##### Diseño y trazabilidad de pruebas
-
-El diseño de pruebas se encuentra en `docs/pruebas/CU17-casos-prueba-cliente.md` (partición de equivalencia, valores límite, Each-Use, Pairwise y conjetura de errores).
-
-| Casos de prueba | Componente | Clase de pruebas | Ejecutadas | Resultado |
-|---|---|---|---:|---|
-| CP-AD-01 a CP-AD-04 | Adaptador servidor | `GestionParametrosSistemaAdaptadorTest` | 4 | 4/4 superadas |
-| CP-VI-01 a CP-VI-04 | Vista Swing | `VistaConfiguracionParametrosTest` | 4 | 4/4 superadas |
-| CP-CO-01 a CP-CO-10 | Controlador MVC | `ControladorConfiguracionParametrosTest` | 10 | 10/10 superadas |
-| CP-NA-01 a CP-NA-03 | Navegación CU17 | `NavegadorConfiguracionParametrosTest` | 2 | 2/2 superadas |
-| CP-IN-01 a CP-IN-02 | Integración cliente-servidor | `ConfiguracionParametrosCu17IntegracionTest` | 2 | 2/2 superadas |
-
-##### Resultados de JaCoCo (clases propias de CU17)
-
-| Clase | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
-|---|---:|---:|---:|---:|
-| `VistaConfiguracionParametros` | 164/164 | 100 % | 22/24 | 91,67 % |
-| `ControladorConfiguracionParametros` | 93/96 | 96,88 % | 37/48 | 77,08 % |
-| `GestionParametrosSistemaAdaptador` | 15/15 | 100 % | No aplica | No aplica |
-| **Total CU17 (cliente + adaptador)** | **272/275** | **98,91 %** | **59/72** | **81,94 %** |
-
-##### Verificación gráfica, limitaciones y estado
-
-- **Comando ejecutado:** `mvn clean verify` → **BUILD SUCCESS** (0 fallos, 0 errores, 0 omitidos).
-- **Demostración gráfica:** implementada en `DemoConfiguracionParametrosCu17` (entorno de pruebas, fuera de producción).
-- **Evidencias:** [Insertar capturas de JaCoCo y de la demostración gráfica `DemoConfiguracionParametrosCu17`].
-- **Limitaciones:** comunicación cliente-servidor simulada dentro de la misma JVM (D-004 / D-0013); duplicación de código pendiente de medición automática.
-- **Estado:** Implementado y verificado en rama `feature/CU17-cliente`; pendiente de revisión independiente y fusión en `develop`.
-
-### 7.4. CU06 — Solicitar pruebas diagnósticas justificadas indicando prioridad
+### 7.5. CU06 — Solicitar pruebas diagnósticas justificadas indicando prioridad
 
 #### Datos generales
 
@@ -4593,7 +4600,3512 @@ manuales no confirmadas individualmente y la
 finalización de los criterios documentales
 correspondientes.
 
-### 7.4.1. CU20 — Integrar el sistema con otros sistemas hospitalarios
+### 7.6. CU07 — Prescribir pruebas de seguimiento periódico
+
+#### Implementación y verificación del servidor — 05/12/2026
+
+##### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Fecha de ejecución | 05/12/2026 |
+| Requisito funcional | RF07 |
+| Actor principal | Médico |
+| Módulo | Servidor |
+| Versión del servidor | 1.4.0-SNAPSHOT |
+| Versión de contratos | 0.4.0-SNAPSHOT |
+| Release objetivo | v0.3.0 |
+| Fase | Construcción |
+| Iteración | 3 |
+| Tipo de actuación | Implementación de nueva funcionalidad |
+| Rama | `feature/CU07-servidor` |
+| Decisiones arquitectónicas | D-0012 y D-0013 |
+| Clases bajo prueba | `PrescripcionSeguimiento`, `UnidadPeriodicidad`, `RepositorioPrescripcionesSeguimiento`, `ServicioSeguimientoPeriodico`, `PrescripcionSeguimientoAdaptador`, `ProgramadorSeguimientoPeriodico` y componentes compartidos |
+| Issue | [#99](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/99) |
+| Commit de referencia | `9835331` |
+| Pull Request | [#101](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/101) |
+| Commit de fusión | `bab1e09` |
+| Fecha de fusión | 05/12/2026 |
+| Integración continua | Superada |
+
+##### Objetivo
+
+Verificar el funcionamiento del servicio real de prescripción de pruebas de seguimiento periódico, garantizando el cumplimiento del requisito funcional RF07.
+
+Se pretende comprobar que el médico puede establecer un plan de seguimiento indicando el paciente, el tipo de prueba, la indicación clínica, la justificación, la prioridad, la fecha inicial, el intervalo, la unidad de periodicidad y el número total de pruebas.
+
+El sistema debe generar automáticamente las solicitudes correspondientes cuando se alcancen las fechas previstas, sin necesidad de que el médico vuelva a intervenir.
+
+También se comprueba la autorización del médico, la conservación de los datos, la recuperación ante fallos, la idempotencia de las ocurrencias y la integración con los servicios existentes de CU06, CU12, CU13 y CU15.
+
+##### Diseño de pruebas
+
+El diseño del servidor se encuentra en:
+
+`docs/diagramas/CU07-diseno-servidor.puml`
+
+El diseño de pruebas y su trazabilidad se encuentran en:
+
+[docs/pruebas/CU07-casos-prueba.md](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/9835331/docs/pruebas/CU07-casos-prueba.md).
+
+Se han utilizado las siguientes técnicas:
+
+- Clases de equivalencia.
+- Análisis de valores límite.
+- Each-Use.
+- Pairwise.
+- Conjetura de errores.
+- Pruebas de transición de estado.
+- Pruebas de concurrencia.
+- Pruebas de recuperación ante fallos.
+- Pruebas de integración.
+- Pruebas de regresión.
+- Cobertura de líneas y ramas.
+
+Se han diseñado los casos CP-01 a CP-58, materializados en 106 ejecuciones JUnit.
+
+##### Matriz Pairwise del servidor
+
+La matriz Pairwise utiliza tres factores:
+
+- Unidad de periodicidad: DIAS, SEMANAS y MESES.
+- Prioridad: URGENTE, PREFERENTE y ORDINARIO.
+- Fecha inicial: hoy o futura.
+
+| Combinación de factores | Pares cubiertos | Cobertura |
+|---|---:|---:|
+| Unidad y prioridad | 9/9 | 100 % |
+| Unidad y fecha inicial | 6/6 | 100 % |
+| Prioridad y fecha inicial | 6/6 | 100 % |
+| **Total** | **21/21** | **100 %** |
+
+Las nueve combinaciones correspondientes a CP-01 a CP-09 cubren todos los pares definidos en la matriz.
+
+Las entradas inválidas y los valores límite se comprueban adicionalmente mediante casos específicos.
+
+##### Trazabilidad de las pruebas
+
+| Casos de prueba | Operación o componente | Clase de pruebas |
+|---|---|---|
+| CP-01 a CP-09 | Matriz Pairwise y registro de prescripciones | ServicioSeguimientoPeriodicoTest |
+| CP-10 a CP-20 | Entidad, validaciones, periodicidad y calendario | PrescripcionSeguimientoTest |
+| CP-21 a CP-23 | Almacenamiento y consulta de prescripciones | RepositorioPrescripcionesSeguimientoTest |
+| CP-24 a CP-36 | Validación clínica, generación, idempotencia, concurrencia y recuperación | ServicioSeguimientoPeriodicoTest |
+| CP-37 a CP-38 | Colisiones y recuperación de solicitudes | ServicioSolicitudesMedicoSeguimientoTest |
+| CP-39 a CP-40 | Independencia de planes y pacientes inactivos | ServicioSeguimientoPeriodicoTest |
+| CP-41 a CP-44 | Adaptación del contrato y autorización médica | PrescripcionSeguimientoAdaptadorTest |
+| CP-45 | Admisión médica y renovación de sesión | ServicioSesionesMedicoTest |
+| CP-46 a CP-51 | Integración entre servicios reales | SeguimientoPeriodicoCu07IntegracionTest |
+| CP-52 a CP-58 | Programación automática y ciclo de vida | ProgramadorSeguimientoPeriodicoTest |
+
+##### Resultados de Surefire
+
+| Clase de pruebas | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|---:|
+| PrescripcionSeguimientoTest | 37 | 37 | 0 | 0 | 0 |
+| RepositorioPrescripcionesSeguimientoTest | 3 | 3 | 0 | 0 | 0 |
+| ServicioSeguimientoPeriodicoTest | 28 | 28 | 0 | 0 | 0 |
+| ServicioSolicitudesMedicoSeguimientoTest | 2 | 2 | 0 | 0 | 0 |
+| ServicioSesionesMedicoTest | 1 | 1 | 0 | 0 | 0 |
+| PrescripcionSeguimientoAdaptadorTest | 10 | 10 | 0 | 0 | 0 |
+| ProgramadorSeguimientoPeriodicoTest | 11 | 11 | 0 | 0 | 0 |
+| SeguimientoPeriodicoCu07IntegracionTest | 14 | 14 | 0 | 0 | 0 |
+| **Total servidor CU07** | **106** | **106** | **0** | **0** | **0** |
+
+Se han implementado y superado los 58 casos diseñados, incluyendo sus variantes parametrizadas.
+
+Las pruebas específicas de CU07 y las pruebas de regresión existentes han finalizado satisfactoriamente.
+
+##### Resultados de JaCoCo
+
+| Clase / Ámbito | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
+|---|---:|---:|---:|---:|
+| PrescripcionSeguimiento | 41/41 | 100 % | 21/21 | 100 % |
+| UnidadPeriodicidad | 4/4 | 100 % | No aplica | No aplica |
+| RepositorioPrescripcionesSeguimiento | 10/10 | 100 % | 4/4 | 100 % |
+| ServicioSeguimientoPeriodico | 46/46 | 100 % | 15/16 | 93,75 % |
+| PrescripcionSeguimientoAdaptador | 20/20 | 100 % | 8/8 | 100 % |
+| ProgramadorSeguimientoPeriodico | 33/39 | 84,62 % | 13/16 | 81,25 % |
+| ComposicionCitasAdministrativas.ConSeguimientoPeriodico | 14/14 | 100 % | No aplica | No aplica |
+| **Total clases nuevas del servidor CU07** | **168/174** | **96,55 %** | **61/65** | **93,85 %** |
+
+**Cobertura agregada del servidor CU07:**
+
+| Indicador | Elementos cubiertos | Cobertura |
+|---|---:|---:|
+| Instrucciones | 714/735 | 97,14 % |
+| Líneas | 168/174 | 96,55 % |
+| Ramas | 61/65 | 93,85 % |
+| Métodos | 44/44 | 100 % |
+
+La cobertura se ha obtenido mediante la ejecución de la suite global del servidor. El agregado incluye exclusivamente las nuevas clases ejecutables de CU07.
+
+Las clases compartidas modificadas se contabilizan por separado en el documento de pruebas del servidor.
+
+**Evidencia de JaCoCo — Servicio:**
+
+<img width="931" height="160" alt="image" src="https://github.com/user-attachments/assets/15c4c006-ae59-442d-8a1a-6e4ca6179558" />
+
+**Evidencia de JaCoCo — Modelo:**
+
+<img width="879" height="227" alt="image" src="https://github.com/user-attachments/assets/42f3972e-d722-44c9-8743-9e4686b1bed6" />
+
+**Evidencia de JaCoCo — Persistencia:**
+
+<img width="753" height="152" alt="image" src="https://github.com/user-attachments/assets/423a6ee9-9bae-4e17-8c54-e521d8a5e75f" />
+
+**Evidencia de JaCoCo — Programador periódico:**
+
+<img width="912" height="153" alt="image" src="https://github.com/user-attachments/assets/88ef792a-c6fc-49b0-be6d-df32071d357f" />
+
+##### Cumplimiento de los criterios de calidad del servidor
+
+| Criterio | Objetivo | Resultado | Cumplimiento |
+|---|---|---|---|
+| Pruebas superadas | 100 % | 106/106 | Sí |
+| Fallos | 0 | 0 | Sí |
+| Errores | 0 | 0 | Sí |
+| Pruebas omitidas | 0 | 0 | Sí |
+| Cobertura de líneas | 75 % | 96,55 % | Sí |
+| Cobertura de ramas | 65 % | 93,85 % | Sí |
+| Objetivo adicional de cobertura de líneas | > 80 % | 96,55 % | Sí |
+| Duplicación del módulo servidor | < 3 % | 0,00 % | Sí |
+| Verificación global | BUILD SUCCESS | BUILD SUCCESS | Sí |
+| Integración continua | Superada | Superada | Sí |
+
+##### Observaciones del servidor
+
+- Se ha implementado el servicio real de seguimiento periódico.
+- Se han separado las responsabilidades en modelo, persistencia, servicio, adaptación de contratos y programación automática.
+- Se ha utilizado inyección de dependencias mediante los constructores.
+- Se han incorporado contratos Java compartidos para la comunicación con el cliente.
+- Las fechas de las ocurrencias se calculan tomando como referencia la fecha inicial del plan.
+- Se comprueban los límites de calendario, incluidos los meses de diferente duración y los años bisiestos.
+- La generación de solicitudes se realiza mediante un programador periódico real.
+- Las solicitudes generadas se almacenan en el repositorio compartido con CU06, CU13 y CU15.
+- Se comprueba que las sucesivas revisiones del programador no generan duplicados de una misma ocurrencia.
+- Se conserva el estado de las solicitudes existentes, evitando sobrescribir modificaciones realizadas posteriormente por otros casos de uso.
+- La autorización se comprueba mediante la sesión real del servidor y la resolución de la identidad profesional.
+- El diseño de las pruebas se documentó y revisó antes de implementar los tests.
+- Se ha utilizado Codex como herramienta de asistencia bajo supervisión humana, conforme a D-005.
+
+##### Limitaciones del servidor
+
+La persistencia se realiza mediante repositorios en memoria. No se garantiza la conservación de las prescripciones ni de las solicitudes después de reiniciar el servidor.
+
+La fuente profesional real utilizada para resolver la identidad médica queda pendiente de integración.
+
+El programador periódico debe iniciarse y cerrarse explícitamente desde la composición correspondiente. Todavía no existe un punto de arranque de producción del servidor que gestione su ciclo de vida.
+
+La idempotencia se limita a las ocurrencias de una misma prescripción dentro de la instancia compartida del repositorio. No implica la eliminación de planes clínicamente equivalentes registrados de forma independiente.
+
+Las pruebas concurrentes comprueban determinados órdenes de ejecución, pero no todos los entrelazados posibles.
+
+##### Estado del servidor
+
+El servidor CU07 se encuentra implementado, verificado e integrado en develop mediante el PR #101.
+
+Se han superado 106 ejecuciones específicas y 1749 pruebas globales durante la etapa del servidor.
+
+La cobertura y la duplicación se encuentran dentro de los objetivos establecidos.
+
+---
+
+#### Implementación y verificación del cliente — 05/12/2026
+
+##### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Fecha de ejecución | 05/12/2026 |
+| Requisito funcional | RF07 |
+| Actor principal | Médico |
+| Módulo | Cliente e integración cliente-servidor |
+| Versión del cliente | 1.10.0-SNAPSHOT |
+| Versión del servidor | 1.4.0-SNAPSHOT |
+| Versión de contratos | 0.4.0-SNAPSHOT |
+| Release objetivo | v0.3.0 |
+| Fase | Construcción |
+| Iteración | 3 |
+| Tipo de actuación | Implementación de nueva funcionalidad |
+| Rama | `feature/CU07-cliente` |
+| Decisiones arquitectónicas | D-0012 y D-0013 |
+| Clases bajo prueba | EstadoSeguimientoPeriodico, VistaSeguimientoPeriodico, ControladorSeguimientoPeriodico, ControladorAutenticacion, NavegadorAplicacion y AplicacionCliente |
+| Issue | [#102](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/102) |
+| Issue relacionada | #99 |
+| Commit de referencia | `db4ddef` |
+| Pull Request | [#103](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/103) |
+| Commit de fusión | `996627c` |
+| Fecha de fusión | 05/12/2026 |
+| Integración continua | Superada |
+
+##### Objetivo
+
+Verificar el funcionamiento del cliente de CU07, permitiendo al médico registrar prescripciones de seguimiento periódico mediante una interfaz gráfica Swing.
+
+Se pretende garantizar la correcta introducción y validación de los datos del formulario:
+
+- DNI del paciente.
+- Código del tipo de prueba.
+- Indicación clínica.
+- Justificación.
+- Prioridad.
+- Fecha inicial.
+- Intervalo de seguimiento.
+- Unidad de periodicidad: DIAS, SEMANAS o MESES.
+- Número total de pruebas.
+
+También se comprueba la delegación al servicio real del servidor, la presentación del identificador generado, el tratamiento de errores y la integración con la autenticación y navegación comunes.
+
+##### Diseño de pruebas
+
+El diseño del cliente se encuentra en:
+
+`docs/diagramas/CU07-diseno-cliente.puml`
+
+El diseño de pruebas y su trazabilidad se encuentran en:
+
+[docs/pruebas/CU07-casos-prueba-cliente.md](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/db4ddef/docs/pruebas/CU07-casos-prueba-cliente.md).
+
+Se han utilizado las siguientes técnicas:
+
+- Clases de equivalencia.
+- Análisis de valores límite.
+- Each-Use.
+- Pairwise.
+- Conjetura de errores.
+- Pruebas de transición de estado.
+- Pruebas de asincronía y concurrencia.
+- Pruebas de autenticación y navegación.
+- Pruebas de integración.
+- Pruebas de regresión.
+- Cobertura de líneas y ramas.
+
+Se han diseñado 48 casos de prueba:
+
+- 42 casos de cliente y composición.
+- 5 casos de integración cliente-servidor.
+- 1 caso de demostración gráfica manual.
+
+Los 47 casos automatizables han dado lugar a 117 ejecuciones JUnit.
+
+##### Matriz Pairwise del cliente
+
+La matriz Pairwise utiliza tres factores de tres niveles:
+
+- Prioridad: URGENTE, PREFERENTE y ORDINARIO.
+- Unidad de periodicidad: DIAS, SEMANAS y MESES.
+- Fecha: ordinaria, bisiesta con espacios exteriores y pasada sintácticamente válida.
+
+| Caso | Prioridad | Unidad | Fecha introducida |
+|---|---|---|---|
+| PW-01 | URGENTE | DIAS | 2027-01-31 |
+| PW-02 | URGENTE | SEMANAS | 2028-02-29 con espacios |
+| PW-03 | URGENTE | MESES | 2000-01-01 |
+| PW-04 | PREFERENTE | DIAS | 2028-02-29 con espacios |
+| PW-05 | PREFERENTE | SEMANAS | 2000-01-01 |
+| PW-06 | PREFERENTE | MESES | 2027-01-31 |
+| PW-07 | ORDINARIO | DIAS | 2000-01-01 |
+| PW-08 | ORDINARIO | SEMANAS | 2027-01-31 |
+| PW-09 | ORDINARIO | MESES | 2028-02-29 con espacios |
+
+| Combinación de factores | Pares cubiertos | Cobertura |
+|---|---:|---:|
+| Prioridad y unidad | 9/9 | 100 % |
+| Prioridad y fecha | 9/9 | 100 % |
+| Unidad y fecha | 9/9 | 100 % |
+| **Total** | **27/27** | **100 %** |
+
+Las nueve combinaciones permiten comprobar la transformación de los datos del formulario en el DTO compartido.
+
+La aceptación clínica de una fecha pasada corresponde al servidor. Su inclusión en la matriz del cliente permite comprobar que la regla de negocio se delega correctamente y no se duplica en la interfaz.
+
+Las entradas vacías, incorrectas y los límites numéricos se comprueban adicionalmente mediante Each-Use y análisis de valores límite.
+
+##### Trazabilidad de las pruebas
+
+| Casos de prueba | Componente | Clase de pruebas |
+|---|---|---|
+| MO-01 a MO-03 | Estado de presentación | EstadoSeguimientoPeriodicoTest |
+| VS-01 a VS-05 | Vista Swing, mensajes y controles | VistaSeguimientoPeriodicoTest |
+| PW-01 a PW-09 | Matriz Pairwise del formulario | ControladorSeguimientoPeriodicoTest |
+| VA-01 a VA-05 | Validación de entradas y límites | ControladorSeguimientoPeriodicoTest |
+| RE-01 a RE-03 | Respuestas y tratamiento de errores | ControladorSeguimientoPeriodicoTest |
+| CL-01 a CL-03 | Ciclo de vida y acceso | ControladorSeguimientoPeriodicoTest |
+| CC-01 a CC-04 | Concurrencia y respuestas obsoletas | ControladorSeguimientoPeriodicoTest |
+| CC-05 | Denegación desde otra pantalla | AplicacionClienteSeguimientoPeriodicoTest |
+| AU-01 a AU-04 | Autenticación y vinculación de sesión | AutenticacionSeguimientoPeriodicoTest |
+| NA-01 a NA-03 | Navegación y restricción de acceso | NavegadorSeguimientoPeriodicoTest |
+| CO-01 a CO-02 | Composición y compatibilidad | AplicacionClienteSeguimientoPeriodicoTest |
+| IT-01 a IT-05 | Integración cliente-servidor | SeguimientoPeriodicoClienteCu07IntegracionTest |
+| MAN-01 | Demostración gráfica | DemostracionSeguimientoPeriodicoCu07 |
+
+##### Resultados de Surefire
+
+| Clase de pruebas | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|---:|
+| EstadoSeguimientoPeriodicoTest | 8 | 8 | 0 | 0 | 0 |
+| VistaSeguimientoPeriodicoTest | 14 | 14 | 0 | 0 | 0 |
+| ControladorSeguimientoPeriodicoTest | 64 | 64 | 0 | 0 | 0 |
+| AutenticacionSeguimientoPeriodicoTest | 8 | 8 | 0 | 0 | 0 |
+| NavegadorSeguimientoPeriodicoTest | 4 | 4 | 0 | 0 | 0 |
+| AplicacionClienteSeguimientoPeriodicoTest | 12 | 12 | 0 | 0 | 0 |
+| **Total cliente CU07** | **110** | **110** | **0** | **0** | **0** |
+| SeguimientoPeriodicoClienteCu07IntegracionTest | 7 | 7 | 0 | 0 | 0 |
+| **Total etapa cliente** | **117** | **117** | **0** | **0** | **0** |
+
+Junto con las 106 ejecuciones de la etapa del servidor, el total de pruebas automatizadas asociadas a CU07 asciende a 223/223.
+
+Las siete pruebas de integración se ejecutan dentro del módulo servidor.
+
+Las comprobaciones manuales y las dos repeticiones específicas de concurrencia e integración no están incluidas en estos totales.
+
+Las evidencias globales de Surefire se encuentran en el apartado 5.15.
+
+##### Resultados de JaCoCo
+
+| Clase / Ámbito | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
+|---|---:|---:|---:|---:|
+| EstadoSeguimientoPeriodico | 16/16 | 100 % | No aplica | No aplica |
+| VistaSeguimientoPeriodico | 136/136 | 100 % | 12/12 | 100 % |
+| ControladorSeguimientoPeriodico | 129/142 | 90,85 % | 54/62 | 87,10 % |
+| **Clases propias del cliente CU07** | **281/294** | **95,58 %** | **66/74** | **89,19 %** |
+
+**Cobertura agregada del MVC de CU07:**
+
+| Indicador | Elementos cubiertos | Cobertura |
+|---|---:|---:|
+| Instrucciones | 1296/1331 | 97,37 % |
+| Líneas | 281/294 | 95,58 % |
+| Ramas | 66/74 | 89,19 % |
+| Métodos | 49/49 | 100 % |
+
+**Cobertura de las clases compartidas modificadas:**
+
+| Clase | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
+|---|---:|---:|---:|---:|
+| ControladorAutenticacion | 156/175 | 89,14 % | 88/104 | 84,62 % |
+| NavegadorAplicacion | 338/357 | 94,68 % | 111/148 | 75,00 % |
+| AplicacionCliente | 160/179 | 89,39 % | 29/36 | 80,56 % |
+
+La cobertura específica del cliente CU07 corresponde a sus clases propias de modelo, vista y controlador, incluidas sus clases internas.
+
+Las clases compartidas se presentan por separado y sus porcentajes corresponden a la ejecución de la suite global, no exclusivamente a las pruebas nuevas de CU07.
+
+**Evidencia de JaCoCo — Modelo:**
+
+<img width="859" height="142" alt="image" src="https://github.com/user-attachments/assets/da787f74-7583-490d-a7ed-5793618cfe20" />
+
+**Evidencia de JaCoCo — Vista:**
+
+<img width="866" height="328" alt="image" src="https://github.com/user-attachments/assets/d715c4cf-d403-492a-a525-af9ce9e753d1" />
+
+**Evidencia de JaCoCo — Controlador:**
+
+<img width="925" height="352" alt="image" src="https://github.com/user-attachments/assets/cf481037-121d-4789-80e3-80cbfd4dea37" />
+
+##### Pruebas de integración cliente-servidor
+
+Las pruebas se encuentran en:
+
+`servidor/src/test/java/es/uclm/esi/iso2/integracion/cu07/SeguimientoPeriodicoClienteCu07IntegracionTest.java`
+
+| Caso | Descripción | Ejecuciones | Resultado |
+|---|---|---:|---|
+| IT-01 | Registro desde Swing y generación inmediata de una solicitud visible en CU15 | 1 | Superado |
+| IT-02 | Generación futura de solicitudes sin sesión médica activa y ausencia de duplicados | 1 | Superado |
+| IT-03 | Rechazo de paciente o tipo de prueba inexistente | 2 | Superado |
+| IT-04 | Rechazo de sesiones revocadas o expiradas | 2 | Superado |
+| IT-05 | Rechazo de identidad profesional ausente | 1 | Superado |
+| **Total** | | **7** | **7/7 superadas** |
+
+Se utilizan los componentes reales del cliente y del servidor, incluyendo las vistas Swing, los controladores, la autenticación, las sesiones, los adaptadores, los servicios, el programador periódico y los repositorios en memoria.
+
+Las dependencias controladas corresponden al proveedor externo SSO, la resolución de identidad profesional, el catálogo de tipos de prueba y los relojes utilizados para reproducir los vencimientos y expiraciones.
+
+La integración se realiza dentro de una misma JVM mediante contratos Java compartidos y una dependencia Maven de alcance `test` desde servidor hacia cliente, conforme a D-0013.
+
+Se comprueba que las solicitudes generadas contienen los datos de la prescripción registrada y que aparecen en la lista de espera gestionada mediante CU15.
+
+##### Verificación gráfica
+
+Se ha implementado el lanzador:
+
+`DemostracionSeguimientoPeriodicoCu07`
+
+El lanzador se encuentra en el entorno de pruebas del servidor y permite ejecutar la aplicación Swing común utilizando los servicios reales de CU07.
+
+Se utilizan datos ficticios y repositorios en memoria.
+
+**Caso MAN-01 — Registro de una prescripción y generación automática de una solicitud.**
+
+| Comprobación | Resultado |
+|---|---|
+| Inicio de sesión como médico | Superado |
+| Coexistencia de las opciones CU06 y CU07 | Superado |
+| Acceso al formulario de seguimiento periódico | Superado |
+| Introducción de los datos de la prescripción | Superado |
+| Registro de la prescripción | Superado |
+| Presentación del identificador generado | Superado |
+| Limpieza del formulario | Superado |
+| Cierre de sesión médica | Superado |
+| Acceso como administrativo | Superado |
+| Visualización de la solicitud generada en CU15 | Superado |
+| Coincidencia del identificador de la solicitud con el plan | Superado |
+| Ausencia de duplicados al actualizar la lista | Superado |
+| Ausencia de CU07 en el área administrativa | Superado |
+| Cierre correcto de la aplicación | Superado |
+
+Durante la demostración se ha registrado una prescripción con los siguientes datos:
+
+| Campo | Valor |
+|---|---|
+| DNI del paciente | 12345678Z |
+| Código del tipo de prueba | ECO |
+| Médico solicitante | MED-101 |
+| Prioridad | ORDINARIO |
+| Fecha | 05/12/2026 |
+| Intervalo | 1 mes |
+| Número total de pruebas | 1 |
+| Identificador de la prescripción | 8124c0ec-cd14-4c95-95e4-bb8d1933d1f5 |
+| Identificador de la solicitud generada | SOL-SEG-8124c0ec-cd14-4c95-95e4-bb8d1933d1f5-1 |
+
+**Evidencia — Área inicial del médico y coexistencia de CU06 y CU07:**
+
+<img width="957" height="464" alt="Captura de pantalla 2026-12-05 184141" src="https://github.com/user-attachments/assets/1ad92294-d0c8-4496-855e-58f3cf3716ac" />
+
+**Evidencia — Confirmación de registro y limpieza del formulario:**
+
+<img width="959" height="503" alt="Captura de pantalla 2026-12-05 184222" src="https://github.com/user-attachments/assets/20984132-6780-4bbd-9d3f-2f55f376b5f3" />
+
+**Evidencia — Solicitud generada automáticamente y visualizada en CU15:**
+
+<img width="959" height="503" alt="Captura de pantalla 2026-12-05 184400" src="https://github.com/user-attachments/assets/cd7a7337-ec25-4984-af4a-e22ff6130939" />
+
+<img width="959" height="506" alt="Captura de pantalla 2026-12-05 184410" src="https://github.com/user-attachments/assets/90a08562-9540-498d-9155-d49a373c429e" />
+
+<img width="959" height="505" alt="Captura de pantalla 2026-12-05 190310" src="https://github.com/user-attachments/assets/ddfeaf94-54b8-4bb9-991e-795611d4c0f8" />
+
+
+El identificador de la solicitud aparece parcialmente truncado en la captura debido al ancho de la columna. La responsable comprobó expresamente su coincidencia completa con el identificador de la prescripción.
+
+Todas las comprobaciones manuales de MAN-01 han sido confirmadas por la responsable.
+
+El lanzador y las dependencias externas simuladas quedan fuera de los artefactos de producción.
+
+##### Correcciones realizadas tras la auditoría de pruebas
+
+Durante la revisión de las pruebas del servidor se reforzaron las comprobaciones correspondientes a la concurrencia, la recuperación ante fallos, la autorización y el ciclo de vida del programador periódico.
+
+En el cliente se identificaron y corrigieron los hallazgos H1 a H9:
+
+| Hallazgo | Corrección |
+|---|---|
+| H1 | Utilización de valores esperados independientes para comprobar los colores de los mensajes |
+| H2 | Comprobación defensiva del registro sin acceso autorizado mediante los listeners reales |
+| H3 | Refuerzo de la observación de posibles llamadas inesperadas al contrato |
+| H4 | Utilización de datos diferenciados para comprobar la independencia de operaciones y sesiones |
+| H5 | Propagación de los errores de los trabajadores al hilo de prueba |
+| H6 | Ampliación de las comprobaciones de navegación, roles y coexistencia con CU06 |
+| H7 | Verificación de las pasadas del programador periódico real |
+| H8 | Comprobación de la admisión inicial de la misma sesión antes de revocarla o provocar su expiración |
+| H9 | Refuerzo de la gestión del EDT, temporizadores, interrupciones y recursos de prueba |
+
+Las correcciones se han incorporado antes de la verificación definitiva.
+
+Estos hallazgos corresponden al refuerzo de las pruebas y sus mecanismos de observación, no necesariamente a defectos del código de producción.
+
+Se realizaron dos ejecuciones adicionales de 19 pruebas de concurrencia e integración, ambas satisfactorias.
+
+El detalle de las correcciones y sus limitaciones se encuentra registrado en los documentos de pruebas del servidor y del cliente.
+
+##### Cumplimiento de los criterios de calidad
+
+| Criterio | Objetivo | Resultado | Cumplimiento |
+|---|---|---|---|
+| Pruebas automatizadas asociadas a CU07 | 100 % | 223/223 | Sí |
+| Casos diseñados de la etapa cliente | 100 % | 48/48 | Sí |
+| Fallos | 0 | 0 | Sí |
+| Errores | 0 | 0 | Sí |
+| Pruebas omitidas | 0 | 0 | Sí |
+| Cobertura de líneas del servidor CU07 | > 80 % | 96,55 % | Sí |
+| Cobertura de ramas del servidor CU07 | ≥ 65 % | 93,85 % | Sí |
+| Cobertura de líneas del cliente CU07 | > 80 % | 95,58 % | Sí |
+| Cobertura de ramas del cliente CU07 | ≥ 65 % | 89,19 % | Sí |
+| Cobertura global de líneas del cliente | > 80 % | 95,16 % | Sí |
+| Cobertura global de ramas del cliente | ≥ 65 % | 84,00 % | Sí |
+| Cobertura global de líneas del servidor | > 80 % | 95,55 % | Sí |
+| Cobertura global de ramas del servidor | ≥ 65 % | 89,10 % | Sí |
+| Duplicación del servidor | < 3 % | 0,00 % | Sí |
+| Duplicación del cliente | < 3 % | 0,65 % | Sí |
+| Duplicación global ponderada | < 3 % | 0,40 % | Sí |
+| Verificación gráfica | Superada | MAN-01 superado | Sí |
+| Verificación global | BUILD SUCCESS | BUILD SUCCESS | Sí |
+| Integración continua | Superada | Superada | Sí |
+
+La evaluación de duplicación corresponde a la métrica local de PMD CPD descrita en el apartado 5.15.
+
+##### Trazabilidad de commits del cliente
+
+- `063c3eb`: diseño del cliente de seguimiento periódico.
+- `e122c0e`: implementación del modelo, vista y controlador.
+- `336a8e8`: incorporación de los cambios de develop.
+- `e10e9a6`: integración de autenticación, navegación y composición.
+- `07c5b12`: diseño de los casos de prueba del cliente.
+- `5090f9d`: implementación y verificación de pruebas del cliente e integración.
+- `ed23734`: incorporación de la demostración gráfica MAN-01.
+- `177a765`: documentación de resultados de pruebas y calidad.
+- `db4ddef`: actualización de la versión del cliente a 1.10.0-SNAPSHOT.
+- `996627c`: fusión del PR #103 en develop.
+
+##### Observaciones
+
+- Se ha implementado el cliente utilizando Java 21, Swing, MVC, SOLID e inyección de dependencias.
+- Se ha reutilizado la autenticación y navegación común de CU00.
+- Se ha restringido el acceso al formulario de CU07 al rol MEDICO.
+- Se mantiene la coexistencia con CU06 dentro del área médica.
+- Se utiliza SwingWorker para realizar las operaciones sin bloquear el EDT.
+- Se evita el envío simultáneo de varias operaciones de registro desde el mismo contexto de sesión.
+- Se comprueba el tratamiento de respuestas correspondientes a contextos o sesiones anteriores.
+- La lógica de negocio permanece en el servidor.
+- La confirmación del cliente acredita el registro de la prescripción, no la asignación efectiva de una cita.
+- Las solicitudes generadas se visualizan mediante CU15.
+- No existen dependencias circulares entre los módulos.
+- La dependencia del servidor hacia el cliente tiene alcance test.
+- Se han aplicado las técnicas Each-Use y Pairwise.
+- Se han utilizado componentes reales en las pruebas de integración.
+- Se ha utilizado Codex como herramienta de asistencia bajo supervisión humana.
+- El diseño de pruebas se documentó antes de implementar los tests.
+- Los diagramas se documentaron inicialmente mediante PlantUML, aplazando la actualización del modelo compartido de Visual Paradigm y de la Wiki hasta finalizar la implementación.
+
+##### Limitaciones
+
+La integración cliente-servidor se realiza dentro de la misma JVM, por lo que no acredita una comunicación de red entre procesos independientes.
+
+No se ha comprobado la conexión con el proveedor SSO hospitalario ni con la fuente real de identidad profesional.
+
+La persistencia permanente de las prescripciones y solicitudes queda fuera del alcance de la implementación actual.
+
+La interfaz permite introducir el código del tipo de prueba, puesto que no existe un contrato compartido de consulta del catálogo real para esta funcionalidad.
+
+Las pruebas concurrentes reproducen órdenes de ejecución controlados y utilizan ventanas de observación acotadas. No garantizan la cobertura de todos los entrelazados posibles.
+
+El contrato actual no dispone de una operación de reconciliación de prescripciones ante un resultado incierto. Por ello, el cliente informa del riesgo de generar otra prescripción si el médico decide repetir el envío.
+
+La medición de duplicación mediante PMD CPD no sustituye el análisis oficial previsto mediante SonarQube.
+
+##### Estado final
+
+El servidor y el cliente de CU07 se encuentran implementados, verificados e integrados en develop mediante las PR #101 y #103.
+
+Se han diseñado 106 casos de prueba entre ambas etapas, de los cuales 105 son automatizables y uno corresponde a la demostración gráfica MAN-01.
+
+Se han superado 223 ejecuciones JUnit específicas de CU07.
+
+La verificación global ha finalizado con 1866 pruebas superadas, sin fallos, errores ni omisiones.
+
+La cobertura de líneas y ramas y la duplicación de código cumplen los objetivos de calidad establecidos.
+
+La demostración gráfica MAN-01 ha sido superada y confirmada expresamente por la responsable.
+
+La integración continua de ambas Pull Requests y la regresión posterior a su fusión han finalizado satisfactoriamente.
+
+Quedan pendientes la actualización definitiva del modelo compartido de Visual Paradigm, el registro del esfuerzo real y la finalización de los criterios documentales de cierre correspondientes.
+
+### 7.7. CU08 — Consultar estado de solicitudes y agendas disponibles
+
+#### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Fecha de verificación | 06/12/2026 |
+| Requisito y actor | RF08 · Médico |
+| Fase | Construcción |
+| Iteración | 4 |
+| Release objetivo | v0.4.0 |
+| Rama del servidor | `feature/CU08-servidor` |
+| Rama del cliente | `feature/CU08-cliente` |
+| Versión del servidor | 1.6.0-SNAPSHOT |
+| Versión del cliente | 1.12.0-SNAPSHOT |
+| Versión de contratos | 0.6.0-SNAPSHOT |
+| Commit del servidor | `1e2601e` |
+| Commit del cliente | `84333dc` |
+| Commit de fusión del servidor | `0a2dde0` |
+| Commit de fusión del cliente | `c3d5adc` |
+| Fecha de integración del servidor | 06/12/2026, 22:46:41 |
+| Fecha de integración del cliente | 06/12/2026, 22:46:59 |
+| Responsable de ambas fusiones | Ana-NH |
+| Integración continua | Superada en ambos módulos |
+| Esfuerzo real aproximado del servidor | 1 h |
+| Esfuerzo real aproximado del cliente | 2 h |
+| Esfuerzo real total aproximado | 3 h |
+| Coste real total estimado | 75 € |
+| Estado | Implementado, verificado e integrado en develop |
+
+- [Issue principal #15](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/15).
+- [Issue del servidor #116](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/116).
+- [Issue del cliente #117](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/117).
+- [PR del servidor #120](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/120).
+- [PR del cliente #121](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/121).
+
+#### Objetivo
+
+Verificar que el médico autenticado puede consultar el estado
+de sus propias solicitudes de pruebas diagnósticas y los
+huecos disponibles de su agenda autorizada para una fecha
+determinada.
+
+Las operaciones son de solo lectura y reutilizan los servicios
+y repositorios existentes, manteniendo las comprobaciones de
+autorización y la lógica de negocio en el servidor.
+
+#### Diseño y técnicas de prueba
+
+Se han utilizado clases de equivalencia, análisis de valores
+límite, conjetura de errores, Each-Use y Pairwise.
+
+Las pruebas verifican sesiones válidas e inválidas, perfiles
+autorizados y no autorizados, fechas válidas e incorrectas,
+resultados vacíos, errores de consulta y cambios de sesión.
+
+Se han utilizado implementaciones reales de los servicios,
+simulando exclusivamente las dependencias externas necesarias.
+
+#### Resultados de las pruebas del servidor
+
+| Tipo de prueba | Ejecutadas | Superadas | Fallos | Errores |
+|---|---:|---:|---:|---:|
+| Servicio | 30 | 30 | 0 | 0 |
+| Adaptador | 45 | 45 | 0 | 0 |
+| Integración | 11 | 11 | 0 | 0 |
+| **Total** | **86** | **86** | **0** | **0** |
+
+#### Cobertura específica del servidor
+
+| Clase | Líneas | Ramas |
+|---|---:|---:|
+| ServicioConsultaSolicitudesAgendas | 100 % | 100 % |
+| ConsultaSolicitudesAgendasAdaptador | 100 % | 100 % |
+
+#### Resultados de las pruebas del cliente
+
+| Componente | Ejecutadas | Superadas | Fallos | Errores |
+|---|---:|---:|---:|---:|
+| Modelo | 33 | 33 | 0 | 0 |
+| Vista | 23 | 23 | 0 | 0 |
+| Controlador | 109 | 109 | 0 | 0 |
+| Autenticación | 7 | 7 | 0 | 0 |
+| Navegación | 12 | 12 | 0 | 0 |
+| Integración cliente-servidor | 17 | 17 | 0 | 0 |
+| **Total** | **201** | **201** | **0** | **0** |
+
+#### Cobertura específica del cliente
+
+| Clase | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
+|---|---:|---:|---:|---:|
+| EstadoConsultaSolicitudesAgendas | 70/70 | 100 % | 10/10 | 100 % |
+| VistaConsultaSolicitudesAgendas | 100/100 | 100 % | 8/8 | 100 % |
+| ControladorConsultaSolicitudesAgendas | 105/111 | 94,59 % | 33/44 | 75,00 % |
+| **Total MVC** | **275/281** | **97,86 %** | **51/62** | **82,26 %** |
+
+Las cifras corresponden a las tres clases principales del MVC,
+sin incluir las clases anidadas ni las clases compartidas
+con otros casos de uso.
+
+#### Resumen de pruebas específicas
+
+| Ámbito | Ejecutadas | Superadas |
+|---|---:|---:|
+| Servidor | 86 | 86 |
+| Cliente | 184 | 184 |
+| Integración cliente-servidor | 17 | 17 |
+| **Total CU08** | **287** | **287** |
+
+Todas las pruebas específicas han sido superadas,
+sin fallos, errores ni omisiones.
+
+#### Pruebas de integración
+
+Se ha verificado la integración con los mecanismos de
+autenticación de CU00 y con los servicios de CU06, CU07,
+CU10, CU13 y CU14.
+
+Las pruebas comprueban la titularidad de las solicitudes,
+la disponibilidad de los huecos, el aislamiento entre médicos,
+la revocación de sesiones y el carácter de solo lectura
+de las operaciones.
+
+#### Demostración gráfica
+
+| Caso | Descripción | Resultado |
+|---|---|---|
+| MAN01 | Consulta de solicitudes del médico autenticado | Superado |
+| MAN02 | Consulta de huecos disponibles de su agenda | Superado |
+| MAN03 | Consulta de una fecha sin huecos disponibles | Superado |
+| MAN04 | Introducción de una fecha incorrecta | Superado |
+| MAN05 | Limpieza de resultados al salir y volver a entrar | Superado |
+| MAN06 | Aislamiento de solicitudes y agenda de otro médico | Superado |
+| MAN07 | Comprobación de acceso con perfil administrativo | Superado |
+| MAN08 | Comprobación de acceso con perfil paciente | Superado |
+
+Los ocho recorridos se han realizado utilizando la aplicación
+gráfica y los servicios reales del servidor con datos sintéticos.
+
+#### Evidencias gráficas
+
+**Consulta de solicitudes:**
+
+![MAN01 — Solicitudes](https://raw.githubusercontent.com/Ana-NH/ISO26-ISO2-3C1.03/84333dc/docs/pruebas/evidencias/CU08-cliente/CU08-MAN01-solicitudes.png)
+
+**Consulta de agenda disponible:**
+
+![MAN02 — Agenda disponible](https://raw.githubusercontent.com/Ana-NH/ISO26-ISO2-3C1.03/84333dc/docs/pruebas/evidencias/CU08-cliente/CU08-MAN02-agenda.png)
+
+**Validación de fechas:**
+
+![MAN04 — Fecha incorrecta](https://raw.githubusercontent.com/Ana-NH/ISO26-ISO2-3C1.03/84333dc/docs/pruebas/evidencias/CU08-cliente/CU08-MAN04-fecha-incorrecta.png)
+
+El conjunto completo de las diez capturas se encuentra en:
+
+[Evidencias gráficas del CU08](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/tree/84333dc/docs/pruebas/evidencias/CU08-cliente).
+
+#### Documentación del diseño y las pruebas
+
+- [Diagrama de diseño del servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/1e2601e/docs/diagramas/CU08-diseno-servidor.puml).
+- [Diagramas de secuencia del servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/1e2601e/docs/diagramas/CU08-secuencias-servidor.puml).
+- [Diagrama de diseño del cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/84333dc/docs/diagramas/CU08-diseno-cliente.puml).
+- [Diagramas de secuencia del cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/84333dc/docs/diagramas/CU08-secuencias-cliente.puml).
+- [Documento de casos de prueba del servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/1e2601e/docs/pruebas/CU08-casos-prueba.md).
+- [Documento de casos de prueba del cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/84333dc/docs/pruebas/CU08-casos-prueba-cliente.md).
+
+#### Observaciones y estado
+
+Se han superado las 287 pruebas específicas asociadas
+al CU08 y las 2611 pruebas globales del sistema, sin fallos,
+errores ni pruebas omitidas.
+
+Las coberturas globales y específicas superan los objetivos
+establecidos en el Plan de Gestión de la Calidad.
+
+Durante el desarrollo se han corregido incidencias relacionadas
+con la actualización de componentes Swing, el lanzamiento
+de consultas asíncronas y la ejecución de las pruebas.
+
+El servidor y el cliente se han integrado en develop el
+06/12/2026 mediante las PR #120 y #121, respectivamente.
+Ambas fusiones han sido realizadas por Ana-NH y las
+comprobaciones de integración continua han sido superadas.
+
+El esfuerzo real aproximado ha sido de 1 hora para el
+servidor y 2 horas para el cliente, con un total de 3 horas
+y un coste estimado de 75 €. Estos datos se encuentran
+registrados en la página [[Planificación]].
+
+La persistencia y los proveedores utilizados en las pruebas
+corresponden a un entorno simulado con datos sintéticos.
+Queda pendiente la acreditación de una fuente real de
+identidad profesional.
+
+También quedan pendientes el análisis oficial de SonarQube,
+la actualización del modelo general de Visual Paradigm,
+la confirmación de la revisión humana independiente y
+la coordinación definitiva del versionado con el equipo.
+
+Los resultados de cobertura y pruebas corresponden a las
+verificaciones realizadas en las ramas de trabajo antes
+de su integración en develop.
+
+### 7.8. CU09 — Crear y consultar informes e imágenes médicas
+
+#### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Fecha de verificación | 06/12/2026 |
+| Requisito y actor | RF09 · Médico |
+| Fase, iteración y release objetivo | Construcción · iteración 4 replanificada · v0.4.0 |
+| Rama y base | `feature/CU09-servidor` · `1b48cfa` |
+| Versiones Maven | Servidor `1.6.0-SNAPSHOT` · contratos `0.6.0-SNAPSHOT` · cliente `1.11.0-SNAPSHOT` · padre `0.1.0-SNAPSHOT` |
+
+[Issue original #16](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/16) · [Issue servidor #112](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/112) · [PR #113](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/113) · [Diseño `2754ca2`](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/2754ca26dc7988f224058f0cfe06b4c85771823c) · [Implementación `a958783`](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/a95878318e9ca8832259504cd3939cc5d151185a) · [CI #111](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47642127488)
+
+#### Diseño y técnicas de prueba
+
+El catálogo contiene 51 casos dirigidos inicialmente diseñados. Surefire registró 94 invocaciones dirigidas y 20 filas Pairwise, para **114 ejecuciones superadas** con cero fallos, errores y omisiones. Las particiones de equivalencia separan identidades, permisos, entradas y estados válidos e inválidos. Los valores límite ejercitan texto, dimensiones, bytes, cuotas y plazos. Each-Use verifica cada nivel y Pairwise las combinaciones de dos factores. La concurrencia usa barreras deterministas. La inyección de fallos comprueba que las escrituras rechazadas conservan el estado. La integración usa los servicios reales del montaje sintético y la regresión ejecuta el reactor completo.
+
+#### Trazabilidad
+
+| Evidencia | Casos o familias del catálogo |
+|---|---|
+| Autenticación, autorización, identidad profesional canónica y listado de pruebas accesibles | A01–A06, B01–B04, PW-A |
+| Aislamiento de datos clínicos y acceso por identificadores ajenos | A05–A06, G02, J01, K03 |
+| Creación y consulta de informes, normalización, reintentos y disponibilidad derivada | C01–C04, D01–D02, E01–E02, K01, PW-R |
+| Incorporación y recuperación DICOM, procedencia, estructura y píxeles | F01–F02, G01–G03, H01–H05, J01–J02, O02, PW-D |
+| Límites, duplicados, consistencia y fallos de proveedor o persistencia | I01–I05, K01–K03, L01–L03, M01–M04 |
+| Expiración, revocación y sustitución de identidad antes de publicar | N01–N02 |
+| Integración CU00–CU06–CU10–CU09 y regresión | O01–O02, P01–P02 y reactor completo |
+
+#### Each-Use y Pairwise
+
+Each-Use cubrió **83/83 niveles (100 %)**. Los pares factibles se comprobaron sobre las filas superadas.
+
+| Matriz | Exhaustivas | Filas ejecutadas | Pares cubiertos |
+|---|---:|---:|---:|
+| PW-A | 24 | 12 | 26/26 |
+| PW-R | 8 | 4 | 12/12 |
+| PW-D | 8 | 4 | 12/12 |
+| **Total** | **40** | **20** | **50/50** |
+
+Cobertura Pairwise del 100 %. JaCoCo específico del servidor CU09 registró 390/423 líneas (92,20 %) y 215/262 ramas (82,06 %). Las cifras del reactor, CPD y las evidencias globales quedan en el [apartado 5.18](#518-evidencias-globales-del-06122026--cu09-servidor).
+
+#### Auditoría y diagramas
+
+Se endureció la validación de la longitud de metainformación Part 10 y se añadieron dos regresiones DICOM para los límites declarados incoherentes, además de la prueba de desempate por identificador con fechas iguales. El reactor final en el repositorio original pasó después del versionado, sin advertencias de compilación. `git diff --check` terminó correctamente durante la auditoría. Los ocho diagramas se elaboraron, validaron y renderizaron con PlantUML 1.2025.10.
+
+[Especificación de diseño](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a95878318e9ca8832259504cd3939cc5d151185a/docs/diagramas/CU09-diseno-servidor.md) · [Diagramas PlantUML](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a95878318e9ca8832259504cd3939cc5d151185a/docs/diagramas/CU09-diseno-servidor.puml) · [Catálogo de pruebas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a95878318e9ca8832259504cd3939cc5d151185a/docs/pruebas/CU09-casos-prueba.md)
+
+#### Observaciones y estado
+
+El servidor usa datos sintéticos, repositorios en memoria y un proveedor sintético sin conexión con hospitales reales. El perfil DICOM admitido se limita al subconjunto descrito en el diseño. La PR está publicada y la CI superada. El cliente CU09 y la publicación de la release v0.4.0 siguen pendientes.
+
+Quedan pendientes la ratificación de la política de autorización, la acreditación de una fuente profesional canónica real, la política para bajas e históricos y la ratificación del perfil y los límites DICOM. También quedan pendientes la aceptación de `dcm4che-core:5.34.3` y la ratificación de su licencia, la comprobación mediante SonarQube, la actualización de Visual Paradigm, el registro del esfuerzo real, la auditoría humana independiente, la aprobación y fusión de la PR y el desarrollo del cliente Swing de CU09.
+
+### 7.9. CU10 — Registrar la realización de la prueba e incidencias
+
+#### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Fecha | 05/12/2026 |
+| Requisito funcional | RF10 |
+| Actor | Médico |
+| Módulo | Servidor |
+| Versión del servidor | 1.5.0-SNAPSHOT |
+| Versión de contratos | 0.5.0-SNAPSHOT |
+| Release objetivo | v0.4.0 |
+| Fase | Construcción |
+| Iteración | 4 |
+| Tipo de actuación | Implementación de nueva funcionalidad |
+| Rama | `feature/CU10-servidor` |
+| Inicio real | 05/12/2026, 20:14:38 (Europe/Madrid) |
+| Decisiones arquitectónicas | D-002, D-004, D-005, D-008, D-0012, D-0013; D-0014 como propuesta |
+| Issue original | [#17](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/17) |
+| Issue de implementación | [#107](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/107) |
+| Pull Request | [#108](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/108) |
+
+#### Objetivo
+
+Verificar que el médico autenticado puede consultar las citas asignadas a su agenda y registrar una única realización por cita, con incidencias opcionales, manteniendo la coherencia entre cita, solicitud, hueco y prueba realizada. Comprobar autorización, selección observada, catálogo, restricciones temporales, restauración ante fallos y concurrencia.
+
+#### Diseño de pruebas
+
+- [CU10-diseno-servidor.puml](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/3713ec3ffce9651068bdbf08ebffc8447ae59ed2/docs/diagramas/CU10-diseno-servidor.puml).
+- [CU10-casos-prueba.md](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/3713ec3ffce9651068bdbf08ebffc8447ae59ed2/docs/pruebas/CU10-casos-prueba.md).
+
+Se han aplicado clases de equivalencia, análisis de valores límite, Each-Use, Pairwise, transiciones de estado, inyección de fallos, concurrencia, integración y regresión. Se han validado y renderizado cinco diagramas PlantUML.
+
+#### Trazabilidad y resultados de Surefire
+
+| Clase de pruebas | Nuevas ejecuciones | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|
+| GestionRealizacionPruebasAdaptadorTest | 41 | 0 | 0 | 0 |
+| ServicioRealizacionPruebasTest | 80 | 0 | 0 | 0 |
+| RepositorioPruebasRealizadasTest | 3 | 0 | 0 | 0 |
+| CompatibilidadPruebaRealizadaCu10Test | 2 | 0 | 0 | 0 |
+| RestauracionRealizacionPruebasTest | 6 | 0 | 0 | 0 |
+| ConcurrenciaRealizacionPruebasTest | 6 | 0 | 0 | 0 |
+| RealizacionPruebasCu10IntegracionTest | 3 | 0 | 0 | 0 |
+| **Total** | **141** | **0** | **0** | **0** |
+
+<img width="1073" height="137" alt="image" src="https://github.com/user-attachments/assets/f2d40b06-431b-4f2f-a5da-2aed453ccca6" />
+
+
+La trazabilidad detallada RF10–caso de prueba–JUnit se encuentra en el documento de pruebas del servidor. Las tres ejecuciones de integración están incluidas en las 141 nuevas pruebas y estas en las 2007 ejecuciones globales del apartado 5.14.
+
+#### Each-Use y Pairwise
+
+| Matriz | Combinaciones exhaustivas | Filas ejecutadas | Pares cubiertos | Cobertura |
+|---|---:|---:|---:|---:|
+| Registro de realización | 36 | 9 | 37/37 | 100 % |
+
+Factores: estado de la cita, instante de registro, incidencias y estado activo/inactivo del paciente. Los niveles Each-Use se ejercitan mediante los casos diseñados. La cobertura de pares es independiente de JaCoCo.
+
+#### Resultados de JaCoCo
+
+| Clase | Líneas cubiertas | Ramas cubiertas |
+|---|---:|---:|
+| ServicioRealizacionPruebas | 80/82 | 84/88 |
+| GestionRealizacionPruebasAdaptador | 27/27 | 6/6 |
+| RepositorioPruebasRealizadas | 19/20 | 8/10 |
+| ConRealizacionPruebas | 6/6 | No aplica |
+| **Total de cuatro clases medidas** | **132/135 (97,78 %)** | **98/104 (94,23 %)** |
+<img width="1452" height="458" alt="image" src="https://github.com/user-attachments/assets/959c28d3-d36a-4d37-880a-029aae6ead69" />
+<img width="1500" height="246" alt="image" src="https://github.com/user-attachments/assets/6b742912-7115-43b5-b00d-5100b718240b" />
+<img width="1113" height="282" alt="image" src="https://github.com/user-attachments/assets/dfffa852-6234-4a1c-9cea-56691870429e" />
+<img width="1451" height="106" alt="image" src="https://github.com/user-attachments/assets/d8c65788-2ca6-4807-a3c5-07cdaca74d4b" />
+
+
+
+#### Consistencia, concurrencia e integración
+
+| Escenario | Resultado |
+|---|---|
+| Consulta de citas propias y autorización por sesión e identidad profesional | Superado |
+| Registro único, selección observada y catálogo validado | Superado |
+| Transición de cita y solicitud a REALIZADA; conservación del hueco OCUPADO | Superado |
+| Restauración ante fallos parciales recuperables | 6/6 |
+| Concurrencia | 6/6 |
+| Integración entre servicios reales | 3/3 |
+
+Se reutilizan repositorios compartidos y la coordinación en el orden agendas → solicitudes → citas → realizaciones. Se conserva el modelo histórico de `PruebaRealizada` y se prepara la lectura compartida para otros casos de uso.
+
+#### Cumplimiento de los criterios de calidad
+
+| Criterio | Objetivo | Resultado | Cumplimiento |
+|---|---:|---:|---|
+| Pruebas nuevas superadas | 100 % | 141/141 | Sí |
+| Fallos, errores y omitidas | 0 | 0 | Sí |
+| Líneas | 75 % | 97,78 % | Sí |
+| Ramas | 65 % | 94,23 % | Sí |
+| Objetivo adicional de líneas | > 80 % | 97,78 % | Sí |
+| Duplicación servidor | < 3 % | 0,00 % | Sí |
+| Integración continua | Correcta | SUCCESS (#104) | Sí |
+| Revisión humana independiente | Realizada | Sin aprobación formal acreditada | Pendiente de acreditar |
+
+#### Defectos detectados y corregidos
+
+Durante la revisión se corrigieron el tratamiento de horas locales ambiguas o inexistentes, el manejo de respuestas nulas y excepciones de los proveedores, y se precisaron las restricciones del catálogo dentro de la sección crítica, las excepciones públicas y la representación de la restauración. Se verificaron mediante las pruebas específicas y la regresión.
+
+#### Trazabilidad de commits
+
+- `8482003`: diseño del servidor.
+- `e002ee9`: implementación.
+- `8a756e2`: diseño de pruebas.
+- `6cb7ac6`: implementación de pruebas.
+- `2c0da93`: versionado.
+- `3713ec3`: documentación final publicada.
+- `3e0871d`: integración mediante PR #108.
+
+#### Observaciones y estado
+
+He utilizado Codex como asistencia para inspección, propuesta de alternativas, implementación, pruebas y documentación. El servidor está integrado en `develop` desde el 05/12/2026, con CI satisfactoria. No consta aprobación formal independiente en la revisión consultada.
+
+La fecha de realización corresponde al momento de registro en servidor. Se rechazan horas locales programadas ambiguas o inexistentes. La selección observada no distingue una reprogramación seguida de retorno a los mismos valores. La persistencia es en memoria; los proveedores reales de identidad y catálogo y la coordinación definitiva con CU03, CU08 y CU09 siguen pendientes. D-0014 continúa siendo una propuesta pendiente de ratificación. La actualización del modelo general de Visual Paradigm y el esfuerzo real quedan pendientes de acreditación.
+
+#### Implementación y verificación del cliente — 06/12/2026
+
+##### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Requisito | RF10 |
+| Actor | Médico |
+| Fase / iteración | Construcción / 4 |
+| Release objetivo | v0.4.0 |
+| Versión cliente | 1.11.0-SNAPSHOT |
+| Versión servidor | 1.5.0-SNAPSHOT |
+| Versión contratos | 0.5.0-SNAPSHOT |
+| Rama | `feature/CU10-cliente` |
+| Inicio real | 05/12/2026, 22:55:54 (Europe/Madrid) |
+| Issue | [#109](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/109) |
+| PR | [#110](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/110) |
+| Commit publicado | `feb3451` |
+| Decisiones | D-0012, D-0013; D-0014 como propuesta |
+
+##### Objetivo y diseño de pruebas
+
+Verificar el acceso desde el área médica, la consulta por fecha, selección de citas propias, registro con y sin incidencias, confirmación previa, actualización del listado, manejo de errores y limpieza de datos al salir o cerrar sesión. Se comprueba la delegación al servicio real mediante contratos compartidos, la ejecución fuera del EDT y el descarte de respuestas obsoletas.
+
+- [CU10-diseno-cliente.puml](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/feb3451250537be31336c090c75d58a0e15b43f2/docs/diagramas/CU10-diseno-cliente.puml).
+- [CU10-casos-prueba-cliente.md](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/feb3451250537be31336c090c75d58a0e15b43f2/docs/pruebas/CU10-casos-prueba-cliente.md).
+
+El diseño contiene 63 casos automatizados previstos y cinco recorridos manuales. Se validaron y renderizaron seis diagramas PlantUML. Se aplicaron clases de equivalencia, valores límite, Each-Use, Pairwise, transiciones de estado, asincronía, concurrencia, integración y regresión.
+
+##### Trazabilidad y resultados de Surefire
+
+| Clase de pruebas | Módulo | Nuevas ejecuciones superadas | Casos del diseño |
+|---|---|---:|---|
+| AplicacionClienteRealizacionPruebasTest | Cliente | 5 | CP-A-02, CP-A-07 a CP-A-09 |
+| AutenticacionRealizacionPruebasTest | Cliente | 8 | CP-A-01, CP-A-03, CP-A-05, CP-A-06 |
+| ConcurrenciaRealizacionPruebasClienteTest | Cliente | 24 | CP-X-01 a CP-X-07, CP-X-09 |
+| ControladorRealizacionPruebasTest | Cliente | 75 | CP-A-04, CP-C-01 a CP-C-07, CP-S-02 a CP-S-05, CP-R-01 a CP-R-08, CP-F-01 a CP-F-04, CP-X-08, PW-C y PW-R |
+| EstadoRealizacionPruebasTest | Cliente | 2 | CP-C-07, CP-S-01, CP-S-02 |
+| NavegadorRealizacionPruebasTest | Cliente | 1 | CP-A-07, CP-A-08 |
+| VistaRealizacionPruebasTest | Cliente | 3 | CP-S-01, CP-S-05, CP-S-06 |
+| RealizacionPruebasClienteCu10IntegracionTest | Servidor | 5 | CP-INT-01 a CP-INT-04 |
+| **Total** | | **123** | |
+<img width="1146" height="152" alt="image" src="https://github.com/user-attachments/assets/db630973-ea0b-41fb-9ff0-f1925d1a5fa6" />
+<img width="1138" height="52" alt="image" src="https://github.com/user-attachments/assets/0866014e-55cb-4072-a56c-d9a668b0baf8" />
+
+
+Cero fallos, errores y omisiones. Las 118 ejecuciones del módulo cliente y las cinco de integración están incluidas en las 2130 pruebas globales del apartado 5.17. CP-REG-01 se acredita mediante la ejecución del reactor completo.
+
+##### Each-Use y Pairwise
+
+| Matriz | Combinaciones factibles | Filas ejecutadas | Pares cubiertos | Cobertura |
+|---|---:|---:|---:|---:|
+| PW-C — Consulta | 12 | 6 | 16/16 | 100 % |
+| PW-R — Registro | 18 | 9 | 21/21 | 100 % |
+| **Total** | **30** | **15** | **37/37** | **100 %** |
+
+Se han ejercitado los niveles de los 12 factores Each-Use. La comprobación de JUnit reconstruye los pares de las filas ejecutadas y verifica la cobertura de las matrices, independiente de JaCoCo.
+
+##### Resultados de JaCoCo
+
+| Clase | Líneas cubiertas | Ramas cubiertas |
+|---|---:|---:|
+| VistaRealizacionPruebas | 120/131 (91,60 %) | 22/26 (84,62 %) |
+| EstadoRealizacionPruebas | 52/52 (100 %) | 16/16 (100 %) |
+| ControladorRealizacionPruebas | 190/197 (96,45 %) | 111/132 (84,09 %) |
+| **Total clases propias CU10 cliente** | **362/380 (95,26 %)** | **149/174 (85,63 %)** |
+
+Los contadores incluyen clases internas. Los componentes comunes se contabilizan por separado (clases principales):
+
+| Componente | Líneas cubiertas | Ramas cubiertas |
+|---|---:|---:|
+| AplicacionCliente | 172/188 | 32/40 |
+| ControladorAutenticacion | 141/153 | 91/104 |
+| NavegadorAplicacion | 351/371 | 117/156 |
+
+Las ramas no cubiertas incluyen aspectos del diálogo nativo en headless, interrupción o cancelación de SwingWorker, llamadas al ciclo de vida fuera del EDT y determinadas comprobaciones defensivas.
+
+##### Concurrencia e integración cliente-servidor
+
+Se superaron los nueve escenarios de concurrencia diseñados, incluyendo doble envío, reentrada modal, salida y vuelta con registro pendiente y descarte de respuestas tardías. CP-X-04 acredita el descarte de la respuesta en el controlador tras invalidar el contexto; la revocación y el retorno al login se verificaron en pruebas separadas.
+
+Los cuatro recorridos CP-INT-01 a CP-INT-04 se superaron en cinco ejecuciones. Se comprobaron consultas de citas propias, registros con y sin incidencias, selección obsoleta y revocación. CP-INT-01 utiliza `AplicacionCliente` y `ConRealizacionPruebas`; los restantes montajes emplean los servicios, sesiones y repositorios reales para inspeccionar los almacenes compartidos.
+
+##### Cumplimiento de los criterios de calidad
+
+| Criterio | Objetivo | Resultado | Cumplimiento |
+|---|---:|---:|---|
+| Pruebas automáticas nuevas | 100 % | 123/123 | Sí |
+| Fallos, errores y omitidas | 0 | 0 | Sí |
+| Líneas cliente CU10 | 75 % | 95,26 % | Sí |
+| Ramas cliente CU10 | 65 % | 85,63 % | Sí |
+| Objetivo adicional de líneas | > 80 % | 95,26 % | Sí |
+| Duplicación global cliente | < 3 % | 0,59 % | Sí |
+| Integración continua | Correcta | SUCCESS (#106) | Sí |
+| Verificación manual | Realizada | 5/5 | Sí |
+| Revisión humana independiente | Realizada | Pendiente | Pendiente |
+
+##### Verificación gráfica
+
+Se ha incorporado el lanzador [DemoRealizacionPruebasCu10.java](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/feb3451250537be31336c090c75d58a0e15b43f2/servidor/src/test/java/es/uclm/esi/iso2/integracion/cu10/DemoRealizacionPruebasCu10.java), en las fuentes de prueba del servidor. Emplea servicios, sesiones y repositorios reales con SSO, identidad profesional y catálogo sintéticos, y reloj clínico controlado. Conserva el diálogo Swing nativo y la ejecución habitual mediante SwingWorker.
+
+| Caso | Comprobación | Resultado |
+|---|---|---|
+| MAN-01 | Acceso médico, consulta de citas propias y presentación | Superado |
+| MAN-02 | Cancelación, confirmación y registro con incidencias | Superado |
+| MAN-03 | Registro sin incidencias y refresco | Superado |
+| MAN-04 | Fecha inválida, selección obsoleta y recuperación | Superado |
+| MAN-05 | Salida, limpieza de datos, cierre de sesión y restricción por rol | Superado |
+
+Los cinco recorridos han sido confirmados por la responsable. Las instrucciones y datos sintéticos se recogen en el documento de pruebas. 
+**Evidecia grafica - Aceeso desde el área de médico
+<img width="766" height="907" alt="image" src="https://github.com/user-attachments/assets/7ffa0f61-773d-4cb0-9602-9ccfd36e25f9" />
+
+**Evidencia gráfica — Consulta de citas asignadas:**
+<img width="765" height="827" alt="image" src="https://github.com/user-attachments/assets/af5e010a-3cff-4062-ae9b-73674ba32547" />
+**Evidencia gráfica — Diálogo de confirmación:**
+<img width="753" height="860" alt="image" src="https://github.com/user-attachments/assets/28a55ed5-8ed5-4171-b94f-e00f135059a4" />
+
+**Evidencia gráfica — Registro con incidencias:**
+<img width="763" height="865" alt="image" src="https://github.com/user-attachments/assets/e59dca9b-6b79-4527-919e-0f30a0c93769" />
+
+**Evidencia gráfica — Registro sin incidencias:**
+<img width="765" height="846" alt="image" src="https://github.com/user-attachments/assets/3b32d27a-06a6-4de8-aa26-7ae5b7077e73" />
+
+**Evidencia gráfica — Validación de fecha incorrecta:**
+<img width="606" height="837" alt="image" src="https://github.com/user-attachments/assets/1e4ee97d-4722-4149-ad73-e1b07d17084a" />
+
+
+**Evidencia gráfica — Rechazo de selección obsoleta:**
+Hacemos por la terminal la operación y al intentarla hacer de nuevo en la interfaz lo rechaza
+<img width="638" height="135" alt="image" src="https://github.com/user-attachments/assets/bc5c29ac-217d-4394-b7ec-9c78002a9d35" />
+
+<img width="592" height="801" alt="image" src="https://github.com/user-attachments/assets/4c03404c-9c6d-4311-bb2b-b137afa2dbf0" />
+
+**Evidencia gráfica — Limpieza del formulario:**
+Si no guardo algo, al salir se limpia
+<img width="613" height="872" alt="image" src="https://github.com/user-attachments/assets/1aee84ef-d26d-445d-87dc-249456903381" />
+<img width="615" height="867" alt="image" src="https://github.com/user-attachments/assets/1ebb8e65-4b96-4d90-abb5-472420aa015a" />
+
+
+**Evidencia gráfica — Cierre de sesión:**
+<img width="467" height="577" alt="image" src="https://github.com/user-attachments/assets/e944f98c-0a97-430d-b49b-e3ff3bf18230" />
+
+
+
+
+
+
+##### Defectos detectados y corregidos
+
+Se corrigieron cinco hallazgos de la auditoría: bloqueo del estado CONFIRMANDO ante fallo del diálogo, aceptación de citas incoherentes, interpretación HTML en componentes Swing, clasificación incorrecta de fallos de lanzamiento de workers y tratamiento incorrecto de excepciones al vincular el contrato. Se incorporaron pruebas de regresión para estos escenarios.
+
+Se autorizaron dos puntos de inyección mínimos: `Predicate<CitaRealizacionDto>` para la confirmación y `Consumer<SwingWorker<?, ?>>` para el lanzamiento. Los constructores originales conservan el comportamiento de producción. Se actualizaron y validaron los diagramas. Durante las pruebas se corrigió además una espera del test de login dependiente de una etiqueta cambiante. La compilación incremental del lanzador presentó una incidencia de resolución de tipos, resuelta mediante recompilación limpia. No se confirmó un defecto funcional adicional de producción.
+
+##### Trazabilidad de commits
+
+- `7b6bd8a`: diseño MVC.
+- `f84130b`: implementación auditada.
+- `8158544`: diseño de pruebas.
+- `b85b3bb`: pruebas y mejoras de testabilidad.
+- `d4527e9`: demostración gráfica.
+- `feb3451`: estado final publicado, con versionado y documentación.
+
+##### Observaciones y estado
+
+He utilizado Codex como asistencia durante el análisis, diseño, implementación, pruebas y documentación. El cliente está implementado, versionado y verificado localmente. El PR #110 está abierto para revisión, con CI satisfactoria. No se considera cerrada la integración del cliente hasta su fusión y aceptación.
+
+La integración se realiza en una misma JVM, con persistencia en memoria. Sigue pendiente conectar los proveedores reales de identidad profesional y catálogo. El contrato agrupa motivos de rechazo y no establece un plazo máximo de espera; una operación que no finaliza puede mantener bloqueado el registro. Una consulta posterior no acredita por sí sola el resultado de un registro incierto. Quedan pendientes de acreditación la revisión independiente, la actualización del modelo general de Visual Paradigm y el esfuerzo real.
+
+### 7.10. CU12 — Gestión de pacientes
+
+#### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Fecha | 01/12/2026 |
+| Requisito funcional | RF12 |
+| Módulo | Servidor |
+| Versión durante las pruebas | 1.0.0-SNAPSHOT |
+| Release objetivo | v0.1.0 |
+| Fase | Elaboración |
+| Iteración | 1 |
+| Tipo de actuación | Refactorización |
+| Rama | `bugfix/CU12-refactor-servicio` |
+| Decisión arquitectónica | D-0012 |
+| Clases bajo prueba | `GestionPacientesAdministrativoImpl`, `Paciente` y `RepositorioPacientes` |
+| Clases de pruebas | `GestionPacientesAdministrativoTest`, `PacienteTest` y `RepositorioPacientesTest` |
+| Dependencia externa simulada | Ninguna |
+| Commit de diseño | `d1745bd` |
+| Commit de implementación | `f24484f` |
+| Commit de diseño de pruebas | `b280b0c` |
+| Commit de implementación de pruebas | `d88be41` |
+| Issue | [#63](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/63) |
+| Pull Request | [#65](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/65) |
+
+#### Objetivo
+
+Verificar el funcionamiento del servicio real de gestión de pacientes, comprobando las operaciones de alta, modificación, baja lógica y consulta por DNI.
+
+Se pretende garantizar el cumplimiento del contrato original del CU12, la validación de los datos obligatorios, la conservación de la información ante operaciones incorrectas y la ausencia de regresiones tras la refactorización.
+
+#### Diseño de pruebas
+
+El diseño del servidor se encuentra en:
+
+`docs/diagramas/CU12-diseno-servidor.puml`
+
+El diseño de pruebas y su trazabilidad se encuentran en:
+
+`docs/pruebas/CU12-casos-prueba.md`
+
+Se han utilizado las siguientes técnicas:
+
+- Clases de equivalencia.
+- Análisis de valores límite.
+- Each-use.
+- Pairwise binario.
+- Escenarios normales y alternativos.
+- Pruebas de regresión.
+- Cobertura de líneas y ramas.
+
+Se han cubierto los casos CP-01 a CP-40 y las combinaciones PW-01 a PW-08 mediante 108 ejecuciones de pruebas.
+
+Las ocho combinaciones Pairwise se han ejecutado tanto para el alta como para la modificación de pacientes.
+
+La matriz Pairwise cubre las 60 combinaciones binarias de validez correspondientes a las 15 parejas de parámetros. Al distinguir todas las clases de equivalencia, la matriz cubre 60 de las 200 combinaciones posibles.
+
+Las entradas nulas, vacías y en blanco se comprueban adicionalmente mediante Each-use.
+
+#### Trazabilidad de las pruebas
+
+| Casos de prueba | Operación o componente | Clase de pruebas |
+|---|---|---|
+| CP-01 a CP-10 | Alta de pacientes | GestionPacientesAdministrativoTest |
+| CP-11 a CP-20 | Modificación de pacientes | GestionPacientesAdministrativoTest |
+| CP-21 a CP-24 | Baja lógica | GestionPacientesAdministrativoTest |
+| CP-25 a CP-28 | Consulta de pacientes | GestionPacientesAdministrativoTest |
+| PW-01 a PW-08 | Pairwise de alta y modificación | GestionPacientesAdministrativoTest |
+| CP-29 a CP-35 y CP-40 | Entidad Paciente | PacienteTest |
+| CP-36 a CP-39 | Repositorio de pacientes | RepositorioPacientesTest |
+
+Los identificadores de los casos de prueba se incluyen en las anotaciones `@DisplayName` y en los nombres de las invocaciones parametrizadas de JUnit.
+
+#### Resultados de Surefire
+
+| Indicador | Resultado |
+|---|---|
+| Pruebas ejecutadas | 108 |
+| Pruebas superadas | 108 |
+| Fallos | 0 |
+| Errores | 0 |
+| Pruebas omitidas | 0 |
+| Tiempo de ejecución acumulado de las tres clases de pruebas | 0,206 s |
+
+Resultados por clase:
+
+| Clase de pruebas | Ejecutadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|
+| GestionPacientesAdministrativoTest | 69 | 0 | 0 | 0 |
+| PacienteTest | 35 | 0 | 0 | 0 |
+| RepositorioPacientesTest | 4 | 0 | 0 | 0 |
+| **Total CU12** | **108** | **0** | **0** | **0** |
+
+Evidencia de Surefire:
+
+<img width="1016" height="53" alt="image" src="https://github.com/user-attachments/assets/dfe2f169-d359-4d53-a9a5-5948008be1ba" />
+
+
+#### Resultados de JaCoCo
+
+| Indicador | Elementos cubiertos | Cobertura |
+|---|---|---|
+| Líneas | 109/109 | 100 % |
+| Ramas | 58/58 | 100 % |
+| Métodos | 28/28 | 100 % |
+| Clases | 3/3 | 100 % |
+
+Cobertura por clase:
+
+| Clase | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
+|---|---:|---:|---:|---:|
+| GestionPacientesAdministrativoImpl | 47/47 | 100 % | 14/14 | 100 % |
+| Paciente | 55/55 | 100 % | 44/44 | 100 % |
+| RepositorioPacientes | 7/7 | 100 % | No aplica | No aplica |
+| **Total CU12** | **109/109** | **100 %** | **58/58** | **100 %** |
+
+El repositorio no contiene estructuras condicionales que generen ramas contabilizadas por JaCoCo.
+
+Evidencia de JaCoCo — Servicio:
+
+<img width="1103" height="125" alt="image" src="https://github.com/user-attachments/assets/fc4b7e76-d569-44bb-92a5-0f0af4ccd4bf" />
+
+
+Evidencia de JaCoCo — Modelo:
+
+<img width="953" height="126" alt="image" src="https://github.com/user-attachments/assets/30cb7926-6a94-4fd4-93cc-6ec32475d8e8" />
+
+
+Evidencia de JaCoCo — Persistencia:
+<img width="1042" height="117" alt="image" src="https://github.com/user-attachments/assets/7e07cbfa-0d46-46ea-b4e9-5cebd501b9e7" />
+
+#### Cumplimiento de los criterios de calidad
+
+| Criterio | Objetivo | Resultado | Cumplimiento |
+|---|---|---|---|
+| Pruebas superadas | 100 % | 100 % | Sí |
+| Fallos | 0 | 0 | Sí |
+| Errores | 0 | 0 | Sí |
+| Pruebas omitidas | 0 | 0 | Sí |
+| Cobertura de líneas | 75 % | 100 % | Sí |
+| Cobertura de ramas | 65 % | 100 % | Sí |
+| Objetivo de cobertura de líneas | > 80 % | 100 % | Sí |
+| Duplicación | < 3 % | No medida | Pendiente |
+
+#### Observaciones
+
+- Se ha sustituido el Mock del caso de uso por un servicio real.
+- Se ha conservado el contrato original de GestionPacientesAdministrativo.
+- Se han separado las responsabilidades en los paquetes modelo, servicio y persistencia.
+- Se ha incorporado la inyección del repositorio mediante el constructor del servicio.
+- No se necesitan Mocks adicionales, puesto que no existen dependencias externas directas en la implementación actual.
+- El repositorio comienza vacío y los datos ficticios se preparan explícitamente en las pruebas.
+- Se conservan los escenarios de prueba anteriores.
+- Se comprueba que las operaciones rechazadas no alteran los datos almacenados.
+- El diseño de pruebas se ha documentado antes de implementar los tests.
+- Se han aplicado las técnicas Each-use y Pairwise binario.
+- Se ha utilizado Codex como herramienta de asistencia en sustitución de Copilot.
+- Durante la primera ejecución se detectó una advertencia de JaCoCo relacionada con las clases compiladas anteriormente. Se resolvió mediante `mvn clean verify`.
+- La verificación se ha realizado con JDK 25.0.1 y Maven 3.9.16, utilizando release 21. Queda pendiente comprobar la ejecución con JDK 21.
+- La cobertura global del servidor en esta rama alcanza el 78,25 % de líneas y el 67,65 % de ramas, superando los mínimos establecidos.
+- No se ha comprobado la persistencia permanente en una base de datos.
+- No se ha verificado la autorización administrativa ni la integración con CU00.
+- La actualización del modelo general de Visual Paradigm queda pendiente de confirmación por parte de la integrante responsable.
+
+#### Estado
+
+Pruebas unitarias del servicio superadas.
+
+La ejecución de `mvn clean verify`, realizada el 01/12/2026 a las 19:42:04, ha finalizado con BUILD SUCCESS.
+
+El servicio real del CU12 alcanza el 100 % de cobertura de líneas y ramas contabilizadas.
+
+Pendiente de revisión humana independiente e integración en develop mediante Pull Request.
+
+La parte cliente, la autorización administrativa, la persistencia permanente y la integración efectiva con otros componentes quedan fuera del alcance de esta verificación.
+
+#### Actualización del estado del servidor — 02/12/2026
+
+El servicio refactorizado de CU12 se ha integrado en develop
+mediante el PR #65. Las 108 pruebas originales se han superado
+nuevamente en la ejecución del apartado 5.5 con JDK 21.
+Se conserva el informe del 01/12/2026 como evidencia histórica.
+
+#### Implementación y verificación del cliente — 02/12/2026
+
+##### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Fecha | 02/12/2026 |
+| Requisito funcional | RF12 |
+| Módulo | Cliente e integración cliente-servidor |
+| Versión del cliente durante las pruebas | 1.1.0-SNAPSHOT |
+| Versión del servidor durante las pruebas | 1.0.0-SNAPSHOT |
+| Release objetivo | v0.1.0 |
+| Fase | Elaboración |
+| Iteración | 1 |
+| Tipo de actuación | Implementación de nueva funcionalidad |
+| Rama | `feature/CU12-cliente` |
+| Decisiones arquitectónicas | D-0012 y D-0013 |
+| Clases bajo prueba | `VistaGestionPacientes`, `ControladorGestionPacientes`, `EstadoGestionPacientes`, `NavegadorAplicacion` y `GestionPacientesAdaptador` |
+| Dependencia externa simulada | Proveedor SSO |
+| Issue | [#76](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/76) |
+| Commit de referencia de las pruebas | `1234f6b` |
+| Pull Request | Pendiente de confirmación de apertura |
+
+##### Objetivo
+
+Verificar el funcionamiento del cliente de gestión de pacientes,
+la validación de entradas, la delegación al servicio real del
+servidor, el tratamiento de errores y la integración con la sesión
+y la navegación de CU00.
+
+Se comprueban las operaciones de consulta, alta, modificación
+y baja lógica de pacientes por parte del personal administrativo.
+
+##### Diseño de pruebas
+
+El diseño y la trazabilidad se encuentran en:
+
+    docs/pruebas/CU12-casos-prueba-cliente.md
+
+Se han utilizado las siguientes técnicas:
+
+- Clases de equivalencia.
+- Análisis de valores límite.
+- Each-use.
+- Pairwise.
+- Transiciones de estado.
+- Pruebas de asincronía y navegación.
+- Pruebas de regresión.
+- Cobertura de líneas y ramas.
+
+| Matriz Pairwise | Filas | Parejas cubiertas | Cobertura |
+|---|---:|---:|---:|
+| PW-SA — Alta desde Swing | 27 | 219/219 | 100 % |
+| PW-SM — Modificación desde Swing | 18 | 114/114 | 100 % |
+| PW-CA — Alta mediante contrato | 31 | 257/257 | 100 % |
+| PW-CM — Modificación mediante contrato | 31 | 257/257 | 100 % |
+
+Los porcentajes corresponden a las parejas aplicables según
+las clases de equivalencia y restricciones del diseño. No
+representan la cobertura de código medida por JaCoCo.
+
+##### Trazabilidad de las pruebas
+
+| Casos de prueba | Componente | Clase de pruebas |
+|---|---|---|
+| MOD | Estado de presentación | EstadoGestionPacientesTest |
+| VIS | Vista Swing | VistaGestionPacientesTest |
+| CTL, EU-SW, EU-LIM y PW-SM | Controlador y validación del formulario | ControladorGestionPacientesTest |
+| NAV-01 a NAV-06 | Navegación | NavegadorGestionPacientesTest |
+| ADP, EU-CT, PW-CA y PW-CM | Contrato y adaptador | GestionPacientesAdaptadorTest |
+| INT-01 a INT-06 y PW-SA | Integración cliente-servidor | GestionPacientesCu12IntegracionTest |
+
+Los casos NAV-07 a NAV-09 quedan pendientes de la coordinación
+de los cambios en la composición común de la aplicación.
+
+##### Resultados de Surefire
+
+| Clase de pruebas | Ejecutadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|
+| EstadoGestionPacientesTest | 11 | 0 | 0 | 0 |
+| VistaGestionPacientesTest | 13 | 0 | 0 | 0 |
+| ControladorGestionPacientesTest | 89 | 0 | 0 | 0 |
+| NavegadorGestionPacientesTest | 10 | 0 | 0 | 0 |
+| **Total cliente CU12** | **123** | **0** | **0** | **0** |
+| GestionPacientesAdaptadorTest | 140 | 0 | 0 | 0 |
+| GestionPacientesCu12IntegracionTest | 38 | 0 | 0 | 0 |
+| **Total nuevas pruebas CU12** | **301** | **0** | **0** | **0** |
+
+Pruebas nuevas superadas: 301/301 (263 unitarias y 38 de integración).
+
+Junto con las 108 pruebas originales del servidor, el total de
+pruebas asociadas a CU12 asciende a 409/409. Las pruebas del
+adaptador y de integración se ejecutan en el módulo servidor.
+
+Las evidencias numéricas se encuentran en el apartado 5.5 y en
+el documento de diseño y resultados de pruebas del cliente.
+
+##### Resultados de JaCoCo
+
+| Alcance | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
+|---|---:|---:|---:|---:|
+| Clases propias del cliente CU12 | 301/306 | 98,37 % | 97/102 | 95,10 % |
+| Servidor CU12, incluido el adaptador | 128/128 | 100 % | 58/58 | 100 % |
+
+La cobertura específica del cliente corresponde a sus clases
+propias de vista, controlador y estado de presentación. La del
+servidor incluye adaptador, servicio, entidad y repositorio.
+Los resultados globales por módulo se recogen en el apartado 5.5.
+
+##### Pruebas de integración cliente-servidor
+
+Las pruebas se encuentran en `GestionPacientesCu12IntegracionTest`,
+dentro de `servidor/src/test/java/es/uclm/esi/iso2/integracion/cu12/`.
+
+| Caso | Descripción | Resultado |
+|---|---|---|
+| INT-01 | Recorrido de consulta, alta, modificación, baja y consulta final | Superado |
+| INT-02 | Rechazo de altas duplicadas | Superado |
+| INT-03 | Restricción gráfica de acceso según el rol | Superado |
+| INT-04 | Cancelación de baja | Superado |
+| INT-05 | Rechazo de modificación de ficha dada de baja en servidor | Superado |
+| INT-06 | Limpieza de datos al navegar y reautenticar | Superado |
+| PW-SA | 27 combinaciones de alta desde Swing | 27/27 |
+
+Se han ejecutado 11 pruebas correspondientes a INT-01 a INT-06,
+incluidas sus variantes, y 27 pruebas parametrizadas de PW-SA.
+
+Se utilizan los componentes reales del cliente y del servidor,
+con repositorio en memoria, proveedor SSO simulado y confirmación
+de baja controlada. La composición se realiza en una misma JVM
+mediante contratos Java compartidos y dependencia Maven de alcance
+`test` desde servidor hacia cliente.
+
+Las 38 pruebas están incluidas en las 686 ejecuciones del módulo
+servidor del apartado 5.5.
+
+##### Cumplimiento de los criterios de calidad del cliente
+
+| Criterio | Objetivo | Resultado | Cumplimiento |
+|---|---|---|---|
+| Pruebas ejecutadas superadas | 100 % | 301/301 | Sí |
+| Fallos | 0 | 0 | Sí |
+| Errores | 0 | 0 | Sí |
+| Pruebas omitidas | 0 | 0 | Sí |
+| Cobertura de líneas | 75 % | 98,37 % | Sí |
+| Cobertura de ramas | 65 % | 95,10 % | Sí |
+| Objetivo de cobertura de líneas | > 80 % | 98,37 % | Sí |
+| Duplicación | < 3 % | No medida | Pendiente |
+| Verificación global tras actualizar develop | BUILD SUCCESS | Bloqueada por CU20 | Pendiente |
+| Revisión independiente | Realizada | Pendiente | Pendiente |
+
+Los resultados de las pruebas ejecutadas no implican que se hayan
+completado todos los casos diseñados ni todos los criterios de cierre.
+
+##### Verificación gráfica
+
+Se ha implementado `DemoGestionPacientesCu12` en el entorno de
+pruebas para ejecutar el cliente Swing con el servicio real de
+CU12. Se ha realizado la demostración manual de la gestión de
+pacientes y se dispone de una captura de la interfaz.
+<img width="502" height="453" alt="image" src="https://github.com/user-attachments/assets/77301ba3-f17b-44f7-a9e5-b560b7a0d04d" />
+
+
+Los casos MAN-01 a MAN-06 quedan pendientes de registro individual
+de sus resultados. El lanzador y el proveedor simulado quedan
+fuera de los artefactos de producción.
+
+##### Trazabilidad de commits
+
+- `12eddee`: adaptación de contratos compartidos.
+- `c462d1c`: implementación del cliente Swing.
+- `8421674`: integración en la navegación común.
+- `806435d`: diseño de pruebas del cliente.
+- `0f845ea`: implementación de pruebas unitarias.
+- `1234f6b`: pruebas de integración cliente-servidor y demostración.
+- `a423191`: actualización de diagramas del cliente.
+
+##### Observaciones y estado
+
+El cliente de CU12 se encuentra implementado y verificado mediante
+pruebas unitarias y de integración simulada. La última ejecución
+completa del 02/12/2026 obtuvo 862 pruebas superadas con Java 21.
+La nueva ejecución de `mvn clean verify` del 03/12/2026, tras
+resolver la incidencia de CU20, obtuvo 859 pruebas globales
+superadas (apartado 5.6). Se mantienen las coberturas globales;
+las cifras específicas de CU12 de este informe corresponden
+a la ejecución del 02/12/2026.
+
+Se ha utilizado Codex como herramienta de asistencia, con revisión
+parcial del código y verificación de los resultados. El diseño de
+pruebas se documentó antes de implementar los tests. La elaboración
+de los diagramas se aplazó hasta el final de la implementación por
+acuerdo del equipo.
+
+Se ha generado `docs/diagramas/CU12-diseno-cliente.puml`. Queda
+pendiente validar su renderizado y actualizar el modelo compartido
+de Visual Paradigm.
+
+La integración simulada no acredita la conexión con el SSO real,
+la comunicación de red entre procesos independientes, la persistencia
+permanente ni la autorización efectiva del servidor.
+
+Quedan pendientes NAV-07 a NAV-09, la medición de duplicación,
+las comprobaciones manuales individualizadas, la revisión independiente,
+la comprobación de los resultados específicos de CU12 en la nueva
+ejecución y la fusión del cliente en develop. No se considera cerrado el caso de uso.
+
+### 7.11. CU13 — Asignar, reprogramar y cancelar citas
+
+#### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Fecha | 04/12/2026 |
+| Requisito funcional | RF13 |
+| Actor | Administrativo |
+| Módulo | Servidor |
+| Versión durante las pruebas | 1.0.0-SNAPSHOT |
+| Release objetivo | v0.2.0 |
+| Fase | Construcción |
+| Iteración | 2 |
+| Tipo de actuación | Implementación de nueva funcionalidad |
+| Rama | `feature/CU13-servidor` |
+| Decisiones arquitectónicas | D-004, D-005, D-008, D-0012 y D-0013 |
+| Issue original | [#20](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/20) |
+| Issue de implementación | [#90](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/90) |
+| Pull Request | [#91](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/91) |
+
+#### Objetivo
+
+Verificar la asignación, reprogramación y cancelación de citas de pruebas solicitadas por médicos, utilizando el servicio real de CU13 y reutilizando el modelo de CU01 y los componentes de CU06, CU12 y CU14.
+
+Comprobar las transiciones de estado, las asociaciones entre cita, solicitud y hueco, la prevención de asignaciones duplicadas, la conservación del histórico y la restauración de los registros ante fallos parciales.
+
+#### Diseño de pruebas
+
+El diseño del servidor y el diseño de pruebas se encuentran en:
+
+- [CU13-diseno-servidor.puml](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/8da9ccd/docs/diagramas/CU13-diseno-servidor.puml).
+- [CU13-casos-prueba.md](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a2a7562/docs/pruebas/CU13-casos-prueba.md).
+
+Se han utilizado clases de equivalencia, análisis de valores límite, Each-Use, Pairwise, transiciones de estado, inyección de fallos, pruebas de concurrencia, integración y regresión.
+
+#### Trazabilidad de las pruebas
+
+| Casos de prueba | Operación o componente | Clase de pruebas |
+|---|---|---|
+| ASI-*, REP-*, CAN-* | Asignación, reprogramación y cancelación | GestionCitasAdministrativoTest |
+| PW-A-*, PW-R-* | Matrices Pairwise | GestionCitasAdministrativoTest |
+| FAL-*, CON-* | Restauración y concurrencia | GestionCitasAdministrativoTest |
+| PER-C-* | Repositorio de citas | RepositorioCitasTest |
+| PER-S-* | Repositorio de solicitudes | RepositorioSolicitudesEnMemoriaTest |
+| PER-H-* | Copias y restauración de huecos | RepositorioAgendasMedicosTest |
+| MOD-* | Modelo común de citas y copias | CitaTest |
+| INT-* | Integración entre servicios reales | GestionCitasCu13IntegracionTest |
+| REG-* | Regresión | Suites existentes y reactor Maven |
+
+#### Cobertura Each-Use y Pairwise
+
+| Matriz | Combinaciones ejecutadas | Pares cubiertos | Cobertura de pares |
+|---|---:|---:|---:|
+| PW-A — Asignación | 15 | 39/39 | 100 % |
+| PW-R — Reprogramación | 18 | 45/45 | 100 % |
+| **Total** | **33** | **84/84** | **100 %** |
+
+Se han ejecutado las clases Each-Use y las transiciones válidas no representadas como escenarios exitosos en las matrices. La cobertura de pares se ha comprobado independientemente de la cobertura de código de JaCoCo.
+
+#### Resultados de Surefire
+
+| Clase de pruebas | Nuevas ejecuciones | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|
+| GestionCitasAdministrativoTest | 75 | 0 | 0 | 0 |
+| RepositorioCitasTest | 8 | 0 | 0 | 0 |
+| RepositorioSolicitudesEnMemoriaTest | 6 | 0 | 0 | 0 |
+| GestionCitasCu13IntegracionTest | 5 | 0 | 0 | 0 |
+| RepositorioAgendasMedicosTest | 2 | 0 | 0 | 0 |
+| CitaTest | 6 | 0 | 0 | 0 |
+| **Total de nuevas ejecuciones CU13** | **102** | **0** | **0** | **0** |
+
+Pruebas superadas: 102/102. Los valores de las clases ampliadas representan únicamente las nuevas ejecuciones. Las cinco ejecuciones de integración están incluidas en las 102 pruebas nuevas del servidor, no se suman de nuevo.
+
+**Evidencia de Surefire — Pruebas específicas CU13:**
+
+<img width="796" height="217" alt="image" src="https://github.com/user-attachments/assets/35fe9f17-bcfc-44cd-8655-477082788fd8" />
+Las evidencias globales se encuentran en el apartado 5.10.
+
+#### Resultados de JaCoCo
+
+La cobertura corresponde al conjunto de clases nuevas y adaptadas de CU13, no exclusivamente al servicio nuevo.
+
+| Indicador | Elementos cubiertos | Cobertura |
+|---|---:|---:|
+| Líneas | 324/335 | 96,72 % |
+| Ramas | 182/200 | 91,00 % |
+
+**Evidencia de JaCoCo — Cobertura específica CU13:**
+
+<img width="606" height="237" alt="image" src="https://github.com/user-attachments/assets/b578bddf-a699-4ca6-8043-7dbc4b27adca" />
+La clase `SolicitudPrueba` presenta 11/22 ramas cubiertas (50 %). Las once ramas pendientes corresponden exclusivamente al constructor heredado de CU06: dos por cada validación de DNI, médico, tipo de prueba, indicación y justificación, y una de prioridad nula. CU13 añadió constantes y un constructor de copia sin introducir ramas. El constructor de copia tiene sus 11/11 líneas cubiertas. No se han añadido pruebas de CU06 únicamente para incrementar el porcentaje.
+
+#### Consistencia, concurrencia y restauración
+
+| Escenario | Resultado |
+|---|---|
+| Dos asignaciones de una misma solicitud | Superado |
+| Dos asignaciones de solicitudes distintas al mismo hueco | Superado |
+| Asignación CU13 frente a bloqueo CU14: CU13 primero | Superado |
+| Asignación CU13 frente a bloqueo CU14: CU14 primero | Superado |
+| Fallo parcial de asignación (FAL-01) | Superado |
+| Fallo parcial de reprogramación (FAL-02) | Superado |
+| Fallo parcial de cancelación (FAL-03) | Superado |
+
+Se han comparado los campos relevantes de los registros y sus asociaciones, no únicamente `equals()`. Se ha verificado la conservación del hueco original tras una reprogramación fallida y la restauración de cita, solicitud y hueco tras fallos parciales.
+
+#### Integración entre servicios y regresión
+
+| Caso | Descripción | Resultado |
+|---|---|---|
+| INT-01 | Registrar paciente, hueco y solicitud mediante CU12, CU14 y CU06, y asignar mediante CU13 | Superado |
+| INT-02 | Reprogramar y cancelar, consultando los estados desde los servicios y repositorios compartidos | Superado |
+| INT-03 | Baja previa de paciente y comprobación de asignación, reprogramación y cancelación | Superado (tres variantes) |
+
+Total de ejecuciones de integración: 5/5, sin fallos, errores ni omisiones. Se utilizan servicios reales y las mismas instancias de los repositorios en memoria, con datos ficticios. La comprobación de bajas de pacientes es secuencial.
+
+Se han superado también las pruebas existentes de CU01, CU06, CU12 y CU14 y el reactor completo (1291 ejecuciones). La regresión de CU01 acredita compatibilidad con el modelo heredado, pero no la visibilidad de las citas de CU13 desde su servicio, que todavía utiliza un mock independiente.
+
+#### Cumplimiento de los criterios de calidad
+
+| Criterio | Objetivo | Resultado | Cumplimiento |
+|---|---:|---:|---|
+| Pruebas superadas CU13 | 100 % | 102/102 | Sí |
+| Fallos | 0 | 0 | Sí |
+| Errores | 0 | 0 | Sí |
+| Pruebas omitidas | 0 | 0 | Sí |
+| Cobertura de líneas CU13 | 75 % | 96,72 % | Sí |
+| Cobertura de ramas CU13 | 65 % | 91,00 % | Sí |
+| Objetivo de cobertura de líneas | > 80 % | 96,72 % | Sí |
+| Duplicación global del servidor | Inferior al 3 % | 0,00 % | Sí |
+| Integración continua | Correcta | BUILD SUCCESS | Sí |
+| Revisión humana independiente | Realizada | Pendiente | Pendiente |
+
+La duplicación se ha medido localmente mediante PMD CPD 3.26.0. Las métricas globales por módulo y la evidencia de integración continua se encuentran en el apartado 5.10.
+
+#### Defectos detectados y corregidos
+
+Durante la inspección estática se detectaron dos defectos, corregidos en el commit `f618b72`:
+
+- El repositorio de agendas exponía referencias mutables que permitían modificar los huecos fuera de la coordinación. Se incorporaron copias defensivas al guardar y consultar. Se adaptó la preparación de un escenario Pairwise de CU14 para persistir explícitamente el hueco, conservando sus aserciones. Las 86 pruebas de `GestionAgendasMedicosTest` pasaron tras la corrección.
+- `RepositorioCitas.restaurar` permitía utilizar una clave diferente del ID de la cita. Se incorporó una validación previa a la escritura, conservando la eliminación de entradas nuevas cuando se restaura con un registro nulo.
+
+Las pruebas específicas de persistencia y restauración y la regresión global se han superado. No se han identificado otros defectos de producción en los casos ejecutados.
+
+#### Trazabilidad de commits
+
+- `f618b72`: implementación del servidor y corrección de los defectos detectados.
+- `a2a7562`: implementación de pruebas y documentación de resultados.
+- `8da9ccd`: documentación del diseño del servidor (cuatro diagramas PlantUML renderizados).
+
+#### Observaciones y estado
+
+He utilizado Codex como asistencia para inspección, propuesta de alternativas, implementación, codificación de pruebas y documentación. La revisión humana independiente permanece pendiente.
+
+El servidor se encuentra implementado y verificado en su rama de trabajo, con persistencia en memoria. Las garantías de concurrencia se limitan a servicios que comparten repositorios y monitores; no abarcan las bajas concurrentes de CU12. La autorización efectiva del servidor y la migración del servicio CU01 al repositorio común permanecen pendientes.
+
+La integración continua del PR #91 ha finalizado correctamente. Quedan pendientes la revisión independiente, la fusión en develop, la validación del modelo compartido de Visual Paradigm y el desarrollo y verificación del cliente CU13. No se considera cerrado el caso de uso completo.
+
+#### Actualización del estado del servidor — 04/12/2026
+
+Versión final verificada: `1.1.0-SNAPSHOT` (`fb49be5`). Se conservan los resultados históricos de la versión inicial. El servidor está integrado en develop mediante el PR #91 (commit `7728b53`). La integración del PR no se utiliza como prueba de una revisión humana formal no documentada.
+
+#### Implementación y verificación del cliente — 04/12/2026
+
+##### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Requisito | RF13 |
+| Actor | Administrativo |
+| Fase / iteración | Construcción / 2 |
+| Release objetivo | v0.2.0 |
+| Versión cliente | 1.7.0-SNAPSHOT |
+| Versión servidor | 1.1.0-SNAPSHOT |
+| Rama | `feature/CU13-cliente` |
+| Issue | [#92](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/92) |
+| PR | [#93](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/93) |
+| Commit de verificación | `bf9ec75` |
+| Decisiones | D-0012, D-0013; estados D-008 |
+
+##### Objetivo y diseño de pruebas
+
+Verificar la búsqueda por DNI, las consultas de solicitudes pendientes, citas e histórico y huecos disponibles, las operaciones de asignación, reprogramación y cancelación, la navegación y la composición con servicios reales. Se comprueba que las reglas de negocio permanecen en el servidor y que el cliente gestiona correctamente las respuestas obsoletas, la confirmación de cancelación y los errores.
+
+- [CU13-casos-prueba-cliente.md](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/bf9ec75/docs/pruebas/CU13-casos-prueba-cliente.md).
+- [CU13-diseno-cliente.puml](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/bf9ec75/docs/diagramas/CU13-diseno-cliente.puml).
+
+Se han aplicado clases de equivalencia, valores límite, Each-Use, Pairwise, pruebas de asincronía, integración y regresión.
+
+##### Trazabilidad y resultados de Surefire
+
+| Clase de pruebas | Módulo | Nuevas ejecuciones superadas |
+|---|---|---:|
+| ControladorGestionCitasAdministrativasTest | Cliente | 41 |
+| AplicacionClienteGestionCitasTest | Cliente | 7 |
+| EstadoGestionCitasAdministrativasTest | Cliente | 1 |
+| GestionCitasAdministrativasAdaptadorTest | Servidor | 11 |
+| ConsultasGestionCitasAdministrativoTest | Servidor | 7 |
+| GestionCitasClienteCu13IntegracionTest | Servidor | 5 |
+| **Total** | | **72** |
+
+Cero fallos, errores y omisiones. Las 49 pruebas del cliente y las 23 del servidor están incluidas en las 1363 ejecuciones globales del apartado 5.11. Las cinco de integración no se suman de nuevo.
+
+**Evidencia de Surefire — suites específicas de la etapa cliente:**
+
+<img width="612" height="226" alt="image" src="https://github.com/user-attachments/assets/2de8f6a0-09c1-4b49-9368-1ad88e5757d9" />
+
+##### Each-Use y Pairwise
+
+| Matriz | Casos | Pares cubiertos | Cobertura |
+|---|---:|---:|---:|
+| PW-REF — Refresco independiente después de escritura | 6 | 16/16 | 100 % |
+| PW-CON — Consultas y contexto | 8 | 20/20 | 100 % |
+| **Total** | **14** | **36/36** | **100 %** |
+
+Se han ejecutado los casos Each-Use y comprobado los pares de ambas matrices. El porcentaje de pares es independiente de JaCoCo.
+
+##### Resultados de JaCoCo
+
+| Alcance | Líneas cubiertas | Ramas cubiertas |
+|---|---:|---:|
+| Cliente CU13 y clases comunes adaptadas | 667/692 (96,39 %) | 200/234 (85,47 %) |
+| Clases del servidor incorporadas o adaptadas en esta etapa | 194/194 (100,00 %) | 75/77 (97,40 %) |
+
+**Evidencia de cobertura específica:**
+
+<img width="457" height="157" alt="image" src="https://github.com/user-attachments/assets/466a12e0-ec06-4e6f-9fdc-22f4423ae965" />
+
+##### Integración cliente-servidor
+
+| Caso | Descripción | Resultado |
+|---|---|---|
+| INT-01 | Registrar paciente, solicitud y hueco con los servicios reales y asignar desde CU13 | Superado |
+| INT-02 | Reprogramar y comprobar conservación de ID, liberación del origen y ocupación del destino | Superado |
+| INT-03 | Consultar y cancelar una cita de paciente inactivo, conservando el histórico | Superado |
+| INT-04 | Rechazar un destino que ha dejado de estar disponible desde la consulta (asignación/reprogramación) | Superado (dos variantes) |
+
+Total: 5/5 ejecuciones. La composición utiliza los mismos repositorios en memoria y contratos Java en una JVM. Se simulan las dependencias externas necesarias. La integración no acredita comunicación de red entre procesos independientes ni persistencia permanente.
+
+##### Cumplimiento de los criterios de calidad
+
+| Criterio | Objetivo | Resultado | Cumplimiento |
+|---|---:|---:|---|
+| Pruebas automáticas de la etapa cliente | 100 % | 72/72 | Sí |
+| Fallos, errores y omitidas | 0 | 0 | Sí |
+| Cobertura de líneas cliente CU13 | 75 % | 96,39 % | Sí |
+| Cobertura de ramas cliente CU13 | 65 % | 85,47 % | Sí |
+| Objetivo adicional de líneas | > 80 % | 96,39 % | Sí |
+| Duplicación global cliente | < 3 % | 0,98 % | Sí |
+| Integración continua | Correcta | SUCCESS (#89) | Sí |
+| Verificación manual | Realizada | Pendiente de confirmación | Pendiente |
+| Revisión humana independiente | Realizada | Pendiente | Pendiente |
+
+##### Verificación gráfica
+
+Se ha preparado `DemoGestionCitasCu13` en el código de pruebas, con datos ficticios y servicios reales compartidos. El lanzador se ha compilado; las comprobaciones manuales todavía no están confirmadas.
+
+| Caso | Comprobación | Estado |
+|---|---|---|
+| MAN-01 | Acceso administrativo, consultas, teclado, ratón, legibilidad y redimensionado | Pendiente de confirmación |
+| MAN-02 | Asignación, reprogramación, rechazo y confirmación de cancelación, cambio de DNI y salida/reentrada | Pendiente de confirmación |
+
+**Evidencia — Solicitud pendiente y huecos disponibles:**
+
+
+
+**Evidencia — Cita asignada:**
+
+<img width="680" height="678" alt="image" src="https://github.com/user-attachments/assets/799eccae-3c12-489c-ae39-7246916ad8d6" />
+**Evidencia — Cita reprogramada:**
+
+<img width="682" height="677" alt="image" src="https://github.com/user-attachments/assets/e6fe5183-2e91-4305-998e-eb32e262ac9c" />
+**Evidencia — Cita cancelada:**
+
+<img width="685" height="681" alt="image" src="https://github.com/user-attachments/assets/de6054a5-8c0f-4292-b267-70b713779aba" />
+##### Defectos detectados y corregidos
+
+Durante la revisión del controlador se corrigieron dos defectos: el refresco conjunto descartaba resultados válidos ante un fallo parcial, y al cambiar el DNI permanecía visible el mensaje del paciente anterior. Se incorporaron refrescos independientes y limpieza del mensaje, con pruebas específicas de regresión (`e388e78`). En la revisión de pruebas se reforzaron las aserciones NAV-02 y NAV-03 sobre destinos de navegación y compatibilidad de las fábricas anteriores (`e865072`). No se identificaron defectos de producción adicionales en la ejecución de las pruebas automáticas.
+
+##### Trazabilidad de commits
+
+- `e388e78`: Swing MVC y correcciones del controlador.
+- `f71b08f`: navegación y composición.
+- `e865072`: pruebas automáticas y documentación, incluidas NAV-02 y NAV-03 reforzadas.
+- `521ada3`: lanzador de demostración.
+- `43f7f61`: diagramas de clases y cuatro secuencias PlantUML, procesados correctamente.
+- `6e1a768`: documentación de cierre.
+- `f876366`: incorporación de develop.
+- `329780f`: incremento de versión del cliente.
+- `bf9ec75`: verificación definitiva.
+
+##### Observaciones y estado
+
+He utilizado Codex como asistencia para propuesta de diseño, implementación, pruebas y documentación. El servidor está integrado y el cliente está implementado, versionado y verificado automáticamente. El PR #93 está abierto como borrador, con CI satisfactoria. Quedan pendientes la confirmación de MAN-01 y MAN-02, la revisión independiente y la fusión. El control de rol es gráfico; la autorización efectiva del servidor, la coordinación con bajas concurrentes de CU12 y la migración de CU01 siguen pendientes. No se considera cerrado el caso de uso completo.
+
+### 7.12. CU14 — Gestionar las agendas diarias de los médicos
+
+#### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Fecha | 02/12/2026 |
+| Requisito funcional | RF14 |
+| Módulo | Servidor |
+| Versión durante las pruebas | 1.0.0-SNAPSHOT |
+| Release objetivo | v0.1.0 |
+| Fase | Elaboración |
+| Iteración | 1 |
+| Tipo de actuación | Refactorización |
+| Rama | `bugfix/CU14-refactor-servicio` |
+| Decisión arquitectónica | D-0012 |
+| Clases bajo prueba | GestionAgendasMedicosImpl, HuecoAgenda, EstadoHueco y RepositorioAgendasMedicos |
+| Clases de pruebas | GestionAgendasMedicosTest, HuecoAgendaTest y RepositorioAgendasMedicosTest |
+| Dependencia externa simulada | Ninguna |
+| Commit de diseño | `688b5d4` |
+| Commit de implementación | `2f1be1d` |
+| Commit de diseño de pruebas | `51a4010` |
+| Commit de implementación de pruebas | `8abb95c` |
+| Commit de documentación de resultados | `e505efc` |
+| Commit verificado | `e505efc` |
+| Issue | [#72](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/72) (original #21) |
+| Pull Request | [#73](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/73) |
+| Commit de fusión | `4b9f666` |
+| Fecha de fusión | 02/12/2026 |
+| Revisión y fusión independiente | Lucía Villoldo Jiménez |
+| Integración continua | Superada (1 check) |
+
+#### Objetivo
+
+Verificar el funcionamiento del servicio real de gestión de agendas diarias de los médicos, comprobando las operaciones de consulta de agendas, habilitación, bloqueo y desbloqueo de huecos.
+
+Se pretende garantizar el cumplimiento del contrato original del CU14, la validación de las entradas, la detección de solapamientos entre huecos y la conservación de los datos ante operaciones incorrectas.
+
+#### Diseño de pruebas
+
+El diseño del servidor se encuentra en:
+
+`docs/diagramas/CU14-diseno-servidor.puml`
+
+El diseño de pruebas y su trazabilidad se encuentran en:
+
+`docs/pruebas/CU14-casos-prueba.md`
+
+Se han utilizado las siguientes técnicas:
+
+- Clases de equivalencia.
+- Análisis de valores límite.
+- Each-use.
+- Pairwise mediante agrupaciones de clases de equivalencia.
+- Escenarios normales y alternativos.
+- Conjetura de errores.
+- Pruebas de regresión.
+- Cobertura de líneas y ramas.
+
+Se han cubierto los casos CP-01 a CP-76 y las 27 combinaciones Pairwise documentadas mediante 106 ejecuciones de pruebas.
+
+Las combinaciones Pairwise se realizan sobre clases agrupadas. Las clases de equivalencia individuales se comprueban adicionalmente mediante Each-use.
+
+#### Trazabilidad de las pruebas
+
+| Casos de prueba | Operación o componente | Clase de pruebas |
+|---|---|---|
+| CP-01 a CP-09 | Consultar agenda diaria | GestionAgendasMedicosTest |
+| CP-10 a CP-36 | Habilitar huecos | GestionAgendasMedicosTest |
+| CP-37 a CP-46 | Bloquear huecos | GestionAgendasMedicosTest |
+| CP-47 a CP-54 | Desbloquear huecos | GestionAgendasMedicosTest |
+| CP-55 a CP-61 | Modelo HuecoAgenda | HuecoAgendaTest |
+| CP-62 a CP-70 y CP-72 | Repositorio de agendas | RepositorioAgendasMedicosTest |
+| CP-71 | Inyección de dependencias | GestionAgendasMedicosTest |
+| CP-73 a CP-76 | Integridad y fiabilidad | GestionAgendasMedicosTest |
+| PW-C01 a PW-C09 | Pairwise de consulta | GestionAgendasMedicosTest |
+| PW-H01 a PW-H08 | Pairwise de habilitación | GestionAgendasMedicosTest |
+| PW-B01 a PW-B10 | Pairwise de bloqueo | GestionAgendasMedicosTest |
+
+#### Resultados de Surefire
+
+| Indicador | Resultado |
+|---|---:|
+| Pruebas ejecutadas | 106 |
+| Pruebas superadas | 106 |
+| Fallos | 0 |
+| Errores | 0 |
+| Pruebas omitidas | 0 |
+| Tiempo de ejecución acumulado de las tres clases de pruebas | 0,955 s |
+
+Resultados por clase:
+
+| Clase de pruebas | Ejecutadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|
+| GestionAgendasMedicosTest | 86 | 0 | 0 | 0 |
+| HuecoAgendaTest | 10 | 0 | 0 | 0 |
+| RepositorioAgendasMedicosTest | 10 | 0 | 0 | 0 |
+| **Total CU14** | **106** | **0** | **0** | **0** |
+
+**Evidencia de Surefire:**
+
+```text
+HuecoAgendaTest: Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.529 s
+RepositorioAgendasMedicosTest: Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.066 s
+GestionAgendasMedicosTest: Tests run: 86, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.360 s
+```
+
+<img width="780" height="149" alt="Captura de pantalla 2026-12-02 104225" src="https://github.com/user-attachments/assets/79a59e17-a634-42f6-8d3b-3e393d963122" />
+
+#### Resultados de JaCoCo
+
+| Indicador | Elementos cubiertos | Cobertura |
+|---|---:|---:|
+| Líneas | 91/91 | 100 % |
+| Ramas | 67/68 | 98,53 % |
+
+Cobertura por clase:
+
+| Clase | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
+|---|---:|---:|---:|---:|
+| GestionAgendasMedicosImpl | 45/45 | 100 % | 43/44 | 97,73 % |
+| HuecoAgenda | 22/22 | 100 % | 12/12 | 100 % |
+| EstadoHueco | 4/4 | 100 % | No aplica | No aplica |
+| RepositorioAgendasMedicos | 20/20 | 100 % | 12/12 | 100 % |
+| **Total CU14** | **91/91** | **100 %** | **67/68** | **98,53 %** |
+
+**Evidencia de JaCoCo — Servicio:**
+
+<img width="1365" height="311" alt="Captura de pantalla 2026-12-02 103800" src="https://github.com/user-attachments/assets/019333cf-b063-4a25-9e35-2045cd1512cd" />
+
+**Evidencia de JaCoCo — Modelo:**
+
+<img width="1361" height="434" alt="Captura de pantalla 2026-12-02 103741" src="https://github.com/user-attachments/assets/02c9bfde-eb3e-42d3-8610-b035f9d0bb26" />
+
+**Evidencia de JaCoCo — Persistencia:**
+
+<img width="1365" height="252" alt="Captura de pantalla 2026-12-02 103814" src="https://github.com/user-attachments/assets/1d13892a-f648-4238-bd98-ad23bab203e5" />
+
+#### Cumplimiento de los criterios de calidad
+
+| Criterio | Objetivo | Resultado | Cumplimiento |
+|---|---:|---:|---|
+| Pruebas superadas | 100 % | 100 % | Sí |
+| Fallos | 0 | 0 | Sí |
+| Errores | 0 | 0 | Sí |
+| Pruebas omitidas | 0 | 0 | Sí |
+| Cobertura de líneas | 75 % | 100 % | Sí |
+| Cobertura de ramas | 65 % | 98,53 % | Sí |
+| Objetivo de cobertura de líneas | > 80 % | 100 % | Sí |
+| Duplicación | < 3 % | No medida | Pendiente |
+
+#### Observaciones
+
+- Se ha sustituido el Mock del caso de uso por una implementación real del servicio.
+- Se ha conservado el contrato original de GestionAgendasMedicos.
+- Se han separado las responsabilidades en los paquetes modelo, servicio y persistencia.
+- Se ha incorporado la inyección del repositorio mediante el constructor del servicio.
+- No se necesitan Mocks adicionales, puesto que la implementación actual no dispone de dependencias externas directas.
+- El repositorio comienza vacío y los datos ficticios se preparan en las pruebas.
+- Se han conservado los escenarios de regresión anteriores.
+- Se comprueba que las operaciones incorrectas no alteran los datos almacenados.
+- El diseño de pruebas se ha documentado antes de implementar las nuevas pruebas JUnit.
+- Se ha utilizado GitHub Copilot como herramienta de asistencia.
+- Durante la primera ejecución se detectaron problemas de bloqueo de target y de incompatibilidad de datos de JaCoCo. La ejecución posterior de `mvn clean verify` con Java 21 se completó correctamente.
+- La cobertura global del servidor alcanza el 91,21 % de líneas y el 84,75 % de ramas.
+- No se ha comprobado la persistencia permanente en una base de datos.
+- No se ha verificado la autorización administrativa ni la integración efectiva con CU00 y la gestión de citas.
+- No se ha actualizado el modelo general de Visual Paradigm; queda pendiente su actualización por el equipo.
+
+#### Estado
+
+Pruebas unitarias del servicio superadas.
+
+La ejecución de `mvn clean verify`, realizada el 02/12/2026 a las 10:35:17 con Java 21.0.4, ha finalizado con BUILD SUCCESS.
+
+La verificación final del commit `e505efc`, realizada el 02/12/2026 a las 11:07:38 mediante `mvn clean verify`, también ha finalizado con BUILD SUCCESS y mantiene los mismos resultados de pruebas y cobertura global.
+
+El CU14 alcanza el 100 % de cobertura de líneas y el 98,53 % de cobertura de ramas.
+
+Refactorización del servicio del servidor revisada e integrada en develop mediante el PR #73 el 02/12/2026. La fusión independiente fue realizada por Lucía Villoldo Jiménez (commit `4b9f666`), con el control de integración continua superado. El Issue #72 está cerrado y figura como Done en el tablero. Queda pendiente registrar el esfuerzo real.
+
+La parte cliente, la autorización administrativa, la persistencia permanente y las integraciones con otros componentes quedan fuera del alcance de esta verificación.
+
+#### Implementación y verificación del cliente — 04/12/2026
+
+##### Datos generales
+
+| **Campo** | **Valor** |
+|---|---|
+| Fecha | 04/12/2026 |
+| Requisito funcional | RF14 |
+| Actor principal | Administrativo |
+| Módulo | Cliente e integración cliente-servidor |
+| Versión del cliente durante las pruebas definitivas | 1.6.0-SNAPSHOT |
+| Versión del servidor durante las pruebas | 1.0.0-SNAPSHOT |
+| Release objetivo | v0.1.0 |
+| Fase | Elaboración |
+| Iteración | 1 |
+| Tipo de actuación | Implementación de nueva funcionalidad |
+| Rama | `feature/CU14-cliente` |
+| Decisiones arquitectónicas | D-0012 y D-0013 |
+| Clases bajo prueba | `VistaGestionAgendas`, `ControladorGestionAgendas`, `EstadoGestionAgendas`, `NavegadorAplicacion`, `AplicacionCliente` y `GestionAgendasAdaptador` |
+| Issue | [#85](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/85) |
+| Commit de referencia de las pruebas | `aeedd3f` |
+| Commit de documentación definitiva | `00521d9` |
+| Pull Request | [#89](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/89) |
+
+##### Objetivo
+
+Verificar el funcionamiento del cliente de gestión de agendas diarias de los médicos, comprobando la validación de entradas, la delegación al servicio real del servidor, el tratamiento de errores y la integración con la sesión y la navegación común del CU00.
+
+Se comprueban las siguientes operaciones realizadas por el personal administrativo:
+
+- Consulta de la agenda diaria de un médico.
+- Visualización de los huecos horarios y sus estados.
+- Habilitación de nuevas franjas horarias.
+- Bloqueo de huecos indicando un motivo.
+- Desbloqueo de huecos previamente bloqueados.
+
+##### Diseño de pruebas
+
+El diseño del cliente se encuentra en:
+
+`docs/diagramas/CU14-diseno-cliente.puml`
+
+El diseño de pruebas y su trazabilidad se encuentran en:
+
+`docs/pruebas/CU14-casos-prueba-cliente.md`
+
+Se han utilizado las siguientes técnicas:
+
+- Clases de equivalencia.
+- Análisis de valores límite.
+- Each-Use.
+- Pairwise.
+- Conjetura de errores.
+- Transiciones de estado.
+- Pruebas de asincronía y navegación.
+- Pruebas de regresión.
+- Cobertura de líneas y ramas.
+
+Las combinaciones Pairwise se han aplicado a la consulta, habilitación y bloqueo de huecos horarios. En la habilitación se ha utilizado una matriz Pairwise binaria, complementada con casos individuales para comprobar las distintas clases de equivalencia.
+
+##### Trazabilidad de las pruebas
+
+| **Casos de prueba** | **Componente** | **Clase de pruebas** |
+|---|---|---|
+| CPE01 a CPE06 | Estado de presentación | `EstadoGestionAgendasTest` |
+| CPV01 a CPV13 | Vista Swing | `VistaGestionAgendasTest` |
+| CPC, CPH, CPP, CPB, CPD y CPS | Controlador, validación, operaciones y sesión | `ControladorGestionAgendasTest` |
+| CPN01 a CPN10 | Navegación | `NavegadorGestionAgendasTest` |
+| CPF01 a CPF06 | Configuración de la aplicación | `AplicacionClienteGestionAgendasTest` |
+| CPA01 a CPA08 | Contrato y adaptador | `GestionAgendasAdaptadorTest` |
+| CPI01 a CPI21 | Integración cliente-servidor | `GestionAgendasCu14IntegracionTest` |
+
+La correspondencia detallada entre los identificadores de los casos de prueba y los métodos de JUnit se encuentra documentada en el diseño de pruebas del cliente.
+
+##### Resultados de Surefire
+
+| **Clase de pruebas** | **Ejecutadas** | **Fallos** | **Errores** | **Omitidas** |
+|---|---:|---:|---:|---:|
+| EstadoGestionAgendasTest | 6 | 0 | 0 | 0 |
+| VistaGestionAgendasTest | 13 | 0 | 0 | 0 |
+| ControladorGestionAgendasTest | 84 | 0 | 0 | 0 |
+| NavegadorGestionAgendasTest | 10 | 0 | 0 | 0 |
+| AplicacionClienteGestionAgendasTest | 6 | 0 | 0 | 0 |
+| **Total cliente CU14** | **119** | **0** | **0** | **0** |
+| GestionAgendasAdaptadorTest | 8 | 0 | 0 | 0 |
+| GestionAgendasCu14IntegracionTest | 21 | 0 | 0 | 0 |
+| **Total nuevas pruebas CU14** | **148** | **0** | **0** | **0** |
+
+Pruebas nuevas superadas: 148/148, correspondientes a 127 pruebas unitarias y 21 pruebas de integración.
+
+Junto con las 106 pruebas originales del servidor, el total de pruebas asociadas al CU14 asciende a 254.
+
+Las pruebas del adaptador y de integración se ejecutan en el módulo servidor.
+
+La ejecución global de `mvn clean verify` del 04/12/2026 ha finalizado con 1189 pruebas superadas, sin fallos, errores ni omisiones.
+
+##### Resultados de JaCoCo
+
+Los siguientes resultados específicos corresponden a la ejecución previa de `mvn verify`.
+
+| **Clase** | **Líneas cubiertas** | **Cobertura de líneas** | **Ramas cubiertas** | **Cobertura de ramas** |
+|---|---:|---:|---:|---:|
+| EstadoGestionAgendas | 13/13 | 100 % | No aplica | No aplica |
+| VistaGestionAgendas | 145/145 | 100 % | 30/30 | 100 % |
+| ControladorGestionAgendas | 176/194 | 90,72 % | 60/76 | 78,95 % |
+| **Total clases propias del cliente CU14** | **334/352** | **94,89 %** | **90/106** | **84,91 %** |
+| GestionAgendasAdaptador | 20/20 | 100 % | 3/3 | 100 % |
+| **Total cliente y adaptador CU14** | **354/372** | **95,16 %** | **93/109** | **85,32 %** |
+
+Los resultados de la vista y del controlador incluyen sus clases anidadas.
+
+La cobertura de las clases compartidas se recoge por separado, puesto que estas también contienen funcionalidades correspondientes a otros casos de uso.
+
+| **Clase compartida** | **Líneas cubiertas** | **Cobertura de líneas** | **Ramas cubiertas** | **Cobertura de ramas** |
+|---|---:|---:|---:|---:|
+| NavegadorAplicacion | 212/212 | 100 % | 72/82 | 87,80 % |
+| AplicacionCliente | 91/108 | 84,26 % | 13/20 | 65 % |
+
+Los resultados globales definitivos de cobertura se recogen en el apartado de evidencias globales del CU14 Cliente del 04/12/2026.
+
+##### Pruebas de integración cliente-servidor
+
+Las pruebas se encuentran en `GestionAgendasCu14IntegracionTest`, dentro del directorio:
+
+`servidor/src/test/java/es/uclm/esi/iso2/integracion/cu14/`
+
+| **Caso** | **Descripción** | **Resultado** |
+|---|---|---|
+| CPI01 | Consulta de agenda con huecos | Superado |
+| CPI02 | Consulta de agenda vacía | Superado |
+| CPI03 | Habilitación de un nuevo hueco | Superado |
+| CPI04 | Rechazo de solapamiento horario | Superado |
+| CPI05 | Rechazo de horas de inicio y fin iguales | Superado |
+| CPI06 | Rechazo de intervalo horario invertido | Superado |
+| CPI07 | Habilitación de huecos contiguos | Superado |
+| CPI08 | Bloqueo de hueco disponible | Superado |
+| CPI09 | Rechazo del bloqueo de hueco ocupado | Superado |
+| CPI10 | Desbloqueo de hueco bloqueado | Superado |
+| CPI11 | Rechazo del desbloqueo de hueco disponible | Superado |
+| CPI12 | Rechazo del desbloqueo de hueco ocupado | Superado |
+| CPI13 | Rechazo de fecha inválida | Superado |
+| CPI14 | Rechazo de motivo de bloqueo vacío | Superado |
+| CPI15 | Filtrado por médico y fecha | Superado |
+| CPI16 | Acceso del personal administrativo | Superado |
+| CPI17 | Restricción de acceso desde otros roles | Superado |
+| CPI18 | Rechazo del bloqueo de hueco inexistente | Superado |
+| CPI19 | Rechazo del desbloqueo de hueco inexistente | Superado |
+| CPI20 | Habilitación de hueco al inicio del día | Superado |
+| CPI21 | Habilitación de hueco al final del día | Superado |
+
+- Pruebas ejecutadas y superadas: 21/21.
+- Fallos, errores y omitidas: 0.
+
+Se utilizan los componentes reales de la vista, el controlador, el adaptador, el servicio de gestión de agendas y el repositorio en memoria.
+
+La composición se realiza en una misma JVM mediante contratos Java compartidos y una dependencia Maven de alcance `test` desde servidor hacia cliente, conforme a D-0013.
+
+Las 21 pruebas de integración están incluidas en las 772 ejecuciones del módulo servidor registradas en las evidencias globales.
+
+##### Cumplimiento de los criterios de calidad del cliente
+
+| **Criterio** | **Objetivo** | **Resultado** | **Cumplimiento** |
+|---|---|---|---|
+| Nuevas pruebas superadas | 100 % | 148/148 | Sí |
+| Fallos | 0 | 0 | Sí |
+| Errores | 0 | 0 | Sí |
+| Pruebas omitidas | 0 | 0 | Sí |
+| Cobertura de líneas del cliente CU14 | 75 % | 94,89 % | Sí |
+| Cobertura de ramas del cliente CU14 | 65 % | 84,91 % | Sí |
+| Objetivo de cobertura de líneas | > 80 % | 94,89 % | Sí |
+| Duplicación global del módulo cliente | < 3 % | 1,15 % | Sí |
+| Verificación global tras actualizar develop | BUILD SUCCESS | BUILD SUCCESS | Sí |
+| Revisión humana independiente | Realizada | Pendiente | Pendiente |
+| Integración continua | Correcta | Pendiente de comprobación | Pendiente |
+
+La duplicación se ha medido localmente mediante PMD CPD. Los resultados de cobertura específicos corresponden a la ejecución previa de `mvn verify`, mientras que los resultados globales corresponden a la verificación definitiva.
+
+##### Verificación gráfica
+
+Se han implementado los lanzadores `DemoGestionAgendasCu14` y `DemoNavegacionAdministrativaCu14` para ejecutar la aplicación Swing en un entorno controlado de pruebas.
+
+Se han realizado las siguientes comprobaciones:
+
+- Acceso a la gestión de agendas desde el área administrativa.
+- Consulta de la agenda diaria de un médico.
+- Visualización de huecos disponibles, ocupados y bloqueados.
+- Habilitación de nuevas franjas horarias.
+- Bloqueo y desbloqueo de huecos.
+- Presentación de mensajes de error.
+- Regreso al área administrativa y nueva entrada al formulario.
+- Restricción gráfica de acceso desde otros roles.
+- Navegación conjunta de los casos de uso CU12 y CU14.
+
+La prevención de operaciones simultáneas y el comportamiento durante la carga se han comprobado mediante pruebas automatizadas.
+
+Los lanzadores de demostración quedan fuera de los artefactos de producción.
+
+Las evidencias gráficas se encuentran disponibles en:
+
+[Evidencias gráficas del CU14](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/tree/00521d9/docs/pruebas/evidencias/CU14).
+
+##### Defectos e incidencias
+
+Durante el desarrollo se produjo una incidencia en la fase de limpieza de Maven relacionada con la eliminación de los directorios `target`.
+
+La ejecución definitiva de `mvn clean verify` con Java 21 ha finalizado correctamente.
+
+No se han identificado defectos funcionales pendientes en las pruebas ejecutadas. La incidencia de limpieza no corresponde a un defecto funcional del CU14.
+
+##### Trazabilidad de commits
+
+- `f36c83b`: documentación del diseño del cliente.
+- `0ba45ec`: adaptación de contratos compartidos.
+- `ca2726f`: implementación del cliente Swing y adaptador.
+- `23853b8`: implementación de pruebas unitarias.
+- `773bfbf`: pruebas de integración cliente-servidor.
+- `fd66506`: documentación de resultados de pruebas.
+- `aeedd3f`: incremento de la versión del cliente a 1.6.0-SNAPSHOT.
+- `00521d9`: documentación de la verificación definitiva y métricas de calidad.
+
+##### Observaciones y estado
+
+El cliente del CU14 se encuentra implementado y verificado mediante pruebas unitarias, de integración y regresión.
+
+Se ha utilizado ChatGPT como herramienta de asistencia durante el análisis, diseño, implementación, elaboración de pruebas, resolución de incidencias y documentación.
+
+Se ha reutilizado la arquitectura común del CU00, manteniendo las reglas de negocio en el servidor y utilizando contratos compartidos para la comunicación entre módulos.
+
+La integración simulada no acredita una comunicación real de red entre procesos independientes, la persistencia permanente en una base de datos ni la autorización efectiva en el servidor.
+
+La verificación definitiva del 04/12/2026 mediante `mvn clean verify`, con Java 21.0.4 y Maven 3.9.16, ha finalizado con BUILD SUCCESS.
+
+Quedan pendientes la actualización del modelo compartido de Visual Paradigm, la confirmación del versionado con el equipo, la revisión humana independiente, la comprobación de la integración continua y la fusión del PR #89 en develop.
+
+No se considera cerrado el caso de uso hasta completar las comprobaciones pendientes.
+
+### 7.13. CU15 — Gestionar listas de espera, prioridades y huecos de agenda
+
+#### Implementación y verificación del servidor — 05/12/2026
+
+##### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Fecha de verificación | 05/12/2026 |
+| Requisito funcional | RF15 |
+| Actor principal | Administrativo |
+| Módulo | Servidor |
+| Versión del servidor | 1.3.0-SNAPSHOT |
+| Versión de contratos | 0.3.0-SNAPSHOT |
+| Release objetivo | v0.3.0 |
+| Fase | Construcción |
+| Iteración | 3 |
+| Tipo de actuación | Implementación de nueva funcionalidad |
+| Rama | `feature/CU15-servidor` |
+| Contrato | `GestionListasEspera` |
+| Clases bajo prueba | `ServicioListasEspera`, `GestionListasEsperaAdaptador`, `ServicioSesiones` y `RepositorioSolicitudesEnMemoria` |
+| Clases de pruebas | `ServicioListasEsperaTest` y `GestionListasEsperaCu15IntegracionTest` |
+| Commit de referencia | `f98a25b` |
+| Issue | [#22](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/22) |
+| Pull Request | [#97](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/97) |
+| Integración continua | No acreditada |
+| Estado | Implementado, verificado e integrado en develop |
+
+##### Objetivo
+
+Verificar el funcionamiento de la implementación real del servicio de gestión de listas de espera, prioridades y huecos de agenda, garantizando el cumplimiento del requisito funcional RF15.
+
+Se pretende comprobar que el administrativo puede:
+
+- Consultar las solicitudes pendientes de citación.
+- Visualizar las solicitudes ordenadas por prioridad y, a igualdad de prioridad, por antigüedad.
+- Modificar la prioridad de una solicitud pendiente.
+- Consultar los huecos disponibles de la agenda de un médico para una fecha determinada.
+- Asignar un hueco disponible a una solicitud pendiente.
+- Comprobar la actualización de la lista de espera tras la asignación de una cita.
+
+También se verifica el control de acceso administrativo, la conservación de los datos ante operaciones incorrectas y la integración con CU13.
+
+##### Diseño de pruebas
+
+El diseño del servidor se encuentra en:
+
+`docs/diagramas/CU15-diseno-servidor.puml`
+
+El diseño de pruebas y su trazabilidad se encuentran en:
+
+`docs/pruebas/CU15-casos-prueba.md`
+
+Se han utilizado las siguientes técnicas:
+
+- Clases de equivalencia.
+- Análisis de valores límite.
+- Each-use.
+- Pairwise.
+- Escenarios normales y alternativos.
+- Conjetura de errores.
+- Pruebas de seguridad y autorización.
+- Pruebas de integración.
+- Pruebas de regresión.
+- Cobertura de líneas y ramas.
+
+Se han diseñado 34 casos de prueba, identificados desde CP-01 hasta CP-34, que se corresponden con 38 ejecuciones JUnit al considerar las pruebas parametrizadas.
+
+##### Clases de equivalencia
+
+| Parámetro | Clases válidas | Clases inválidas |
+|---|---|---|
+| Prioridad | URGENTE, PREFERENTE, ORDINARIO | Nula |
+| Identificador de solicitud | Existente y pendiente | Nulo, vacío, inexistente, no pendiente |
+| Sesión | Administrativa vigente | Ausente, expirada, revocada, otro rol |
+| Hueco | Disponible | Ocupado, inexistente |
+| Lista de espera | Vacía, una solicitud, varias solicitudes | Fallo del repositorio |
+
+##### Análisis de valores límite
+
+Se han comprobado listas con cero, uno y varios elementos, identificadores vacíos o en blanco y solicitudes con fechas iguales o consecutivas.
+
+No se establece una capacidad máxima de la lista de espera, puesto que el requisito funcional no define dicho límite.
+
+##### Each-use y Pairwise
+
+Se ha aplicado Each-use para comprobar las clases de equivalencia identificadas.
+
+Para el cambio de prioridad se han combinado el estado de la solicitud y la prioridad solicitada mediante la siguiente matriz Pairwise:
+
+| Estado de solicitud | URGENTE | PREFERENTE | ORDINARIO | Nula |
+|---|---|---|---|---|
+| Pendiente | CP-06 | CP-07 | CP-08 | CP-09 |
+| No pendiente | CP-10 | CP-11 | CP-12 | CP-13 |
+| Inexistente | CP-14 | CP-15 | CP-16 | CP-17 |
+
+Se han cubierto las 12 combinaciones de la matriz.
+
+Las comprobaciones de autorización y vigencia de la sesión se realizan separadamente en el adaptador.
+
+##### Trazabilidad de las pruebas
+
+| Casos de prueba | Operación o componente | Clase de pruebas |
+|---|---|---|
+| CP-01 a CP-05 | Consulta y ordenación de solicitudes pendientes | `ServicioListasEsperaTest` |
+| CP-06 a CP-17 | Cambio de prioridad y combinaciones Pairwise | `ServicioListasEsperaTest` |
+| CP-18 y CP-19 | Validación de identificadores | `ServicioListasEsperaTest` |
+| CP-20 y CP-21 | Consulta de huecos disponibles | `GestionListasEsperaCu15IntegracionTest` |
+| CP-22 a CP-24 | Asignación de huecos y conservación de datos | `GestionListasEsperaCu15IntegracionTest` |
+| CP-25 a CP-29 | Autorización y control de sesiones | `GestionListasEsperaCu15IntegracionTest` |
+| CP-30 | Fallo del repositorio | `ServicioListasEsperaTest` |
+| CP-31 | Reordenación tras modificar la prioridad | `ServicioListasEsperaTest` |
+| CP-32 | Cancelación de cita mediante CU13 y retorno a la lista | `GestionListasEsperaCu15IntegracionTest` |
+| CP-33 | Solicitudes con igual prioridad y fecha | `ServicioListasEsperaTest` |
+| CP-34 | Respuesta nula del repositorio | `ServicioListasEsperaTest` |
+
+##### Resultados de ejecución
+
+| Indicador | Resultado |
+|---|---:|
+| Casos de prueba diseñados | 34 |
+| Ejecuciones JUnit específicas | 38 |
+| Pruebas superadas | 38 |
+| Fallos | 0 |
+| Errores | 0 |
+| Omitidas | 0 |
+| Pruebas globales del servidor | 1042 |
+| Pruebas globales del cliente | 525 |
+| Total de pruebas globales | 1567 |
+| Resultado de Maven | BUILD SUCCESS |
+
+##### Cobertura del servidor CU15
+
+La cobertura específica se ha calculado a partir de las dos clases principales responsables del caso de uso: el servicio y el adaptador.
+
+| Clase | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
+|---|---:|---:|---:|---:|
+| ServicioListasEspera | 27/27 | 100 % | 12/12 | 100 % |
+| GestionListasEsperaAdaptador | 37/37 | 100 % | 3/4 | 75 % |
+| **Total CU15 servidor** | **64/64** | **100 %** | **15/16** | **93,75 %** |
+
+**Evidencia JaCoCo — ServicioListasEspera:**
+
+<!-- INSERTAR CAPTURA SERVICIO -->
+
+**Evidencia JaCoCo — GestionListasEsperaAdaptador:**
+
+<!-- INSERTAR CAPTURA ADAPTADOR -->
+
+##### Cumplimiento de los criterios de calidad del servidor
+
+| Criterio | Objetivo | Resultado | Cumplimiento |
+|---|---:|---:|---|
+| Pruebas superadas | 100 % | 38/38 | Sí |
+| Fallos | 0 | 0 | Sí |
+| Errores | 0 | 0 | Sí |
+| Omitidas | 0 | 0 | Sí |
+| Cobertura de líneas | 75 % | 100 % | Sí |
+| Cobertura de ramas | 65 % | 93,75 % | Sí |
+| Objetivo adicional de cobertura de líneas | > 80 % | 100 % | Sí |
+| Duplicación específica del servidor | < 3 % | No medida | Pendiente |
+| Verificación global | BUILD SUCCESS | BUILD SUCCESS | Sí |
+| Integración continua | Correcta | No acreditada | Pendiente de comprobación |
+
+##### Observaciones del servidor
+
+- Se ha implementado el servicio real de gestión de listas de espera.
+- La lista de espera se obtiene a partir de las solicitudes pendientes de citación, evitando mantener información duplicada.
+- La ordenación se realiza por prioridad y antigüedad.
+- Se ha utilizado la inyección de dependencias mediante el constructor.
+- Se reutilizan las operaciones de gestión de citas de CU13 para consultar y asignar huecos.
+- Se comprueba la autorización administrativa en las cuatro operaciones del adaptador.
+- Se verifica que las operaciones rechazadas no alteran los datos.
+- Se han conservado las pruebas de regresión existentes.
+- El diseño de pruebas se ha documentado antes de implementar las pruebas JUnit.
+- Se ha utilizado Codex como herramienta de asistencia al desarrollo.
+- El servidor se encuentra integrado en develop mediante el PR #97.
+
+#### Implementación y verificación del cliente — 05/12/2026
+
+##### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Fecha de verificación | 05/12/2026 |
+| Requisito funcional | RF15 |
+| Actor principal | Administrativo |
+| Módulo | Cliente |
+| Versión durante la medición | 1.8.0-SNAPSHOT |
+| Versión final del cliente | 1.9.0-SNAPSHOT |
+| Versión del servidor | 1.3.0-SNAPSHOT |
+| Versión de contratos | 0.3.0-SNAPSHOT |
+| Release objetivo | v0.3.0 |
+| Fase | Construcción |
+| Iteración | 3 |
+| Tipo de actuación | Implementación del cliente Swing |
+| Rama | `feature/CU15-cliente` |
+| Clases principales bajo prueba | `VistaGestionListasEspera`, `ControladorGestionListasEspera` y `EstadoGestionListasEspera` |
+| Componentes compartidos | `AplicacionCliente`, `ControladorAutenticacion` y `NavegadorAplicacion` |
+| Dependencia externa simulada | Proveedor SSO |
+| Commit de implementación | `9f81c94` |
+| Commit de pruebas unitarias | `761f5a6` |
+| Commit de integración | `5e1bc9c` |
+| Commit de documentación de pruebas | `49510e5` |
+| Commit final de versionado | `e7b449b` |
+| Issue | [#98](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/98) |
+| Pull Request | [#100](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/100) |
+| Integración continua | No acreditada |
+| Estado | Implementado, verificado e integrado en develop |
+
+##### Objetivo
+
+Verificar que el administrativo autenticado puede gestionar las listas de espera, modificar prioridades, consultar huecos disponibles y asignar citas mediante la interfaz gráfica Swing.
+
+Se pretende garantizar la correcta comunicación con el servidor mediante el contrato compartido `GestionListasEspera`, la validación de las entradas, la presentación de los resultados y mensajes de error, la actualización de las tablas y la navegación segura.
+
+También se comprueba que las operaciones asíncronas no bloquean la interfaz gráfica y que las respuestas correspondientes a sesiones o contextos anteriores no modifican indebidamente la vista actual.
+
+##### Diseño de pruebas del cliente
+
+El diseño del cliente se encuentra en:
+
+`docs/diagramas/CU15-diseno-cliente.puml`
+
+El diseño de pruebas, su trazabilidad y los resultados se encuentran en:
+
+`docs/pruebas/CU15-casos-prueba-cliente.md`
+
+Se han diseñado 76 casos de prueba correspondientes a:
+
+- 70 pruebas específicas del módulo cliente.
+- 6 pruebas de integración cliente-servidor.
+
+Se han utilizado las siguientes técnicas:
+
+- Clases de equivalencia.
+- Análisis de valores límite.
+- Each-use.
+- Pairwise.
+- Escenarios normales y alternativos.
+- Conjetura de errores.
+- Pruebas de navegación y autorización.
+- Pruebas de concurrencia y operaciones asíncronas.
+- Pruebas de integración y regresión.
+- Cobertura de líneas y ramas.
+
+##### Cobertura combinatoria Pairwise
+
+| Matriz | Parejas cubiertas | Resultado |
+|---|---:|---|
+| Identificador de médico y fecha | 4/4 | Completa |
+| Operación de escritura, resultado y estado del panel | 20/20 | Completa |
+| Recarga de datos tras la asignación | 4/4 | Completa |
+
+Las combinaciones Pairwise complementan las comprobaciones individuales de las clases de equivalencia mediante Each-use.
+
+##### Resultados de las pruebas del cliente
+
+| Clase de pruebas | Ejecuciones | Superadas |
+|---|---:|---:|
+| ControladorGestionListasEsperaTest | 53 | 53 |
+| AplicacionClienteGestionListasEsperaTest | 6 | 6 |
+| AutenticacionGestionListasEsperaTest | 3 | 3 |
+| VistaGestionListasEsperaTest | 5 | 5 |
+| EstadoGestionListasEsperaTest | 3 | 3 |
+| **Total** | **70** | **70** |
+
+No se han producido fallos, errores ni pruebas omitidas.
+
+##### Pruebas de integración cliente-servidor
+
+Las pruebas de integración se encuentran implementadas en:
+
+`GestionListasEsperaClienteCu15IntegracionTest`
+
+Se utilizan los componentes reales del cliente y del servidor, conectados mediante el contrato compartido, con repositorios en memoria y simulación del proveedor externo SSO.
+
+La composición se realiza dentro de una misma JVM, sin comunicación entre procesos independientes.
+
+Se comprueban las operaciones de consulta, modificación de prioridad, asignación de huecos, actualización de solicitudes, autorización y regresión con los servicios existentes.
+
+| Indicador | Resultado |
+|---|---:|
+| Casos de integración diseñados | 6 |
+| Casos ejecutados | 6 |
+| Casos superados | 6 |
+| Fallos | 0 |
+| Errores | 0 |
+| Omitidas | 0 |
+
+Las pruebas IT-01 a IT-06 se encuentran documentadas en `CU15-casos-prueba-cliente.md`.
+
+Estas seis ejecuciones se contabilizan dentro del módulo servidor.
+
+##### Resultados globales tras implementar el cliente
+
+| Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|---:|
+| Cliente | 595 | 595 | 0 | 0 | 0 |
+| Servidor | 1048 | 1048 | 0 | 0 | 0 |
+| **Total** | **1643** | **1643** | **0** | **0** | **0** |
+
+El comando `mvn clean verify` ha finalizado con BUILD SUCCESS.
+
+##### Cobertura específica del cliente CU15
+
+La cobertura se ha calculado conjuntamente para el controlador, la vista y el modelo de estado, incluyendo sus clases anidadas.
+
+| Indicador | Elementos cubiertos | Cobertura |
+|---|---:|---:|
+| Líneas | 380/388 | 97,94 % |
+| Ramas | 129/144 | 89,58 % |
+
+Cobertura por componente:
+
+| Componente | Cobertura de líneas | Cobertura de ramas |
+|---|---:|---:|
+| ControladorGestionListasEspera y clases anidadas | 97,18 % | 87,93 % |
+| VistaGestionListasEspera y clases anidadas | 98,76 % | 96,43 % |
+| EstadoGestionListasEspera y clases anidadas | 100 % | No aplica |
+| **Total CU15 cliente** | **97,94 %** | **89,58 %** |
+
+**Evidencia JaCoCo — ControladorGestionListasEspera:**
+
+<img width="1353" height="892" alt="Captura de pantalla 2026-12-05 141615" src="https://github.com/user-attachments/assets/357c0e17-304e-4915-bd15-a3ee41295630" />
+
+
+**Evidencia JaCoCo — VistaGestionListasEspera:**
+
+<img width="1362" height="895" alt="Captura de pantalla 2026-12-05 141710" src="https://github.com/user-attachments/assets/44f89a7b-f971-48b1-8432-600500bfe74c" />
+
+**Evidencia JaCoCo — EstadoGestionListasEspera:**
+
+<img width="1377" height="393" alt="Captura de pantalla 2026-12-05 141729" src="https://github.com/user-attachments/assets/91895d87-8412-4837-b779-309f2ff28b45" />
+
+##### Análisis de duplicación de código
+
+Se ha realizado un análisis local mediante Maven PMD Plugin 3.26.0 y CPD, con un umbral de 100 tokens.
+
+| Ámbito | Líneas contabilizadas | Líneas duplicadas | Duplicación |
+|---|---:|---:|---:|
+| Módulo cliente | 5263 | 38 | 0,72 % |
+| Clases específicas del cliente CU15 | 613 | 0 | 0,00 % |
+
+La duplicación detectada en el módulo cliente corresponde a código preexistente ajeno al CU15.
+
+No se han detectado bloques duplicados en las tres clases principales del cliente CU15.
+
+Los resultados cumplen el objetivo de duplicación inferior al 3 % según la métrica local utilizada. La comprobación oficial mediante SonarQube permanece pendiente.
+
+##### Cumplimiento de los criterios de calidad del cliente
+
+| Criterio | Objetivo | Resultado | Cumplimiento |
+|---|---|---|---|
+| Nuevas pruebas superadas | 100 % | 76/76 | Sí |
+| Fallos | 0 | 0 | Sí |
+| Errores | 0 | 0 | Sí |
+| Omitidas | 0 | 0 | Sí |
+| Cobertura de líneas | 75 % | 97,94 % | Sí |
+| Cobertura de ramas | 65 % | 89,58 % | Sí |
+| Objetivo adicional de cobertura de líneas | > 80 % | 97,94 % | Sí |
+| Duplicación global del cliente | < 3 % | 0,72 % | Sí |
+| Duplicación específica del cliente CU15 | < 3 % | 0,00 % | Sí |
+| Integración cliente-servidor | 100 % | 6/6 | Sí |
+| Verificación gráfica | 100 % | 11/11 | Sí |
+| Verificación global | BUILD SUCCESS | BUILD SUCCESS | Sí |
+| Revisión humana independiente | Realizada | No acreditada | Pendiente de confirmación |
+| Integración continua | Correcta | No acreditada | Pendiente de comprobación |
+
+##### Verificación gráfica
+
+Se ha implementado el lanzador de demostración:
+
+`DemoGestionListasEsperaCu15`
+
+El lanzador permite ejecutar la aplicación Swing en un entorno controlado de pruebas, utilizando datos ficticios y los componentes reales del servidor y del cliente.
+
+Se han realizado las siguientes comprobaciones manuales:
+
+| Comprobación | Resultado |
+|---|---|
+| Autenticación con un usuario administrativo | Superada |
+| Acceso a CU15 desde el área administrativa | Superada |
+| Visualización y ordenación de la lista de espera | Superada |
+| Cambio de prioridad y reordenación de solicitudes | Superada |
+| Rechazo de una fecha inexistente | Superada |
+| Consulta de huecos con médico y fecha válidos | Superada |
+| Rechazo de una operación con datos no válidos | Superada |
+| Actualización y recuperación de los datos de las tablas | Superada |
+| Asignación de cita y actualización de solicitud y hueco | Superada |
+| Regreso al área administrativa | Superada |
+| Cierre de sesión | Superada |
+| **Total** | **11/11** |
+
+**Evidencia gráfica — Acceso al área administrativa:**
+
+<img width="862" height="928" alt="Captura de pantalla 2026-12-05 140600" src="https://github.com/user-attachments/assets/e1019476-2d4f-490f-a6df-c5a79f9beeb4" />
+
+**Evidencia gráfica — Consulta de la lista de espera:**
+
+<img width="856" height="918" alt="Captura de pantalla 2026-12-05 140654" src="https://github.com/user-attachments/assets/84877e10-f18e-4947-81cc-cd09e5919b73" />
+
+**Evidencia gráfica — Cambio de prioridad:**
+
+<img width="862" height="923" alt="Captura de pantalla 2026-12-05 140754" src="https://github.com/user-attachments/assets/0b62e15d-9ae1-4ba3-93fa-13d82d86caf5" />
+
+**Evidencia gráfica — Validación de fecha:**
+
+<img width="860" height="917" alt="Captura de pantalla 2026-12-05 140850" src="https://github.com/user-attachments/assets/65c90982-fb42-4bd6-90df-918c5c7e3df8" />
+
+**Evidencia gráfica — Consulta de huecos disponibles:**
+
+<img width="862" height="928" alt="Captura de pantalla 2026-12-05 140922" src="https://github.com/user-attachments/assets/5b6361df-744c-47c0-9a72-31c5bc2a2828" />
+
+**Evidencia gráfica — Rechazo de una asignación incorrecta:**
+
+<img width="861" height="921" alt="Captura de pantalla 2026-12-05 140957" src="https://github.com/user-attachments/assets/dbf2aded-ed53-4597-bac2-b9dd14d7368f" />
+
+**Evidencia gráfica — Recuperación de los listados tras el rechazo de la operación:**
+
+<img width="857" height="917" alt="Captura de pantalla 2026-12-05 141032" src="https://github.com/user-attachments/assets/42a0714d-a53c-4826-868c-e4ca1783ca48" />
+
+**Evidencia gráfica — Asignación satisfactoria de cita:**
+
+<img width="860" height="927" alt="Captura de pantalla 2026-12-05 141059" src="https://github.com/user-attachments/assets/9ca3dcc3-30fd-4e6f-951a-a57077b6c196" />
+
+**Evidencia gráfica — Cierre de sesión:**
+
+<img width="862" height="923" alt="Captura de pantalla 2026-12-05 141130" src="https://github.com/user-attachments/assets/9516eb0b-dcce-4c91-928a-e8ef2c1aa8a7" />
+
+El lanzador de demostración se encuentra en el código de pruebas y queda fuera de los artefactos de producción.
+
+##### Defectos e incidencias
+
+Durante la verificación se detectó una incidencia local relacionada con la generación de los archivos de ejecución de JaCoCo con extensión `.exe` en lugar de `.exec`.
+
+Los informes se recuperaron utilizando explícitamente el fichero de datos generado y se verificaron posteriormente los controles de cobertura configurados en Maven.
+
+No se han modificado los umbrales de calidad ni la configuración del proyecto para obtener los resultados.
+
+No se han identificado defectos funcionales pendientes en los escenarios ejecutados. Durante la demostración se observó un detalle visual menor relacionado con el ancho de algunas columnas de las tablas, sin impedir la realización de las operaciones.
+
+##### Trazabilidad de commits del cliente
+
+- `9f81c94`: implementación del cliente Swing.
+- `761f5a6`: implementación de las pruebas unitarias.
+- `5e1bc9c`: pruebas de integración cliente-servidor y demostración gráfica.
+- `49510e5`: documentación de resultados de pruebas.
+- `e7b449b`: incremento de la versión del cliente a 1.9.0-SNAPSHOT.
+
+#### Documentación del diseño y las pruebas
+
+- [Diseño del servidor CU15](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/f98a25b/docs/diagramas/CU15-diseno-servidor.puml).
+- [Diseño de pruebas del servidor CU15](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/f98a25b/docs/pruebas/CU15-casos-prueba.md).
+- [Diseño del cliente CU15](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/e7b449b/docs/diagramas/CU15-diseno-cliente.puml).
+- [Diseño y resultados de pruebas del cliente CU15](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/49510e5/docs/pruebas/CU15-casos-prueba-cliente.md).
+
+#### Estado final del CU15
+
+El servidor y el cliente de CU15 se encuentran implementados, verificados e integrados en develop mediante los PR #97 y #100, respectivamente.
+
+| Indicador | Resultado |
+|---|---:|
+| Casos de prueba diseñados para el servidor | 34 |
+| Casos de prueba diseñados para la etapa cliente | 76 |
+| Total de casos de prueba automatizados diseñados | 110 |
+| Ejecuciones específicas del servidor | 38 |
+| Ejecuciones específicas del cliente | 70 |
+| Ejecuciones de integración cliente-servidor | 6 |
+| **Total de ejecuciones específicas superadas** | **114** |
+| Pruebas globales superadas | 1643 |
+| Comprobaciones gráficas superadas | 11/11 |
+| Fallos, errores y omitidas | 0 |
+
+Las coberturas globales y específicas superan los objetivos de calidad establecidos.
+
+El análisis local de duplicación del cliente también cumple el objetivo establecido.
+
+Los resultados corresponden a las verificaciones realizadas en las respectivas ramas de trabajo antes de su integración en develop.
+
+Quedan pendientes la actualización definitiva del modelo compartido de Visual Paradigm, el registro del esfuerzo y coste reales en la planificación, la comprobación oficial mediante SonarQube y la confirmación documental de la revisión humana independiente y de la integración continua.
+
+### 7.14. CU17 — Configurar parámetros del sistema
+
+#### Refactorización del servidor — 02/12/2026
+- **Fecha:** 02/12/2026. **Módulo / versión:** `servidor` / `1.0.0-SNAPSHOT`.
+- **Rama y commit:** `bugfix/CU17-refactor-servicio` (`3d15a3d`). **Issue/PR:** #68 (original #24) / [PR #69].
+- **RF, decisión y diseño:** RF17 · D-0012 · `docs/diagramas/CU17-diseno-servidor.puml`.
+- **Clases bajo prueba y tests:** `ParametroSistema` (`ParametroSistemaTest`), `RepositorioParametrosSistema` (`RepositorioParametrosSistemaTest`), `GestionParametrosSistemaImpl` (`GestionParametrosSistemaTest`).
+- **Técnicas y trazabilidad:** `docs/pruebas/CU17-casos-prueba.md` (`CP-01` a `CP-13`).
+- **Surefire (CU17):** 25 ejecutadas, 25 superadas, 0 fallos, 0 errores, 0 omitidas (Global módulo `servidor`: 403 ejecutadas, 403 superadas, 0 fallos, 0 errores, 0 omitidas).
+- **JaCoCo (CU17):** líneas 76/77 (98,70 %), ramas 52/54 (96,30 %) (Global módulo `servidor`: líneas 371/428 — 86,68 %, ramas 190/246 — 77,24 %).
+- **Evidencias:** [Insertar capturas de Surefire y JaCoCo del CU17 y global].
+- **Incidencias y limitaciones:** Persistencia en memoria sin BD real (D-006/D-012).
+- **Estado:** Integrado en `develop`, alcance de servidor verificado.
+
+#### Implementación y verificación del cliente — 03/12/2026
+
+##### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Fecha | 03/12/2026 |
+| Requisito funcional | RF17 |
+| Módulo | Cliente e integración cliente-servidor (`contratos`, `cliente`, `servidor`) |
+| Versión del cliente durante las pruebas | 1.2.0-SNAPSHOT |
+| Versión del servidor durante las pruebas | 1.0.0-SNAPSHOT |
+| Release objetivo | v0.1.0 |
+| Fase / Iteración | Elaboración · Iteración 1 |
+| Tipo de actuación | Implementación de nueva funcionalidad |
+| Rama | `feature/CU17-cliente` |
+| Decisiones arquitectónicas | D-0012 y D-0013 |
+| Clases bajo prueba | `VistaConfiguracionParametros`, `ControladorConfiguracionParametros`, `NavegadorAplicacion` y `GestionParametrosSistemaAdaptador` |
+| Issue | [#84](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/84) |
+| Commit verificado | `b34d19f` |
+| Pull Request | [PR #86] |
+
+##### Diseño y trazabilidad de pruebas
+
+El diseño de pruebas se encuentra en `docs/pruebas/CU17-casos-prueba-cliente.md` (partición de equivalencia, valores límite, Each-Use, Pairwise y conjetura de errores).
+
+| Casos de prueba | Componente | Clase de pruebas | Ejecutadas | Resultado |
+|---|---|---|---:|---|
+| CP-AD-01 a CP-AD-04 | Adaptador servidor | `GestionParametrosSistemaAdaptadorTest` | 4 | 4/4 superadas |
+| CP-VI-01 a CP-VI-04 | Vista Swing | `VistaConfiguracionParametrosTest` | 4 | 4/4 superadas |
+| CP-CO-01 a CP-CO-10 | Controlador MVC | `ControladorConfiguracionParametrosTest` | 10 | 10/10 superadas |
+| CP-NA-01 a CP-NA-03 | Navegación CU17 | `NavegadorConfiguracionParametrosTest` | 2 | 2/2 superadas |
+| CP-IN-01 a CP-IN-02 | Integración cliente-servidor | `ConfiguracionParametrosCu17IntegracionTest` | 2 | 2/2 superadas |
+
+##### Resultados de JaCoCo (clases propias de CU17)
+
+| Clase | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
+|---|---:|---:|---:|---:|
+| `VistaConfiguracionParametros` | 164/164 | 100 % | 22/24 | 91,67 % |
+| `ControladorConfiguracionParametros` | 93/96 | 96,88 % | 37/48 | 77,08 % |
+| `GestionParametrosSistemaAdaptador` | 15/15 | 100 % | No aplica | No aplica |
+| **Total CU17 (cliente + adaptador)** | **272/275** | **98,91 %** | **59/72** | **81,94 %** |
+
+##### Verificación gráfica, limitaciones y estado
+
+- **Comando ejecutado:** `mvn clean verify` → **BUILD SUCCESS** (0 fallos, 0 errores, 0 omitidos).
+- **Demostración gráfica:** implementada en `DemoConfiguracionParametrosCu17` (entorno de pruebas, fuera de producción).
+- **Evidencias:** [Insertar capturas de JaCoCo y de la demostración gráfica `DemoConfiguracionParametrosCu17`].
+- **Limitaciones:** comunicación cliente-servidor simulada dentro de la misma JVM (D-004 / D-0013); duplicación de código pendiente de medición automática.
+- **Estado:** Implementado y verificado en rama `feature/CU17-cliente`; pendiente de revisión independiente y fusión en `develop`.
+
+### 7.15. CU18 — Gestionar roles y permisos de usuarios
+
+#### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Requisito funcional | RF18 |
+| Actor principal | Administrador |
+| Fecha de desarrollo y verificación | 09/12/2026 - 10/12/2026 |
+| Fase | Construcción |
+| Iteración original | 18 |
+| Iteración replanificada | 6 |
+| Release objetivo | v0.6.0 |
+| Issue general | [#25](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/25) |
+| Issue del servidor | [#149](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/149) |
+| Issue del cliente | [#155](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/155) |
+| Pull Request del servidor | [#154](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/154) |
+| Pull Request del cliente | [#156](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/156) |
+| Rama del servidor | `feature/CU18-servidor` |
+| Rama del cliente | `feature/CU18-cliente` |
+| Estado | Servidor y cliente integrados en develop |
+#### Estado de implementación
+
+#### Estado de implementación
+
+| Actividad | Servidor | Cliente |
+|---|---|---|
+| Requisitos y análisis | Completados | Completados |
+| Diseño | Completado | Completado |
+| Implementación | Completada | Completada |
+| Diseño e implementación de pruebas | Completados | Completados |
+| Pruebas automatizadas específicas | 481/481 | 118/118, incluidas 13 de integración |
+| Regresiones del cliente CU01 | 43/43 | — |
+| Cobertura Each-Use | 90/90 (100 %) | 73/73 (100 %) |
+| Cobertura Pairwise | 503/503 (100 %) | 240/240 (100 %) |
+| Verificación y regresión | Superadas | Superadas |
+| Cobertura específica de líneas | 96,90 % | 92,15 % |
+| Cobertura específica de ramas | 85,34 % | 83,48 % |
+| Diagramas PlantUML | Elaborados | Elaborados |
+| Actualización de Visual Paradigm | Pendiente | Pendiente |
+| Documentación de pruebas | Completada | Completada |
+| Versionado Maven | 1.9.0-SNAPSHOT | 1.17.0-SNAPSHOT |
+| Integración continua | Superada | Superada |
+| Verificación gráfica | No aplica | 12/12 pruebas manuales registradas como superadas |
+| Revisión humana independiente formal | Pendiente de acreditación | Pendiente de acreditación |
+| Integración en develop | Completada mediante PR #154 | Completada mediante PR #156 |
+
+Tras finalizar la implementación del servidor y del cliente,
+se han superado 4165 pruebas globales, sin fallos, errores
+ni omisiones.
+
+La cobertura global ponderada alcanza el 94,96 % de líneas
+y el 84,98 % de ramas. La duplicación de código medida
+mediante PMD CPD es del 0,5771 %.
+
+#### Funcionalidades implementadas
+
+- Consulta de usuarios autenticables.
+- Consulta de roles existentes.
+- Consulta del catálogo de permisos.
+- Consulta de los permisos de un rol.
+- Modificación del rol de un usuario.
+- Concesión de permisos.
+- Retirada de permisos.
+
+#### Seguridad y autorización
+
+Se reutilizan los cuatro roles existentes: PACIENTE,
+MEDICO, ADMINISTRATIVO y ADMINISTRADOR.
+
+Se implementa la autorización efectiva en servidor,
+la protección del perfil administrador, la revocación
+de sesiones, la gestión de revisiones, la consistencia
+de las modificaciones y el control de concurrencia.
+
+El catálogo contiene 26 permisos funcionales, cuatro
+aplicados efectivamente y 22 pendientes de integración
+transversal.
+
+Se conservan las restricciones de titularidad existentes.
+
+#### Resultados de pruebas
+
+| Indicador | Resultado |
+|---|---:|
+| Nuevas invocaciones en servidor | 481/481 |
+| Regresiones del cliente CU01 | 43/43 |
+| Total de nuevas invocaciones | 524/524 |
+| Regresión global | 4047/4047 |
+| Fallos, errores y omitidas | 0 |
+| Each-Use | 90/90 |
+| Pairwise | 503/503 |
+| Filas combinatorias | 120 |
+| Cobertura específica del servidor — Líneas | 96,90 % |
+| Cobertura específica del servidor — Ramas | 85,34 % |
+| Duplicación global CPD | 0,4625 % |
+
+#### Comprobaciones manuales
+
+| ID | Escenario | Resultado comunicado |
+|---|---|---|
+| MAN-S01 | Cambio de rol y revocación de sesiones | Satisfactorio |
+| MAN-S02 | Retirada y restitución de permisos | Satisfactorio |
+| MAN-S03 | Catálogo de permisos y restricciones | Satisfactorio |
+| MAN-C01 | Denegación de gestión y reentrada en Mis citas | Satisfactorio |
+| MAN-C02 | Aislamiento entre sesiones Swing | Satisfactorio |
+
+Las comprobaciones gráficas corresponden a las
+adaptaciones del cliente CU01 y no al futuro
+cliente propio de CU18.
+
+#### Verificación gráfica
+
+Se ha implementado el lanzador de demostración:
+
+`DemoGestionRolesPermisosCu18`
+
+El lanzador permite ejecutar la aplicación Swing utilizando
+los componentes reales del cliente y del servidor CU18,
+con datos sintéticos y repositorios en memoria.
+
+Se han registrado las siguientes comprobaciones manuales:
+
+| Identificador | Comprobación | Resultado |
+|---|---|---|
+| MAN-01 | Inicio de sesión como administrador | Superada |
+| MAN-02 | Acceso a CU18 desde el área administrativa | Superada |
+| MAN-03 | Consulta y actualización de usuarios | Superada |
+| MAN-04 | Identificación de cuentas con etiquetas duplicadas | Superada |
+| MAN-05 | Cambio de rol y revocación de sesión | Superada |
+| MAN-06 | Cancelación de modificaciones | Superada |
+| MAN-07 | Consulta del catálogo de permisos | Superada |
+| MAN-08 | Retirada de permisos | Superada |
+| MAN-09 | Restitución de permisos | Superada |
+| MAN-10 | Protección de permisos y perfiles | Superada |
+| MAN-11 | Gestión de rechazos y conflictos | Superada |
+| MAN-12 | Navegación y cierre de sesión | Superada |
+| **Total** | | **12/12** |
+
+Resultados registrados según confirmación humana
+del 10/12/2026.
+
+<img width="622" height="866" alt="Captura de pantalla 2026-12-10 000430" src="https://github.com/user-attachments/assets/1a39a401-1cb7-46e8-9cee-a1617a6301ab" />
+
+<img width="607" height="831" alt="Captura de pantalla 2026-12-10 000509" src="https://github.com/user-attachments/assets/f81d257f-f81c-43c0-a8a7-9dff5e1f56d9" />
+<img width="627" height="852" alt="Captura de pantalla 2026-12-10 000531" src="https://github.com/user-attachments/assets/800f4f48-b740-4d63-ae00-a70fa0ad0fb6" />
+
+<img width="620" height="866" alt="Captura de pantalla 2026-12-10 000606" src="https://github.com/user-attachments/assets/02556b1f-aae8-4277-9f66-09a03099371b" />
+
+<img width="620" height="852" alt="Captura de pantalla 2026-12-10 000621" src="https://github.com/user-attachments/assets/2c878e60-54af-405f-bf29-9f6208c874d2" />
+
+<img width="628" height="858" alt="Captura de pantalla 2026-12-10 000715" src="https://github.com/user-attachments/assets/6b7e67b8-3c84-40f9-bfdb-1edbdcb3130e" />
+
+El lanzador de demostración se encuentra en el entorno
+de pruebas del servidor y queda fuera de los artefactos
+de producción.
+
+#### Seguimiento del esfuerzo y coste
+
+| Campo | Resultado |
+|---|---|
+| Estimación original del CU18 sin IA | 43,1 h |
+| Estimación original del CU18 con IA | 33,9 h |
+| Coste estimado sin IA | 1078 € |
+| Coste estimado con IA | 848 € |
+| Esfuerzo real del servidor | Pendiente de registro |
+| Esfuerzo real del cliente | Pendiente de registro |
+| Esfuerzo real total | Pendiente de registro |
+| Coste real total | Pendiente de registro |
+
+Las estimaciones originales corresponden al caso de uso
+completo, incluyendo servidor y cliente.
+
+El coste real se calculará aplicando una tarifa de 25 €/hora.
+
+Las estimaciones originales corresponden al caso
+de uso completo, incluyendo servidor y cliente.
+
+#### Observaciones
+
+Se ha completado la implementación del servidor y del
+cliente Swing del CU18, utilizando una arquitectura MVC
+y reutilizando los contratos compartidos del proyecto.
+
+Durante la etapa del servidor se han incorporado 481
+pruebas específicas y 43 pruebas de regresión del cliente
+CU01.
+
+Durante la etapa del cliente se han incorporado 118
+pruebas automatizadas, de las cuales 13 corresponden
+a pruebas de integración con el servidor real.
+
+En conjunto, ambas etapas han añadido 642 ejecuciones
+automatizadas, alcanzando un total de 4165 pruebas
+globales superadas.
+
+Se ha alcanzado el 100 % de cobertura Each-Use y Pairwise
+de los elementos factibles definidos en cada etapa.
+
+Se han registrado 12 comprobaciones manuales del cliente
+como satisfactorias mediante el lanzador
+DemoGestionRolesPermisosCu18.
+
+El servidor se encuentra integrado en develop mediante
+la PR #154 y el cliente mediante la PR #156.
+Ambas integraciones continuas han finalizado
+satisfactoriamente.
+
+Se mantiene la distinción entre los cuatro permisos
+aplicados y los 22 pendientes de integración transversal.
+
+Quedan pendientes la comprobación oficial mediante
+SonarQube, la actualización de Visual Paradigm,
+la acreditación de la revisión humana independiente
+y la composición ejecutable final del producto (#106).
+
+### 7.16. CU19 — Auditar actividades y accesos a datos clínicos
+
+#### Implementación y verificación del servidor — 10/12/2026
+
+##### Datos generales
+
+| Campo | Resultado |
+|---|---|
+| Requisito funcional | RF19 |
+| Actor principal | Administrador |
+| Fase / iteración | Construcción / 6 |
+| Release objetivo | v0.6.0 |
+| Rama | `feature/CU19-servidor` |
+| Issue original | #26 |
+| Issue de implementación | [#157](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/157) |
+| Pull Request | [#158](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/158) |
+| Versión final del servidor | 1.10.0-SNAPSHOT |
+| Versión de contratos | 0.10.0-SNAPSHOT |
+| Responsable | Maria-2506 |
+| Decisiones arquitectónicas | D-0012 y D-0013 |
+
+##### Objetivo
+
+Verificar que el sistema registra las operaciones críticas y los accesos a datos clínicos dentro del alcance instrumentado, conservando la identidad del actor, el instante de observación, la operación realizada, el resultado y la certeza de sus efectos.
+
+Comprobar que únicamente los administradores autorizados pueden consultar el registro de auditoría y que los eventos no contienen credenciales, datos clínicos sensibles, imágenes ni textos libres procedentes de las operaciones auditadas.
+
+El registro de auditoría permite consultar una instantánea ordenada por secuencia. La propia consulta genera un evento de auditoría que podrá observarse en una consulta posterior.
+
+##### Diseño de pruebas
+
+El diseño de pruebas se encuentra documentado en:
+
+- `docs/pruebas/CU19-casos-prueba.md`.
+- `docs/diagramas/CU19-diseno-servidor.md`.
+- `docs/diagramas/CU19-diseno-servidor.puml`.
+
+Se han aplicado las siguientes técnicas:
+
+- Clases de equivalencia.
+- Análisis de valores límite.
+- Tablas de decisión.
+- Each-Use.
+- Pairwise.
+- Conjetura de errores.
+- Pruebas de concurrencia.
+- Pruebas de integración entre servicios.
+- Pruebas de regresión.
+
+Se han diseñado 79 casos automatizados, dando lugar a 389 invocaciones JUnit, incluidas 381 invocaciones dirigidas y ocho invocaciones Pairwise.
+
+Los escenarios contemplan:
+
+- Validación de los contratos y del modelo de auditoría.
+- Registro y recuperación de eventos.
+- Secuencias crecientes e instantáneas inmutables.
+- Identificación de usuarios y sistemas.
+- Autorización, permisos y vigencia de sesiones.
+- Registro de operaciones exitosas, rechazadas y fallidas.
+- Operaciones sin cambios y efectos inciertos.
+- Protección de información sensible.
+- Integración con CU00, CU01, CU18, CU07 y CU09.
+- Recuperación ante fallos de reloj o almacenamiento.
+- Concurrencia y ausencia de duplicación de eventos.
+- Auditoría de las propias consultas de CU19.
+
+##### Matriz Pairwise del servidor
+
+La matriz PW-01 comprueba fallos en el registro de auditoría después de confirmar una operación de negocio.
+
+| Caso | Operación confirmada | Fallo de auditoría |
+|---|---|---|
+| PW-01.1 | Abrir sesión CU00 | Reloj |
+| PW-01.2 | Abrir sesión CU00 | Anexado |
+| PW-01.3 | Cerrar sesión CU00 | Reloj |
+| PW-01.4 | Cerrar sesión CU00 | Anexado |
+| PW-01.5 | Cambiar rol CU18 | Reloj |
+| PW-01.6 | Cambiar rol CU18 | Anexado |
+| PW-01.7 | Crear informe CU09 | Reloj |
+| PW-01.8 | Crear informe CU09 | Anexado |
+
+| Indicador | Resultado |
+|---|---:|
+| Niveles Each-Use | 6/6 |
+| Pares factibles | 8/8 |
+| Filas ejecutadas | 8/8 |
+| Cobertura Each-Use | 100 % |
+| Cobertura Pairwise | 100 % |
+| Operaciones instrumentadas verificadas | 22/22 |
+
+Las pruebas verifican que un fallo posterior de auditoría no altera una operación de negocio ya confirmada ni provoca su ejecución repetida.
+
+La consulta específica de CU19 aplica una política más estricta: si no puede registrarse su propio evento, no entrega la instantánea al usuario.
+
+##### Trazabilidad de las pruebas
+
+La relación entre reglas de negocio, criterios de aceptación, operaciones auditadas, casos de prueba e invocaciones JUnit se encuentra en el catálogo del servidor.
+
+Los identificadores de prueba se conservan en los métodos y en los informes Surefire.
+
+Se han contrastado las 389 invocaciones con los informes XML y el CSV de trazabilidad.
+
+##### Resultados de Surefire
+
+| Indicador | Resultado |
+|---|---:|
+| Casos automatizados | 79 |
+| Invocaciones ejecutadas | 389 |
+| Invocaciones superadas | 389 |
+| Fallos | 0 |
+| Errores | 0 |
+| Omitidas | 0 |
+| Pruebas globales del cliente | 1633 |
+| Pruebas globales del servidor | 2923 |
+| Total global | 4556 |
+
+**Resultado:** BUILD SUCCESS.
+
+Las evidencias globales de Surefire se recogen en el apartado 5.27.
+
+##### Resultados de JaCoCo
+
+| Clase / alcance | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
+|---|---:|---:|---:|---:|
+| EstadoAuditoria | 1/1 | 100 % | — | — |
+| EventoAuditoria | 5/5 | 100 % | 2/2 | 100 % |
+| GestionAuditoriaAdaptador | 29/29 | 100 % | 12/12 | 100 % |
+| HechoAuditoria | 77/78 | 98,72 % | 77/78 | 98,72 % |
+| RepositorioEventosAuditoriaEnMemoria | 12/12 | 100 % | — | — |
+| ServicioAuditoria | 24/24 | 100 % | 4/4 | 100 % |
+| **Nuevas clases del servidor CU19** | **148/149** | **99,33 %** | **95/96** | **98,96 %** |
+| Clases existentes modificadas del servidor | 1103/1137 | 97,01 % | 469/521 | 90,02 % |
+
+Las interfaces RegistradorAuditoria y RepositorioEventosAuditoria no contienen código ejecutable propio que deba medirse.
+
+**Evidencia de JaCoCo — Servicio:**
+
+<img width="780" height="184" alt="Captura de pantalla 2026-12-11 011521" src="https://github.com/user-attachments/assets/f3f7a9e9-a69c-4b51-b0c6-400adfce59bb" />
+
+**Evidencia de JaCoCo — Adaptador:**
+
+<img width="850" height="168" alt="Captura de pantalla 2026-12-11 011516" src="https://github.com/user-attachments/assets/db791bf3-393f-4009-8c67-f142b242a847" />
+
+**Evidencia de JaCoCo — Modelo:**
+
+<img width="957" height="151" alt="image" src="https://github.com/user-attachments/assets/5994dbf7-a419-4c2c-ade3-009fa36d5c4a" />
+
+**Evidencia de JaCoCo — Persistencia:**
+
+<img width="746" height="123" alt="image" src="https://github.com/user-attachments/assets/e729bd04-6afa-4c53-9875-b863da24046e" />
+
+La cobertura específica de CU19 supera los objetivos de líneas y ramas establecidos.
+
+Las clases compartidas modificadas se presentan por separado debido a su utilización por otros casos de uso.
+
+##### Correcciones realizadas durante la revisión
+
+| Identificador | Hallazgo | Acción realizada |
+|---|---|---|
+| D-01 | Identificadores opcionales de dominio fuera del formato admitido | Omitir selectivamente dichos identificadores en la frontera de auditoría, conservando la validación estricta del modelo y el resultado original de negocio |
+| D-02 | Necesidad de distinguir la creación efectiva de un informe de la recuperación de uno equivalente | Obtener el resultado de la decisión sincronizada del repositorio y ajustar la certeza del efecto auditado |
+| IM-02 | La cuenta utilizada en una prueba de acceso ajeno pertenecía al solicitante | Corregir la preparación de datos de la prueba utilizando una identidad realmente ajena |
+
+Las correcciones D-01 y D-02 se implementaron en `a5fbcc7`.
+
+La corrección de IM-02 corresponde a la preparación del escenario de prueba, no a un defecto demostrado del servicio.
+
+D-02 se encuentra pendiente de ratificación formal por el equipo.
+
+##### Observaciones y limitaciones del servidor
+
+El servidor utiliza servicios y repositorios reales en memoria y dependencias externas controladas.
+
+La auditoría se integra con las operaciones instrumentadas de CU00, CU01, CU07, CU09, CU18 y CU19.
+
+No se registran contraseñas, tokens, datos clínicos completos, imágenes DICOM ni textos libres procedentes de los datos de negocio.
+
+La secuencia identifica el orden de anexado al registro, no necesariamente el orden de confirmación de las operaciones de negocio.
+
+La operación clínica y el registro de auditoría no constituyen una única transacción atómica.
+
+Los datos del registro se pierden al reiniciar el montaje en memoria.
+
+La persistencia duradera, el transporte entre procesos y la aplicación transversal de la auditoría a los restantes casos de uso quedan fuera del alcance actual. Su integración general se encuentra recogida en #106.
+
+##### Estado del servidor
+
+Servidor implementado, verificado e integrado en develop el 10/12/2026 mediante el PR #158.
+
+Integración continua superada mediante Build con Maven #163.
+
+---
+
+#### Implementación y verificación del cliente — 11/12/2026
+
+##### Datos generales
+
+| Campo | Resultado |
+|---|---|
+| Rama | `feature/CU19-cliente` |
+| Issue | [#159](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/159) |
+| Pull Request | [#160](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/160) |
+| Versión final del cliente | 1.18.0-SNAPSHOT |
+| Versión del servidor | 1.10.0-SNAPSHOT |
+| Arquitectura | Java 21, Swing y MVC |
+| Contrato compartido | GestionAuditoria |
+| Responsable | Maria-2506 |
+
+##### Objetivo
+
+Verificar que el administrador puede acceder al registro de auditoría desde el área común de administración, consultar los eventos y actualizar explícitamente la información.
+
+La interfaz debe presentar los doce campos de cada evento de manera legible, respetar el orden de secuencia y permanecer en modo de solo lectura.
+
+Se debe comprobar que las consultas no bloquean el hilo de eventos de Swing y que las respuestas correspondientes a activaciones anteriores se descartan correctamente.
+
+##### Diseño de pruebas
+
+El diseño se encuentra documentado en:
+
+- `docs/pruebas/CU19-casos-prueba-cliente.md`.
+- `docs/diagramas/CU19-diseno-cliente.md`.
+- `docs/diagramas/CU19-diseno-cliente.puml`.
+
+Se han diseñado 33 casos automatizados, con 173 invocaciones JUnit, y cinco recorridos manuales.
+
+| Grupo de pruebas | Casos automatizados | Invocaciones |
+|---|---:|---:|
+| Composición | 3 | 14 |
+| Controlador y concurrencia | 7 | 51 |
+| Autenticación | 3 | 7 |
+| Modelo | 6 | 9 |
+| Navegación | 3 | 9 |
+| Vista | 6 | 78 |
+| Integración cliente-servidor | 5 | 5 |
+| **Total** | **33** | **173** |
+
+Las técnicas utilizadas incluyen clases de equivalencia, valores límite, Each-Use, Pairwise, pruebas de concurrencia, integración, regresión y comprobación gráfica.
+
+##### Matrices Each-Use y Pairwise del cliente
+
+| Matriz | Ámbito | Filas superadas | Niveles cubiertos | Pares factibles cubiertos |
+|---|---|---:|---:|---:|
+| NAV | Composición y navegación | 10/10 | 9/9 | 19/19 |
+| PRE | Presentación de los datos | 6/6 | 9/9 | 30/30 |
+| ASI | Ejecución asíncrona | 35/35 | 14/14 | 59/59 |
+| **Total** | | **51/51** | **32/32** | **108/108** |
+
+- Cobertura Each-Use ejecutada: 100 %.
+- Cobertura Pairwise ejecutada: 100 %.
+
+Las matrices, sus factores, restricciones y variantes se encuentran definidos en el catálogo de pruebas del cliente.
+
+Las 51 invocaciones correspondientes a las matrices están incluidas en las 173 invocaciones totales.
+
+##### Trazabilidad de las pruebas
+
+| Requisito | Invocaciones superadas | Criterio de aceptación | Invocaciones superadas |
+|---|---:|---|---:|
+| CL-01 | 30 | CA-C01 | 28 |
+| CL-02 | 55 | CA-C02 | 55 |
+| CL-03 | 117 | CA-C03 | 117 |
+| CL-04 | 59 | CA-C04 | 58 |
+| CL-05 | 53 | CA-C05 | 53 |
+| | | CA-C06 | 16 |
+
+Una misma invocación puede acreditar varios requisitos y criterios de aceptación. Por tanto, las filas no se suman para calcular el número total de pruebas.
+
+##### Resultados de Surefire
+
+| Clase de pruebas | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|---:|
+| AplicacionClienteCu19Test | 14 | 14 | 0 | 0 | 0 |
+| ControladorAuditoriaTest | 51 | 51 | 0 | 0 | 0 |
+| ControladorAutenticacionCu19Test | 7 | 7 | 0 | 0 | 0 |
+| ModeloTablaAuditoriaTest | 9 | 9 | 0 | 0 | 0 |
+| NavegadorAuditoriaTest | 9 | 9 | 0 | 0 | 0 |
+| VistaAuditoriaTest | 78 | 78 | 0 | 0 | 0 |
+| **Total módulo cliente CU19** | **168** | **168** | **0** | **0** | **0** |
+| Cu19AuditoriaSwingIntegracionTest | 5 | 5 | 0 | 0 | 0 |
+| **Total etapa cliente** | **173** | **173** | **0** | **0** | **0** |
+
+Junto con las 389 invocaciones correspondientes a la etapa servidor, se obtienen 562 invocaciones automatizadas asociadas a CU19.
+
+La regresión final del sistema registra 4729 pruebas superadas, sin fallos, errores ni omisiones.
+
+Las evidencias globales de Surefire se recogen en el apartado 5.27.
+
+##### Resultados de JaCoCo
+
+| Clase / alcance | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
+|---|---:|---:|---:|---:|
+| ModeloTablaAuditoria | 29/29 | 100 % | 13/13 | 100 % |
+| VistaAuditoria | 73/73 | 100 % | 13/13 | 100 % |
+| ControladorAuditoria | 65/76 | 85,53 % | 37/46 | 80,43 % |
+| **MVC nuevo CU19** | **167/178** | **93,82 %** | **63/72** | **87,50 %** |
+| AplicacionCliente | 245/303 | 80,86 % | 43/56 | 76,79 % |
+| ControladorAutenticacion | 228/263 | 86,69 % | 150/176 | 85,23 % |
+| NavegadorAplicacion | 543/567 | 95,77 % | 195/250 | 78,00 % |
+| Clases compartidas | 1016/1133 | 89,67 % | 388/482 | 80,50 % |
+| Código ejecutable cambiado en clases compartidas | 62/62 | 100 % | 25/26 | 96,15 % |
+
+La cobertura específica del cliente CU19 se calcula sobre las tres clases nuevas del modelo, vista y controlador.
+
+Las clases compartidas se presentan por separado.
+
+**Evidencia de JaCoCo — Modelo:**
+
+<img width="668" height="260" alt="Captura de pantalla 2026-12-11 011319" src="https://github.com/user-attachments/assets/0c85f221-1466-48fe-90bf-bb0fc01f0d69" />
+
+**Evidencia de JaCoCo — Vista:**
+
+<img width="789" height="231" alt="Captura de pantalla 2026-12-11 011304" src="https://github.com/user-attachments/assets/9b32bb08-49c8-4e6c-9da4-22603c9daf6a" />
+
+**Evidencia de JaCoCo — Controlador:**
+
+<img width="880" height="251" alt="Captura de pantalla 2026-12-11 011238" src="https://github.com/user-attachments/assets/1ceab3e9-e28d-408b-ae0f-27ee0ec2e518" />
+
+##### Pruebas de integración cliente-servidor
+
+Las pruebas de integración utilizan el montaje auditado real del servidor y los componentes Swing del cliente en una misma JVM.
+
+| Caso | Escenario verificado | Resultado |
+|---|---|---|
+| IN-01 | Consulta de los doce campos y actualización de instantáneas | Superado |
+| IN-02 | Revocación real de sesión y denegación de acceso | Superado |
+| IN-03 | Coexistencia de CU18 y CU19 con una misma sesión | Superado |
+| IN-04 | Flujo común de cierre y descarte de una respuesta retenida | Superado |
+| IN-05 | Fallo de anexado del evento y recuperación mediante Actualizar | Superado |
+
+Durante la revisión de IN-03 se eliminó una invocación directa al contrato que podía ocultar un funcionamiento incorrecto de la interfaz.
+
+La prueba corregida abre CU18, espera la carga real de sus cuatro roles y comprueba posteriormente la existencia de un único evento exitoso CU18_CONSULTAR_ROLES en CU19.
+
+Se mantuvo intacto el código de producción.
+
+##### Verificación gráfica
+
+Se ha ejecutado la demostración mediante el lanzador DemoAuditoriaCu19, utilizando datos sintéticos, el cliente Swing y los servicios reales del servidor.
+
+La responsable ha confirmado los cinco recorridos manuales el 11/12/2026.
+
+| Caso | Comprobación | Resultado |
+|---|---|---|
+| MAN-01 | Inicio de sesión, acceso desde el área administrativa y consulta inicial | Superado |
+| MAN-02 | Actualización del registro y aparición del evento correspondiente a la consulta anterior | Superado |
+| MAN-03 | Presentación de los doce campos, desplazamiento horizontal, UTC y ayudas contextuales | Superado |
+| MAN-04 | Vuelta al menú, reentrada en auditoría y cierre de sesión | Superado |
+| MAN-05 | Cierre de la ventana durante una respuesta retenida y liberación posterior sin reapertura | Superado |
+
+**Resultado:** 5/5 recorridos manuales superados según confirmación de la responsable.
+
+**Evidencia MAN-01 — Área inicial del administrador:**
+
+<img width="956" height="505" alt="MAN01" src="https://github.com/user-attachments/assets/c3543542-2029-4eb1-9126-4d48ce912f4a" />
+
+**Evidencia MAN-01 — Consulta inicial del registro:**
+
+<img width="959" height="505" alt="MAN01 2" src="https://github.com/user-attachments/assets/9e8edf72-fcce-48da-a9f0-3384e85ff088" />
+
+En la consulta inicial aparecen cuatro eventos correspondientes a la preparación del entorno de demostración y al inicio de sesión del administrador.
+
+**Evidencia MAN-02 — Actualización del registro:**
+
+<img width="959" height="503" alt="MAN02" src="https://github.com/user-attachments/assets/3cf73cf2-e760-4dbf-92ec-9f8b273671f2" />
+
+Al actualizar aparece el quinto evento, correspondiente a la consulta anterior de CU19.
+
+El evento generado por la propia actualización queda disponible en una consulta posterior.
+
+**Evidencias MAN-03 — Presentación de los datos y ayudas contextuales:**
+
+<img width="959" height="506" alt="MAN03" src="https://github.com/user-attachments/assets/db59e3dc-376b-40ad-a1a5-571dd750d573" />
+
+<img width="958" height="197" alt="MAN03 2" src="https://github.com/user-attachments/assets/1b899fb4-1c7d-467f-8b8c-93d966e20364" />
+
+Los doce campos se pueden consultar mediante desplazamiento horizontal. Los instantes se representan en UTC y conservan la precisión disponible. Los campos ausentes se muestran mediante un guion y las ayudas contextuales permiten consultar los valores completos.
+
+Los identificadores utilizados en la demostración tienen 36 caracteres. La presentación de identificadores de 128 caracteres se verifica mediante la prueba automatizada VI-04.
+
+**Evidencias MAN-04 — Navegación y cierre de sesión:**
+
+<img width="959" height="506" alt="MAN04" src="https://github.com/user-attachments/assets/025e2ab5-a0ae-48d0-bb0e-4c8e588c68df" />
+
+**Evidencias MAN-05 — Cierre durante una consulta:**
+
+<img width="959" height="501" alt="MAN05" src="https://github.com/user-attachments/assets/2d06e842-0ff2-474b-9a2c-71706c5c7132" />
+
+<img width="363" height="34" alt="MAN05terminal" src="https://github.com/user-attachments/assets/8b95481c-fb61-47e5-b70d-29144935c325" />
+
+El lanzador permite retener temporalmente la entrega de una respuesta para comprobar que la ventana puede cerrarse sin esperar a que finalice la consulta.
+
+Tras liberar la respuesta, la interfaz no vuelve a abrirse.
+
+##### Cumplimiento de los criterios de calidad
+
+| Indicador | Objetivo | Resultado | Cumplimiento |
+|---|---:|---:|---|
+| Pruebas automatizadas CU19 | 100 % | 562/562 | Sí |
+| Pruebas globales | 100 % | 4729/4729 | Sí |
+| Fallos | 0 | 0 | Sí |
+| Errores | 0 | 0 | Sí |
+| Omitidas | 0 | 0 | Sí |
+| Cobertura específica de líneas del servidor | > 80 % | 99,33 % | Sí |
+| Cobertura específica de ramas del servidor | ≥ 65 % | 98,96 % | Sí |
+| Cobertura específica de líneas del cliente | > 80 % | 93,82 % | Sí |
+| Cobertura específica de ramas del cliente | ≥ 65 % | 87,50 % | Sí |
+| Cobertura global de líneas del cliente | > 80 % | 94,18 % | Sí |
+| Cobertura global de ramas del cliente | ≥ 65 % | 82,88 % | Sí |
+| Cobertura global de líneas del servidor | > 80 % | 97,38 % | Sí |
+| Cobertura global de ramas del servidor | ≥ 65 % | 90,79 % | Sí |
+| Each-Use y Pairwise aplicables | 100 % | 100 % | Sí |
+| Pruebas de integración cliente-servidor | 100 % | 5/5 | Sí |
+| Pruebas manuales | 100 % | 5/5 | Sí |
+| Duplicación mediante PMD CPD | < 3 % | 0,690 % global | Sí |
+| Integración continua | SUCCESS | SUCCESS | Sí |
+| Verificación mediante SonarQube | Completada | Pendiente | Pendiente |
+
+##### Trazabilidad de commits
+
+Servidor:
+
+| Commit | Contenido |
+|---|---|
+| 36ecd42 | Requisitos, análisis y diseño |
+| a9e6faf | Núcleo de auditoría |
+| e5a7c57 | Integración con seguridad |
+| 32c7dbf | Integración con operaciones clínicas |
+| b975990 | Revisión del diseño y catálogo de pruebas |
+| a5fbcc7 | Correcciones D-01 y D-02 |
+| 25810a9 | Primer bloque de pruebas |
+| 1a466d1 | Pruebas restantes e integración |
+| d69ca5c | Documentación de resultados |
+| 23737a2 | Versionado del servidor y contratos |
+
+Cliente:
+
+| Commit | Contenido |
+|---|---|
+| e2eb306 | Requisitos, análisis y diseño |
+| 0bc6a85 | Implementación MVC e integración con CU00 |
+| d8ff8ff | Diseño de pruebas y matrices combinatorias |
+| 0e7d157 | Implementación de pruebas e integración real |
+| 661313b | Documentación de resultados |
+| 37fed87 | Versionado del cliente |
+
+##### Limitaciones
+
+La integración se realiza dentro de una misma JVM y no acredita una comunicación de red entre procesos independientes.
+
+La sustitución artificial del contrato durante una misma activación se contempla mediante una prueba defensiva. El resultado obsoleto se descarta y la recuperación se realiza mediante salida y reentrada.
+
+La cancelación local de un SwingWorker no garantiza la interrupción de una operación ya iniciada en el servidor.
+
+La auditoría se limita a las operaciones instrumentadas. Queda pendiente su integración transversal en #106.
+
+D-0014 permanece pendiente de ratificación.
+
+La medición de duplicación mediante PMD CPD no sustituye la comprobación oficial mediante SonarQube.
+
+##### Estado final
+
+El servidor y el cliente se encuentran implementados, verificados e integrados en develop mediante las PR #158 y #160.
+
+Ambas Pull Requests fueron fusionadas por adrianarodriguez22, integrante distinta de la responsable del desarrollo.
+
+La integración continua de ambas ramas ha finalizado satisfactoriamente.
+
+No consta una aprobación formal registrada mediante el mecanismo de revisión de Pull Requests de GitHub.
+
+La funcionalidad se encuentra incluida en la release v0.6.0, publicada el 12/12/2026.
+
+Se ha utilizado ChatGPT y Codex como herramientas de asistencia durante el desarrollo, pruebas y documentación, bajo supervisión humana.
+
+Quedan pendientes la consolidación del esfuerzo y coste reales, la actualización del modelo compartido de Visual Paradigm y los controles generales de calidad e integración indicados anteriormente.
+
+### 7.17. CU20 — Integrar el sistema con otros sistemas hospitalarios
 
 #### Datos generales
 
@@ -5093,7 +8605,7 @@ con Java 21 obtuvo BUILD SUCCESS.
 Los resultados globales, las evidencias de cobertura
 JaCoCo del cliente y del servidor y la incidencia
 relacionada con la instrumentación se detallan
-en el apartado 5.9.
+en el apartado 5.8.
 
 ##### Incidencias detectadas
 
@@ -5182,3520 +8694,6 @@ esta ejecución histórica.
 La actualización de Visual Paradigm se aplazó hasta
 el final del desarrollo por acuerdo del equipo.
 
-### 7.5. CU14 — Gestionar las agendas diarias de los médicos
-
-#### Datos generales
-
-| Campo | Valor |
-|---|---|
-| Fecha | 02/12/2026 |
-| Requisito funcional | RF14 |
-| Módulo | Servidor |
-| Versión durante las pruebas | 1.0.0-SNAPSHOT |
-| Release objetivo | v0.1.0 |
-| Fase | Elaboración |
-| Iteración | 1 |
-| Tipo de actuación | Refactorización |
-| Rama | `bugfix/CU14-refactor-servicio` |
-| Decisión arquitectónica | D-0012 |
-| Clases bajo prueba | GestionAgendasMedicosImpl, HuecoAgenda, EstadoHueco y RepositorioAgendasMedicos |
-| Clases de pruebas | GestionAgendasMedicosTest, HuecoAgendaTest y RepositorioAgendasMedicosTest |
-| Dependencia externa simulada | Ninguna |
-| Commit de diseño | `688b5d4` |
-| Commit de implementación | `2f1be1d` |
-| Commit de diseño de pruebas | `51a4010` |
-| Commit de implementación de pruebas | `8abb95c` |
-| Commit de documentación de resultados | `e505efc` |
-| Commit verificado | `e505efc` |
-| Issue | [#72](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/72) (original #21) |
-| Pull Request | [#73](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/73) |
-| Commit de fusión | `4b9f666` |
-| Fecha de fusión | 02/12/2026 |
-| Revisión y fusión independiente | Lucía Villoldo Jiménez |
-| Integración continua | Superada (1 check) |
-
-#### Objetivo
-
-Verificar el funcionamiento del servicio real de gestión de agendas diarias de los médicos, comprobando las operaciones de consulta de agendas, habilitación, bloqueo y desbloqueo de huecos.
-
-Se pretende garantizar el cumplimiento del contrato original del CU14, la validación de las entradas, la detección de solapamientos entre huecos y la conservación de los datos ante operaciones incorrectas.
-
-#### Diseño de pruebas
-
-El diseño del servidor se encuentra en:
-
-`docs/diagramas/CU14-diseno-servidor.puml`
-
-El diseño de pruebas y su trazabilidad se encuentran en:
-
-`docs/pruebas/CU14-casos-prueba.md`
-
-Se han utilizado las siguientes técnicas:
-
-- Clases de equivalencia.
-- Análisis de valores límite.
-- Each-use.
-- Pairwise mediante agrupaciones de clases de equivalencia.
-- Escenarios normales y alternativos.
-- Conjetura de errores.
-- Pruebas de regresión.
-- Cobertura de líneas y ramas.
-
-Se han cubierto los casos CP-01 a CP-76 y las 27 combinaciones Pairwise documentadas mediante 106 ejecuciones de pruebas.
-
-Las combinaciones Pairwise se realizan sobre clases agrupadas. Las clases de equivalencia individuales se comprueban adicionalmente mediante Each-use.
-
-#### Trazabilidad de las pruebas
-
-| Casos de prueba | Operación o componente | Clase de pruebas |
-|---|---|---|
-| CP-01 a CP-09 | Consultar agenda diaria | GestionAgendasMedicosTest |
-| CP-10 a CP-36 | Habilitar huecos | GestionAgendasMedicosTest |
-| CP-37 a CP-46 | Bloquear huecos | GestionAgendasMedicosTest |
-| CP-47 a CP-54 | Desbloquear huecos | GestionAgendasMedicosTest |
-| CP-55 a CP-61 | Modelo HuecoAgenda | HuecoAgendaTest |
-| CP-62 a CP-70 y CP-72 | Repositorio de agendas | RepositorioAgendasMedicosTest |
-| CP-71 | Inyección de dependencias | GestionAgendasMedicosTest |
-| CP-73 a CP-76 | Integridad y fiabilidad | GestionAgendasMedicosTest |
-| PW-C01 a PW-C09 | Pairwise de consulta | GestionAgendasMedicosTest |
-| PW-H01 a PW-H08 | Pairwise de habilitación | GestionAgendasMedicosTest |
-| PW-B01 a PW-B10 | Pairwise de bloqueo | GestionAgendasMedicosTest |
-
-#### Resultados de Surefire
-
-| Indicador | Resultado |
-|---|---:|
-| Pruebas ejecutadas | 106 |
-| Pruebas superadas | 106 |
-| Fallos | 0 |
-| Errores | 0 |
-| Pruebas omitidas | 0 |
-| Tiempo de ejecución acumulado de las tres clases de pruebas | 0,955 s |
-
-Resultados por clase:
-
-| Clase de pruebas | Ejecutadas | Fallos | Errores | Omitidas |
-|---|---:|---:|---:|---:|
-| GestionAgendasMedicosTest | 86 | 0 | 0 | 0 |
-| HuecoAgendaTest | 10 | 0 | 0 | 0 |
-| RepositorioAgendasMedicosTest | 10 | 0 | 0 | 0 |
-| **Total CU14** | **106** | **0** | **0** | **0** |
-
-**Evidencia de Surefire:**
-
-```text
-HuecoAgendaTest: Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.529 s
-RepositorioAgendasMedicosTest: Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.066 s
-GestionAgendasMedicosTest: Tests run: 86, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.360 s
-```
-
-<img width="780" height="149" alt="Captura de pantalla 2026-12-02 104225" src="https://github.com/user-attachments/assets/79a59e17-a634-42f6-8d3b-3e393d963122" />
-
-#### Resultados de JaCoCo
-
-| Indicador | Elementos cubiertos | Cobertura |
-|---|---:|---:|
-| Líneas | 91/91 | 100 % |
-| Ramas | 67/68 | 98,53 % |
-
-Cobertura por clase:
-
-| Clase | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
-|---|---:|---:|---:|---:|
-| GestionAgendasMedicosImpl | 45/45 | 100 % | 43/44 | 97,73 % |
-| HuecoAgenda | 22/22 | 100 % | 12/12 | 100 % |
-| EstadoHueco | 4/4 | 100 % | No aplica | No aplica |
-| RepositorioAgendasMedicos | 20/20 | 100 % | 12/12 | 100 % |
-| **Total CU14** | **91/91** | **100 %** | **67/68** | **98,53 %** |
-
-**Evidencia de JaCoCo — Servicio:**
-
-<img width="1365" height="311" alt="Captura de pantalla 2026-12-02 103800" src="https://github.com/user-attachments/assets/019333cf-b063-4a25-9e35-2045cd1512cd" />
-
-**Evidencia de JaCoCo — Modelo:**
-
-<img width="1361" height="434" alt="Captura de pantalla 2026-12-02 103741" src="https://github.com/user-attachments/assets/02c9bfde-eb3e-42d3-8610-b035f9d0bb26" />
-
-**Evidencia de JaCoCo — Persistencia:**
-
-<img width="1365" height="252" alt="Captura de pantalla 2026-12-02 103814" src="https://github.com/user-attachments/assets/1d13892a-f648-4238-bd98-ad23bab203e5" />
-
-#### Cumplimiento de los criterios de calidad
-
-| Criterio | Objetivo | Resultado | Cumplimiento |
-|---|---:|---:|---|
-| Pruebas superadas | 100 % | 100 % | Sí |
-| Fallos | 0 | 0 | Sí |
-| Errores | 0 | 0 | Sí |
-| Pruebas omitidas | 0 | 0 | Sí |
-| Cobertura de líneas | 75 % | 100 % | Sí |
-| Cobertura de ramas | 65 % | 98,53 % | Sí |
-| Objetivo de cobertura de líneas | > 80 % | 100 % | Sí |
-| Duplicación | < 3 % | No medida | Pendiente |
-
-#### Observaciones
-
-- Se ha sustituido el Mock del caso de uso por una implementación real del servicio.
-- Se ha conservado el contrato original de GestionAgendasMedicos.
-- Se han separado las responsabilidades en los paquetes modelo, servicio y persistencia.
-- Se ha incorporado la inyección del repositorio mediante el constructor del servicio.
-- No se necesitan Mocks adicionales, puesto que la implementación actual no dispone de dependencias externas directas.
-- El repositorio comienza vacío y los datos ficticios se preparan en las pruebas.
-- Se han conservado los escenarios de regresión anteriores.
-- Se comprueba que las operaciones incorrectas no alteran los datos almacenados.
-- El diseño de pruebas se ha documentado antes de implementar las nuevas pruebas JUnit.
-- Se ha utilizado GitHub Copilot como herramienta de asistencia.
-- Durante la primera ejecución se detectaron problemas de bloqueo de target y de incompatibilidad de datos de JaCoCo. La ejecución posterior de `mvn clean verify` con Java 21 se completó correctamente.
-- La cobertura global del servidor alcanza el 91,21 % de líneas y el 84,75 % de ramas.
-- No se ha comprobado la persistencia permanente en una base de datos.
-- No se ha verificado la autorización administrativa ni la integración efectiva con CU00 y la gestión de citas.
-- No se ha actualizado el modelo general de Visual Paradigm; queda pendiente su actualización por el equipo.
-
-#### Estado
-
-Pruebas unitarias del servicio superadas.
-
-La ejecución de `mvn clean verify`, realizada el 02/12/2026 a las 10:35:17 con Java 21.0.4, ha finalizado con BUILD SUCCESS.
-
-La verificación final del commit `e505efc`, realizada el 02/12/2026 a las 11:07:38 mediante `mvn clean verify`, también ha finalizado con BUILD SUCCESS y mantiene los mismos resultados de pruebas y cobertura global.
-
-El CU14 alcanza el 100 % de cobertura de líneas y el 98,53 % de cobertura de ramas.
-
-Refactorización del servicio del servidor revisada e integrada en develop mediante el PR #73 el 02/12/2026. La fusión independiente fue realizada por Lucía Villoldo Jiménez (commit `4b9f666`), con el control de integración continua superado. El Issue #72 está cerrado y figura como Done en el tablero. Queda pendiente registrar el esfuerzo real.
-
-La parte cliente, la autorización administrativa, la persistencia permanente y las integraciones con otros componentes quedan fuera del alcance de esta verificación.
-
-#### Implementación y verificación del cliente — 04/12/2026
-
-##### Datos generales
-
-| **Campo** | **Valor** |
-|---|---|
-| Fecha | 04/12/2026 |
-| Requisito funcional | RF14 |
-| Actor principal | Administrativo |
-| Módulo | Cliente e integración cliente-servidor |
-| Versión del cliente durante las pruebas definitivas | 1.6.0-SNAPSHOT |
-| Versión del servidor durante las pruebas | 1.0.0-SNAPSHOT |
-| Release objetivo | v0.1.0 |
-| Fase | Elaboración |
-| Iteración | 1 |
-| Tipo de actuación | Implementación de nueva funcionalidad |
-| Rama | `feature/CU14-cliente` |
-| Decisiones arquitectónicas | D-0012 y D-0013 |
-| Clases bajo prueba | `VistaGestionAgendas`, `ControladorGestionAgendas`, `EstadoGestionAgendas`, `NavegadorAplicacion`, `AplicacionCliente` y `GestionAgendasAdaptador` |
-| Issue | [#85](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/85) |
-| Commit de referencia de las pruebas | `aeedd3f` |
-| Commit de documentación definitiva | `00521d9` |
-| Pull Request | [#89](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/89) |
-
-##### Objetivo
-
-Verificar el funcionamiento del cliente de gestión de agendas diarias de los médicos, comprobando la validación de entradas, la delegación al servicio real del servidor, el tratamiento de errores y la integración con la sesión y la navegación común del CU00.
-
-Se comprueban las siguientes operaciones realizadas por el personal administrativo:
-
-- Consulta de la agenda diaria de un médico.
-- Visualización de los huecos horarios y sus estados.
-- Habilitación de nuevas franjas horarias.
-- Bloqueo de huecos indicando un motivo.
-- Desbloqueo de huecos previamente bloqueados.
-
-##### Diseño de pruebas
-
-El diseño del cliente se encuentra en:
-
-`docs/diagramas/CU14-diseno-cliente.puml`
-
-El diseño de pruebas y su trazabilidad se encuentran en:
-
-`docs/pruebas/CU14-casos-prueba-cliente.md`
-
-Se han utilizado las siguientes técnicas:
-
-- Clases de equivalencia.
-- Análisis de valores límite.
-- Each-Use.
-- Pairwise.
-- Conjetura de errores.
-- Transiciones de estado.
-- Pruebas de asincronía y navegación.
-- Pruebas de regresión.
-- Cobertura de líneas y ramas.
-
-Las combinaciones Pairwise se han aplicado a la consulta, habilitación y bloqueo de huecos horarios. En la habilitación se ha utilizado una matriz Pairwise binaria, complementada con casos individuales para comprobar las distintas clases de equivalencia.
-
-##### Trazabilidad de las pruebas
-
-| **Casos de prueba** | **Componente** | **Clase de pruebas** |
-|---|---|---|
-| CPE01 a CPE06 | Estado de presentación | `EstadoGestionAgendasTest` |
-| CPV01 a CPV13 | Vista Swing | `VistaGestionAgendasTest` |
-| CPC, CPH, CPP, CPB, CPD y CPS | Controlador, validación, operaciones y sesión | `ControladorGestionAgendasTest` |
-| CPN01 a CPN10 | Navegación | `NavegadorGestionAgendasTest` |
-| CPF01 a CPF06 | Configuración de la aplicación | `AplicacionClienteGestionAgendasTest` |
-| CPA01 a CPA08 | Contrato y adaptador | `GestionAgendasAdaptadorTest` |
-| CPI01 a CPI21 | Integración cliente-servidor | `GestionAgendasCu14IntegracionTest` |
-
-La correspondencia detallada entre los identificadores de los casos de prueba y los métodos de JUnit se encuentra documentada en el diseño de pruebas del cliente.
-
-##### Resultados de Surefire
-
-| **Clase de pruebas** | **Ejecutadas** | **Fallos** | **Errores** | **Omitidas** |
-|---|---:|---:|---:|---:|
-| EstadoGestionAgendasTest | 6 | 0 | 0 | 0 |
-| VistaGestionAgendasTest | 13 | 0 | 0 | 0 |
-| ControladorGestionAgendasTest | 84 | 0 | 0 | 0 |
-| NavegadorGestionAgendasTest | 10 | 0 | 0 | 0 |
-| AplicacionClienteGestionAgendasTest | 6 | 0 | 0 | 0 |
-| **Total cliente CU14** | **119** | **0** | **0** | **0** |
-| GestionAgendasAdaptadorTest | 8 | 0 | 0 | 0 |
-| GestionAgendasCu14IntegracionTest | 21 | 0 | 0 | 0 |
-| **Total nuevas pruebas CU14** | **148** | **0** | **0** | **0** |
-
-Pruebas nuevas superadas: 148/148, correspondientes a 127 pruebas unitarias y 21 pruebas de integración.
-
-Junto con las 106 pruebas originales del servidor, el total de pruebas asociadas al CU14 asciende a 254.
-
-Las pruebas del adaptador y de integración se ejecutan en el módulo servidor.
-
-La ejecución global de `mvn clean verify` del 04/12/2026 ha finalizado con 1189 pruebas superadas, sin fallos, errores ni omisiones.
-
-##### Resultados de JaCoCo
-
-Los siguientes resultados específicos corresponden a la ejecución previa de `mvn verify`.
-
-| **Clase** | **Líneas cubiertas** | **Cobertura de líneas** | **Ramas cubiertas** | **Cobertura de ramas** |
-|---|---:|---:|---:|---:|
-| EstadoGestionAgendas | 13/13 | 100 % | No aplica | No aplica |
-| VistaGestionAgendas | 145/145 | 100 % | 30/30 | 100 % |
-| ControladorGestionAgendas | 176/194 | 90,72 % | 60/76 | 78,95 % |
-| **Total clases propias del cliente CU14** | **334/352** | **94,89 %** | **90/106** | **84,91 %** |
-| GestionAgendasAdaptador | 20/20 | 100 % | 3/3 | 100 % |
-| **Total cliente y adaptador CU14** | **354/372** | **95,16 %** | **93/109** | **85,32 %** |
-
-Los resultados de la vista y del controlador incluyen sus clases anidadas.
-
-La cobertura de las clases compartidas se recoge por separado, puesto que estas también contienen funcionalidades correspondientes a otros casos de uso.
-
-| **Clase compartida** | **Líneas cubiertas** | **Cobertura de líneas** | **Ramas cubiertas** | **Cobertura de ramas** |
-|---|---:|---:|---:|---:|
-| NavegadorAplicacion | 212/212 | 100 % | 72/82 | 87,80 % |
-| AplicacionCliente | 91/108 | 84,26 % | 13/20 | 65 % |
-
-Los resultados globales definitivos de cobertura se recogen en el apartado de evidencias globales del CU14 Cliente del 04/12/2026.
-
-##### Pruebas de integración cliente-servidor
-
-Las pruebas se encuentran en `GestionAgendasCu14IntegracionTest`, dentro del directorio:
-
-`servidor/src/test/java/es/uclm/esi/iso2/integracion/cu14/`
-
-| **Caso** | **Descripción** | **Resultado** |
-|---|---|---|
-| CPI01 | Consulta de agenda con huecos | Superado |
-| CPI02 | Consulta de agenda vacía | Superado |
-| CPI03 | Habilitación de un nuevo hueco | Superado |
-| CPI04 | Rechazo de solapamiento horario | Superado |
-| CPI05 | Rechazo de horas de inicio y fin iguales | Superado |
-| CPI06 | Rechazo de intervalo horario invertido | Superado |
-| CPI07 | Habilitación de huecos contiguos | Superado |
-| CPI08 | Bloqueo de hueco disponible | Superado |
-| CPI09 | Rechazo del bloqueo de hueco ocupado | Superado |
-| CPI10 | Desbloqueo de hueco bloqueado | Superado |
-| CPI11 | Rechazo del desbloqueo de hueco disponible | Superado |
-| CPI12 | Rechazo del desbloqueo de hueco ocupado | Superado |
-| CPI13 | Rechazo de fecha inválida | Superado |
-| CPI14 | Rechazo de motivo de bloqueo vacío | Superado |
-| CPI15 | Filtrado por médico y fecha | Superado |
-| CPI16 | Acceso del personal administrativo | Superado |
-| CPI17 | Restricción de acceso desde otros roles | Superado |
-| CPI18 | Rechazo del bloqueo de hueco inexistente | Superado |
-| CPI19 | Rechazo del desbloqueo de hueco inexistente | Superado |
-| CPI20 | Habilitación de hueco al inicio del día | Superado |
-| CPI21 | Habilitación de hueco al final del día | Superado |
-
-- Pruebas ejecutadas y superadas: 21/21.
-- Fallos, errores y omitidas: 0.
-
-Se utilizan los componentes reales de la vista, el controlador, el adaptador, el servicio de gestión de agendas y el repositorio en memoria.
-
-La composición se realiza en una misma JVM mediante contratos Java compartidos y una dependencia Maven de alcance `test` desde servidor hacia cliente, conforme a D-0013.
-
-Las 21 pruebas de integración están incluidas en las 772 ejecuciones del módulo servidor registradas en las evidencias globales.
-
-##### Cumplimiento de los criterios de calidad del cliente
-
-| **Criterio** | **Objetivo** | **Resultado** | **Cumplimiento** |
-|---|---|---|---|
-| Nuevas pruebas superadas | 100 % | 148/148 | Sí |
-| Fallos | 0 | 0 | Sí |
-| Errores | 0 | 0 | Sí |
-| Pruebas omitidas | 0 | 0 | Sí |
-| Cobertura de líneas del cliente CU14 | 75 % | 94,89 % | Sí |
-| Cobertura de ramas del cliente CU14 | 65 % | 84,91 % | Sí |
-| Objetivo de cobertura de líneas | > 80 % | 94,89 % | Sí |
-| Duplicación global del módulo cliente | < 3 % | 1,15 % | Sí |
-| Verificación global tras actualizar develop | BUILD SUCCESS | BUILD SUCCESS | Sí |
-| Revisión humana independiente | Realizada | Pendiente | Pendiente |
-| Integración continua | Correcta | Pendiente de comprobación | Pendiente |
-
-La duplicación se ha medido localmente mediante PMD CPD. Los resultados de cobertura específicos corresponden a la ejecución previa de `mvn verify`, mientras que los resultados globales corresponden a la verificación definitiva.
-
-##### Verificación gráfica
-
-Se han implementado los lanzadores `DemoGestionAgendasCu14` y `DemoNavegacionAdministrativaCu14` para ejecutar la aplicación Swing en un entorno controlado de pruebas.
-
-Se han realizado las siguientes comprobaciones:
-
-- Acceso a la gestión de agendas desde el área administrativa.
-- Consulta de la agenda diaria de un médico.
-- Visualización de huecos disponibles, ocupados y bloqueados.
-- Habilitación de nuevas franjas horarias.
-- Bloqueo y desbloqueo de huecos.
-- Presentación de mensajes de error.
-- Regreso al área administrativa y nueva entrada al formulario.
-- Restricción gráfica de acceso desde otros roles.
-- Navegación conjunta de los casos de uso CU12 y CU14.
-
-La prevención de operaciones simultáneas y el comportamiento durante la carga se han comprobado mediante pruebas automatizadas.
-
-Los lanzadores de demostración quedan fuera de los artefactos de producción.
-
-Las evidencias gráficas se encuentran disponibles en:
-
-[Evidencias gráficas del CU14](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/tree/00521d9/docs/pruebas/evidencias/CU14).
-
-##### Defectos e incidencias
-
-Durante el desarrollo se produjo una incidencia en la fase de limpieza de Maven relacionada con la eliminación de los directorios `target`.
-
-La ejecución definitiva de `mvn clean verify` con Java 21 ha finalizado correctamente.
-
-No se han identificado defectos funcionales pendientes en las pruebas ejecutadas. La incidencia de limpieza no corresponde a un defecto funcional del CU14.
-
-##### Trazabilidad de commits
-
-- `f36c83b`: documentación del diseño del cliente.
-- `0ba45ec`: adaptación de contratos compartidos.
-- `ca2726f`: implementación del cliente Swing y adaptador.
-- `23853b8`: implementación de pruebas unitarias.
-- `773bfbf`: pruebas de integración cliente-servidor.
-- `fd66506`: documentación de resultados de pruebas.
-- `aeedd3f`: incremento de la versión del cliente a 1.6.0-SNAPSHOT.
-- `00521d9`: documentación de la verificación definitiva y métricas de calidad.
-
-##### Observaciones y estado
-
-El cliente del CU14 se encuentra implementado y verificado mediante pruebas unitarias, de integración y regresión.
-
-Se ha utilizado ChatGPT como herramienta de asistencia durante el análisis, diseño, implementación, elaboración de pruebas, resolución de incidencias y documentación.
-
-Se ha reutilizado la arquitectura común del CU00, manteniendo las reglas de negocio en el servidor y utilizando contratos compartidos para la comunicación entre módulos.
-
-La integración simulada no acredita una comunicación real de red entre procesos independientes, la persistencia permanente en una base de datos ni la autorización efectiva en el servidor.
-
-La verificación definitiva del 04/12/2026 mediante `mvn clean verify`, con Java 21.0.4 y Maven 3.9.16, ha finalizado con BUILD SUCCESS.
-
-Quedan pendientes la actualización del modelo compartido de Visual Paradigm, la confirmación del versionado con el equipo, la revisión humana independiente, la comprobación de la integración continua y la fusión del PR #89 en develop.
-
-No se considera cerrado el caso de uso hasta completar las comprobaciones pendientes.
-
-### 7.6. CU13 — Asignar, reprogramar y cancelar citas
-
-#### Datos generales
-
-| Campo | Valor |
-|---|---|
-| Fecha | 04/12/2026 |
-| Requisito funcional | RF13 |
-| Actor | Administrativo |
-| Módulo | Servidor |
-| Versión durante las pruebas | 1.0.0-SNAPSHOT |
-| Release objetivo | v0.2.0 |
-| Fase | Construcción |
-| Iteración | 2 |
-| Tipo de actuación | Implementación de nueva funcionalidad |
-| Rama | `feature/CU13-servidor` |
-| Decisiones arquitectónicas | D-004, D-005, D-008, D-0012 y D-0013 |
-| Issue original | [#20](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/20) |
-| Issue de implementación | [#90](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/90) |
-| Pull Request | [#91](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/91) |
-
-#### Objetivo
-
-Verificar la asignación, reprogramación y cancelación de citas de pruebas solicitadas por médicos, utilizando el servicio real de CU13 y reutilizando el modelo de CU01 y los componentes de CU06, CU12 y CU14.
-
-Comprobar las transiciones de estado, las asociaciones entre cita, solicitud y hueco, la prevención de asignaciones duplicadas, la conservación del histórico y la restauración de los registros ante fallos parciales.
-
-#### Diseño de pruebas
-
-El diseño del servidor y el diseño de pruebas se encuentran en:
-
-- [CU13-diseno-servidor.puml](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/8da9ccd/docs/diagramas/CU13-diseno-servidor.puml).
-- [CU13-casos-prueba.md](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a2a7562/docs/pruebas/CU13-casos-prueba.md).
-
-Se han utilizado clases de equivalencia, análisis de valores límite, Each-Use, Pairwise, transiciones de estado, inyección de fallos, pruebas de concurrencia, integración y regresión.
-
-#### Trazabilidad de las pruebas
-
-| Casos de prueba | Operación o componente | Clase de pruebas |
-|---|---|---|
-| ASI-*, REP-*, CAN-* | Asignación, reprogramación y cancelación | GestionCitasAdministrativoTest |
-| PW-A-*, PW-R-* | Matrices Pairwise | GestionCitasAdministrativoTest |
-| FAL-*, CON-* | Restauración y concurrencia | GestionCitasAdministrativoTest |
-| PER-C-* | Repositorio de citas | RepositorioCitasTest |
-| PER-S-* | Repositorio de solicitudes | RepositorioSolicitudesEnMemoriaTest |
-| PER-H-* | Copias y restauración de huecos | RepositorioAgendasMedicosTest |
-| MOD-* | Modelo común de citas y copias | CitaTest |
-| INT-* | Integración entre servicios reales | GestionCitasCu13IntegracionTest |
-| REG-* | Regresión | Suites existentes y reactor Maven |
-
-#### Cobertura Each-Use y Pairwise
-
-| Matriz | Combinaciones ejecutadas | Pares cubiertos | Cobertura de pares |
-|---|---:|---:|---:|
-| PW-A — Asignación | 15 | 39/39 | 100 % |
-| PW-R — Reprogramación | 18 | 45/45 | 100 % |
-| **Total** | **33** | **84/84** | **100 %** |
-
-Se han ejecutado las clases Each-Use y las transiciones válidas no representadas como escenarios exitosos en las matrices. La cobertura de pares se ha comprobado independientemente de la cobertura de código de JaCoCo.
-
-#### Resultados de Surefire
-
-| Clase de pruebas | Nuevas ejecuciones | Fallos | Errores | Omitidas |
-|---|---:|---:|---:|---:|
-| GestionCitasAdministrativoTest | 75 | 0 | 0 | 0 |
-| RepositorioCitasTest | 8 | 0 | 0 | 0 |
-| RepositorioSolicitudesEnMemoriaTest | 6 | 0 | 0 | 0 |
-| GestionCitasCu13IntegracionTest | 5 | 0 | 0 | 0 |
-| RepositorioAgendasMedicosTest | 2 | 0 | 0 | 0 |
-| CitaTest | 6 | 0 | 0 | 0 |
-| **Total de nuevas ejecuciones CU13** | **102** | **0** | **0** | **0** |
-
-Pruebas superadas: 102/102. Los valores de las clases ampliadas representan únicamente las nuevas ejecuciones. Las cinco ejecuciones de integración están incluidas en las 102 pruebas nuevas del servidor, no se suman de nuevo.
-
-**Evidencia de Surefire — Pruebas específicas CU13:**
-
-<img width="796" height="217" alt="image" src="https://github.com/user-attachments/assets/35fe9f17-bcfc-44cd-8655-477082788fd8" />
-Las evidencias globales se encuentran en el apartado 5.8.
-
-#### Resultados de JaCoCo
-
-La cobertura corresponde al conjunto de clases nuevas y adaptadas de CU13, no exclusivamente al servicio nuevo.
-
-| Indicador | Elementos cubiertos | Cobertura |
-|---|---:|---:|
-| Líneas | 324/335 | 96,72 % |
-| Ramas | 182/200 | 91,00 % |
-
-**Evidencia de JaCoCo — Cobertura específica CU13:**
-
-<img width="606" height="237" alt="image" src="https://github.com/user-attachments/assets/b578bddf-a699-4ca6-8043-7dbc4b27adca" />
-La clase `SolicitudPrueba` presenta 11/22 ramas cubiertas (50 %). Las once ramas pendientes corresponden exclusivamente al constructor heredado de CU06: dos por cada validación de DNI, médico, tipo de prueba, indicación y justificación, y una de prioridad nula. CU13 añadió constantes y un constructor de copia sin introducir ramas. El constructor de copia tiene sus 11/11 líneas cubiertas. No se han añadido pruebas de CU06 únicamente para incrementar el porcentaje.
-
-#### Consistencia, concurrencia y restauración
-
-| Escenario | Resultado |
-|---|---|
-| Dos asignaciones de una misma solicitud | Superado |
-| Dos asignaciones de solicitudes distintas al mismo hueco | Superado |
-| Asignación CU13 frente a bloqueo CU14: CU13 primero | Superado |
-| Asignación CU13 frente a bloqueo CU14: CU14 primero | Superado |
-| Fallo parcial de asignación (FAL-01) | Superado |
-| Fallo parcial de reprogramación (FAL-02) | Superado |
-| Fallo parcial de cancelación (FAL-03) | Superado |
-
-Se han comparado los campos relevantes de los registros y sus asociaciones, no únicamente `equals()`. Se ha verificado la conservación del hueco original tras una reprogramación fallida y la restauración de cita, solicitud y hueco tras fallos parciales.
-
-#### Integración entre servicios y regresión
-
-| Caso | Descripción | Resultado |
-|---|---|---|
-| INT-01 | Registrar paciente, hueco y solicitud mediante CU12, CU14 y CU06, y asignar mediante CU13 | Superado |
-| INT-02 | Reprogramar y cancelar, consultando los estados desde los servicios y repositorios compartidos | Superado |
-| INT-03 | Baja previa de paciente y comprobación de asignación, reprogramación y cancelación | Superado (tres variantes) |
-
-Total de ejecuciones de integración: 5/5, sin fallos, errores ni omisiones. Se utilizan servicios reales y las mismas instancias de los repositorios en memoria, con datos ficticios. La comprobación de bajas de pacientes es secuencial.
-
-Se han superado también las pruebas existentes de CU01, CU06, CU12 y CU14 y el reactor completo (1291 ejecuciones). La regresión de CU01 acredita compatibilidad con el modelo heredado, pero no la visibilidad de las citas de CU13 desde su servicio, que todavía utiliza un mock independiente.
-
-#### Cumplimiento de los criterios de calidad
-
-| Criterio | Objetivo | Resultado | Cumplimiento |
-|---|---:|---:|---|
-| Pruebas superadas CU13 | 100 % | 102/102 | Sí |
-| Fallos | 0 | 0 | Sí |
-| Errores | 0 | 0 | Sí |
-| Pruebas omitidas | 0 | 0 | Sí |
-| Cobertura de líneas CU13 | 75 % | 96,72 % | Sí |
-| Cobertura de ramas CU13 | 65 % | 91,00 % | Sí |
-| Objetivo de cobertura de líneas | > 80 % | 96,72 % | Sí |
-| Duplicación global del servidor | Inferior al 3 % | 0,00 % | Sí |
-| Integración continua | Correcta | BUILD SUCCESS | Sí |
-| Revisión humana independiente | Realizada | Pendiente | Pendiente |
-
-La duplicación se ha medido localmente mediante PMD CPD 3.26.0. Las métricas globales por módulo y la evidencia de integración continua se encuentran en el apartado 5.8.
-
-#### Defectos detectados y corregidos
-
-Durante la inspección estática se detectaron dos defectos, corregidos en el commit `f618b72`:
-
-- El repositorio de agendas exponía referencias mutables que permitían modificar los huecos fuera de la coordinación. Se incorporaron copias defensivas al guardar y consultar. Se adaptó la preparación de un escenario Pairwise de CU14 para persistir explícitamente el hueco, conservando sus aserciones. Las 86 pruebas de `GestionAgendasMedicosTest` pasaron tras la corrección.
-- `RepositorioCitas.restaurar` permitía utilizar una clave diferente del ID de la cita. Se incorporó una validación previa a la escritura, conservando la eliminación de entradas nuevas cuando se restaura con un registro nulo.
-
-Las pruebas específicas de persistencia y restauración y la regresión global se han superado. No se han identificado otros defectos de producción en los casos ejecutados.
-
-#### Trazabilidad de commits
-
-- `f618b72`: implementación del servidor y corrección de los defectos detectados.
-- `a2a7562`: implementación de pruebas y documentación de resultados.
-- `8da9ccd`: documentación del diseño del servidor (cuatro diagramas PlantUML renderizados).
-
-#### Observaciones y estado
-
-He utilizado Codex como asistencia para inspección, propuesta de alternativas, implementación, codificación de pruebas y documentación. La revisión humana independiente permanece pendiente.
-
-El servidor se encuentra implementado y verificado en su rama de trabajo, con persistencia en memoria. Las garantías de concurrencia se limitan a servicios que comparten repositorios y monitores; no abarcan las bajas concurrentes de CU12. La autorización efectiva del servidor y la migración del servicio CU01 al repositorio común permanecen pendientes.
-
-La integración continua del PR #91 ha finalizado correctamente. Quedan pendientes la revisión independiente, la fusión en develop, la validación del modelo compartido de Visual Paradigm y el desarrollo y verificación del cliente CU13. No se considera cerrado el caso de uso completo.
-
-#### Actualización del estado del servidor — 04/12/2026
-
-Versión final verificada: `1.1.0-SNAPSHOT` (`fb49be5`). Se conservan los resultados históricos de la versión inicial. El servidor está integrado en develop mediante el PR #91 (commit `7728b53`). La integración del PR no se utiliza como prueba de una revisión humana formal no documentada.
-
-#### Implementación y verificación del cliente — 04/12/2026
-
-##### Datos generales
-
-| Campo | Valor |
-|---|---|
-| Requisito | RF13 |
-| Actor | Administrativo |
-| Fase / iteración | Construcción / 2 |
-| Release objetivo | v0.2.0 |
-| Versión cliente | 1.7.0-SNAPSHOT |
-| Versión servidor | 1.1.0-SNAPSHOT |
-| Rama | `feature/CU13-cliente` |
-| Issue | [#92](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/92) |
-| PR | [#93](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/93) |
-| Commit de verificación | `bf9ec75` |
-| Decisiones | D-0012, D-0013; estados D-008 |
-
-##### Objetivo y diseño de pruebas
-
-Verificar la búsqueda por DNI, las consultas de solicitudes pendientes, citas e histórico y huecos disponibles, las operaciones de asignación, reprogramación y cancelación, la navegación y la composición con servicios reales. Se comprueba que las reglas de negocio permanecen en el servidor y que el cliente gestiona correctamente las respuestas obsoletas, la confirmación de cancelación y los errores.
-
-- [CU13-casos-prueba-cliente.md](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/bf9ec75/docs/pruebas/CU13-casos-prueba-cliente.md).
-- [CU13-diseno-cliente.puml](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/bf9ec75/docs/diagramas/CU13-diseno-cliente.puml).
-
-Se han aplicado clases de equivalencia, valores límite, Each-Use, Pairwise, pruebas de asincronía, integración y regresión.
-
-##### Trazabilidad y resultados de Surefire
-
-| Clase de pruebas | Módulo | Nuevas ejecuciones superadas |
-|---|---|---:|
-| ControladorGestionCitasAdministrativasTest | Cliente | 41 |
-| AplicacionClienteGestionCitasTest | Cliente | 7 |
-| EstadoGestionCitasAdministrativasTest | Cliente | 1 |
-| GestionCitasAdministrativasAdaptadorTest | Servidor | 11 |
-| ConsultasGestionCitasAdministrativoTest | Servidor | 7 |
-| GestionCitasClienteCu13IntegracionTest | Servidor | 5 |
-| **Total** | | **72** |
-
-Cero fallos, errores y omisiones. Las 49 pruebas del cliente y las 23 del servidor están incluidas en las 1363 ejecuciones globales del apartado 5.9. Las cinco de integración no se suman de nuevo.
-
-**Evidencia de Surefire — suites específicas de la etapa cliente:**
-
-<img width="612" height="226" alt="image" src="https://github.com/user-attachments/assets/2de8f6a0-09c1-4b49-9368-1ad88e5757d9" />
-
-##### Each-Use y Pairwise
-
-| Matriz | Casos | Pares cubiertos | Cobertura |
-|---|---:|---:|---:|
-| PW-REF — Refresco independiente después de escritura | 6 | 16/16 | 100 % |
-| PW-CON — Consultas y contexto | 8 | 20/20 | 100 % |
-| **Total** | **14** | **36/36** | **100 %** |
-
-Se han ejecutado los casos Each-Use y comprobado los pares de ambas matrices. El porcentaje de pares es independiente de JaCoCo.
-
-##### Resultados de JaCoCo
-
-| Alcance | Líneas cubiertas | Ramas cubiertas |
-|---|---:|---:|
-| Cliente CU13 y clases comunes adaptadas | 667/692 (96,39 %) | 200/234 (85,47 %) |
-| Clases del servidor incorporadas o adaptadas en esta etapa | 194/194 (100,00 %) | 75/77 (97,40 %) |
-
-**Evidencia de cobertura específica:**
-
-<img width="457" height="157" alt="image" src="https://github.com/user-attachments/assets/466a12e0-ec06-4e6f-9fdc-22f4423ae965" />
-
-##### Integración cliente-servidor
-
-| Caso | Descripción | Resultado |
-|---|---|---|
-| INT-01 | Registrar paciente, solicitud y hueco con los servicios reales y asignar desde CU13 | Superado |
-| INT-02 | Reprogramar y comprobar conservación de ID, liberación del origen y ocupación del destino | Superado |
-| INT-03 | Consultar y cancelar una cita de paciente inactivo, conservando el histórico | Superado |
-| INT-04 | Rechazar un destino que ha dejado de estar disponible desde la consulta (asignación/reprogramación) | Superado (dos variantes) |
-
-Total: 5/5 ejecuciones. La composición utiliza los mismos repositorios en memoria y contratos Java en una JVM. Se simulan las dependencias externas necesarias. La integración no acredita comunicación de red entre procesos independientes ni persistencia permanente.
-
-##### Cumplimiento de los criterios de calidad
-
-| Criterio | Objetivo | Resultado | Cumplimiento |
-|---|---:|---:|---|
-| Pruebas automáticas de la etapa cliente | 100 % | 72/72 | Sí |
-| Fallos, errores y omitidas | 0 | 0 | Sí |
-| Cobertura de líneas cliente CU13 | 75 % | 96,39 % | Sí |
-| Cobertura de ramas cliente CU13 | 65 % | 85,47 % | Sí |
-| Objetivo adicional de líneas | > 80 % | 96,39 % | Sí |
-| Duplicación global cliente | < 3 % | 0,98 % | Sí |
-| Integración continua | Correcta | SUCCESS (#89) | Sí |
-| Verificación manual | Realizada | Pendiente de confirmación | Pendiente |
-| Revisión humana independiente | Realizada | Pendiente | Pendiente |
-
-##### Verificación gráfica
-
-Se ha preparado `DemoGestionCitasCu13` en el código de pruebas, con datos ficticios y servicios reales compartidos. El lanzador se ha compilado; las comprobaciones manuales todavía no están confirmadas.
-
-| Caso | Comprobación | Estado |
-|---|---|---|
-| MAN-01 | Acceso administrativo, consultas, teclado, ratón, legibilidad y redimensionado | Pendiente de confirmación |
-| MAN-02 | Asignación, reprogramación, rechazo y confirmación de cancelación, cambio de DNI y salida/reentrada | Pendiente de confirmación |
-
-**Evidencia — Solicitud pendiente y huecos disponibles:**
-
-
-
-**Evidencia — Cita asignada:**
-
-<img width="680" height="678" alt="image" src="https://github.com/user-attachments/assets/799eccae-3c12-489c-ae39-7246916ad8d6" />
-**Evidencia — Cita reprogramada:**
-
-<img width="682" height="677" alt="image" src="https://github.com/user-attachments/assets/e6fe5183-2e91-4305-998e-eb32e262ac9c" />
-**Evidencia — Cita cancelada:**
-
-<img width="685" height="681" alt="image" src="https://github.com/user-attachments/assets/de6054a5-8c0f-4292-b267-70b713779aba" />
-##### Defectos detectados y corregidos
-
-Durante la revisión del controlador se corrigieron dos defectos: el refresco conjunto descartaba resultados válidos ante un fallo parcial, y al cambiar el DNI permanecía visible el mensaje del paciente anterior. Se incorporaron refrescos independientes y limpieza del mensaje, con pruebas específicas de regresión (`e388e78`). En la revisión de pruebas se reforzaron las aserciones NAV-02 y NAV-03 sobre destinos de navegación y compatibilidad de las fábricas anteriores (`e865072`). No se identificaron defectos de producción adicionales en la ejecución de las pruebas automáticas.
-
-##### Trazabilidad de commits
-
-- `e388e78`: Swing MVC y correcciones del controlador.
-- `f71b08f`: navegación y composición.
-- `e865072`: pruebas automáticas y documentación, incluidas NAV-02 y NAV-03 reforzadas.
-- `521ada3`: lanzador de demostración.
-- `43f7f61`: diagramas de clases y cuatro secuencias PlantUML, procesados correctamente.
-- `6e1a768`: documentación de cierre.
-- `f876366`: incorporación de develop.
-- `329780f`: incremento de versión del cliente.
-- `bf9ec75`: verificación definitiva.
-
-##### Observaciones y estado
-
-He utilizado Codex como asistencia para propuesta de diseño, implementación, pruebas y documentación. El servidor está integrado y el cliente está implementado, versionado y verificado automáticamente. El PR #93 está abierto como borrador, con CI satisfactoria. Quedan pendientes la confirmación de MAN-01 y MAN-02, la revisión independiente y la fusión. El control de rol es gráfico; la autorización efectiva del servidor, la coordinación con bajas concurrentes de CU12 y la migración de CU01 siguen pendientes. No se considera cerrado el caso de uso completo.
-
-### 7.7. CU01 — Consultar y gestionar sus citas programadas
-
-#### Datos generales
-
-| Campo | Valor |
-|---|---|
-| Fecha de la verificación | 04/12/2026 |
-| Requisito funcional | RF01 |
-| Actor | Paciente |
-| Módulos | Servidor y cliente |
-| Versión del servidor | `1.2.0-SNAPSHOT` |
-| Versión del cliente | `1.8.0-SNAPSHOT` |
-| Versión de contratos | `0.2.0-SNAPSHOT` |
-| Release objetivo | v0.2.0 |
-| Fase | Construcción |
-| Iteración | 2 |
-| Tipo de actuación | Refactorización del servidor, sesiones autenticadas e implementación del cliente Swing MVC |
-| Rama del servidor | `bugfix/CU01-refactor-servicio` |
-| Rama del cliente | `feature/CU01-cliente` |
-| Decisiones arquitectónicas | D-0011, D-0012, D-0013 y propuesta D-0014 |
-| Issue original | [#8](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/8) |
-| Issue del servidor | [#82](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/82) |
-| Issue del cliente | [#95](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/95) |
-|| Pull Request del servidor | #94 |
-| Pull Request del cliente | #96 |
-| Integración en develop | 05/12/2026 |
-| Commit de integración | `a63a629` |
-| Release publicada | [v0.2.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.2.0) |
-| Fecha de publicación | 07/12/2026 |
-
-#### Actualización del estado definitivo
-
-El servidor y el cliente de CU01 se encuentran integrados en develop desde el 05/12/2026 y publicados en v0.2.0 desde el 07/12/2026.
-
-La corrección posterior de advertencias de la demostración, registrada mediante la PR #111, se integró el 06/12/2026 y forma parte de v0.4.0.
-
-La verificación de la release v0.2.0 ha confirmado 1529 pruebas superadas, sin fallos, errores ni omisiones, y una duplicación global del 0,4218 % mediante PMD CPD.
-
-Se conservan las métricas históricas de desarrollo.
-
-Quedan pendientes de acreditación individual los recorridos manuales MAN-01 a MAN-07, la revisión humana independiente formal, SonarQube, Visual Paradigm y los acuerdos arquitectónicos correspondientes.
-
-#### Objetivo
-
-Verificar que el paciente autenticado puede consultar sus propias citas, confirmarlas, solicitar un cambio y cancelarlas cuando su estado lo permite. Comprobar la conservación del motivo mientras la petición de cambio está pendiente y del histórico al cancelar.
-
-Comprobar la identidad resuelta por el servidor, la vigencia y revocación de las sesiones, y la consistencia entre citas, solicitudes y huecos de agenda al operar con CU13.
-
-#### Diseño de pruebas
-
-El diseño del servidor y el diseño de pruebas se encuentran en:
-
-- [CU01-diseno-servidor.puml](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/529b0f2/docs/diagramas/CU01-diseno-servidor.puml).
-- [CU01-casos-prueba.md](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/529b0f2/docs/pruebas/CU01-casos-prueba.md).
-
-Se han utilizado clases de equivalencia, análisis de valores límite, Each-Use, Pairwise, transiciones de estado, inyección de fallos, pruebas de concurrencia, integración y regresión.
-
-#### Trazabilidad de las pruebas
-
-| Casos de prueba | Operación o componente | Clase de pruebas |
-|---|---|---|
-| CON-*, VAL-*, TR-*, OWN-*, PW-* | Consultas, validaciones, transiciones, titularidad y matriz Pairwise | GestionCitasPacienteServiceTest |
-| AUT-*, SES-01 a SES-08, SES-10 a SES-13 | Autorización en el adaptador y ciclo de vida de sesiones | CitasPacienteAdaptadorTest, ServicioSesionesTest |
-| CC-*, FAL-* | Contención de monitores y restauración ante fallos | ConcurrenciaCitasPacienteTest, GestionCitasPacienteServiceTest |
-| MOD-* y escenarios históricos | Modelo de citas y 51 pruebas históricas trazadas | CitaTest, GestionCitasPacienteMockTest y escenarios trasladados a GestionCitasPacienteServiceTest |
-| INT-01 a INT-06, SES-09 | Integración entre servicios reales y compatibilidad con CU13 | GestionCitasPacienteIntegracionTest, GestionCitasClienteCu13IntegracionTest y suites de servicio |
-| REG-* | Regresión | Suites existentes y reactor Maven |
-
-#### Cobertura Each-Use y Pairwise
-
-| Matriz | Combinaciones ejecutadas | Pares cubiertos | Cobertura de pares |
-|---|---:|---:|---:|
-| PW — Mutaciones de citas del paciente | 23 | 63/63 | 100 % |
-
-Se han verificado **42/42 niveles Each-Use**, incluidos los de referencia de sesión inválida y revocada. La prueba de cobertura Pairwise comprueba los pares aplicables sobre las mismas filas que ejecutan las pruebas parametrizadas.
-
-#### Resultados de Surefire — Servidor CU01
-
-| Clase de pruebas | Nuevas ejecuciones | Fallos | Errores | Omitidas |
-|---|---:|---:|---:|---:|
-| GestionCitasPacienteServiceTest | 48 | 0 | 0 | 0 |
-| CitasPacienteAdaptadorTest | 8 | 0 | 0 | 0 |
-| ConcurrenciaCitasPacienteTest | 15 | 0 | 0 | 0 |
-| ServicioSesionesTest | 24 | 0 | 0 | 0 |
-| GestionCitasPacienteIntegracionTest | 7 | 0 | 0 | 0 |
-| Ampliación de regresión CU13 | 1 | 0 | 0 | 0 |
-| **Total** | **103** | **0** | **0** | **0** |
-
-| Módulo | Pruebas superadas | Fallos | Errores | Omitidas |
-|---|---:|---:|---:|---:|
-| Cliente | 466 | 0 | 0 | 0 |
-| Servidor | 1000 | 0 | 0 | 0 |
-| **Total del reactor** | **1466** | **0** | **0** | **0** |
-
-#### Resultados de JaCoCo — Servidor CU01
-
-| Alcance | Líneas cubiertas | Ramas cubiertas |
-|---|---:|---:|
-| Cliente global (regresión) | 96,10 % | 85,28 % |
-| Servidor global | 95,08 % | 89,03 % |
-| Servicio de citas del paciente y adaptador | 100 % | 100 % |
-| Servicio de sesiones y su clase anidada | 95,31 % | 88,46 % |
-
-Las evidencias gráficas correspondientes al cierre del servidor se encuentran en el apartado 5.10.
-
-#### Resultados de Surefire — Cliente CU01
-
-| Alcance | Nuevas ejecuciones | Fallos | Errores | Omitidas |
-|---|---:|---:|---:|---:|
-| Controlador y pruebas del cliente de citas | 49 | 0 | 0 | 0 |
-| Autenticación Swing | 10 | 0 | 0 | 0 |
-| Integración con servicios reales | 4 | 0 | 0 | 0 |
-| **Total** | **63** | **0** | **0** | **0** |
-
-| Módulo | Pruebas superadas | Fallos | Errores | Omitidas |
-|---|---:|---:|---:|---:|
-| Cliente | 525 | 0 | 0 | 0 |
-| Servidor | 1004 | 0 | 0 | 0 |
-| **Total del reactor** | **1529** | **0** | **0** | **0** |
-
-#### Resultados de JaCoCo — Cliente CU01
-
-| Alcance | Líneas cubiertas | Ramas cubiertas |
-|---|---:|---:|
-| Cliente global | 93,59 % | 82,16 % |
-| Servidor global | 95,08 % | 89,03 % |
-| Vista, estado y controlador de CU01 | 90,48 % | 81,06 % |
-
-Las evidencias gráficas de Surefire y JaCoCo se encuentran en el apartado 5.11.
-
-#### Cobertura Each-Use y Pairwise — Cliente
-
-| Técnica | Combinaciones ejecutadas | Elementos cubiertos | Cobertura |
-|---|---:|---:|---:|
-| Each-Use | — | 38/38 niveles | 100 % |
-| Pairwise PW-A | 24 | 36/36 pares | 100 % |
-| Pairwise PW-R | 12 | 33/33 pares | 100 % |
-
-#### Trazabilidad de commits del cliente
-
-- `b7910eb`: implementación Swing MVC, integración autenticada, diseño y pruebas.
-- `6cc7778`: actualización de la versión del cliente a `1.8.0-SNAPSHOT`.
-
-La cobertura global de cliente corresponde a la regresión del cliente existente. Contratos carece de informe JaCoCo propio.
-
-#### Consistencia, concurrencia y restauración
-
-| Escenario | Resultado |
-|---|---|
-| Mutaciones del paciente frente a reprogramación o cancelación de CU13 | Superado |
-| Dos peticiones de cambio o dos cancelaciones simultáneas | Superado |
-| Fallos antes y después de escribir en los repositorios | Superado |
-| Operación admitida antes de expirar o revocar la sesión | Superado |
-| Llamada posterior a la expiración o revocación | Denegada antes del acceso a citas |
-
-Las pruebas de concurrencia comprueban la espera efectiva en el monitor esperado. Las pruebas de restauración comparan las instantáneas de la cita, la solicitud y el hueco, incluido el motivo pendiente.
-
-#### Integración entre servicios y regresión
-
-| Caso | Descripción | Resultado |
-|---|---|---|
-| INT-01 e INT-02 | Alta, solicitud, agenda y asignación por los servicios existentes. Consulta, confirmación y cambio en CU01 y reprogramación en CU13 | Superado |
-| INT-03, INT-04 e INT-06 | Cancelación desde ambos servicios, histórico y nueva asignación de la solicitud | Superado |
-| SES-07 y SES-09 | Apertura de sesión con CU00, aislamiento entre pacientes y repositorios compartidos con CU13 | Superado |
-| REG-02 | Actualización del cliente Swing existente de CU13 tras operaciones del paciente | Superado |
-
-La integración utiliza servicios internos reales en una JVM y un doble del proveedor SSO externo. Las ejecuciones de integración están incluidas en los resultados de Surefire.
-
-#### Cumplimiento de los criterios de calidad
-
-| Criterio | Objetivo | Resultado | Cumplimiento |
-|---|---|---|---|
-| Verificación local | BUILD SUCCESS | BUILD SUCCESS | Sí |
-| Fallos, errores y omisiones | 0 | 0 | Sí |
-| Cobertura de líneas del servidor | > 80 % | 95,08 % | Sí |
-| Cobertura de ramas del servidor | ≥ 65 % | 89,03 % | Sí |
-| Duplicación mediante PMD CPD | < 3 % | Pendiente | Pendiente |
-| Análisis mediante SonarQube | Evidencia registrada | Pendiente | Pendiente |
-| Integración continua | Correcta |[Build con Maven #91 — SUCCESS](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47430322914) | Si|
-| Revisión humana independiente | Realizada | Pendiente | Pendiente |
-
-PMD CPD 3.26.0 no pudo resolverse desde la caché Maven y falló el acceso a Maven Central mediante el proxy. Los siete bloques PlantUML pasaron la comprobación estructural. La validación con el motor, el renderizado y la actualización de Visual Paradigm quedan pendientes.
-
-#### Defectos detectados y corregidos
-
-Se corrigió la expiración de sesiones ante saltos del reloj de pared con una fuente monotónica. Las regresiones verifican retrocesos y adelantos, límites de expiración, revocación y el cruce del límite del contador. También se reforzaron las comprobaciones de contención y las aserciones del segundo paciente.
-
-#### Trazabilidad de commits
-
-- `ceacac6`: diseño del servidor y casos de prueba.
-- `e3f99bb`: servicio real de CU01 e integración con CU13.
-- `0ad60df`: refuerzo de concurrencia y trazabilidad.
-- `734a663`: sesiones autenticadas compatibles con CU00.
-- `6dbc478`: expiración monotónica.
-- `529b0f2`: versiones y verificación definitiva.
-
-#### Observaciones y estado del servidor
-
-El servidor está implementado y verificado en la rama `bugfix/CU01-refactor-servicio`. La persistencia y el registro de sesiones son en memoria y la integración se ha comprobado en una JVM.
-
-La integración continua del PR #94 ha finalizado correctamente.
-
-El cliente de CU01 también se encuentra implementado y verificado localmente en la rama `feature/CU01-cliente`.
-
-Quedan pendientes la ratificación de D-0014 y del versionado independiente de contratos, el acuerdo con CU12 sobre las bajas y el acuerdo con CU13 sobre el acceso administrativo al motivo de cambio.
-
-La revisión humana independiente y la fusión en `develop` siguen pendientes.
-
-#### Implementación y verificación del cliente — 04/12/2026
-
-Issue #95 · `feature/CU01-cliente` · Cliente `1.8.0-SNAPSHOT` · Dependencia PR #94
-
-La pantalla **Mis citas** permite consultar las citas propias y su histórico, confirmar una cita programada, solicitar un cambio con motivo obligatorio y cancelar previa confirmación. La sesión de CU00 vincula el contrato de citas a la identidad verificada por el servidor en el ensamblaje en una JVM. El cliente limpia el estado al abandonar el panel, ignora las respuestas obsoletas y vuelve a inicio de sesión cuando el servidor deniega el acceso de la sesión vigente.
-
-Las 63 ejecuciones nuevas abarcan controlador de citas (49), autenticación Swing (10) e integración real (4). Se verificaron 38/38 niveles Each-Use, 36/36 pares PW-A en 24 filas y 33/33 pares PW-R en 12 filas. Incluyen verificación del cambio de usuario con respuesta retenida y de la visibilidad desde CU13 de los cambios realizados por el paciente. La regresión completa del reactor terminó correctamente.
-
-#### Recorridos manuales y capturas
-
-| Caso | Recorrido | Estado | Espacio para capturas |
-|---|---|---|---|
-| MAN-01 | Listado propio e histórico | Pendiente | `CU01-cliente-01-listado.png` |
-| MAN-02 | Confirmación y refresco | Pendiente | `CU01-cliente-02-confirmada.png` |
-| MAN-03 | Motivo obligatorio y solicitud de cambio | Pendiente | `CU01-cliente-03-motivo-obligatorio.png`, `CU01-cliente-04-cambio-solicitado.png` |
-| MAN-04 | Rechazo de la confirmación y cancelación efectiva | Pendiente | `CU01-cliente-05-confirmacion-cancelacion.png`, `CU01-cliente-06-historico.png` |
-| MAN-05 | Listado vacío, teclado, tamaño y retorno al área paciente | Pendiente | `CU01-cliente-07-sin-citas.png`, `CU01-cliente-08-area-paciente.png` |
-| MAN-06 | Expiración, respuesta tardía y segundo paciente | Pendiente | `CU01-cliente-09-sesion-finalizada.png`, `CU01-cliente-10-segundo-paciente.png` |
-| MAN-07 | Visibilidad de estados desde CU13 | Pendiente | `CU01-cliente-11-regresion-cu13.png` |
-
-Incorporar cada captura después de confirmar el resultado del recorrido correspondiente. Las instrucciones y los datos de la demo figuran en [el catálogo de pruebas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/feature/CU01-cliente/docs/pruebas/CU01-casos-prueba-cliente.md).
-
-SonarQube sigue pendiente de comprobación, al igual que la revisión humana independiente, la integración continua y la fusión.
-
-#### Interfaz gráfica del cliente CU01
-
-**Consulta de citas propias e histórico**
-
-La interfaz muestra las citas del paciente autenticado,
-su fecha y hora, el tipo de prueba y su estado.
-Las acciones permanecen deshabilitadas cuando no
-hay ninguna cita seleccionada.
-
-<img width="860" height="702" alt="image" src="https://github.com/user-attachments/assets/1da34cb2-9afe-4399-b09f-5860eacc5360" />
-
-**Solicitud de cambio de cita**
-
-Al seleccionar una cita susceptible de cambio,
-la aplicación permite introducir el motivo mediante
-un diálogo específico.
-
-<img width="857" height="722" alt="image" src="https://github.com/user-attachments/assets/03ae126b-10eb-4a9b-9b9d-0dbe492bc955" />
-
-### 7.8. CU10 — Registrar la realización de la prueba e incidencias
-
-#### Datos generales
-
-| Campo | Valor |
-|---|---|
-| Fecha | 05/12/2026 |
-| Requisito funcional | RF10 |
-| Actor | Médico |
-| Módulo | Servidor |
-| Versión del servidor | 1.5.0-SNAPSHOT |
-| Versión de contratos | 0.5.0-SNAPSHOT |
-| Release objetivo | v0.4.0 |
-| Fase | Construcción |
-| Iteración | 4 |
-| Tipo de actuación | Implementación de nueva funcionalidad |
-| Rama | `feature/CU10-servidor` |
-| Inicio real | 05/12/2026, 20:14:38 (Europe/Madrid) |
-| Decisiones arquitectónicas | D-002, D-004, D-005, D-008, D-0012, D-0013; D-0014 como propuesta |
-| Issue original | [#17](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/17) |
-| Issue de implementación | [#107](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/107) |
-| Pull Request | [#108](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/108) |
-
-#### Objetivo
-
-Verificar que el médico autenticado puede consultar las citas asignadas a su agenda y registrar una única realización por cita, con incidencias opcionales, manteniendo la coherencia entre cita, solicitud, hueco y prueba realizada. Comprobar autorización, selección observada, catálogo, restricciones temporales, restauración ante fallos y concurrencia.
-
-#### Diseño de pruebas
-
-- [CU10-diseno-servidor.puml](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/3713ec3ffce9651068bdbf08ebffc8447ae59ed2/docs/diagramas/CU10-diseno-servidor.puml).
-- [CU10-casos-prueba.md](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/3713ec3ffce9651068bdbf08ebffc8447ae59ed2/docs/pruebas/CU10-casos-prueba.md).
-
-Se han aplicado clases de equivalencia, análisis de valores límite, Each-Use, Pairwise, transiciones de estado, inyección de fallos, concurrencia, integración y regresión. Se han validado y renderizado cinco diagramas PlantUML.
-
-#### Trazabilidad y resultados de Surefire
-
-| Clase de pruebas | Nuevas ejecuciones | Fallos | Errores | Omitidas |
-|---|---:|---:|---:|---:|
-| GestionRealizacionPruebasAdaptadorTest | 41 | 0 | 0 | 0 |
-| ServicioRealizacionPruebasTest | 80 | 0 | 0 | 0 |
-| RepositorioPruebasRealizadasTest | 3 | 0 | 0 | 0 |
-| CompatibilidadPruebaRealizadaCu10Test | 2 | 0 | 0 | 0 |
-| RestauracionRealizacionPruebasTest | 6 | 0 | 0 | 0 |
-| ConcurrenciaRealizacionPruebasTest | 6 | 0 | 0 | 0 |
-| RealizacionPruebasCu10IntegracionTest | 3 | 0 | 0 | 0 |
-| **Total** | **141** | **0** | **0** | **0** |
-
-<img width="1073" height="137" alt="image" src="https://github.com/user-attachments/assets/f2d40b06-431b-4f2f-a5da-2aed453ccca6" />
-
-
-La trazabilidad detallada RF10–caso de prueba–JUnit se encuentra en el documento de pruebas del servidor. Las tres ejecuciones de integración están incluidas en las 141 nuevas pruebas y estas en las 2007 ejecuciones globales del apartado 5.12.
-
-#### Each-Use y Pairwise
-
-| Matriz | Combinaciones exhaustivas | Filas ejecutadas | Pares cubiertos | Cobertura |
-|---|---:|---:|---:|---:|
-| Registro de realización | 36 | 9 | 37/37 | 100 % |
-
-Factores: estado de la cita, instante de registro, incidencias y estado activo/inactivo del paciente. Los niveles Each-Use se ejercitan mediante los casos diseñados. La cobertura de pares es independiente de JaCoCo.
-
-#### Resultados de JaCoCo
-
-| Clase | Líneas cubiertas | Ramas cubiertas |
-|---|---:|---:|
-| ServicioRealizacionPruebas | 80/82 | 84/88 |
-| GestionRealizacionPruebasAdaptador | 27/27 | 6/6 |
-| RepositorioPruebasRealizadas | 19/20 | 8/10 |
-| ConRealizacionPruebas | 6/6 | No aplica |
-| **Total de cuatro clases medidas** | **132/135 (97,78 %)** | **98/104 (94,23 %)** |
-<img width="1452" height="458" alt="image" src="https://github.com/user-attachments/assets/959c28d3-d36a-4d37-880a-029aae6ead69" />
-<img width="1500" height="246" alt="image" src="https://github.com/user-attachments/assets/6b742912-7115-43b5-b00d-5100b718240b" />
-<img width="1113" height="282" alt="image" src="https://github.com/user-attachments/assets/dfffa852-6234-4a1c-9cea-56691870429e" />
-<img width="1451" height="106" alt="image" src="https://github.com/user-attachments/assets/d8c65788-2ca6-4807-a3c5-07cdaca74d4b" />
-
-
-
-#### Consistencia, concurrencia e integración
-
-| Escenario | Resultado |
-|---|---|
-| Consulta de citas propias y autorización por sesión e identidad profesional | Superado |
-| Registro único, selección observada y catálogo validado | Superado |
-| Transición de cita y solicitud a REALIZADA; conservación del hueco OCUPADO | Superado |
-| Restauración ante fallos parciales recuperables | 6/6 |
-| Concurrencia | 6/6 |
-| Integración entre servicios reales | 3/3 |
-
-Se reutilizan repositorios compartidos y la coordinación en el orden agendas → solicitudes → citas → realizaciones. Se conserva el modelo histórico de `PruebaRealizada` y se prepara la lectura compartida para otros casos de uso.
-
-#### Cumplimiento de los criterios de calidad
-
-| Criterio | Objetivo | Resultado | Cumplimiento |
-|---|---:|---:|---|
-| Pruebas nuevas superadas | 100 % | 141/141 | Sí |
-| Fallos, errores y omitidas | 0 | 0 | Sí |
-| Líneas | 75 % | 97,78 % | Sí |
-| Ramas | 65 % | 94,23 % | Sí |
-| Objetivo adicional de líneas | > 80 % | 97,78 % | Sí |
-| Duplicación servidor | < 3 % | 0,00 % | Sí |
-| Integración continua | Correcta | SUCCESS (#104) | Sí |
-| Revisión humana independiente | Realizada | Sin aprobación formal acreditada | Pendiente de acreditar |
-
-#### Defectos detectados y corregidos
-
-Durante la revisión se corrigieron el tratamiento de horas locales ambiguas o inexistentes, el manejo de respuestas nulas y excepciones de los proveedores, y se precisaron las restricciones del catálogo dentro de la sección crítica, las excepciones públicas y la representación de la restauración. Se verificaron mediante las pruebas específicas y la regresión.
-
-#### Trazabilidad de commits
-
-- `8482003`: diseño del servidor.
-- `e002ee9`: implementación.
-- `8a756e2`: diseño de pruebas.
-- `6cb7ac6`: implementación de pruebas.
-- `2c0da93`: versionado.
-- `3713ec3`: documentación final publicada.
-- `3e0871d`: integración mediante PR #108.
-
-#### Observaciones y estado
-
-He utilizado Codex como asistencia para inspección, propuesta de alternativas, implementación, pruebas y documentación. El servidor está integrado en `develop` desde el 05/12/2026, con CI satisfactoria. No consta aprobación formal independiente en la revisión consultada.
-
-La fecha de realización corresponde al momento de registro en servidor. Se rechazan horas locales programadas ambiguas o inexistentes. La selección observada no distingue una reprogramación seguida de retorno a los mismos valores. La persistencia es en memoria; los proveedores reales de identidad y catálogo y la coordinación definitiva con CU03, CU08 y CU09 siguen pendientes. D-0014 continúa siendo una propuesta pendiente de ratificación. La actualización del modelo general de Visual Paradigm y el esfuerzo real quedan pendientes de acreditación.
-
-#### Implementación y verificación del cliente — 06/12/2026
-
-##### Datos generales
-
-| Campo | Valor |
-|---|---|
-| Requisito | RF10 |
-| Actor | Médico |
-| Fase / iteración | Construcción / 4 |
-| Release objetivo | v0.4.0 |
-| Versión cliente | 1.11.0-SNAPSHOT |
-| Versión servidor | 1.5.0-SNAPSHOT |
-| Versión contratos | 0.5.0-SNAPSHOT |
-| Rama | `feature/CU10-cliente` |
-| Inicio real | 05/12/2026, 22:55:54 (Europe/Madrid) |
-| Issue | [#109](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/109) |
-| PR | [#110](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/110) |
-| Commit publicado | `feb3451` |
-| Decisiones | D-0012, D-0013; D-0014 como propuesta |
-
-##### Objetivo y diseño de pruebas
-
-Verificar el acceso desde el área médica, la consulta por fecha, selección de citas propias, registro con y sin incidencias, confirmación previa, actualización del listado, manejo de errores y limpieza de datos al salir o cerrar sesión. Se comprueba la delegación al servicio real mediante contratos compartidos, la ejecución fuera del EDT y el descarte de respuestas obsoletas.
-
-- [CU10-diseno-cliente.puml](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/feb3451250537be31336c090c75d58a0e15b43f2/docs/diagramas/CU10-diseno-cliente.puml).
-- [CU10-casos-prueba-cliente.md](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/feb3451250537be31336c090c75d58a0e15b43f2/docs/pruebas/CU10-casos-prueba-cliente.md).
-
-El diseño contiene 63 casos automatizados previstos y cinco recorridos manuales. Se validaron y renderizaron seis diagramas PlantUML. Se aplicaron clases de equivalencia, valores límite, Each-Use, Pairwise, transiciones de estado, asincronía, concurrencia, integración y regresión.
-
-##### Trazabilidad y resultados de Surefire
-
-| Clase de pruebas | Módulo | Nuevas ejecuciones superadas | Casos del diseño |
-|---|---|---:|---|
-| AplicacionClienteRealizacionPruebasTest | Cliente | 5 | CP-A-02, CP-A-07 a CP-A-09 |
-| AutenticacionRealizacionPruebasTest | Cliente | 8 | CP-A-01, CP-A-03, CP-A-05, CP-A-06 |
-| ConcurrenciaRealizacionPruebasClienteTest | Cliente | 24 | CP-X-01 a CP-X-07, CP-X-09 |
-| ControladorRealizacionPruebasTest | Cliente | 75 | CP-A-04, CP-C-01 a CP-C-07, CP-S-02 a CP-S-05, CP-R-01 a CP-R-08, CP-F-01 a CP-F-04, CP-X-08, PW-C y PW-R |
-| EstadoRealizacionPruebasTest | Cliente | 2 | CP-C-07, CP-S-01, CP-S-02 |
-| NavegadorRealizacionPruebasTest | Cliente | 1 | CP-A-07, CP-A-08 |
-| VistaRealizacionPruebasTest | Cliente | 3 | CP-S-01, CP-S-05, CP-S-06 |
-| RealizacionPruebasClienteCu10IntegracionTest | Servidor | 5 | CP-INT-01 a CP-INT-04 |
-| **Total** | | **123** | |
-<img width="1146" height="152" alt="image" src="https://github.com/user-attachments/assets/db630973-ea0b-41fb-9ff0-f1925d1a5fa6" />
-<img width="1138" height="52" alt="image" src="https://github.com/user-attachments/assets/0866014e-55cb-4072-a56c-d9a668b0baf8" />
-
-
-Cero fallos, errores y omisiones. Las 118 ejecuciones del módulo cliente y las cinco de integración están incluidas en las 2130 pruebas globales del apartado 5.13. CP-REG-01 se acredita mediante la ejecución del reactor completo.
-
-##### Each-Use y Pairwise
-
-| Matriz | Combinaciones factibles | Filas ejecutadas | Pares cubiertos | Cobertura |
-|---|---:|---:|---:|---:|
-| PW-C — Consulta | 12 | 6 | 16/16 | 100 % |
-| PW-R — Registro | 18 | 9 | 21/21 | 100 % |
-| **Total** | **30** | **15** | **37/37** | **100 %** |
-
-Se han ejercitado los niveles de los 12 factores Each-Use. La comprobación de JUnit reconstruye los pares de las filas ejecutadas y verifica la cobertura de las matrices, independiente de JaCoCo.
-
-##### Resultados de JaCoCo
-
-| Clase | Líneas cubiertas | Ramas cubiertas |
-|---|---:|---:|
-| VistaRealizacionPruebas | 120/131 (91,60 %) | 22/26 (84,62 %) |
-| EstadoRealizacionPruebas | 52/52 (100 %) | 16/16 (100 %) |
-| ControladorRealizacionPruebas | 190/197 (96,45 %) | 111/132 (84,09 %) |
-| **Total clases propias CU10 cliente** | **362/380 (95,26 %)** | **149/174 (85,63 %)** |
-
-Los contadores incluyen clases internas. Los componentes comunes se contabilizan por separado (clases principales):
-
-| Componente | Líneas cubiertas | Ramas cubiertas |
-|---|---:|---:|
-| AplicacionCliente | 172/188 | 32/40 |
-| ControladorAutenticacion | 141/153 | 91/104 |
-| NavegadorAplicacion | 351/371 | 117/156 |
-
-Las ramas no cubiertas incluyen aspectos del diálogo nativo en headless, interrupción o cancelación de SwingWorker, llamadas al ciclo de vida fuera del EDT y determinadas comprobaciones defensivas.
-
-##### Concurrencia e integración cliente-servidor
-
-Se superaron los nueve escenarios de concurrencia diseñados, incluyendo doble envío, reentrada modal, salida y vuelta con registro pendiente y descarte de respuestas tardías. CP-X-04 acredita el descarte de la respuesta en el controlador tras invalidar el contexto; la revocación y el retorno al login se verificaron en pruebas separadas.
-
-Los cuatro recorridos CP-INT-01 a CP-INT-04 se superaron en cinco ejecuciones. Se comprobaron consultas de citas propias, registros con y sin incidencias, selección obsoleta y revocación. CP-INT-01 utiliza `AplicacionCliente` y `ConRealizacionPruebas`; los restantes montajes emplean los servicios, sesiones y repositorios reales para inspeccionar los almacenes compartidos.
-
-##### Cumplimiento de los criterios de calidad
-
-| Criterio | Objetivo | Resultado | Cumplimiento |
-|---|---:|---:|---|
-| Pruebas automáticas nuevas | 100 % | 123/123 | Sí |
-| Fallos, errores y omitidas | 0 | 0 | Sí |
-| Líneas cliente CU10 | 75 % | 95,26 % | Sí |
-| Ramas cliente CU10 | 65 % | 85,63 % | Sí |
-| Objetivo adicional de líneas | > 80 % | 95,26 % | Sí |
-| Duplicación global cliente | < 3 % | 0,59 % | Sí |
-| Integración continua | Correcta | SUCCESS (#106) | Sí |
-| Verificación manual | Realizada | 5/5 | Sí |
-| Revisión humana independiente | Realizada | Pendiente | Pendiente |
-
-##### Verificación gráfica
-
-Se ha incorporado el lanzador [DemoRealizacionPruebasCu10.java](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/feb3451250537be31336c090c75d58a0e15b43f2/servidor/src/test/java/es/uclm/esi/iso2/integracion/cu10/DemoRealizacionPruebasCu10.java), en las fuentes de prueba del servidor. Emplea servicios, sesiones y repositorios reales con SSO, identidad profesional y catálogo sintéticos, y reloj clínico controlado. Conserva el diálogo Swing nativo y la ejecución habitual mediante SwingWorker.
-
-| Caso | Comprobación | Resultado |
-|---|---|---|
-| MAN-01 | Acceso médico, consulta de citas propias y presentación | Superado |
-| MAN-02 | Cancelación, confirmación y registro con incidencias | Superado |
-| MAN-03 | Registro sin incidencias y refresco | Superado |
-| MAN-04 | Fecha inválida, selección obsoleta y recuperación | Superado |
-| MAN-05 | Salida, limpieza de datos, cierre de sesión y restricción por rol | Superado |
-
-Los cinco recorridos han sido confirmados por la responsable. Las instrucciones y datos sintéticos se recogen en el documento de pruebas. 
-**Evidecia grafica - Aceeso desde el área de médico
-<img width="766" height="907" alt="image" src="https://github.com/user-attachments/assets/7ffa0f61-773d-4cb0-9602-9ccfd36e25f9" />
-
-**Evidencia gráfica — Consulta de citas asignadas:**
-<img width="765" height="827" alt="image" src="https://github.com/user-attachments/assets/af5e010a-3cff-4062-ae9b-73674ba32547" />
-**Evidencia gráfica — Diálogo de confirmación:**
-<img width="753" height="860" alt="image" src="https://github.com/user-attachments/assets/28a55ed5-8ed5-4171-b94f-e00f135059a4" />
-
-**Evidencia gráfica — Registro con incidencias:**
-<img width="763" height="865" alt="image" src="https://github.com/user-attachments/assets/e59dca9b-6b79-4527-919e-0f30a0c93769" />
-
-**Evidencia gráfica — Registro sin incidencias:**
-<img width="765" height="846" alt="image" src="https://github.com/user-attachments/assets/3b32d27a-06a6-4de8-aa26-7ae5b7077e73" />
-
-**Evidencia gráfica — Validación de fecha incorrecta:**
-<img width="606" height="837" alt="image" src="https://github.com/user-attachments/assets/1e4ee97d-4722-4149-ad73-e1b07d17084a" />
-
-
-**Evidencia gráfica — Rechazo de selección obsoleta:**
-Hacemos por la terminal la operación y al intentarla hacer de nuevo en la interfaz lo rechaza
-<img width="638" height="135" alt="image" src="https://github.com/user-attachments/assets/bc5c29ac-217d-4394-b7ec-9c78002a9d35" />
-
-<img width="592" height="801" alt="image" src="https://github.com/user-attachments/assets/4c03404c-9c6d-4311-bb2b-b137afa2dbf0" />
-
-**Evidencia gráfica — Limpieza del formulario:**
-Si no guardo algo, al salir se limpia
-<img width="613" height="872" alt="image" src="https://github.com/user-attachments/assets/1aee84ef-d26d-445d-87dc-249456903381" />
-<img width="615" height="867" alt="image" src="https://github.com/user-attachments/assets/1ebb8e65-4b96-4d90-abb5-472420aa015a" />
-
-
-**Evidencia gráfica — Cierre de sesión:**
-<img width="467" height="577" alt="image" src="https://github.com/user-attachments/assets/e944f98c-0a97-430d-b49b-e3ff3bf18230" />
-
-
-
-
-
-
-##### Defectos detectados y corregidos
-
-Se corrigieron cinco hallazgos de la auditoría: bloqueo del estado CONFIRMANDO ante fallo del diálogo, aceptación de citas incoherentes, interpretación HTML en componentes Swing, clasificación incorrecta de fallos de lanzamiento de workers y tratamiento incorrecto de excepciones al vincular el contrato. Se incorporaron pruebas de regresión para estos escenarios.
-
-Se autorizaron dos puntos de inyección mínimos: `Predicate<CitaRealizacionDto>` para la confirmación y `Consumer<SwingWorker<?, ?>>` para el lanzamiento. Los constructores originales conservan el comportamiento de producción. Se actualizaron y validaron los diagramas. Durante las pruebas se corrigió además una espera del test de login dependiente de una etiqueta cambiante. La compilación incremental del lanzador presentó una incidencia de resolución de tipos, resuelta mediante recompilación limpia. No se confirmó un defecto funcional adicional de producción.
-
-##### Trazabilidad de commits
-
-- `7b6bd8a`: diseño MVC.
-- `f84130b`: implementación auditada.
-- `8158544`: diseño de pruebas.
-- `b85b3bb`: pruebas y mejoras de testabilidad.
-- `d4527e9`: demostración gráfica.
-- `feb3451`: estado final publicado, con versionado y documentación.
-
-##### Observaciones y estado
-
-He utilizado Codex como asistencia durante el análisis, diseño, implementación, pruebas y documentación. El cliente está implementado, versionado y verificado localmente. El PR #110 está abierto para revisión, con CI satisfactoria. No se considera cerrada la integración del cliente hasta su fusión y aceptación.
-
-La integración se realiza en una misma JVM, con persistencia en memoria. Sigue pendiente conectar los proveedores reales de identidad profesional y catálogo. El contrato agrupa motivos de rechazo y no establece un plazo máximo de espera; una operación que no finaliza puede mantener bloqueado el registro. Una consulta posterior no acredita por sí sola el resultado de un registro incierto. Quedan pendientes de acreditación la revisión independiente, la actualización del modelo general de Visual Paradigm y el esfuerzo real.
-
-### 7.9. CU09 — Crear y consultar informes e imágenes médicas
-
-#### Datos generales
-
-| Campo | Valor |
-|---|---|
-| Fecha de verificación | 06/12/2026 |
-| Requisito y actor | RF09 · Médico |
-| Fase, iteración y release objetivo | Construcción · iteración 4 replanificada · v0.4.0 |
-| Rama y base | `feature/CU09-servidor` · `1b48cfa` |
-| Versiones Maven | Servidor `1.6.0-SNAPSHOT` · contratos `0.6.0-SNAPSHOT` · cliente `1.11.0-SNAPSHOT` · padre `0.1.0-SNAPSHOT` |
-
-[Issue original #16](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/16) · [Issue servidor #112](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/112) · [PR #113](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/113) · [Diseño `2754ca2`](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/2754ca26dc7988f224058f0cfe06b4c85771823c) · [Implementación `a958783`](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/a95878318e9ca8832259504cd3939cc5d151185a) · [CI #111](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47642127488)
-
-#### Diseño y técnicas de prueba
-
-El catálogo contiene 51 casos dirigidos inicialmente diseñados. Surefire registró 94 invocaciones dirigidas y 20 filas Pairwise, para **114 ejecuciones superadas** con cero fallos, errores y omisiones. Las particiones de equivalencia separan identidades, permisos, entradas y estados válidos e inválidos. Los valores límite ejercitan texto, dimensiones, bytes, cuotas y plazos. Each-Use verifica cada nivel y Pairwise las combinaciones de dos factores. La concurrencia usa barreras deterministas. La inyección de fallos comprueba que las escrituras rechazadas conservan el estado. La integración usa los servicios reales del montaje sintético y la regresión ejecuta el reactor completo.
-
-#### Trazabilidad
-
-| Evidencia | Casos o familias del catálogo |
-|---|---|
-| Autenticación, autorización, identidad profesional canónica y listado de pruebas accesibles | A01–A06, B01–B04, PW-A |
-| Aislamiento de datos clínicos y acceso por identificadores ajenos | A05–A06, G02, J01, K03 |
-| Creación y consulta de informes, normalización, reintentos y disponibilidad derivada | C01–C04, D01–D02, E01–E02, K01, PW-R |
-| Incorporación y recuperación DICOM, procedencia, estructura y píxeles | F01–F02, G01–G03, H01–H05, J01–J02, O02, PW-D |
-| Límites, duplicados, consistencia y fallos de proveedor o persistencia | I01–I05, K01–K03, L01–L03, M01–M04 |
-| Expiración, revocación y sustitución de identidad antes de publicar | N01–N02 |
-| Integración CU00–CU06–CU10–CU09 y regresión | O01–O02, P01–P02 y reactor completo |
-
-#### Each-Use y Pairwise
-
-Each-Use cubrió **83/83 niveles (100 %)**. Los pares factibles se comprobaron sobre las filas superadas.
-
-| Matriz | Exhaustivas | Filas ejecutadas | Pares cubiertos |
-|---|---:|---:|---:|
-| PW-A | 24 | 12 | 26/26 |
-| PW-R | 8 | 4 | 12/12 |
-| PW-D | 8 | 4 | 12/12 |
-| **Total** | **40** | **20** | **50/50** |
-
-Cobertura Pairwise del 100 %. JaCoCo específico del servidor CU09 registró 390/423 líneas (92,20 %) y 215/262 ramas (82,06 %). Las cifras del reactor, CPD y las evidencias globales quedan en el [apartado 5.14](#514-evidencias-globales-del-06122026--cu09-servidor).
-
-#### Auditoría y diagramas
-
-Se endureció la validación de la longitud de metainformación Part 10 y se añadieron dos regresiones DICOM para los límites declarados incoherentes, además de la prueba de desempate por identificador con fechas iguales. El reactor final en el repositorio original pasó después del versionado, sin advertencias de compilación. `git diff --check` terminó correctamente durante la auditoría. Los ocho diagramas se elaboraron, validaron y renderizaron con PlantUML 1.2025.10.
-
-[Especificación de diseño](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a95878318e9ca8832259504cd3939cc5d151185a/docs/diagramas/CU09-diseno-servidor.md) · [Diagramas PlantUML](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a95878318e9ca8832259504cd3939cc5d151185a/docs/diagramas/CU09-diseno-servidor.puml) · [Catálogo de pruebas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a95878318e9ca8832259504cd3939cc5d151185a/docs/pruebas/CU09-casos-prueba.md)
-
-#### Observaciones y estado
-
-El servidor usa datos sintéticos, repositorios en memoria y un proveedor sintético sin conexión con hospitales reales. El perfil DICOM admitido se limita al subconjunto descrito en el diseño. La PR está publicada y la CI superada. El cliente CU09 y la publicación de la release v0.4.0 siguen pendientes.
-
-Quedan pendientes la ratificación de la política de autorización, la acreditación de una fuente profesional canónica real, la política para bajas e históricos y la ratificación del perfil y los límites DICOM. También quedan pendientes la aceptación de `dcm4che-core:5.34.3` y la ratificación de su licencia, la comprobación mediante SonarQube, la actualización de Visual Paradigm, el registro del esfuerzo real, la auditoría humana independiente, la aprobación y fusión de la PR y el desarrollo del cliente Swing de CU09.
-
-### 7.10. CU08 — Consultar estado de solicitudes y agendas disponibles
-
-#### Datos generales
-
-| Campo | Valor |
-|---|---|
-| Fecha de verificación | 06/12/2026 |
-| Requisito y actor | RF08 · Médico |
-| Fase | Construcción |
-| Iteración | 4 |
-| Release objetivo | v0.4.0 |
-| Rama del servidor | `feature/CU08-servidor` |
-| Rama del cliente | `feature/CU08-cliente` |
-| Versión del servidor | 1.6.0-SNAPSHOT |
-| Versión del cliente | 1.12.0-SNAPSHOT |
-| Versión de contratos | 0.6.0-SNAPSHOT |
-| Commit del servidor | `1e2601e` |
-| Commit del cliente | `84333dc` |
-| Commit de fusión del servidor | `0a2dde0` |
-| Commit de fusión del cliente | `c3d5adc` |
-| Fecha de integración del servidor | 06/12/2026, 22:46:41 |
-| Fecha de integración del cliente | 06/12/2026, 22:46:59 |
-| Responsable de ambas fusiones | Ana-NH |
-| Integración continua | Superada en ambos módulos |
-| Esfuerzo real aproximado del servidor | 1 h |
-| Esfuerzo real aproximado del cliente | 2 h |
-| Esfuerzo real total aproximado | 3 h |
-| Coste real total estimado | 75 € |
-| Estado | Implementado, verificado e integrado en develop |
-
-- [Issue principal #15](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/15).
-- [Issue del servidor #116](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/116).
-- [Issue del cliente #117](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/117).
-- [PR del servidor #120](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/120).
-- [PR del cliente #121](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/121).
-
-#### Objetivo
-
-Verificar que el médico autenticado puede consultar el estado
-de sus propias solicitudes de pruebas diagnósticas y los
-huecos disponibles de su agenda autorizada para una fecha
-determinada.
-
-Las operaciones son de solo lectura y reutilizan los servicios
-y repositorios existentes, manteniendo las comprobaciones de
-autorización y la lógica de negocio en el servidor.
-
-#### Diseño y técnicas de prueba
-
-Se han utilizado clases de equivalencia, análisis de valores
-límite, conjetura de errores, Each-Use y Pairwise.
-
-Las pruebas verifican sesiones válidas e inválidas, perfiles
-autorizados y no autorizados, fechas válidas e incorrectas,
-resultados vacíos, errores de consulta y cambios de sesión.
-
-Se han utilizado implementaciones reales de los servicios,
-simulando exclusivamente las dependencias externas necesarias.
-
-#### Resultados de las pruebas del servidor
-
-| Tipo de prueba | Ejecutadas | Superadas | Fallos | Errores |
-|---|---:|---:|---:|---:|
-| Servicio | 30 | 30 | 0 | 0 |
-| Adaptador | 45 | 45 | 0 | 0 |
-| Integración | 11 | 11 | 0 | 0 |
-| **Total** | **86** | **86** | **0** | **0** |
-
-#### Resultados de las pruebas del cliente
-
-| Componente | Ejecutadas | Superadas | Fallos | Errores |
-|---|---:|---:|---:|---:|
-| Modelo | 33 | 33 | 0 | 0 |
-| Vista | 23 | 23 | 0 | 0 |
-| Controlador | 109 | 109 | 0 | 0 |
-| Autenticación | 7 | 7 | 0 | 0 |
-| Navegación | 12 | 12 | 0 | 0 |
-| Integración cliente-servidor | 17 | 17 | 0 | 0 |
-| **Total** | **201** | **201** | **0** | **0** |
-
-#### Resumen de pruebas específicas
-
-| Ámbito | Ejecutadas | Superadas |
-|---|---:|---:|
-| Servidor | 86 | 86 |
-| Cliente | 184 | 184 |
-| Integración cliente-servidor | 17 | 17 |
-| **Total CU08** | **287** | **287** |
-
-Todas las pruebas específicas han sido superadas,
-sin fallos, errores ni omisiones.
-
-#### Cobertura específica del servidor
-
-| Clase | Líneas | Ramas |
-|---|---:|---:|
-| ServicioConsultaSolicitudesAgendas | 100 % | 100 % |
-| ConsultaSolicitudesAgendasAdaptador | 100 % | 100 % |
-
-#### Cobertura específica del cliente
-
-| Clase | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
-|---|---:|---:|---:|---:|
-| EstadoConsultaSolicitudesAgendas | 70/70 | 100 % | 10/10 | 100 % |
-| VistaConsultaSolicitudesAgendas | 100/100 | 100 % | 8/8 | 100 % |
-| ControladorConsultaSolicitudesAgendas | 105/111 | 94,59 % | 33/44 | 75,00 % |
-| **Total MVC** | **275/281** | **97,86 %** | **51/62** | **82,26 %** |
-
-Las cifras corresponden a las tres clases principales del MVC,
-sin incluir las clases anidadas ni las clases compartidas
-con otros casos de uso.
-
-#### Pruebas de integración
-
-Se ha verificado la integración con los mecanismos de
-autenticación de CU00 y con los servicios de CU06, CU07,
-CU10, CU13 y CU14.
-
-Las pruebas comprueban la titularidad de las solicitudes,
-la disponibilidad de los huecos, el aislamiento entre médicos,
-la revocación de sesiones y el carácter de solo lectura
-de las operaciones.
-
-#### Demostración gráfica
-
-| Caso | Descripción | Resultado |
-|---|---|---|
-| MAN01 | Consulta de solicitudes del médico autenticado | Superado |
-| MAN02 | Consulta de huecos disponibles de su agenda | Superado |
-| MAN03 | Consulta de una fecha sin huecos disponibles | Superado |
-| MAN04 | Introducción de una fecha incorrecta | Superado |
-| MAN05 | Limpieza de resultados al salir y volver a entrar | Superado |
-| MAN06 | Aislamiento de solicitudes y agenda de otro médico | Superado |
-| MAN07 | Comprobación de acceso con perfil administrativo | Superado |
-| MAN08 | Comprobación de acceso con perfil paciente | Superado |
-
-Los ocho recorridos se han realizado utilizando la aplicación
-gráfica y los servicios reales del servidor con datos sintéticos.
-
-#### Evidencias gráficas
-
-**Consulta de solicitudes:**
-
-![MAN01 — Solicitudes](https://raw.githubusercontent.com/Ana-NH/ISO26-ISO2-3C1.03/84333dc/docs/pruebas/evidencias/CU08-cliente/CU08-MAN01-solicitudes.png)
-
-**Consulta de agenda disponible:**
-
-![MAN02 — Agenda disponible](https://raw.githubusercontent.com/Ana-NH/ISO26-ISO2-3C1.03/84333dc/docs/pruebas/evidencias/CU08-cliente/CU08-MAN02-agenda.png)
-
-**Validación de fechas:**
-
-![MAN04 — Fecha incorrecta](https://raw.githubusercontent.com/Ana-NH/ISO26-ISO2-3C1.03/84333dc/docs/pruebas/evidencias/CU08-cliente/CU08-MAN04-fecha-incorrecta.png)
-
-El conjunto completo de las diez capturas se encuentra en:
-
-[Evidencias gráficas del CU08](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/tree/84333dc/docs/pruebas/evidencias/CU08-cliente).
-
-#### Documentación del diseño y las pruebas
-
-- [Diagrama de diseño del servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/1e2601e/docs/diagramas/CU08-diseno-servidor.puml).
-- [Diagramas de secuencia del servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/1e2601e/docs/diagramas/CU08-secuencias-servidor.puml).
-- [Diagrama de diseño del cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/84333dc/docs/diagramas/CU08-diseno-cliente.puml).
-- [Diagramas de secuencia del cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/84333dc/docs/diagramas/CU08-secuencias-cliente.puml).
-- [Documento de casos de prueba del servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/1e2601e/docs/pruebas/CU08-casos-prueba.md).
-- [Documento de casos de prueba del cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/84333dc/docs/pruebas/CU08-casos-prueba-cliente.md).
-
-#### Observaciones y estado
-
-Se han superado las 287 pruebas específicas asociadas
-al CU08 y las 2611 pruebas globales del sistema, sin fallos,
-errores ni pruebas omitidas.
-
-Las coberturas globales y específicas superan los objetivos
-establecidos en el Plan de Gestión de la Calidad.
-
-Durante el desarrollo se han corregido incidencias relacionadas
-con la actualización de componentes Swing, el lanzamiento
-de consultas asíncronas y la ejecución de las pruebas.
-
-El servidor y el cliente se han integrado en develop el
-06/12/2026 mediante las PR #120 y #121, respectivamente.
-Ambas fusiones han sido realizadas por Ana-NH y las
-comprobaciones de integración continua han sido superadas.
-
-El esfuerzo real aproximado ha sido de 1 hora para el
-servidor y 2 horas para el cliente, con un total de 3 horas
-y un coste estimado de 75 €. Estos datos se encuentran
-registrados en la página [[Planificación]].
-
-La persistencia y los proveedores utilizados en las pruebas
-corresponden a un entorno simulado con datos sintéticos.
-Queda pendiente la acreditación de una fuente real de
-identidad profesional.
-
-También quedan pendientes el análisis oficial de SonarQube,
-la actualización del modelo general de Visual Paradigm,
-la confirmación de la revisión humana independiente y
-la coordinación definitiva del versionado con el equipo.
-
-Los resultados de cobertura y pruebas corresponden a las
-verificaciones realizadas en las ramas de trabajo antes
-de su integración en develop.
-
-### 7.11. CU07 — Prescribir pruebas de seguimiento periódico
-
-#### Implementación y verificación del servidor — 05/12/2026
-
-##### Datos generales
-
-| Campo | Valor |
-|---|---|
-| Fecha de ejecución | 05/12/2026 |
-| Requisito funcional | RF07 |
-| Actor principal | Médico |
-| Módulo | Servidor |
-| Versión del servidor | 1.4.0-SNAPSHOT |
-| Versión de contratos | 0.4.0-SNAPSHOT |
-| Release objetivo | v0.3.0 |
-| Fase | Construcción |
-| Iteración | 3 |
-| Tipo de actuación | Implementación de nueva funcionalidad |
-| Rama | `feature/CU07-servidor` |
-| Decisiones arquitectónicas | D-0012 y D-0013 |
-| Clases bajo prueba | `PrescripcionSeguimiento`, `UnidadPeriodicidad`, `RepositorioPrescripcionesSeguimiento`, `ServicioSeguimientoPeriodico`, `PrescripcionSeguimientoAdaptador`, `ProgramadorSeguimientoPeriodico` y componentes compartidos |
-| Issue | [#99](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/99) |
-| Commit de referencia | `9835331` |
-| Pull Request | [#101](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/101) |
-| Commit de fusión | `bab1e09` |
-| Fecha de fusión | 05/12/2026 |
-| Integración continua | Superada |
-
-##### Objetivo
-
-Verificar el funcionamiento del servicio real de prescripción de pruebas de seguimiento periódico, garantizando el cumplimiento del requisito funcional RF07.
-
-Se pretende comprobar que el médico puede establecer un plan de seguimiento indicando el paciente, el tipo de prueba, la indicación clínica, la justificación, la prioridad, la fecha inicial, el intervalo, la unidad de periodicidad y el número total de pruebas.
-
-El sistema debe generar automáticamente las solicitudes correspondientes cuando se alcancen las fechas previstas, sin necesidad de que el médico vuelva a intervenir.
-
-También se comprueba la autorización del médico, la conservación de los datos, la recuperación ante fallos, la idempotencia de las ocurrencias y la integración con los servicios existentes de CU06, CU12, CU13 y CU15.
-
-##### Diseño de pruebas
-
-El diseño del servidor se encuentra en:
-
-`docs/diagramas/CU07-diseno-servidor.puml`
-
-El diseño de pruebas y su trazabilidad se encuentran en:
-
-[docs/pruebas/CU07-casos-prueba.md](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/9835331/docs/pruebas/CU07-casos-prueba.md).
-
-Se han utilizado las siguientes técnicas:
-
-- Clases de equivalencia.
-- Análisis de valores límite.
-- Each-Use.
-- Pairwise.
-- Conjetura de errores.
-- Pruebas de transición de estado.
-- Pruebas de concurrencia.
-- Pruebas de recuperación ante fallos.
-- Pruebas de integración.
-- Pruebas de regresión.
-- Cobertura de líneas y ramas.
-
-Se han diseñado los casos CP-01 a CP-58, materializados en 106 ejecuciones JUnit.
-
-##### Matriz Pairwise del servidor
-
-La matriz Pairwise utiliza tres factores:
-
-- Unidad de periodicidad: DIAS, SEMANAS y MESES.
-- Prioridad: URGENTE, PREFERENTE y ORDINARIO.
-- Fecha inicial: hoy o futura.
-
-| Combinación de factores | Pares cubiertos | Cobertura |
-|---|---:|---:|
-| Unidad y prioridad | 9/9 | 100 % |
-| Unidad y fecha inicial | 6/6 | 100 % |
-| Prioridad y fecha inicial | 6/6 | 100 % |
-| **Total** | **21/21** | **100 %** |
-
-Las nueve combinaciones correspondientes a CP-01 a CP-09 cubren todos los pares definidos en la matriz.
-
-Las entradas inválidas y los valores límite se comprueban adicionalmente mediante casos específicos.
-
-##### Trazabilidad de las pruebas
-
-| Casos de prueba | Operación o componente | Clase de pruebas |
-|---|---|---|
-| CP-01 a CP-09 | Matriz Pairwise y registro de prescripciones | ServicioSeguimientoPeriodicoTest |
-| CP-10 a CP-20 | Entidad, validaciones, periodicidad y calendario | PrescripcionSeguimientoTest |
-| CP-21 a CP-23 | Almacenamiento y consulta de prescripciones | RepositorioPrescripcionesSeguimientoTest |
-| CP-24 a CP-36 | Validación clínica, generación, idempotencia, concurrencia y recuperación | ServicioSeguimientoPeriodicoTest |
-| CP-37 a CP-38 | Colisiones y recuperación de solicitudes | ServicioSolicitudesMedicoSeguimientoTest |
-| CP-39 a CP-40 | Independencia de planes y pacientes inactivos | ServicioSeguimientoPeriodicoTest |
-| CP-41 a CP-44 | Adaptación del contrato y autorización médica | PrescripcionSeguimientoAdaptadorTest |
-| CP-45 | Admisión médica y renovación de sesión | ServicioSesionesMedicoTest |
-| CP-46 a CP-51 | Integración entre servicios reales | SeguimientoPeriodicoCu07IntegracionTest |
-| CP-52 a CP-58 | Programación automática y ciclo de vida | ProgramadorSeguimientoPeriodicoTest |
-
-##### Resultados de Surefire
-
-| Clase de pruebas | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
-|---|---:|---:|---:|---:|---:|
-| PrescripcionSeguimientoTest | 37 | 37 | 0 | 0 | 0 |
-| RepositorioPrescripcionesSeguimientoTest | 3 | 3 | 0 | 0 | 0 |
-| ServicioSeguimientoPeriodicoTest | 28 | 28 | 0 | 0 | 0 |
-| ServicioSolicitudesMedicoSeguimientoTest | 2 | 2 | 0 | 0 | 0 |
-| ServicioSesionesMedicoTest | 1 | 1 | 0 | 0 | 0 |
-| PrescripcionSeguimientoAdaptadorTest | 10 | 10 | 0 | 0 | 0 |
-| ProgramadorSeguimientoPeriodicoTest | 11 | 11 | 0 | 0 | 0 |
-| SeguimientoPeriodicoCu07IntegracionTest | 14 | 14 | 0 | 0 | 0 |
-| **Total servidor CU07** | **106** | **106** | **0** | **0** | **0** |
-
-Se han implementado y superado los 58 casos diseñados, incluyendo sus variantes parametrizadas.
-
-Las pruebas específicas de CU07 y las pruebas de regresión existentes han finalizado satisfactoriamente.
-
-##### Resultados de JaCoCo
-
-| Clase / Ámbito | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
-|---|---:|---:|---:|---:|
-| PrescripcionSeguimiento | 41/41 | 100 % | 21/21 | 100 % |
-| UnidadPeriodicidad | 4/4 | 100 % | No aplica | No aplica |
-| RepositorioPrescripcionesSeguimiento | 10/10 | 100 % | 4/4 | 100 % |
-| ServicioSeguimientoPeriodico | 46/46 | 100 % | 15/16 | 93,75 % |
-| PrescripcionSeguimientoAdaptador | 20/20 | 100 % | 8/8 | 100 % |
-| ProgramadorSeguimientoPeriodico | 33/39 | 84,62 % | 13/16 | 81,25 % |
-| ComposicionCitasAdministrativas.ConSeguimientoPeriodico | 14/14 | 100 % | No aplica | No aplica |
-| **Total clases nuevas del servidor CU07** | **168/174** | **96,55 %** | **61/65** | **93,85 %** |
-
-**Cobertura agregada del servidor CU07:**
-
-| Indicador | Elementos cubiertos | Cobertura |
-|---|---:|---:|
-| Instrucciones | 714/735 | 97,14 % |
-| Líneas | 168/174 | 96,55 % |
-| Ramas | 61/65 | 93,85 % |
-| Métodos | 44/44 | 100 % |
-
-La cobertura se ha obtenido mediante la ejecución de la suite global del servidor. El agregado incluye exclusivamente las nuevas clases ejecutables de CU07.
-
-Las clases compartidas modificadas se contabilizan por separado en el documento de pruebas del servidor.
-
-**Evidencia de JaCoCo — Servicio:**
-
-<img width="931" height="160" alt="image" src="https://github.com/user-attachments/assets/15c4c006-ae59-442d-8a1a-6e4ca6179558" />
-
-**Evidencia de JaCoCo — Modelo:**
-
-<img width="879" height="227" alt="image" src="https://github.com/user-attachments/assets/42f3972e-d722-44c9-8743-9e4686b1bed6" />
-
-**Evidencia de JaCoCo — Persistencia:**
-
-<img width="753" height="152" alt="image" src="https://github.com/user-attachments/assets/423a6ee9-9bae-4e17-8c54-e521d8a5e75f" />
-
-**Evidencia de JaCoCo — Programador periódico:**
-
-<img width="912" height="153" alt="image" src="https://github.com/user-attachments/assets/88ef792a-c6fc-49b0-be6d-df32071d357f" />
-
-##### Cumplimiento de los criterios de calidad del servidor
-
-| Criterio | Objetivo | Resultado | Cumplimiento |
-|---|---|---|---|
-| Pruebas superadas | 100 % | 106/106 | Sí |
-| Fallos | 0 | 0 | Sí |
-| Errores | 0 | 0 | Sí |
-| Pruebas omitidas | 0 | 0 | Sí |
-| Cobertura de líneas | 75 % | 96,55 % | Sí |
-| Cobertura de ramas | 65 % | 93,85 % | Sí |
-| Objetivo adicional de cobertura de líneas | > 80 % | 96,55 % | Sí |
-| Duplicación del módulo servidor | < 3 % | 0,00 % | Sí |
-| Verificación global | BUILD SUCCESS | BUILD SUCCESS | Sí |
-| Integración continua | Superada | Superada | Sí |
-
-##### Observaciones del servidor
-
-- Se ha implementado el servicio real de seguimiento periódico.
-- Se han separado las responsabilidades en modelo, persistencia, servicio, adaptación de contratos y programación automática.
-- Se ha utilizado inyección de dependencias mediante los constructores.
-- Se han incorporado contratos Java compartidos para la comunicación con el cliente.
-- Las fechas de las ocurrencias se calculan tomando como referencia la fecha inicial del plan.
-- Se comprueban los límites de calendario, incluidos los meses de diferente duración y los años bisiestos.
-- La generación de solicitudes se realiza mediante un programador periódico real.
-- Las solicitudes generadas se almacenan en el repositorio compartido con CU06, CU13 y CU15.
-- Se comprueba que las sucesivas revisiones del programador no generan duplicados de una misma ocurrencia.
-- Se conserva el estado de las solicitudes existentes, evitando sobrescribir modificaciones realizadas posteriormente por otros casos de uso.
-- La autorización se comprueba mediante la sesión real del servidor y la resolución de la identidad profesional.
-- El diseño de las pruebas se documentó y revisó antes de implementar los tests.
-- Se ha utilizado Codex como herramienta de asistencia bajo supervisión humana, conforme a D-005.
-
-##### Limitaciones del servidor
-
-La persistencia se realiza mediante repositorios en memoria. No se garantiza la conservación de las prescripciones ni de las solicitudes después de reiniciar el servidor.
-
-La fuente profesional real utilizada para resolver la identidad médica queda pendiente de integración.
-
-El programador periódico debe iniciarse y cerrarse explícitamente desde la composición correspondiente. Todavía no existe un punto de arranque de producción del servidor que gestione su ciclo de vida.
-
-La idempotencia se limita a las ocurrencias de una misma prescripción dentro de la instancia compartida del repositorio. No implica la eliminación de planes clínicamente equivalentes registrados de forma independiente.
-
-Las pruebas concurrentes comprueban determinados órdenes de ejecución, pero no todos los entrelazados posibles.
-
-##### Estado del servidor
-
-El servidor CU07 se encuentra implementado, verificado e integrado en develop mediante el PR #101.
-
-Se han superado 106 ejecuciones específicas y 1749 pruebas globales durante la etapa del servidor.
-
-La cobertura y la duplicación se encuentran dentro de los objetivos establecidos.
-
----
-
-#### Implementación y verificación del cliente — 05/12/2026
-
-##### Datos generales
-
-| Campo | Valor |
-|---|---|
-| Fecha de ejecución | 05/12/2026 |
-| Requisito funcional | RF07 |
-| Actor principal | Médico |
-| Módulo | Cliente e integración cliente-servidor |
-| Versión del cliente | 1.10.0-SNAPSHOT |
-| Versión del servidor | 1.4.0-SNAPSHOT |
-| Versión de contratos | 0.4.0-SNAPSHOT |
-| Release objetivo | v0.3.0 |
-| Fase | Construcción |
-| Iteración | 3 |
-| Tipo de actuación | Implementación de nueva funcionalidad |
-| Rama | `feature/CU07-cliente` |
-| Decisiones arquitectónicas | D-0012 y D-0013 |
-| Clases bajo prueba | EstadoSeguimientoPeriodico, VistaSeguimientoPeriodico, ControladorSeguimientoPeriodico, ControladorAutenticacion, NavegadorAplicacion y AplicacionCliente |
-| Issue | [#102](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/102) |
-| Issue relacionada | #99 |
-| Commit de referencia | `db4ddef` |
-| Pull Request | [#103](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/103) |
-| Commit de fusión | `996627c` |
-| Fecha de fusión | 05/12/2026 |
-| Integración continua | Superada |
-
-##### Objetivo
-
-Verificar el funcionamiento del cliente de CU07, permitiendo al médico registrar prescripciones de seguimiento periódico mediante una interfaz gráfica Swing.
-
-Se pretende garantizar la correcta introducción y validación de los datos del formulario:
-
-- DNI del paciente.
-- Código del tipo de prueba.
-- Indicación clínica.
-- Justificación.
-- Prioridad.
-- Fecha inicial.
-- Intervalo de seguimiento.
-- Unidad de periodicidad: DIAS, SEMANAS o MESES.
-- Número total de pruebas.
-
-También se comprueba la delegación al servicio real del servidor, la presentación del identificador generado, el tratamiento de errores y la integración con la autenticación y navegación comunes.
-
-##### Diseño de pruebas
-
-El diseño del cliente se encuentra en:
-
-`docs/diagramas/CU07-diseno-cliente.puml`
-
-El diseño de pruebas y su trazabilidad se encuentran en:
-
-[docs/pruebas/CU07-casos-prueba-cliente.md](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/db4ddef/docs/pruebas/CU07-casos-prueba-cliente.md).
-
-Se han utilizado las siguientes técnicas:
-
-- Clases de equivalencia.
-- Análisis de valores límite.
-- Each-Use.
-- Pairwise.
-- Conjetura de errores.
-- Pruebas de transición de estado.
-- Pruebas de asincronía y concurrencia.
-- Pruebas de autenticación y navegación.
-- Pruebas de integración.
-- Pruebas de regresión.
-- Cobertura de líneas y ramas.
-
-Se han diseñado 48 casos de prueba:
-
-- 42 casos de cliente y composición.
-- 5 casos de integración cliente-servidor.
-- 1 caso de demostración gráfica manual.
-
-Los 47 casos automatizables han dado lugar a 117 ejecuciones JUnit.
-
-##### Matriz Pairwise del cliente
-
-La matriz Pairwise utiliza tres factores de tres niveles:
-
-- Prioridad: URGENTE, PREFERENTE y ORDINARIO.
-- Unidad de periodicidad: DIAS, SEMANAS y MESES.
-- Fecha: ordinaria, bisiesta con espacios exteriores y pasada sintácticamente válida.
-
-| Caso | Prioridad | Unidad | Fecha introducida |
-|---|---|---|---|
-| PW-01 | URGENTE | DIAS | 2027-01-31 |
-| PW-02 | URGENTE | SEMANAS | 2028-02-29 con espacios |
-| PW-03 | URGENTE | MESES | 2000-01-01 |
-| PW-04 | PREFERENTE | DIAS | 2028-02-29 con espacios |
-| PW-05 | PREFERENTE | SEMANAS | 2000-01-01 |
-| PW-06 | PREFERENTE | MESES | 2027-01-31 |
-| PW-07 | ORDINARIO | DIAS | 2000-01-01 |
-| PW-08 | ORDINARIO | SEMANAS | 2027-01-31 |
-| PW-09 | ORDINARIO | MESES | 2028-02-29 con espacios |
-
-| Combinación de factores | Pares cubiertos | Cobertura |
-|---|---:|---:|
-| Prioridad y unidad | 9/9 | 100 % |
-| Prioridad y fecha | 9/9 | 100 % |
-| Unidad y fecha | 9/9 | 100 % |
-| **Total** | **27/27** | **100 %** |
-
-Las nueve combinaciones permiten comprobar la transformación de los datos del formulario en el DTO compartido.
-
-La aceptación clínica de una fecha pasada corresponde al servidor. Su inclusión en la matriz del cliente permite comprobar que la regla de negocio se delega correctamente y no se duplica en la interfaz.
-
-Las entradas vacías, incorrectas y los límites numéricos se comprueban adicionalmente mediante Each-Use y análisis de valores límite.
-
-##### Trazabilidad de las pruebas
-
-| Casos de prueba | Componente | Clase de pruebas |
-|---|---|---|
-| MO-01 a MO-03 | Estado de presentación | EstadoSeguimientoPeriodicoTest |
-| VS-01 a VS-05 | Vista Swing, mensajes y controles | VistaSeguimientoPeriodicoTest |
-| PW-01 a PW-09 | Matriz Pairwise del formulario | ControladorSeguimientoPeriodicoTest |
-| VA-01 a VA-05 | Validación de entradas y límites | ControladorSeguimientoPeriodicoTest |
-| RE-01 a RE-03 | Respuestas y tratamiento de errores | ControladorSeguimientoPeriodicoTest |
-| CL-01 a CL-03 | Ciclo de vida y acceso | ControladorSeguimientoPeriodicoTest |
-| CC-01 a CC-04 | Concurrencia y respuestas obsoletas | ControladorSeguimientoPeriodicoTest |
-| CC-05 | Denegación desde otra pantalla | AplicacionClienteSeguimientoPeriodicoTest |
-| AU-01 a AU-04 | Autenticación y vinculación de sesión | AutenticacionSeguimientoPeriodicoTest |
-| NA-01 a NA-03 | Navegación y restricción de acceso | NavegadorSeguimientoPeriodicoTest |
-| CO-01 a CO-02 | Composición y compatibilidad | AplicacionClienteSeguimientoPeriodicoTest |
-| IT-01 a IT-05 | Integración cliente-servidor | SeguimientoPeriodicoClienteCu07IntegracionTest |
-| MAN-01 | Demostración gráfica | DemostracionSeguimientoPeriodicoCu07 |
-
-##### Resultados de Surefire
-
-| Clase de pruebas | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
-|---|---:|---:|---:|---:|---:|
-| EstadoSeguimientoPeriodicoTest | 8 | 8 | 0 | 0 | 0 |
-| VistaSeguimientoPeriodicoTest | 14 | 14 | 0 | 0 | 0 |
-| ControladorSeguimientoPeriodicoTest | 64 | 64 | 0 | 0 | 0 |
-| AutenticacionSeguimientoPeriodicoTest | 8 | 8 | 0 | 0 | 0 |
-| NavegadorSeguimientoPeriodicoTest | 4 | 4 | 0 | 0 | 0 |
-| AplicacionClienteSeguimientoPeriodicoTest | 12 | 12 | 0 | 0 | 0 |
-| **Total cliente CU07** | **110** | **110** | **0** | **0** | **0** |
-| SeguimientoPeriodicoClienteCu07IntegracionTest | 7 | 7 | 0 | 0 | 0 |
-| **Total etapa cliente** | **117** | **117** | **0** | **0** | **0** |
-
-Junto con las 106 ejecuciones de la etapa del servidor, el total de pruebas automatizadas asociadas a CU07 asciende a 223/223.
-
-Las siete pruebas de integración se ejecutan dentro del módulo servidor.
-
-Las comprobaciones manuales y las dos repeticiones específicas de concurrencia e integración no están incluidas en estos totales.
-
-Las evidencias globales de Surefire se encuentran en el apartado 5.16.
-
-##### Resultados de JaCoCo
-
-| Clase / Ámbito | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
-|---|---:|---:|---:|---:|
-| EstadoSeguimientoPeriodico | 16/16 | 100 % | No aplica | No aplica |
-| VistaSeguimientoPeriodico | 136/136 | 100 % | 12/12 | 100 % |
-| ControladorSeguimientoPeriodico | 129/142 | 90,85 % | 54/62 | 87,10 % |
-| **Clases propias del cliente CU07** | **281/294** | **95,58 %** | **66/74** | **89,19 %** |
-
-**Cobertura agregada del MVC de CU07:**
-
-| Indicador | Elementos cubiertos | Cobertura |
-|---|---:|---:|
-| Instrucciones | 1296/1331 | 97,37 % |
-| Líneas | 281/294 | 95,58 % |
-| Ramas | 66/74 | 89,19 % |
-| Métodos | 49/49 | 100 % |
-
-**Cobertura de las clases compartidas modificadas:**
-
-| Clase | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
-|---|---:|---:|---:|---:|
-| ControladorAutenticacion | 156/175 | 89,14 % | 88/104 | 84,62 % |
-| NavegadorAplicacion | 338/357 | 94,68 % | 111/148 | 75,00 % |
-| AplicacionCliente | 160/179 | 89,39 % | 29/36 | 80,56 % |
-
-La cobertura específica del cliente CU07 corresponde a sus clases propias de modelo, vista y controlador, incluidas sus clases internas.
-
-Las clases compartidas se presentan por separado y sus porcentajes corresponden a la ejecución de la suite global, no exclusivamente a las pruebas nuevas de CU07.
-
-**Evidencia de JaCoCo — Modelo:**
-
-<img width="859" height="142" alt="image" src="https://github.com/user-attachments/assets/da787f74-7583-490d-a7ed-5793618cfe20" />
-
-**Evidencia de JaCoCo — Vista:**
-
-<img width="866" height="328" alt="image" src="https://github.com/user-attachments/assets/d715c4cf-d403-492a-a525-af9ce9e753d1" />
-
-**Evidencia de JaCoCo — Controlador:**
-
-<img width="925" height="352" alt="image" src="https://github.com/user-attachments/assets/cf481037-121d-4789-80e3-80cbfd4dea37" />
-
-##### Pruebas de integración cliente-servidor
-
-Las pruebas se encuentran en:
-
-`servidor/src/test/java/es/uclm/esi/iso2/integracion/cu07/SeguimientoPeriodicoClienteCu07IntegracionTest.java`
-
-| Caso | Descripción | Ejecuciones | Resultado |
-|---|---|---:|---|
-| IT-01 | Registro desde Swing y generación inmediata de una solicitud visible en CU15 | 1 | Superado |
-| IT-02 | Generación futura de solicitudes sin sesión médica activa y ausencia de duplicados | 1 | Superado |
-| IT-03 | Rechazo de paciente o tipo de prueba inexistente | 2 | Superado |
-| IT-04 | Rechazo de sesiones revocadas o expiradas | 2 | Superado |
-| IT-05 | Rechazo de identidad profesional ausente | 1 | Superado |
-| **Total** | | **7** | **7/7 superadas** |
-
-Se utilizan los componentes reales del cliente y del servidor, incluyendo las vistas Swing, los controladores, la autenticación, las sesiones, los adaptadores, los servicios, el programador periódico y los repositorios en memoria.
-
-Las dependencias controladas corresponden al proveedor externo SSO, la resolución de identidad profesional, el catálogo de tipos de prueba y los relojes utilizados para reproducir los vencimientos y expiraciones.
-
-La integración se realiza dentro de una misma JVM mediante contratos Java compartidos y una dependencia Maven de alcance `test` desde servidor hacia cliente, conforme a D-0013.
-
-Se comprueba que las solicitudes generadas contienen los datos de la prescripción registrada y que aparecen en la lista de espera gestionada mediante CU15.
-
-##### Verificación gráfica
-
-Se ha implementado el lanzador:
-
-`DemostracionSeguimientoPeriodicoCu07`
-
-El lanzador se encuentra en el entorno de pruebas del servidor y permite ejecutar la aplicación Swing común utilizando los servicios reales de CU07.
-
-Se utilizan datos ficticios y repositorios en memoria.
-
-**Caso MAN-01 — Registro de una prescripción y generación automática de una solicitud.**
-
-| Comprobación | Resultado |
-|---|---|
-| Inicio de sesión como médico | Superado |
-| Coexistencia de las opciones CU06 y CU07 | Superado |
-| Acceso al formulario de seguimiento periódico | Superado |
-| Introducción de los datos de la prescripción | Superado |
-| Registro de la prescripción | Superado |
-| Presentación del identificador generado | Superado |
-| Limpieza del formulario | Superado |
-| Cierre de sesión médica | Superado |
-| Acceso como administrativo | Superado |
-| Visualización de la solicitud generada en CU15 | Superado |
-| Coincidencia del identificador de la solicitud con el plan | Superado |
-| Ausencia de duplicados al actualizar la lista | Superado |
-| Ausencia de CU07 en el área administrativa | Superado |
-| Cierre correcto de la aplicación | Superado |
-
-Durante la demostración se ha registrado una prescripción con los siguientes datos:
-
-| Campo | Valor |
-|---|---|
-| DNI del paciente | 12345678Z |
-| Código del tipo de prueba | ECO |
-| Médico solicitante | MED-101 |
-| Prioridad | ORDINARIO |
-| Fecha | 05/12/2026 |
-| Intervalo | 1 mes |
-| Número total de pruebas | 1 |
-| Identificador de la prescripción | 8124c0ec-cd14-4c95-95e4-bb8d1933d1f5 |
-| Identificador de la solicitud generada | SOL-SEG-8124c0ec-cd14-4c95-95e4-bb8d1933d1f5-1 |
-
-**Evidencia — Área inicial del médico y coexistencia de CU06 y CU07:**
-
-<img width="957" height="464" alt="Captura de pantalla 2026-12-05 184141" src="https://github.com/user-attachments/assets/1ad92294-d0c8-4496-855e-58f3cf3716ac" />
-
-**Evidencia — Confirmación de registro y limpieza del formulario:**
-
-<img width="959" height="503" alt="Captura de pantalla 2026-12-05 184222" src="https://github.com/user-attachments/assets/20984132-6780-4bbd-9d3f-2f55f376b5f3" />
-
-**Evidencia — Solicitud generada automáticamente y visualizada en CU15:**
-
-<img width="959" height="503" alt="Captura de pantalla 2026-12-05 184400" src="https://github.com/user-attachments/assets/cd7a7337-ec25-4984-af4a-e22ff6130939" />
-
-<img width="959" height="506" alt="Captura de pantalla 2026-12-05 184410" src="https://github.com/user-attachments/assets/90a08562-9540-498d-9155-d49a373c429e" />
-
-<img width="959" height="505" alt="Captura de pantalla 2026-12-05 190310" src="https://github.com/user-attachments/assets/ddfeaf94-54b8-4bb9-991e-795611d4c0f8" />
-
-
-El identificador de la solicitud aparece parcialmente truncado en la captura debido al ancho de la columna. La responsable comprobó expresamente su coincidencia completa con el identificador de la prescripción.
-
-Todas las comprobaciones manuales de MAN-01 han sido confirmadas por la responsable.
-
-El lanzador y las dependencias externas simuladas quedan fuera de los artefactos de producción.
-
-##### Correcciones realizadas tras la auditoría de pruebas
-
-Durante la revisión de las pruebas del servidor se reforzaron las comprobaciones correspondientes a la concurrencia, la recuperación ante fallos, la autorización y el ciclo de vida del programador periódico.
-
-En el cliente se identificaron y corrigieron los hallazgos H1 a H9:
-
-| Hallazgo | Corrección |
-|---|---|
-| H1 | Utilización de valores esperados independientes para comprobar los colores de los mensajes |
-| H2 | Comprobación defensiva del registro sin acceso autorizado mediante los listeners reales |
-| H3 | Refuerzo de la observación de posibles llamadas inesperadas al contrato |
-| H4 | Utilización de datos diferenciados para comprobar la independencia de operaciones y sesiones |
-| H5 | Propagación de los errores de los trabajadores al hilo de prueba |
-| H6 | Ampliación de las comprobaciones de navegación, roles y coexistencia con CU06 |
-| H7 | Verificación de las pasadas del programador periódico real |
-| H8 | Comprobación de la admisión inicial de la misma sesión antes de revocarla o provocar su expiración |
-| H9 | Refuerzo de la gestión del EDT, temporizadores, interrupciones y recursos de prueba |
-
-Las correcciones se han incorporado antes de la verificación definitiva.
-
-Estos hallazgos corresponden al refuerzo de las pruebas y sus mecanismos de observación, no necesariamente a defectos del código de producción.
-
-Se realizaron dos ejecuciones adicionales de 19 pruebas de concurrencia e integración, ambas satisfactorias.
-
-El detalle de las correcciones y sus limitaciones se encuentra registrado en los documentos de pruebas del servidor y del cliente.
-
-##### Cumplimiento de los criterios de calidad
-
-| Criterio | Objetivo | Resultado | Cumplimiento |
-|---|---|---|---|
-| Pruebas automatizadas asociadas a CU07 | 100 % | 223/223 | Sí |
-| Casos diseñados de la etapa cliente | 100 % | 48/48 | Sí |
-| Fallos | 0 | 0 | Sí |
-| Errores | 0 | 0 | Sí |
-| Pruebas omitidas | 0 | 0 | Sí |
-| Cobertura de líneas del servidor CU07 | > 80 % | 96,55 % | Sí |
-| Cobertura de ramas del servidor CU07 | ≥ 65 % | 93,85 % | Sí |
-| Cobertura de líneas del cliente CU07 | > 80 % | 95,58 % | Sí |
-| Cobertura de ramas del cliente CU07 | ≥ 65 % | 89,19 % | Sí |
-| Cobertura global de líneas del cliente | > 80 % | 95,16 % | Sí |
-| Cobertura global de ramas del cliente | ≥ 65 % | 84,00 % | Sí |
-| Cobertura global de líneas del servidor | > 80 % | 95,55 % | Sí |
-| Cobertura global de ramas del servidor | ≥ 65 % | 89,10 % | Sí |
-| Duplicación del servidor | < 3 % | 0,00 % | Sí |
-| Duplicación del cliente | < 3 % | 0,65 % | Sí |
-| Duplicación global ponderada | < 3 % | 0,40 % | Sí |
-| Verificación gráfica | Superada | MAN-01 superado | Sí |
-| Verificación global | BUILD SUCCESS | BUILD SUCCESS | Sí |
-| Integración continua | Superada | Superada | Sí |
-
-La evaluación de duplicación corresponde a la métrica local de PMD CPD descrita en el apartado 5.16.
-
-##### Trazabilidad de commits del cliente
-
-- `063c3eb`: diseño del cliente de seguimiento periódico.
-- `e122c0e`: implementación del modelo, vista y controlador.
-- `336a8e8`: incorporación de los cambios de develop.
-- `e10e9a6`: integración de autenticación, navegación y composición.
-- `07c5b12`: diseño de los casos de prueba del cliente.
-- `5090f9d`: implementación y verificación de pruebas del cliente e integración.
-- `ed23734`: incorporación de la demostración gráfica MAN-01.
-- `177a765`: documentación de resultados de pruebas y calidad.
-- `db4ddef`: actualización de la versión del cliente a 1.10.0-SNAPSHOT.
-- `996627c`: fusión del PR #103 en develop.
-
-##### Observaciones
-
-- Se ha implementado el cliente utilizando Java 21, Swing, MVC, SOLID e inyección de dependencias.
-- Se ha reutilizado la autenticación y navegación común de CU00.
-- Se ha restringido el acceso al formulario de CU07 al rol MEDICO.
-- Se mantiene la coexistencia con CU06 dentro del área médica.
-- Se utiliza SwingWorker para realizar las operaciones sin bloquear el EDT.
-- Se evita el envío simultáneo de varias operaciones de registro desde el mismo contexto de sesión.
-- Se comprueba el tratamiento de respuestas correspondientes a contextos o sesiones anteriores.
-- La lógica de negocio permanece en el servidor.
-- La confirmación del cliente acredita el registro de la prescripción, no la asignación efectiva de una cita.
-- Las solicitudes generadas se visualizan mediante CU15.
-- No existen dependencias circulares entre los módulos.
-- La dependencia del servidor hacia el cliente tiene alcance test.
-- Se han aplicado las técnicas Each-Use y Pairwise.
-- Se han utilizado componentes reales en las pruebas de integración.
-- Se ha utilizado Codex como herramienta de asistencia bajo supervisión humana.
-- El diseño de pruebas se documentó antes de implementar los tests.
-- Los diagramas se documentaron inicialmente mediante PlantUML, aplazando la actualización del modelo compartido de Visual Paradigm y de la Wiki hasta finalizar la implementación.
-
-##### Limitaciones
-
-La integración cliente-servidor se realiza dentro de la misma JVM, por lo que no acredita una comunicación de red entre procesos independientes.
-
-No se ha comprobado la conexión con el proveedor SSO hospitalario ni con la fuente real de identidad profesional.
-
-La persistencia permanente de las prescripciones y solicitudes queda fuera del alcance de la implementación actual.
-
-La interfaz permite introducir el código del tipo de prueba, puesto que no existe un contrato compartido de consulta del catálogo real para esta funcionalidad.
-
-Las pruebas concurrentes reproducen órdenes de ejecución controlados y utilizan ventanas de observación acotadas. No garantizan la cobertura de todos los entrelazados posibles.
-
-El contrato actual no dispone de una operación de reconciliación de prescripciones ante un resultado incierto. Por ello, el cliente informa del riesgo de generar otra prescripción si el médico decide repetir el envío.
-
-La medición de duplicación mediante PMD CPD no sustituye el análisis oficial previsto mediante SonarQube.
-
-##### Estado final
-
-El servidor y el cliente de CU07 se encuentran implementados, verificados e integrados en develop mediante las PR #101 y #103.
-
-Se han diseñado 106 casos de prueba entre ambas etapas, de los cuales 105 son automatizables y uno corresponde a la demostración gráfica MAN-01.
-
-Se han superado 223 ejecuciones JUnit específicas de CU07.
-
-La verificación global ha finalizado con 1866 pruebas superadas, sin fallos, errores ni omisiones.
-
-La cobertura de líneas y ramas y la duplicación de código cumplen los objetivos de calidad establecidos.
-
-La demostración gráfica MAN-01 ha sido superada y confirmada expresamente por la responsable.
-
-La integración continua de ambas Pull Requests y la regresión posterior a su fusión han finalizado satisfactoriamente.
-
-Quedan pendientes la actualización definitiva del modelo compartido de Visual Paradigm, el registro del esfuerzo real y la finalización de los criterios documentales de cierre correspondientes.
-
-### 7.12. CU15 — Gestionar listas de espera, prioridades y huecos de agenda
-
-#### Implementación y verificación del servidor — 05/12/2026
-
-##### Datos generales
-
-| Campo | Valor |
-|---|---|
-| Fecha de verificación | 05/12/2026 |
-| Requisito funcional | RF15 |
-| Actor principal | Administrativo |
-| Módulo | Servidor |
-| Versión del servidor | 1.3.0-SNAPSHOT |
-| Versión de contratos | 0.3.0-SNAPSHOT |
-| Release objetivo | v0.3.0 |
-| Fase | Construcción |
-| Iteración | 3 |
-| Tipo de actuación | Implementación de nueva funcionalidad |
-| Rama | `feature/CU15-servidor` |
-| Contrato | `GestionListasEspera` |
-| Clases bajo prueba | `ServicioListasEspera`, `GestionListasEsperaAdaptador`, `ServicioSesiones` y `RepositorioSolicitudesEnMemoria` |
-| Clases de pruebas | `ServicioListasEsperaTest` y `GestionListasEsperaCu15IntegracionTest` |
-| Commit de referencia | `f98a25b` |
-| Issue | [#22](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/22) |
-| Pull Request | [#97](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/97) |
-| Integración continua | No acreditada |
-| Estado | Implementado, verificado e integrado en develop |
-
-##### Objetivo
-
-Verificar el funcionamiento de la implementación real del servicio de gestión de listas de espera, prioridades y huecos de agenda, garantizando el cumplimiento del requisito funcional RF15.
-
-Se pretende comprobar que el administrativo puede:
-
-- Consultar las solicitudes pendientes de citación.
-- Visualizar las solicitudes ordenadas por prioridad y, a igualdad de prioridad, por antigüedad.
-- Modificar la prioridad de una solicitud pendiente.
-- Consultar los huecos disponibles de la agenda de un médico para una fecha determinada.
-- Asignar un hueco disponible a una solicitud pendiente.
-- Comprobar la actualización de la lista de espera tras la asignación de una cita.
-
-También se verifica el control de acceso administrativo, la conservación de los datos ante operaciones incorrectas y la integración con CU13.
-
-##### Diseño de pruebas
-
-El diseño del servidor se encuentra en:
-
-`docs/diagramas/CU15-diseno-servidor.puml`
-
-El diseño de pruebas y su trazabilidad se encuentran en:
-
-`docs/pruebas/CU15-casos-prueba.md`
-
-Se han utilizado las siguientes técnicas:
-
-- Clases de equivalencia.
-- Análisis de valores límite.
-- Each-use.
-- Pairwise.
-- Escenarios normales y alternativos.
-- Conjetura de errores.
-- Pruebas de seguridad y autorización.
-- Pruebas de integración.
-- Pruebas de regresión.
-- Cobertura de líneas y ramas.
-
-Se han diseñado 34 casos de prueba, identificados desde CP-01 hasta CP-34, que se corresponden con 38 ejecuciones JUnit al considerar las pruebas parametrizadas.
-
-##### Clases de equivalencia
-
-| Parámetro | Clases válidas | Clases inválidas |
-|---|---|---|
-| Prioridad | URGENTE, PREFERENTE, ORDINARIO | Nula |
-| Identificador de solicitud | Existente y pendiente | Nulo, vacío, inexistente, no pendiente |
-| Sesión | Administrativa vigente | Ausente, expirada, revocada, otro rol |
-| Hueco | Disponible | Ocupado, inexistente |
-| Lista de espera | Vacía, una solicitud, varias solicitudes | Fallo del repositorio |
-
-##### Análisis de valores límite
-
-Se han comprobado listas con cero, uno y varios elementos, identificadores vacíos o en blanco y solicitudes con fechas iguales o consecutivas.
-
-No se establece una capacidad máxima de la lista de espera, puesto que el requisito funcional no define dicho límite.
-
-##### Each-use y Pairwise
-
-Se ha aplicado Each-use para comprobar las clases de equivalencia identificadas.
-
-Para el cambio de prioridad se han combinado el estado de la solicitud y la prioridad solicitada mediante la siguiente matriz Pairwise:
-
-| Estado de solicitud | URGENTE | PREFERENTE | ORDINARIO | Nula |
-|---|---|---|---|---|
-| Pendiente | CP-06 | CP-07 | CP-08 | CP-09 |
-| No pendiente | CP-10 | CP-11 | CP-12 | CP-13 |
-| Inexistente | CP-14 | CP-15 | CP-16 | CP-17 |
-
-Se han cubierto las 12 combinaciones de la matriz.
-
-Las comprobaciones de autorización y vigencia de la sesión se realizan separadamente en el adaptador.
-
-##### Trazabilidad de las pruebas
-
-| Casos de prueba | Operación o componente | Clase de pruebas |
-|---|---|---|
-| CP-01 a CP-05 | Consulta y ordenación de solicitudes pendientes | `ServicioListasEsperaTest` |
-| CP-06 a CP-17 | Cambio de prioridad y combinaciones Pairwise | `ServicioListasEsperaTest` |
-| CP-18 y CP-19 | Validación de identificadores | `ServicioListasEsperaTest` |
-| CP-20 y CP-21 | Consulta de huecos disponibles | `GestionListasEsperaCu15IntegracionTest` |
-| CP-22 a CP-24 | Asignación de huecos y conservación de datos | `GestionListasEsperaCu15IntegracionTest` |
-| CP-25 a CP-29 | Autorización y control de sesiones | `GestionListasEsperaCu15IntegracionTest` |
-| CP-30 | Fallo del repositorio | `ServicioListasEsperaTest` |
-| CP-31 | Reordenación tras modificar la prioridad | `ServicioListasEsperaTest` |
-| CP-32 | Cancelación de cita mediante CU13 y retorno a la lista | `GestionListasEsperaCu15IntegracionTest` |
-| CP-33 | Solicitudes con igual prioridad y fecha | `ServicioListasEsperaTest` |
-| CP-34 | Respuesta nula del repositorio | `ServicioListasEsperaTest` |
-
-##### Resultados de ejecución
-
-| Indicador | Resultado |
-|---|---:|
-| Casos de prueba diseñados | 34 |
-| Ejecuciones JUnit específicas | 38 |
-| Pruebas superadas | 38 |
-| Fallos | 0 |
-| Errores | 0 |
-| Omitidas | 0 |
-| Pruebas globales del servidor | 1042 |
-| Pruebas globales del cliente | 525 |
-| Total de pruebas globales | 1567 |
-| Resultado de Maven | BUILD SUCCESS |
-
-##### Cobertura del servidor CU15
-
-La cobertura específica se ha calculado a partir de las dos clases principales responsables del caso de uso: el servicio y el adaptador.
-
-| Clase | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
-|---|---:|---:|---:|---:|
-| ServicioListasEspera | 27/27 | 100 % | 12/12 | 100 % |
-| GestionListasEsperaAdaptador | 37/37 | 100 % | 3/4 | 75 % |
-| **Total CU15 servidor** | **64/64** | **100 %** | **15/16** | **93,75 %** |
-
-**Evidencia JaCoCo — ServicioListasEspera:**
-
-<!-- INSERTAR CAPTURA SERVICIO -->
-
-**Evidencia JaCoCo — GestionListasEsperaAdaptador:**
-
-<!-- INSERTAR CAPTURA ADAPTADOR -->
-
-##### Cumplimiento de los criterios de calidad del servidor
-
-| Criterio | Objetivo | Resultado | Cumplimiento |
-|---|---:|---:|---|
-| Pruebas superadas | 100 % | 38/38 | Sí |
-| Fallos | 0 | 0 | Sí |
-| Errores | 0 | 0 | Sí |
-| Omitidas | 0 | 0 | Sí |
-| Cobertura de líneas | 75 % | 100 % | Sí |
-| Cobertura de ramas | 65 % | 93,75 % | Sí |
-| Objetivo adicional de cobertura de líneas | > 80 % | 100 % | Sí |
-| Duplicación específica del servidor | < 3 % | No medida | Pendiente |
-| Verificación global | BUILD SUCCESS | BUILD SUCCESS | Sí |
-| Integración continua | Correcta | No acreditada | Pendiente de comprobación |
-
-##### Observaciones del servidor
-
-- Se ha implementado el servicio real de gestión de listas de espera.
-- La lista de espera se obtiene a partir de las solicitudes pendientes de citación, evitando mantener información duplicada.
-- La ordenación se realiza por prioridad y antigüedad.
-- Se ha utilizado la inyección de dependencias mediante el constructor.
-- Se reutilizan las operaciones de gestión de citas de CU13 para consultar y asignar huecos.
-- Se comprueba la autorización administrativa en las cuatro operaciones del adaptador.
-- Se verifica que las operaciones rechazadas no alteran los datos.
-- Se han conservado las pruebas de regresión existentes.
-- El diseño de pruebas se ha documentado antes de implementar las pruebas JUnit.
-- Se ha utilizado Codex como herramienta de asistencia al desarrollo.
-- El servidor se encuentra integrado en develop mediante el PR #97.
-
-#### Implementación y verificación del cliente — 05/12/2026
-
-##### Datos generales
-
-| Campo | Valor |
-|---|---|
-| Fecha de verificación | 05/12/2026 |
-| Requisito funcional | RF15 |
-| Actor principal | Administrativo |
-| Módulo | Cliente |
-| Versión durante la medición | 1.8.0-SNAPSHOT |
-| Versión final del cliente | 1.9.0-SNAPSHOT |
-| Versión del servidor | 1.3.0-SNAPSHOT |
-| Versión de contratos | 0.3.0-SNAPSHOT |
-| Release objetivo | v0.3.0 |
-| Fase | Construcción |
-| Iteración | 3 |
-| Tipo de actuación | Implementación del cliente Swing |
-| Rama | `feature/CU15-cliente` |
-| Clases principales bajo prueba | `VistaGestionListasEspera`, `ControladorGestionListasEspera` y `EstadoGestionListasEspera` |
-| Componentes compartidos | `AplicacionCliente`, `ControladorAutenticacion` y `NavegadorAplicacion` |
-| Dependencia externa simulada | Proveedor SSO |
-| Commit de implementación | `9f81c94` |
-| Commit de pruebas unitarias | `761f5a6` |
-| Commit de integración | `5e1bc9c` |
-| Commit de documentación de pruebas | `49510e5` |
-| Commit final de versionado | `e7b449b` |
-| Issue | [#98](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/98) |
-| Pull Request | [#100](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/100) |
-| Integración continua | No acreditada |
-| Estado | Implementado, verificado e integrado en develop |
-
-##### Objetivo
-
-Verificar que el administrativo autenticado puede gestionar las listas de espera, modificar prioridades, consultar huecos disponibles y asignar citas mediante la interfaz gráfica Swing.
-
-Se pretende garantizar la correcta comunicación con el servidor mediante el contrato compartido `GestionListasEspera`, la validación de las entradas, la presentación de los resultados y mensajes de error, la actualización de las tablas y la navegación segura.
-
-También se comprueba que las operaciones asíncronas no bloquean la interfaz gráfica y que las respuestas correspondientes a sesiones o contextos anteriores no modifican indebidamente la vista actual.
-
-##### Diseño de pruebas del cliente
-
-El diseño del cliente se encuentra en:
-
-`docs/diagramas/CU15-diseno-cliente.puml`
-
-El diseño de pruebas, su trazabilidad y los resultados se encuentran en:
-
-`docs/pruebas/CU15-casos-prueba-cliente.md`
-
-Se han diseñado 76 casos de prueba correspondientes a:
-
-- 70 pruebas específicas del módulo cliente.
-- 6 pruebas de integración cliente-servidor.
-
-Se han utilizado las siguientes técnicas:
-
-- Clases de equivalencia.
-- Análisis de valores límite.
-- Each-use.
-- Pairwise.
-- Escenarios normales y alternativos.
-- Conjetura de errores.
-- Pruebas de navegación y autorización.
-- Pruebas de concurrencia y operaciones asíncronas.
-- Pruebas de integración y regresión.
-- Cobertura de líneas y ramas.
-
-##### Cobertura combinatoria Pairwise
-
-| Matriz | Parejas cubiertas | Resultado |
-|---|---:|---|
-| Identificador de médico y fecha | 4/4 | Completa |
-| Operación de escritura, resultado y estado del panel | 20/20 | Completa |
-| Recarga de datos tras la asignación | 4/4 | Completa |
-
-Las combinaciones Pairwise complementan las comprobaciones individuales de las clases de equivalencia mediante Each-use.
-
-##### Resultados de las pruebas del cliente
-
-| Clase de pruebas | Ejecuciones | Superadas |
-|---|---:|---:|
-| ControladorGestionListasEsperaTest | 53 | 53 |
-| AplicacionClienteGestionListasEsperaTest | 6 | 6 |
-| AutenticacionGestionListasEsperaTest | 3 | 3 |
-| VistaGestionListasEsperaTest | 5 | 5 |
-| EstadoGestionListasEsperaTest | 3 | 3 |
-| **Total** | **70** | **70** |
-
-No se han producido fallos, errores ni pruebas omitidas.
-
-##### Pruebas de integración cliente-servidor
-
-Las pruebas de integración se encuentran implementadas en:
-
-`GestionListasEsperaClienteCu15IntegracionTest`
-
-Se utilizan los componentes reales del cliente y del servidor, conectados mediante el contrato compartido, con repositorios en memoria y simulación del proveedor externo SSO.
-
-La composición se realiza dentro de una misma JVM, sin comunicación entre procesos independientes.
-
-Se comprueban las operaciones de consulta, modificación de prioridad, asignación de huecos, actualización de solicitudes, autorización y regresión con los servicios existentes.
-
-| Indicador | Resultado |
-|---|---:|
-| Casos de integración diseñados | 6 |
-| Casos ejecutados | 6 |
-| Casos superados | 6 |
-| Fallos | 0 |
-| Errores | 0 |
-| Omitidas | 0 |
-
-Las pruebas IT-01 a IT-06 se encuentran documentadas en `CU15-casos-prueba-cliente.md`.
-
-Estas seis ejecuciones se contabilizan dentro del módulo servidor.
-
-##### Resultados globales tras implementar el cliente
-
-| Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
-|---|---:|---:|---:|---:|---:|
-| Cliente | 595 | 595 | 0 | 0 | 0 |
-| Servidor | 1048 | 1048 | 0 | 0 | 0 |
-| **Total** | **1643** | **1643** | **0** | **0** | **0** |
-
-El comando `mvn clean verify` ha finalizado con BUILD SUCCESS.
-
-##### Cobertura específica del cliente CU15
-
-La cobertura se ha calculado conjuntamente para el controlador, la vista y el modelo de estado, incluyendo sus clases anidadas.
-
-| Indicador | Elementos cubiertos | Cobertura |
-|---|---:|---:|
-| Líneas | 380/388 | 97,94 % |
-| Ramas | 129/144 | 89,58 % |
-
-Cobertura por componente:
-
-| Componente | Cobertura de líneas | Cobertura de ramas |
-|---|---:|---:|
-| ControladorGestionListasEspera y clases anidadas | 97,18 % | 87,93 % |
-| VistaGestionListasEspera y clases anidadas | 98,76 % | 96,43 % |
-| EstadoGestionListasEspera y clases anidadas | 100 % | No aplica |
-| **Total CU15 cliente** | **97,94 %** | **89,58 %** |
-
-**Evidencia JaCoCo — ControladorGestionListasEspera:**
-
-<img width="1353" height="892" alt="Captura de pantalla 2026-12-05 141615" src="https://github.com/user-attachments/assets/357c0e17-304e-4915-bd15-a3ee41295630" />
-
-
-**Evidencia JaCoCo — VistaGestionListasEspera:**
-
-<img width="1362" height="895" alt="Captura de pantalla 2026-12-05 141710" src="https://github.com/user-attachments/assets/44f89a7b-f971-48b1-8432-600500bfe74c" />
-
-**Evidencia JaCoCo — EstadoGestionListasEspera:**
-
-<img width="1377" height="393" alt="Captura de pantalla 2026-12-05 141729" src="https://github.com/user-attachments/assets/91895d87-8412-4837-b779-309f2ff28b45" />
-
-##### Análisis de duplicación de código
-
-Se ha realizado un análisis local mediante Maven PMD Plugin 3.26.0 y CPD, con un umbral de 100 tokens.
-
-| Ámbito | Líneas contabilizadas | Líneas duplicadas | Duplicación |
-|---|---:|---:|---:|
-| Módulo cliente | 5263 | 38 | 0,72 % |
-| Clases específicas del cliente CU15 | 613 | 0 | 0,00 % |
-
-La duplicación detectada en el módulo cliente corresponde a código preexistente ajeno al CU15.
-
-No se han detectado bloques duplicados en las tres clases principales del cliente CU15.
-
-Los resultados cumplen el objetivo de duplicación inferior al 3 % según la métrica local utilizada. La comprobación oficial mediante SonarQube permanece pendiente.
-
-##### Cumplimiento de los criterios de calidad del cliente
-
-| Criterio | Objetivo | Resultado | Cumplimiento |
-|---|---|---|---|
-| Nuevas pruebas superadas | 100 % | 76/76 | Sí |
-| Fallos | 0 | 0 | Sí |
-| Errores | 0 | 0 | Sí |
-| Omitidas | 0 | 0 | Sí |
-| Cobertura de líneas | 75 % | 97,94 % | Sí |
-| Cobertura de ramas | 65 % | 89,58 % | Sí |
-| Objetivo adicional de cobertura de líneas | > 80 % | 97,94 % | Sí |
-| Duplicación global del cliente | < 3 % | 0,72 % | Sí |
-| Duplicación específica del cliente CU15 | < 3 % | 0,00 % | Sí |
-| Integración cliente-servidor | 100 % | 6/6 | Sí |
-| Verificación gráfica | 100 % | 11/11 | Sí |
-| Verificación global | BUILD SUCCESS | BUILD SUCCESS | Sí |
-| Revisión humana independiente | Realizada | No acreditada | Pendiente de confirmación |
-| Integración continua | Correcta | No acreditada | Pendiente de comprobación |
-
-##### Verificación gráfica
-
-Se ha implementado el lanzador de demostración:
-
-`DemoGestionListasEsperaCu15`
-
-El lanzador permite ejecutar la aplicación Swing en un entorno controlado de pruebas, utilizando datos ficticios y los componentes reales del servidor y del cliente.
-
-Se han realizado las siguientes comprobaciones manuales:
-
-| Comprobación | Resultado |
-|---|---|
-| Autenticación con un usuario administrativo | Superada |
-| Acceso a CU15 desde el área administrativa | Superada |
-| Visualización y ordenación de la lista de espera | Superada |
-| Cambio de prioridad y reordenación de solicitudes | Superada |
-| Rechazo de una fecha inexistente | Superada |
-| Consulta de huecos con médico y fecha válidos | Superada |
-| Rechazo de una operación con datos no válidos | Superada |
-| Actualización y recuperación de los datos de las tablas | Superada |
-| Asignación de cita y actualización de solicitud y hueco | Superada |
-| Regreso al área administrativa | Superada |
-| Cierre de sesión | Superada |
-| **Total** | **11/11** |
-
-**Evidencia gráfica — Acceso al área administrativa:**
-
-<img width="862" height="928" alt="Captura de pantalla 2026-12-05 140600" src="https://github.com/user-attachments/assets/e1019476-2d4f-490f-a6df-c5a79f9beeb4" />
-
-**Evidencia gráfica — Consulta de la lista de espera:**
-
-<img width="856" height="918" alt="Captura de pantalla 2026-12-05 140654" src="https://github.com/user-attachments/assets/84877e10-f18e-4947-81cc-cd09e5919b73" />
-
-**Evidencia gráfica — Cambio de prioridad:**
-
-<img width="862" height="923" alt="Captura de pantalla 2026-12-05 140754" src="https://github.com/user-attachments/assets/0b62e15d-9ae1-4ba3-93fa-13d82d86caf5" />
-
-**Evidencia gráfica — Validación de fecha:**
-
-<img width="860" height="917" alt="Captura de pantalla 2026-12-05 140850" src="https://github.com/user-attachments/assets/65c90982-fb42-4bd6-90df-918c5c7e3df8" />
-
-**Evidencia gráfica — Consulta de huecos disponibles:**
-
-<img width="862" height="928" alt="Captura de pantalla 2026-12-05 140922" src="https://github.com/user-attachments/assets/5b6361df-744c-47c0-9a72-31c5bc2a2828" />
-
-**Evidencia gráfica — Rechazo de una asignación incorrecta:**
-
-<img width="861" height="921" alt="Captura de pantalla 2026-12-05 140957" src="https://github.com/user-attachments/assets/dbf2aded-ed53-4597-bac2-b9dd14d7368f" />
-
-**Evidencia gráfica — Recuperación de los listados tras el rechazo de la operación:**
-
-<img width="857" height="917" alt="Captura de pantalla 2026-12-05 141032" src="https://github.com/user-attachments/assets/42a0714d-a53c-4826-868c-e4ca1783ca48" />
-
-**Evidencia gráfica — Asignación satisfactoria de cita:**
-
-<img width="860" height="927" alt="Captura de pantalla 2026-12-05 141059" src="https://github.com/user-attachments/assets/9ca3dcc3-30fd-4e6f-951a-a57077b6c196" />
-
-**Evidencia gráfica — Cierre de sesión:**
-
-<img width="862" height="923" alt="Captura de pantalla 2026-12-05 141130" src="https://github.com/user-attachments/assets/9516eb0b-dcce-4c91-928a-e8ef2c1aa8a7" />
-
-El lanzador de demostración se encuentra en el código de pruebas y queda fuera de los artefactos de producción.
-
-##### Defectos e incidencias
-
-Durante la verificación se detectó una incidencia local relacionada con la generación de los archivos de ejecución de JaCoCo con extensión `.exe` en lugar de `.exec`.
-
-Los informes se recuperaron utilizando explícitamente el fichero de datos generado y se verificaron posteriormente los controles de cobertura configurados en Maven.
-
-No se han modificado los umbrales de calidad ni la configuración del proyecto para obtener los resultados.
-
-No se han identificado defectos funcionales pendientes en los escenarios ejecutados. Durante la demostración se observó un detalle visual menor relacionado con el ancho de algunas columnas de las tablas, sin impedir la realización de las operaciones.
-
-##### Trazabilidad de commits del cliente
-
-- `9f81c94`: implementación del cliente Swing.
-- `761f5a6`: implementación de las pruebas unitarias.
-- `5e1bc9c`: pruebas de integración cliente-servidor y demostración gráfica.
-- `49510e5`: documentación de resultados de pruebas.
-- `e7b449b`: incremento de la versión del cliente a 1.9.0-SNAPSHOT.
-
-#### Documentación del diseño y las pruebas
-
-- [Diseño del servidor CU15](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/f98a25b/docs/diagramas/CU15-diseno-servidor.puml).
-- [Diseño de pruebas del servidor CU15](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/f98a25b/docs/pruebas/CU15-casos-prueba.md).
-- [Diseño del cliente CU15](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/e7b449b/docs/diagramas/CU15-diseno-cliente.puml).
-- [Diseño y resultados de pruebas del cliente CU15](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/49510e5/docs/pruebas/CU15-casos-prueba-cliente.md).
-
-#### Estado final del CU15
-
-El servidor y el cliente de CU15 se encuentran implementados, verificados e integrados en develop mediante los PR #97 y #100, respectivamente.
-
-| Indicador | Resultado |
-|---|---:|
-| Casos de prueba diseñados para el servidor | 34 |
-| Casos de prueba diseñados para la etapa cliente | 76 |
-| Total de casos de prueba automatizados diseñados | 110 |
-| Ejecuciones específicas del servidor | 38 |
-| Ejecuciones específicas del cliente | 70 |
-| Ejecuciones de integración cliente-servidor | 6 |
-| **Total de ejecuciones específicas superadas** | **114** |
-| Pruebas globales superadas | 1643 |
-| Comprobaciones gráficas superadas | 11/11 |
-| Fallos, errores y omitidas | 0 |
-
-Las coberturas globales y específicas superan los objetivos de calidad establecidos.
-
-El análisis local de duplicación del cliente también cumple el objetivo establecido.
-
-Los resultados corresponden a las verificaciones realizadas en las respectivas ramas de trabajo antes de su integración en develop.
-
-Quedan pendientes la actualización definitiva del modelo compartido de Visual Paradigm, el registro del esfuerzo y coste reales en la planificación, la comprobación oficial mediante SonarQube y la confirmación documental de la revisión humana independiente y de la integración continua.
-
-### 7.13. CU05 — Consultar información sobre pruebas de seguimiento y revisiones periódicas
-
-#### Datos generales
-
-| Elemento | Servidor | Cliente |
-|---|---|---|
-| Requisito | RF05 | RF05 |
-| Actor | Paciente | Paciente |
-| Fase / iteración | Construcción / 5 | Construcción / 5 |
-| Release objetivo | v0.5.0 | v0.5.0 |
-| Issue | [#141](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/141) | [#143](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/143) |
-| PR | [#142](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/142) | [#144](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/144) |
-| Versión | 1.8.0-SNAPSHOT | 1.15.0-SNAPSHOT |
-| Fecha de verificación | 08/12/2026 | 08/12/2026 |
-| Estado | Integrado en develop; revisión formal aprobada | Verificación local y CI superadas; revisión independiente y merge pendientes |
-
-Issue general: [#12](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/12).
-
-#### Implementación y verificación del servidor
-
-Se implementa `ConsultaSeguimientoPaciente` mediante el servicio real de consulta y un adaptador vinculado a la sesión autenticada. Se devuelven únicamente los planes del paciente, los datos de periodicidad y una página de ocurrencias desde un ordinal válido. El servidor calcula las fechas teóricas a partir de la fecha de inicio del plan y relaciona solicitudes, citas vigentes y realizaciones acreditadas mediante los repositorios compartidos de CU07, CU13 y CU10. La ausencia de información vinculada no implica por sí sola un estado clínico. Se utiliza una lectura coordinada por página, sin prometer una instantánea global entre páginas. El máximo predeterminado es 100 ocurrencias por página y es configurable en composición. La autorización se realiza en el servidor en cada operación.
-
-| Indicador | Resultado |
-|---|---:|
-| Características Each-Use | 23 |
-| Niveles Each-Use | 140 |
-| Casos dirigidos | 48 |
-| Filas Pairwise | 62 |
-| Pares factibles cubiertos | 208/208 (100 %) |
-| Escenarios de integración independientes | 8 |
-| Comprobaciones concurrentes | 7 |
-| Comprobaciones de rendimiento | 3 |
-| Comprobaciones únicas de diseño | 128 |
-| Ejecuciones JUnit nuevas | 177/177 |
-
-INT09 agrupa comprobaciones concurrentes ya contabilizadas; no incrementa el número de casos únicos.
-
-| Matriz | Filas | Pares factibles cubiertos |
-|---|---:|---:|
-| P1 | 41 | 89/89 |
-| P2 | 14 | 88/88 |
-| P3 | 7 | 31/31 |
-| **Total** | **62** | **208/208** |
-
-Se verifican autorización, aislamiento, valores límite de ordinal, periodos, integridad de vínculos y coordinación de repositorios. El servicio alcanza 102/102 líneas y 78/80 ramas. Los resultados globales y la CI se recogen en el apartado 5.18.
-
-##### Eficiencia de desempeño del servidor
-
-La medición local se realizó en Windows con i7-13620H, tres JVM, 20 calentamientos y 100 muestras por combinación, utilizando tamaños de página de 1, 100 y 300. Para una página de 100 ocurrencias sin solicitudes se registró un p95 de 10,5–18,3 µs y aproximadamente 17,6 kB de asignaciones JVM; con vínculos enriquecidos, 41,5–46,5 µs y 69,5 kB. Con 100000 citas adicionales, el p95 registrado fue de 1,36–2,38 ms. No son mediciones de tráfico de red, SLA ni de carga concurrente representativa de producción. La búsqueda de citas bajo coordinación compartida es un riesgo de escalabilidad que conviene vigilar.
-
-#### Implementación y verificación del cliente
-
-La pantalla Swing **Seguimientos** permite consultar prescripciones propias y ocurrencias, mostrar fechas teóricas, estados de solicitudes, citas vigentes y realizaciones acreditadas, navegar por páginas, acceder directamente a ordinales válidos y actualizar el resultado.
-
-La arquitectura MVC separa `EstadoConsultaSeguimientoPaciente`, `VistaConsultaSeguimientoPaciente` y `ControladorConsultaSeguimientoPaciente`. Se reutilizan la autenticación y navegación comunes. El cliente no envía el DNI, no calcula fechas teóricas ni interpreta estados clínicos; conserva una sola página y un historial de ordinales. La paginación depende del servidor. Se realizan lecturas mediante SwingWorker fuera del EDT y actualizaciones de Swing en el EDT. Las consultas y sus resultados se vinculan a la identidad de sesión, activación y petición para evitar exponer datos de otro paciente. Una denegación de la sesión vigente activa el cierre común; las denegaciones de sesiones anteriores no afectan a la nueva sesión.
-
-| Indicador | Resultado |
-|---|---:|
-| Características Each-Use | 38 |
-| Niveles Each-Use ejercitados | 147 |
-| Casos dirigidos superados | 28 |
-| Filas Pairwise superadas | 90 |
-| Pares factibles cubiertos | 363/363 (100 %) |
-| Casos de concurrencia superados | 10 |
-| Escenarios de integración superados | 8 |
-| Comprobaciones automatizadas superadas | 136 |
-| Recorridos manuales superados | 9 |
-| Comprobaciones únicas de diseño | 145 |
-| Ejecuciones JUnit nuevas | 177/177 |
-
-| Matriz | Filas superadas | Pares factibles cubiertos |
-|---|---:|---:|
-| P1 — Presentación | 19/19 | 72/72 |
-| P2 — Paginación | 20/20 | 119/119 |
-| P3 — Estados y errores | 34/34 | 115/115 |
-| P4 — Sesión y concurrencia | 17/17 | 57/57 |
-| **Total** | **90/90** | **363/363** |
-
-Las matrices se comprueban enumerando los pares factibles. Las pruebas de concurrencia emplean sincronización determinista. Las pruebas de integración utilizan el servidor real y sus repositorios compartidos, con dobles limitados a las dependencias externas y a la observación controlada. Se comprueba la evolución del seguimiento tras emisión, asignación, reprogramación y realización; también la revocación y el aislamiento de sesiones.
-
-##### Defectos detectados y corregidos
-
-| Defecto | Causa | Corrección | Estado |
-|---|---|---|---|
-| ERR03 | La fase ENTRADA_INVALIDA ocultaba la advertencia de una página desactualizada | Marca de vigencia independiente de la fase | Corregido y verificado |
-| ERR04 | Tras un salto fallido sin página confirmada, el mensaje recomendaba Actualizar, que consulta el ordinal 1 | Indicar Ir para repetir el salto sin modificar Actualizar ni el historial | Corregido y verificado |
-
-Los dos defectos fueron identificados durante el diseño y reproducidos mediante pruebas originales, que fallaron en la primera ejecución. La construcción ordinaria terminó entonces en BUILD FAILURE; la ejecución diagnóstica con `maven.test.failure.ignore=true` no se considera aceptación. El commit `e08157a` corrigió ambos defectos sin alterar las expectativas. Las reproducciones originales, las 177 ejecuciones nuevas y la regresión ordinaria posterior pasaron. Véanse los resultados definitivos del apartado 5.19 y la tabla de defectos del apartado 8.
-
-##### Demostración gráfica y recorridos manuales
-
-Lanzador: `servidor/src/test/java/es/uclm/esi/iso2/integracion/cu05/DemoConsultaSeguimientoPacienteCu05.java`.
-
-El montaje utiliza los servicios reales de CU07, CU13, CU10 y CU05, sesiones autenticadas, repositorios compartidos, datos sintéticos, reloj clínico fijado al 05/03/2026 a las 08:00 (Madrid) y dos ocurrencias por página. Se emplean tres perfiles de paciente y un perfil médico. La demostración permite una reprogramación real de CU13 observada desde CU05.
-
-```powershell
-mvn -pl servidor -am clean test-compile
-$cp = 'servidor\target\test-classes;servidor\target\classes;cliente\target\classes;contratos\target\classes'
-& "$env:JAVA_HOME\bin\java.exe" '-Djava.awt.headless=false' -cp $cp es.uclm.esi.iso2.integracion.cu05.DemoConsultaSeguimientoPacienteCu05
-```
-
-La ingeniera responsable confirmó la superación de MAN01–MAN09 el 08/12/2026. La aceptación manual no se atribuye al agente.
-
-| Caso | Recorrido | Resultado |
-|---|---|---|
-| MAN01 | Acceso al menú según rol | Superado |
-| MAN02 | Consulta y selección de prescripciones | Superado |
-| MAN03 | Consulta de solicitudes, citas y realizaciones | Superado |
-| MAN04 | Navegación paginada y salto directo | Superado |
-| MAN05 | Validación de ordinales | Superado |
-| MAN06 | Actualización tras reprogramación real, conservando el plan y ordinal | Superado |
-| MAN07 | Paciente sin seguimientos | Superado |
-| MAN08 | Navegación y cierre de sesión | Superado |
-| MAN09 | Aislamiento entre pacientes | Superado |
-
-##### Evidencias gráficas de CU05
-
-Las capturas se incorporarán desde las evidencias reales de la ejecución manual. No se han facilitado imágenes de CU05 en el archivo recibido; se reservan los siguientes espacios.
-
-**MAN01 — Acceso desde el menú del paciente y comprobación del menú médico.**
-<img width="743" height="642" alt="Captura de pantalla 2026-12-08 144337" src="https://github.com/user-attachments/assets/38c6f682-e5b1-4836-8420-31838e33c29b" />
-
-<img width="742" height="610" alt="Captura de pantalla 2026-12-08 144615" src="https://github.com/user-attachments/assets/8750ab6f-8fa9-487c-9901-3936983b0cca" />
-
-**MAN02 — Consulta de prescripciones de seguimiento.**
-
-<img width="740" height="638" alt="Captura de pantalla 2026-12-08 144411" src="https://github.com/user-attachments/assets/58d5afc9-e74d-40c0-b9fd-611f381184ba" />
-
-**MAN03 — Consulta de solicitudes, citas y realizaciones.**
-
-<img width="742" height="631" alt="Captura de pantalla 2026-12-08 145307" src="https://github.com/user-attachments/assets/f4682343-dc27-4a2e-b291-1a9f7b767833" />
-
-**MAN05 — Validación de ordinales.**
-
-<img width="742" height="632" alt="Captura de pantalla 2026-12-08 145419" src="https://github.com/user-attachments/assets/2d57bbac-5fa4-4898-b86c-1b7d441ac500" />
-
-
-**MAN07 — Paciente sin seguimientos.**
-
-<img width="733" height="627" alt="Captura de pantalla 2026-12-08 145816" src="https://github.com/user-attachments/assets/b2b3f06e-8ce6-47f0-b3d9-104dec7e8cff" />
-
-#### Cumplimiento de indicadores y limitaciones
-
-| Característica | Indicador verificado | Resultado |
-|---|---|---|
-| Adecuación funcional | Pruebas del alcance de RF05 | Superadas |
-| Fiabilidad | Regresión completa | 3125/3125, sin fallos, errores ni omisiones |
-| Seguridad | Autorización y aislamiento | Superadas en los escenarios probados |
-| Compatibilidad | Integración con CU07, CU13 y CU10 | Superada |
-| Mantenibilidad | JaCoCo y duplicación CPD | Objetivos medidos superados |
-| Capacidad de interacción | Pruebas manuales | 9/9 |
-| Eficiencia de desempeño | Paginación, consultas fuera del EDT y mediciones locales del servidor | Verificada en el entorno de pruebas |
-
-El entorno utiliza repositorios en memoria. Una lectura lenta puede retrasar la última intención de la misma activación, aunque las acciones de salida permanecen disponibles. Estos resultados no certifican un entorno sanitario de producción. SonarQube y Visual Paradigm quedan sin marcar como completados. La aprobación y el merge del cliente se actualizarán cuando consten en GitHub. La release v0.5.0 corresponde al conjunto de la iteración 5, no exclusivamente a CU05.
-
-#### Documentación y trazabilidad
-
-- [Diseño servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/4b2128fc916de418980a06ab30458b245f291c17/docs/diagramas/CU05-diseno-servidor.puml) — cinco bloques PlantUML validados.
-- [Diseño de pruebas servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/4b2128fc916de418980a06ab30458b245f291c17/docs/pruebas/CU05-casos-prueba.md).
-- [Diseño cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a02a544604d1359d3798d4bfc433d6742dd92d55/docs/diagramas/CU05-diseno-cliente.puml) — siete diagramas renderizados y validados.
-- [Diseño y resultados de pruebas cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a02a544604d1359d3798d4bfc433d6742dd92d55/docs/pruebas/CU05-casos-prueba-cliente.md).
-- [Demostración gráfica](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a02a544604d1359d3798d4bfc433d6742dd92d55/servidor/src/test/java/es/uclm/esi/iso2/integracion/cu05/DemoConsultaSeguimientoPacienteCu05.java).
-- [PR #142](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/142) y [PR #144](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/144).
-- [CI servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48029857504) y [CI cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48079470033).
-
-### 7.14. CU04 — Comunicar incidencias y completar encuestas
-| Actividad | Servidor | Cliente |
-|---|---|---|
-| Requisitos y análisis | Completados | Completados |
-| Diseño | Completado | Completado |
-| Implementación | Completada | Completada |
-| Diseño e implementación de pruebas | Completados | Completados |
-| Pruebas específicas | 208/208 | 190/190, incluida integración |
-| Verificación y regresión | Superadas | Superadas |
-| Diagramas PlantUML | Elaborados | Elaborados |
-| Actualización de Visual Paradigm | Pendiente | Pendiente |
-| Documentación de pruebas | Completada | Completada |
-| Informes de pruebas y evidencias en la Wiki | Actualizados | Actualizados |
-| Versionado Maven | Conservado | Actualizado a 1.16.0-SNAPSHOT |
-| Integración continua | Superada | Superada |
-| Verificación gráfica | No aplica | 10/10 pruebas manuales |
-| Revisión humana independiente formal | Pendiente de confirmación | Pendiente de confirmación |
-| Integración en develop | Completada | Completada |
-| Fecha de integración | 08/12/2026 | 09/12/2026 |
-
-#### Seguimiento del esfuerzo y coste
-
-| Campo | Resultado |
-|---|---|
-| Esfuerzo real aproximado del servidor | 1 h (25 €) |
-| Esfuerzo real aproximado del cliente | 2 h (50 €) |
-| Esfuerzo real total aproximado del CU04 | 3 h (75 €) |
-
-#### Observaciones
-
-Se ha completado la refactorización del servidor del CU04
-y la implementación del cliente gráfico mediante Java Swing
-y arquitectura MVC.
-
-Se han superado 398 pruebas automatizadas específicas,
-10 pruebas manuales y la regresión global de 3523 pruebas.
-
-El servidor se integró el 08/12/2026 mediante la PR #147
-y el cliente el 09/12/2026 mediante la PR #148.
-
-Los resultados de calidad y las evidencias se encuentran
-recogidos en el apartado Informes de pruebas.
-
-Quedan pendientes las comprobaciones conjuntas mediante
-SonarQube, la actualización de Visual Paradigm y la
-confirmación definitiva del versionado y de la revisión
-independiente.
-
-### 7.15. CU18 — Gestionar roles y permisos de usuarios
-
-#### Datos generales
-
-| Campo | Valor |
-|---|---|
-| Requisito funcional | RF18 |
-| Actor principal | Administrador |
-| Fecha de desarrollo y verificación | 09/12/2026 - 10/12/2026 |
-| Fase | Construcción |
-| Iteración original | 18 |
-| Iteración replanificada | 6 |
-| Release objetivo | v0.6.0 |
-| Issue general | [#25](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/25) |
-| Issue del servidor | [#149](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/149) |
-| Issue del cliente | [#155](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/155) |
-| Pull Request del servidor | [#154](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/154) |
-| Pull Request del cliente | [#156](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/156) |
-| Rama del servidor | `feature/CU18-servidor` |
-| Rama del cliente | `feature/CU18-cliente` |
-| Estado | Servidor y cliente integrados en develop |
-#### Estado de implementación
-
-#### Estado de implementación
-
-| Actividad | Servidor | Cliente |
-|---|---|---|
-| Requisitos y análisis | Completados | Completados |
-| Diseño | Completado | Completado |
-| Implementación | Completada | Completada |
-| Diseño e implementación de pruebas | Completados | Completados |
-| Pruebas automatizadas específicas | 481/481 | 118/118, incluidas 13 de integración |
-| Regresiones del cliente CU01 | 43/43 | — |
-| Cobertura Each-Use | 90/90 (100 %) | 73/73 (100 %) |
-| Cobertura Pairwise | 503/503 (100 %) | 240/240 (100 %) |
-| Verificación y regresión | Superadas | Superadas |
-| Cobertura específica de líneas | 96,90 % | 92,15 % |
-| Cobertura específica de ramas | 85,34 % | 83,48 % |
-| Diagramas PlantUML | Elaborados | Elaborados |
-| Actualización de Visual Paradigm | Pendiente | Pendiente |
-| Documentación de pruebas | Completada | Completada |
-| Versionado Maven | 1.9.0-SNAPSHOT | 1.17.0-SNAPSHOT |
-| Integración continua | Superada | Superada |
-| Verificación gráfica | No aplica | 12/12 pruebas manuales registradas como superadas |
-| Revisión humana independiente formal | Pendiente de acreditación | Pendiente de acreditación |
-| Integración en develop | Completada mediante PR #154 | Completada mediante PR #156 |
-
-Tras finalizar la implementación del servidor y del cliente,
-se han superado 4165 pruebas globales, sin fallos, errores
-ni omisiones.
-
-La cobertura global ponderada alcanza el 94,96 % de líneas
-y el 84,98 % de ramas. La duplicación de código medida
-mediante PMD CPD es del 0,5771 %.
-
-#### Funcionalidades implementadas
-
-- Consulta de usuarios autenticables.
-- Consulta de roles existentes.
-- Consulta del catálogo de permisos.
-- Consulta de los permisos de un rol.
-- Modificación del rol de un usuario.
-- Concesión de permisos.
-- Retirada de permisos.
-
-#### Seguridad y autorización
-
-Se reutilizan los cuatro roles existentes: PACIENTE,
-MEDICO, ADMINISTRATIVO y ADMINISTRADOR.
-
-Se implementa la autorización efectiva en servidor,
-la protección del perfil administrador, la revocación
-de sesiones, la gestión de revisiones, la consistencia
-de las modificaciones y el control de concurrencia.
-
-El catálogo contiene 26 permisos funcionales, cuatro
-aplicados efectivamente y 22 pendientes de integración
-transversal.
-
-Se conservan las restricciones de titularidad existentes.
-
-##### Verificación gráfica
-
-Se ha implementado el lanzador de demostración:
-
-`DemoGestionRolesPermisosCu18`
-
-El lanzador permite ejecutar la aplicación Swing utilizando
-los componentes reales del cliente y del servidor CU18,
-con datos sintéticos y repositorios en memoria.
-
-Se han registrado las siguientes comprobaciones manuales:
-
-| Identificador | Comprobación | Resultado |
-|---|---|---|
-| MAN-01 | Inicio de sesión como administrador | Superada |
-| MAN-02 | Acceso a CU18 desde el área administrativa | Superada |
-| MAN-03 | Consulta y actualización de usuarios | Superada |
-| MAN-04 | Identificación de cuentas con etiquetas duplicadas | Superada |
-| MAN-05 | Cambio de rol y revocación de sesión | Superada |
-| MAN-06 | Cancelación de modificaciones | Superada |
-| MAN-07 | Consulta del catálogo de permisos | Superada |
-| MAN-08 | Retirada de permisos | Superada |
-| MAN-09 | Restitución de permisos | Superada |
-| MAN-10 | Protección de permisos y perfiles | Superada |
-| MAN-11 | Gestión de rechazos y conflictos | Superada |
-| MAN-12 | Navegación y cierre de sesión | Superada |
-| **Total** | | **12/12** |
-
-Resultados registrados según confirmación humana
-del 10/12/2026.
-
-<img width="622" height="866" alt="Captura de pantalla 2026-12-10 000430" src="https://github.com/user-attachments/assets/1a39a401-1cb7-46e8-9cee-a1617a6301ab" />
-
-<img width="607" height="831" alt="Captura de pantalla 2026-12-10 000509" src="https://github.com/user-attachments/assets/f81d257f-f81c-43c0-a8a7-9dff5e1f56d9" />
-<img width="627" height="852" alt="Captura de pantalla 2026-12-10 000531" src="https://github.com/user-attachments/assets/800f4f48-b740-4d63-ae00-a70fa0ad0fb6" />
-
-<img width="620" height="866" alt="Captura de pantalla 2026-12-10 000606" src="https://github.com/user-attachments/assets/02556b1f-aae8-4277-9f66-09a03099371b" />
-
-<img width="620" height="852" alt="Captura de pantalla 2026-12-10 000621" src="https://github.com/user-attachments/assets/2c878e60-54af-405f-bf29-9f6208c874d2" />
-
-<img width="628" height="858" alt="Captura de pantalla 2026-12-10 000715" src="https://github.com/user-attachments/assets/6b7e67b8-3c84-40f9-bfdb-1edbdcb3130e" />
-
-El lanzador de demostración se encuentra en el entorno
-de pruebas del servidor y queda fuera de los artefactos
-de producción.
-
-#### Resultados de pruebas
-
-| Indicador | Resultado |
-|---|---:|
-| Nuevas invocaciones en servidor | 481/481 |
-| Regresiones del cliente CU01 | 43/43 |
-| Total de nuevas invocaciones | 524/524 |
-| Regresión global | 4047/4047 |
-| Fallos, errores y omitidas | 0 |
-| Each-Use | 90/90 |
-| Pairwise | 503/503 |
-| Filas combinatorias | 120 |
-| Cobertura específica del servidor — Líneas | 96,90 % |
-| Cobertura específica del servidor — Ramas | 85,34 % |
-| Duplicación global CPD | 0,4625 % |
-
-#### Comprobaciones manuales
-
-| ID | Escenario | Resultado comunicado |
-|---|---|---|
-| MAN-S01 | Cambio de rol y revocación de sesiones | Satisfactorio |
-| MAN-S02 | Retirada y restitución de permisos | Satisfactorio |
-| MAN-S03 | Catálogo de permisos y restricciones | Satisfactorio |
-| MAN-C01 | Denegación de gestión y reentrada en Mis citas | Satisfactorio |
-| MAN-C02 | Aislamiento entre sesiones Swing | Satisfactorio |
-
-Las comprobaciones gráficas corresponden a las
-adaptaciones del cliente CU01 y no al futuro
-cliente propio de CU18.
-
-#### Seguimiento del esfuerzo y coste
-
-| Campo | Resultado |
-|---|---|
-| Estimación original del CU18 sin IA | 43,1 h |
-| Estimación original del CU18 con IA | 33,9 h |
-| Coste estimado sin IA | 1078 € |
-| Coste estimado con IA | 848 € |
-| Esfuerzo real del servidor | Pendiente de registro |
-| Esfuerzo real del cliente | Pendiente de registro |
-| Esfuerzo real total | Pendiente de registro |
-| Coste real total | Pendiente de registro |
-
-Las estimaciones originales corresponden al caso de uso
-completo, incluyendo servidor y cliente.
-
-El coste real se calculará aplicando una tarifa de 25 €/hora.
-
-Las estimaciones originales corresponden al caso
-de uso completo, incluyendo servidor y cliente.
-
-#### Observaciones
-
-Se ha completado la implementación del servidor y del
-cliente Swing del CU18, utilizando una arquitectura MVC
-y reutilizando los contratos compartidos del proyecto.
-
-Durante la etapa del servidor se han incorporado 481
-pruebas específicas y 43 pruebas de regresión del cliente
-CU01.
-
-Durante la etapa del cliente se han incorporado 118
-pruebas automatizadas, de las cuales 13 corresponden
-a pruebas de integración con el servidor real.
-
-En conjunto, ambas etapas han añadido 642 ejecuciones
-automatizadas, alcanzando un total de 4165 pruebas
-globales superadas.
-
-Se ha alcanzado el 100 % de cobertura Each-Use y Pairwise
-de los elementos factibles definidos en cada etapa.
-
-Se han registrado 12 comprobaciones manuales del cliente
-como satisfactorias mediante el lanzador
-DemoGestionRolesPermisosCu18.
-
-El servidor se encuentra integrado en develop mediante
-la PR #154 y el cliente mediante la PR #156.
-Ambas integraciones continuas han finalizado
-satisfactoriamente.
-
-Se mantiene la distinción entre los cuatro permisos
-aplicados y los 22 pendientes de integración transversal.
-
-Quedan pendientes la comprobación oficial mediante
-SonarQube, la actualización de Visual Paradigm,
-la acreditación de la revisión humana independiente
-y la composición ejecutable final del producto (#106).
-
-### 7.16. CU19 — Auditar actividades y accesos a datos clínicos
-
-#### Implementación y verificación del servidor — 10/12/2026
-
-##### Datos generales
-
-| Campo | Resultado |
-|---|---|
-| Requisito funcional | RF19 |
-| Actor principal | Administrador |
-| Fase / iteración | Construcción / 6 |
-| Release objetivo | v0.6.0 |
-| Rama | `feature/CU19-servidor` |
-| Issue original | #26 |
-| Issue de implementación | [#157](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/157) |
-| Pull Request | [#158](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/158) |
-| Versión final del servidor | 1.10.0-SNAPSHOT |
-| Versión de contratos | 0.10.0-SNAPSHOT |
-| Responsable | Maria-2506 |
-| Decisiones arquitectónicas | D-0012 y D-0013 |
-
-##### Objetivo
-
-Verificar que el sistema registra las operaciones críticas y los accesos a datos clínicos dentro del alcance instrumentado, conservando la identidad del actor, el instante de observación, la operación realizada, el resultado y la certeza de sus efectos.
-
-Comprobar que únicamente los administradores autorizados pueden consultar el registro de auditoría y que los eventos no contienen credenciales, datos clínicos sensibles, imágenes ni textos libres procedentes de las operaciones auditadas.
-
-El registro de auditoría permite consultar una instantánea ordenada por secuencia. La propia consulta genera un evento de auditoría que podrá observarse en una consulta posterior.
-
-##### Diseño de pruebas
-
-El diseño de pruebas se encuentra documentado en:
-
-- `docs/pruebas/CU19-casos-prueba.md`.
-- `docs/diagramas/CU19-diseno-servidor.md`.
-- `docs/diagramas/CU19-diseno-servidor.puml`.
-
-Se han aplicado las siguientes técnicas:
-
-- Clases de equivalencia.
-- Análisis de valores límite.
-- Tablas de decisión.
-- Each-Use.
-- Pairwise.
-- Conjetura de errores.
-- Pruebas de concurrencia.
-- Pruebas de integración entre servicios.
-- Pruebas de regresión.
-
-Se han diseñado 79 casos automatizados, dando lugar a 389 invocaciones JUnit, incluidas 381 invocaciones dirigidas y ocho invocaciones Pairwise.
-
-Los escenarios contemplan:
-
-- Validación de los contratos y del modelo de auditoría.
-- Registro y recuperación de eventos.
-- Secuencias crecientes e instantáneas inmutables.
-- Identificación de usuarios y sistemas.
-- Autorización, permisos y vigencia de sesiones.
-- Registro de operaciones exitosas, rechazadas y fallidas.
-- Operaciones sin cambios y efectos inciertos.
-- Protección de información sensible.
-- Integración con CU00, CU01, CU18, CU07 y CU09.
-- Recuperación ante fallos de reloj o almacenamiento.
-- Concurrencia y ausencia de duplicación de eventos.
-- Auditoría de las propias consultas de CU19.
-
-##### Matriz Pairwise del servidor
-
-La matriz PW-01 comprueba fallos en el registro de auditoría después de confirmar una operación de negocio.
-
-| Caso | Operación confirmada | Fallo de auditoría |
-|---|---|---|
-| PW-01.1 | Abrir sesión CU00 | Reloj |
-| PW-01.2 | Abrir sesión CU00 | Anexado |
-| PW-01.3 | Cerrar sesión CU00 | Reloj |
-| PW-01.4 | Cerrar sesión CU00 | Anexado |
-| PW-01.5 | Cambiar rol CU18 | Reloj |
-| PW-01.6 | Cambiar rol CU18 | Anexado |
-| PW-01.7 | Crear informe CU09 | Reloj |
-| PW-01.8 | Crear informe CU09 | Anexado |
-
-| Indicador | Resultado |
-|---|---:|
-| Niveles Each-Use | 6/6 |
-| Pares factibles | 8/8 |
-| Filas ejecutadas | 8/8 |
-| Cobertura Each-Use | 100 % |
-| Cobertura Pairwise | 100 % |
-| Operaciones instrumentadas verificadas | 22/22 |
-
-Las pruebas verifican que un fallo posterior de auditoría no altera una operación de negocio ya confirmada ni provoca su ejecución repetida.
-
-La consulta específica de CU19 aplica una política más estricta: si no puede registrarse su propio evento, no entrega la instantánea al usuario.
-
-##### Trazabilidad de las pruebas
-
-La relación entre reglas de negocio, criterios de aceptación, operaciones auditadas, casos de prueba e invocaciones JUnit se encuentra en el catálogo del servidor.
-
-Los identificadores de prueba se conservan en los métodos y en los informes Surefire.
-
-Se han contrastado las 389 invocaciones con los informes XML y el CSV de trazabilidad.
-
-##### Resultados de Surefire
-
-| Indicador | Resultado |
-|---|---:|
-| Casos automatizados | 79 |
-| Invocaciones ejecutadas | 389 |
-| Invocaciones superadas | 389 |
-| Fallos | 0 |
-| Errores | 0 |
-| Omitidas | 0 |
-| Pruebas globales del cliente | 1633 |
-| Pruebas globales del servidor | 2923 |
-| Total global | 4556 |
-
-**Resultado:** BUILD SUCCESS.
-
-Las evidencias globales de Surefire se recogen en el apartado 5.25.
-
-##### Resultados de JaCoCo
-
-| Clase / alcance | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
-|---|---:|---:|---:|---:|
-| EstadoAuditoria | 1/1 | 100 % | — | — |
-| EventoAuditoria | 5/5 | 100 % | 2/2 | 100 % |
-| GestionAuditoriaAdaptador | 29/29 | 100 % | 12/12 | 100 % |
-| HechoAuditoria | 77/78 | 98,72 % | 77/78 | 98,72 % |
-| RepositorioEventosAuditoriaEnMemoria | 12/12 | 100 % | — | — |
-| ServicioAuditoria | 24/24 | 100 % | 4/4 | 100 % |
-| **Nuevas clases del servidor CU19** | **148/149** | **99,33 %** | **95/96** | **98,96 %** |
-| Clases existentes modificadas del servidor | 1103/1137 | 97,01 % | 469/521 | 90,02 % |
-
-Las interfaces RegistradorAuditoria y RepositorioEventosAuditoria no contienen código ejecutable propio que deba medirse.
-
-**Evidencia de JaCoCo — Servicio:**
-
-<img width="780" height="184" alt="Captura de pantalla 2026-12-11 011521" src="https://github.com/user-attachments/assets/f3f7a9e9-a69c-4b51-b0c6-400adfce59bb" />
-
-**Evidencia de JaCoCo — Adaptador:**
-
-<img width="850" height="168" alt="Captura de pantalla 2026-12-11 011516" src="https://github.com/user-attachments/assets/db791bf3-393f-4009-8c67-f142b242a847" />
-
-**Evidencia de JaCoCo — Modelo:**
-
-<img width="957" height="151" alt="image" src="https://github.com/user-attachments/assets/5994dbf7-a419-4c2c-ade3-009fa36d5c4a" />
-
-**Evidencia de JaCoCo — Persistencia:**
-
-<img width="746" height="123" alt="image" src="https://github.com/user-attachments/assets/e729bd04-6afa-4c53-9875-b863da24046e" />
-
-La cobertura específica de CU19 supera los objetivos de líneas y ramas establecidos.
-
-Las clases compartidas modificadas se presentan por separado debido a su utilización por otros casos de uso.
-
-##### Correcciones realizadas durante la revisión
-
-| Identificador | Hallazgo | Acción realizada |
-|---|---|---|
-| D-01 | Identificadores opcionales de dominio fuera del formato admitido | Omitir selectivamente dichos identificadores en la frontera de auditoría, conservando la validación estricta del modelo y el resultado original de negocio |
-| D-02 | Necesidad de distinguir la creación efectiva de un informe de la recuperación de uno equivalente | Obtener el resultado de la decisión sincronizada del repositorio y ajustar la certeza del efecto auditado |
-| IM-02 | La cuenta utilizada en una prueba de acceso ajeno pertenecía al solicitante | Corregir la preparación de datos de la prueba utilizando una identidad realmente ajena |
-
-Las correcciones D-01 y D-02 se implementaron en `a5fbcc7`.
-
-La corrección de IM-02 corresponde a la preparación del escenario de prueba, no a un defecto demostrado del servicio.
-
-D-02 se encuentra pendiente de ratificación formal por el equipo.
-
-##### Observaciones y limitaciones del servidor
-
-El servidor utiliza servicios y repositorios reales en memoria y dependencias externas controladas.
-
-La auditoría se integra con las operaciones instrumentadas de CU00, CU01, CU07, CU09, CU18 y CU19.
-
-No se registran contraseñas, tokens, datos clínicos completos, imágenes DICOM ni textos libres procedentes de los datos de negocio.
-
-La secuencia identifica el orden de anexado al registro, no necesariamente el orden de confirmación de las operaciones de negocio.
-
-La operación clínica y el registro de auditoría no constituyen una única transacción atómica.
-
-Los datos del registro se pierden al reiniciar el montaje en memoria.
-
-La persistencia duradera, el transporte entre procesos y la aplicación transversal de la auditoría a los restantes casos de uso quedan fuera del alcance actual. Su integración general se encuentra recogida en #106.
-
-##### Estado del servidor
-
-Servidor implementado, verificado e integrado en develop el 10/12/2026 mediante el PR #158.
-
-Integración continua superada mediante Build con Maven #163.
-
----
-
-#### Implementación y verificación del cliente — 11/12/2026
-
-##### Datos generales
-
-| Campo | Resultado |
-|---|---|
-| Rama | `feature/CU19-cliente` |
-| Issue | [#159](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/159) |
-| Pull Request | [#160](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/160) |
-| Versión final del cliente | 1.18.0-SNAPSHOT |
-| Versión del servidor | 1.10.0-SNAPSHOT |
-| Arquitectura | Java 21, Swing y MVC |
-| Contrato compartido | GestionAuditoria |
-| Responsable | Maria-2506 |
-
-##### Objetivo
-
-Verificar que el administrador puede acceder al registro de auditoría desde el área común de administración, consultar los eventos y actualizar explícitamente la información.
-
-La interfaz debe presentar los doce campos de cada evento de manera legible, respetar el orden de secuencia y permanecer en modo de solo lectura.
-
-Se debe comprobar que las consultas no bloquean el hilo de eventos de Swing y que las respuestas correspondientes a activaciones anteriores se descartan correctamente.
-
-##### Diseño de pruebas
-
-El diseño se encuentra documentado en:
-
-- `docs/pruebas/CU19-casos-prueba-cliente.md`.
-- `docs/diagramas/CU19-diseno-cliente.md`.
-- `docs/diagramas/CU19-diseno-cliente.puml`.
-
-Se han diseñado 33 casos automatizados, con 173 invocaciones JUnit, y cinco recorridos manuales.
-
-| Grupo de pruebas | Casos automatizados | Invocaciones |
-|---|---:|---:|
-| Composición | 3 | 14 |
-| Controlador y concurrencia | 7 | 51 |
-| Autenticación | 3 | 7 |
-| Modelo | 6 | 9 |
-| Navegación | 3 | 9 |
-| Vista | 6 | 78 |
-| Integración cliente-servidor | 5 | 5 |
-| **Total** | **33** | **173** |
-
-Las técnicas utilizadas incluyen clases de equivalencia, valores límite, Each-Use, Pairwise, pruebas de concurrencia, integración, regresión y comprobación gráfica.
-
-##### Matrices Each-Use y Pairwise del cliente
-
-| Matriz | Ámbito | Filas superadas | Niveles cubiertos | Pares factibles cubiertos |
-|---|---|---:|---:|---:|
-| NAV | Composición y navegación | 10/10 | 9/9 | 19/19 |
-| PRE | Presentación de los datos | 6/6 | 9/9 | 30/30 |
-| ASI | Ejecución asíncrona | 35/35 | 14/14 | 59/59 |
-| **Total** | | **51/51** | **32/32** | **108/108** |
-
-- Cobertura Each-Use ejecutada: 100 %.
-- Cobertura Pairwise ejecutada: 100 %.
-
-Las matrices, sus factores, restricciones y variantes se encuentran definidos en el catálogo de pruebas del cliente.
-
-Las 51 invocaciones correspondientes a las matrices están incluidas en las 173 invocaciones totales.
-
-##### Trazabilidad de las pruebas
-
-| Requisito | Invocaciones superadas | Criterio de aceptación | Invocaciones superadas |
-|---|---:|---|---:|
-| CL-01 | 30 | CA-C01 | 28 |
-| CL-02 | 55 | CA-C02 | 55 |
-| CL-03 | 117 | CA-C03 | 117 |
-| CL-04 | 59 | CA-C04 | 58 |
-| CL-05 | 53 | CA-C05 | 53 |
-| | | CA-C06 | 16 |
-
-Una misma invocación puede acreditar varios requisitos y criterios de aceptación. Por tanto, las filas no se suman para calcular el número total de pruebas.
-
-##### Resultados de Surefire
-
-| Clase de pruebas | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
-|---|---:|---:|---:|---:|---:|
-| AplicacionClienteCu19Test | 14 | 14 | 0 | 0 | 0 |
-| ControladorAuditoriaTest | 51 | 51 | 0 | 0 | 0 |
-| ControladorAutenticacionCu19Test | 7 | 7 | 0 | 0 | 0 |
-| ModeloTablaAuditoriaTest | 9 | 9 | 0 | 0 | 0 |
-| NavegadorAuditoriaTest | 9 | 9 | 0 | 0 | 0 |
-| VistaAuditoriaTest | 78 | 78 | 0 | 0 | 0 |
-| **Total módulo cliente CU19** | **168** | **168** | **0** | **0** | **0** |
-| Cu19AuditoriaSwingIntegracionTest | 5 | 5 | 0 | 0 | 0 |
-| **Total etapa cliente** | **173** | **173** | **0** | **0** | **0** |
-
-Junto con las 389 invocaciones correspondientes a la etapa servidor, se obtienen 562 invocaciones automatizadas asociadas a CU19.
-
-La regresión final del sistema registra 4729 pruebas superadas, sin fallos, errores ni omisiones.
-
-Las evidencias globales de Surefire se recogen en el apartado 5.25.
-
-##### Resultados de JaCoCo
-
-| Clase / alcance | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
-|---|---:|---:|---:|---:|
-| ModeloTablaAuditoria | 29/29 | 100 % | 13/13 | 100 % |
-| VistaAuditoria | 73/73 | 100 % | 13/13 | 100 % |
-| ControladorAuditoria | 65/76 | 85,53 % | 37/46 | 80,43 % |
-| **MVC nuevo CU19** | **167/178** | **93,82 %** | **63/72** | **87,50 %** |
-| AplicacionCliente | 245/303 | 80,86 % | 43/56 | 76,79 % |
-| ControladorAutenticacion | 228/263 | 86,69 % | 150/176 | 85,23 % |
-| NavegadorAplicacion | 543/567 | 95,77 % | 195/250 | 78,00 % |
-| Clases compartidas | 1016/1133 | 89,67 % | 388/482 | 80,50 % |
-| Código ejecutable cambiado en clases compartidas | 62/62 | 100 % | 25/26 | 96,15 % |
-
-La cobertura específica del cliente CU19 se calcula sobre las tres clases nuevas del modelo, vista y controlador.
-
-Las clases compartidas se presentan por separado.
-
-**Evidencia de JaCoCo — Modelo:**
-
-<img width="668" height="260" alt="Captura de pantalla 2026-12-11 011319" src="https://github.com/user-attachments/assets/0c85f221-1466-48fe-90bf-bb0fc01f0d69" />
-
-**Evidencia de JaCoCo — Vista:**
-
-<img width="789" height="231" alt="Captura de pantalla 2026-12-11 011304" src="https://github.com/user-attachments/assets/9b32bb08-49c8-4e6c-9da4-22603c9daf6a" />
-
-**Evidencia de JaCoCo — Controlador:**
-
-<img width="880" height="251" alt="Captura de pantalla 2026-12-11 011238" src="https://github.com/user-attachments/assets/1ceab3e9-e28d-408b-ae0f-27ee0ec2e518" />
-
-##### Pruebas de integración cliente-servidor
-
-Las pruebas de integración utilizan el montaje auditado real del servidor y los componentes Swing del cliente en una misma JVM.
-
-| Caso | Escenario verificado | Resultado |
-|---|---|---|
-| IN-01 | Consulta de los doce campos y actualización de instantáneas | Superado |
-| IN-02 | Revocación real de sesión y denegación de acceso | Superado |
-| IN-03 | Coexistencia de CU18 y CU19 con una misma sesión | Superado |
-| IN-04 | Flujo común de cierre y descarte de una respuesta retenida | Superado |
-| IN-05 | Fallo de anexado del evento y recuperación mediante Actualizar | Superado |
-
-Durante la revisión de IN-03 se eliminó una invocación directa al contrato que podía ocultar un funcionamiento incorrecto de la interfaz.
-
-La prueba corregida abre CU18, espera la carga real de sus cuatro roles y comprueba posteriormente la existencia de un único evento exitoso CU18_CONSULTAR_ROLES en CU19.
-
-Se mantuvo intacto el código de producción.
-
-##### Verificación gráfica
-
-Se ha ejecutado la demostración mediante el lanzador DemoAuditoriaCu19, utilizando datos sintéticos, el cliente Swing y los servicios reales del servidor.
-
-La responsable ha confirmado los cinco recorridos manuales el 11/12/2026.
-
-| Caso | Comprobación | Resultado |
-|---|---|---|
-| MAN-01 | Inicio de sesión, acceso desde el área administrativa y consulta inicial | Superado |
-| MAN-02 | Actualización del registro y aparición del evento correspondiente a la consulta anterior | Superado |
-| MAN-03 | Presentación de los doce campos, desplazamiento horizontal, UTC y ayudas contextuales | Superado |
-| MAN-04 | Vuelta al menú, reentrada en auditoría y cierre de sesión | Superado |
-| MAN-05 | Cierre de la ventana durante una respuesta retenida y liberación posterior sin reapertura | Superado |
-
-**Resultado:** 5/5 recorridos manuales superados según confirmación de la responsable.
-
-**Evidencia MAN-01 — Área inicial del administrador:**
-
-<img width="956" height="505" alt="MAN01" src="https://github.com/user-attachments/assets/c3543542-2029-4eb1-9126-4d48ce912f4a" />
-
-**Evidencia MAN-01 — Consulta inicial del registro:**
-
-<img width="959" height="505" alt="MAN01 2" src="https://github.com/user-attachments/assets/9e8edf72-fcce-48da-a9f0-3384e85ff088" />
-
-En la consulta inicial aparecen cuatro eventos correspondientes a la preparación del entorno de demostración y al inicio de sesión del administrador.
-
-**Evidencia MAN-02 — Actualización del registro:**
-
-<img width="959" height="503" alt="MAN02" src="https://github.com/user-attachments/assets/3cf73cf2-e760-4dbf-92ec-9f8b273671f2" />
-
-Al actualizar aparece el quinto evento, correspondiente a la consulta anterior de CU19.
-
-El evento generado por la propia actualización queda disponible en una consulta posterior.
-
-**Evidencias MAN-03 — Presentación de los datos y ayudas contextuales:**
-
-<img width="959" height="506" alt="MAN03" src="https://github.com/user-attachments/assets/db59e3dc-376b-40ad-a1a5-571dd750d573" />
-
-<img width="958" height="197" alt="MAN03 2" src="https://github.com/user-attachments/assets/1b899fb4-1c7d-467f-8b8c-93d966e20364" />
-
-Los doce campos se pueden consultar mediante desplazamiento horizontal. Los instantes se representan en UTC y conservan la precisión disponible. Los campos ausentes se muestran mediante un guion y las ayudas contextuales permiten consultar los valores completos.
-
-Los identificadores utilizados en la demostración tienen 36 caracteres. La presentación de identificadores de 128 caracteres se verifica mediante la prueba automatizada VI-04.
-
-**Evidencias MAN-04 — Navegación y cierre de sesión:**
-
-<img width="959" height="506" alt="MAN04" src="https://github.com/user-attachments/assets/025e2ab5-a0ae-48d0-bb0e-4c8e588c68df" />
-
-**Evidencias MAN-05 — Cierre durante una consulta:**
-
-<img width="959" height="501" alt="MAN05" src="https://github.com/user-attachments/assets/2d06e842-0ff2-474b-9a2c-71706c5c7132" />
-
-<img width="363" height="34" alt="MAN05terminal" src="https://github.com/user-attachments/assets/8b95481c-fb61-47e5-b70d-29144935c325" />
-
-El lanzador permite retener temporalmente la entrega de una respuesta para comprobar que la ventana puede cerrarse sin esperar a que finalice la consulta.
-
-Tras liberar la respuesta, la interfaz no vuelve a abrirse.
-
-##### Cumplimiento de los criterios de calidad
-
-| Indicador | Objetivo | Resultado | Cumplimiento |
-|---|---:|---:|---|
-| Pruebas automatizadas CU19 | 100 % | 562/562 | Sí |
-| Pruebas globales | 100 % | 4729/4729 | Sí |
-| Fallos | 0 | 0 | Sí |
-| Errores | 0 | 0 | Sí |
-| Omitidas | 0 | 0 | Sí |
-| Cobertura específica de líneas del servidor | > 80 % | 99,33 % | Sí |
-| Cobertura específica de ramas del servidor | ≥ 65 % | 98,96 % | Sí |
-| Cobertura específica de líneas del cliente | > 80 % | 93,82 % | Sí |
-| Cobertura específica de ramas del cliente | ≥ 65 % | 87,50 % | Sí |
-| Cobertura global de líneas del cliente | > 80 % | 94,18 % | Sí |
-| Cobertura global de ramas del cliente | ≥ 65 % | 82,88 % | Sí |
-| Cobertura global de líneas del servidor | > 80 % | 97,38 % | Sí |
-| Cobertura global de ramas del servidor | ≥ 65 % | 90,79 % | Sí |
-| Each-Use y Pairwise aplicables | 100 % | 100 % | Sí |
-| Pruebas de integración cliente-servidor | 100 % | 5/5 | Sí |
-| Pruebas manuales | 100 % | 5/5 | Sí |
-| Duplicación mediante PMD CPD | < 3 % | 0,690 % global | Sí |
-| Integración continua | SUCCESS | SUCCESS | Sí |
-| Verificación mediante SonarQube | Completada | Pendiente | Pendiente |
-
-##### Trazabilidad de commits
-
-Servidor:
-
-| Commit | Contenido |
-|---|---|
-| 36ecd42 | Requisitos, análisis y diseño |
-| a9e6faf | Núcleo de auditoría |
-| e5a7c57 | Integración con seguridad |
-| 32c7dbf | Integración con operaciones clínicas |
-| b975990 | Revisión del diseño y catálogo de pruebas |
-| a5fbcc7 | Correcciones D-01 y D-02 |
-| 25810a9 | Primer bloque de pruebas |
-| 1a466d1 | Pruebas restantes e integración |
-| d69ca5c | Documentación de resultados |
-| 23737a2 | Versionado del servidor y contratos |
-
-Cliente:
-
-| Commit | Contenido |
-|---|---|
-| e2eb306 | Requisitos, análisis y diseño |
-| 0bc6a85 | Implementación MVC e integración con CU00 |
-| d8ff8ff | Diseño de pruebas y matrices combinatorias |
-| 0e7d157 | Implementación de pruebas e integración real |
-| 661313b | Documentación de resultados |
-| 37fed87 | Versionado del cliente |
-
-##### Limitaciones
-
-La integración se realiza dentro de una misma JVM y no acredita una comunicación de red entre procesos independientes.
-
-La sustitución artificial del contrato durante una misma activación se contempla mediante una prueba defensiva. El resultado obsoleto se descarta y la recuperación se realiza mediante salida y reentrada.
-
-La cancelación local de un SwingWorker no garantiza la interrupción de una operación ya iniciada en el servidor.
-
-La auditoría se limita a las operaciones instrumentadas. Queda pendiente su integración transversal en #106.
-
-D-0014 permanece pendiente de ratificación.
-
-La medición de duplicación mediante PMD CPD no sustituye la comprobación oficial mediante SonarQube.
-
-##### Estado final
-
-El servidor y el cliente se encuentran implementados, verificados e integrados en develop mediante las PR #158 y #160.
-
-Ambas Pull Requests fueron fusionadas por adrianarodriguez22, integrante distinta de la responsable del desarrollo.
-
-La integración continua de ambas ramas ha finalizado satisfactoriamente.
-
-No consta una aprobación formal registrada mediante el mecanismo de revisión de Pull Requests de GitHub.
-
-La funcionalidad se encuentra incluida en la release v0.6.0, publicada el 12/12/2026.
-
-Se ha utilizado ChatGPT y Codex como herramientas de asistencia durante el desarrollo, pruebas y documentación, bajo supervisión humana.
-
-Quedan pendientes la consolidación del esfuerzo y coste reales, la actualización del modelo compartido de Visual Paradigm y los controles generales de calidad e integración indicados anteriormente.
-
 ## 8. Defectos detectados y acciones correctivas
 
 Los defectos e incidencias detectados durante las pruebas
@@ -8711,11 +8709,11 @@ y su Pull Request correspondiente.
 | 02/12/2026 | Servidor | Bloqueo de target e incompatibilidad de datos de ejecución de JaCoCo durante la verificación inicial de CU14 | Configurar Java 21 y ejecutar mvn clean verify desde la raíz del proyecto | #72 | [#73](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/73) | Resuelto |
 | 02/12/2026 | Cliente | CU00: mensaje residual de autenticación en curso tras un acceso correcto | Limpiar el mensaje al crear la sesión; prueba de regresión CPC46; rama `feature/CU00-cliente`, commit `a85fe71` | [#74](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/74) | Pendiente de apertura | Corregido y verificado; pendiente de revisión y fusión |
 | 02/12/2026 | Servidor | CU20: error de compilación por importación de `es.uclm.esi.iso2.modelo.Rol` tras incorporar el PR #77 | Actualizar la importación de Rol al módulo contratos en el servicio y sus pruebas; ejecutar `mvn clean verify` | Sin Issue específica confirmada | [#80](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/80) | Resuelto e integrado en develop el 03/12/2026; BUILD SUCCESS |
-| 04/12/2026 | Servidor | CU13/CU14: referencias mutables expuestas por RepositorioAgendasMedicos | Copias defensivas al guardar y consultar; adaptación de la preparación de la prueba de CU14; regresión y pruebas específicas superadas | [#90](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/90) | [#91](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/91) | Corregido en `f618b72`; integrado mediante #91 |
 | 03/12/2026 | Cliente | CU20: posibilidad de solapamiento de operaciones asíncronas al salir y volver a entrar en la pantalla | Mantener el control de la tarea en ejecución, invalidar resultados obsoletos y evitar operaciones simultáneas; pruebas de regresión | #83 | [#88](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/88) | Corregido, verificado e integrado |
 | 03/12/2026 | Pruebas cliente | CU20: acceso a componentes Swing fuera del EDT durante una comprobación de CTL-04 | Ejecutar la aserción dentro del EDT y repetir las pruebas | #83 | [#88](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/88) | Corregido y verificado |
 | 03/12/2026 | Configuración | CU20: ausencia de datos de ejecución de JaCoCo tras `mvn clean verify` | Ejecutar las pruebas con instrumentación explícita del agente JaCoCo 0.8.16, sin modificar los POM | #61 (seguimiento general) | [#88](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/88) | Informes obtenidos; regularización general pendiente en el momento de la ejecución |
 | 03/12/2026 | Calidad | CU20: duplicación de código no medida durante la verificación | Incorporar la medición de duplicación y comprobar el objetivo inferior al 3 % | #61 | [#88](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/88) | Pendiente de acreditar en la verificación histórica |
+| 04/12/2026 | Servidor | CU13/CU14: referencias mutables expuestas por RepositorioAgendasMedicos | Copias defensivas al guardar y consultar; adaptación de la preparación de la prueba de CU14; regresión y pruebas específicas superadas | [#90](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/90) | [#91](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/91) | Corregido en `f618b72`; integrado mediante #91 |
 | 04/12/2026 | Servidor | CU13: restauración de citas con clave distinta del ID | Validación previa a la escritura en RepositorioCitas.restaurar; pruebas específicas y regresión superadas | [#90](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/90) | [#91](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/91) | Corregido en `f618b72`; integrado mediante #91 |
 | 04/12/2026 | Cliente | CU13: fallo de un refresco descartaba también el listado recuperado correctamente | Refrescos independientes, conservación de resultados y avisos específicos; pruebas de regresión | [#92](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/92) | [#93](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/93) | Corregido en `e388e78`; verificado, pendiente de fusión |
 | 04/12/2026 | Cliente | CU13: mensaje residual al cambiar el DNI | Limpiar mensaje, datos y selecciones; prueba de regresión | [#92](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/92) | [#93](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/93) | Corregido en `e388e78`; verificado, pendiente de fusión |
@@ -8771,9 +8769,9 @@ humana del código, las pruebas y las evidencias obtenidas.
 
 **Actualización del 04/12/2026 — CU13:** servidor integrado; cliente verificado en su rama con 1363 pruebas globales superadas, cobertura y duplicación dentro de los objetivos y CI #89 satisfactoria. Pendientes las comprobaciones manuales y la revisión independiente y fusión del cliente.
 
-**Actualización del 07/12/2026 — CU01:** servidor y cliente integrados mediante las PR #94 y #96. Se han superado 166 ejecuciones nuevas entre ambas etapas y 1529 pruebas globales. El incremento forma parte de v0.2.0. La corrección posterior de advertencias mediante la PR #111 se incluye en v0.4.0.
-
 **Actualización del 06/12/2026 — CU10:** servidor integrado mediante #108; cliente verificado con 2130 pruebas globales, 123 nuevas de la etapa cliente, cobertura y duplicación dentro de los objetivos y CI #106 satisfactoria. MAN-01 a MAN-05 confirmados. PR #110 abierto para revisión; fusión y aceptación independientes pendientes.
+
+**Actualización del 07/12/2026 — CU01:** servidor y cliente integrados mediante las PR #94 y #96. Se han superado 166 ejecuciones nuevas entre ambas etapas y 1529 pruebas globales. El incremento forma parte de v0.2.0. La corrección posterior de advertencias mediante la PR #111 se incluye en v0.4.0.
 
 **Actualización del 07/12/2026 — CU09:** servidor y cliente Swing implementados, verificados e integrados mediante las PR #113 y #115.
 Se han superado 194 ejecuciones nuevas entre ambas etapas: 114 del servidor, 77 del cliente y 3 de integración cliente-servidor.
@@ -8785,6 +8783,7 @@ La cobertura específica histórica del servidor CU09 alcanza el 92,20 % de lín
 La duplicación global medida mediante PMD CPD es del 0,258 %. La integración continua ha sido satisfactoria.
 
 CU09 forma parte de la release oficial v0.4.0, publicada el 07/12/2026.
+
 **Actualización del 07/12/2026 — CU08:** servidor y cliente
 implementados, verificados e integrados en develop mediante
 las PR #120 y #121, fusionadas el 06/12/2026 por Ana-NH.
@@ -8803,14 +8802,6 @@ documentada en el informe de pruebas.
 **Actualización del 07/12/2026 — CU15:** servidor y cliente
 implementados, verificados e integrados en develop mediante
 las PR #97 y #100, respectivamente.
-
-**Actualización del 07/12/2026 — Release v0.2.0:** publicada oficialmente tras la integración de la PR #130 en main.
-
-Se han superado las 1529 pruebas del incremento histórico antes y después del versionado y tras la conciliación con main. Las ejecuciones CI #131 y #132 confirmaron los resultados.
-
-La cobertura conjunta es del 94,02 % de líneas y del 84,65 % de ramas. La duplicación global mediante PMD CPD es del 0,4218 %.
-
-Se conserva la trazabilidad entre la planificación, las versiones Maven, los commits históricos y la etiqueta definitiva v0.2.0.
 
 Se han diseñado 110 casos de prueba automatizados y se han
 superado 114 ejecuciones específicas del CU15, incluyendo
@@ -8833,7 +8824,7 @@ en el Plan de Gestión de la Calidad.
 
 Se han superado las 11 comprobaciones manuales de la
 demostración gráfica del cliente, documentadas mediante
-9 capturas de pantalla en el apartado 7.12.
+9 capturas de pantalla en el apartado 7.13.
 
 El análisis local mediante PMD CPD ha obtenido una duplicación
 global del módulo cliente del 0,72 % y una duplicación del
@@ -8868,8 +8859,15 @@ la actualización de Visual Paradigm, la acreditación de
 la fuente real de identidad profesional y la coordinación
 definitiva del versionado con el equipo.
 
-**Actualización del 08/12/2026 — CU05:** servidor integrado mediante el PR [#142](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/142) tras revisión formal aprobada; cliente verificado mediante el PR [#144](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/144), con CI #147 satisfactoria y aprobación independiente y merge pendientes. Se registran 354 ejecuciones JUnit nuevas entre ambas etapas (177 de servidor y 177 de cliente, incluidas las 13 de integración de la etapa cliente). La última regresión local y remota alcanza 3125 ejecuciones superadas, sin fallos, errores ni omisiones. Los nueve recorridos manuales del cliente fueron confirmados por la ingeniera el 08/12/2026. Los defectos ERR03 y ERR04 están corregidos. La cobertura global del cliente es 94,51 % de líneas y 82,20 % de ramas; la del servidor, 96,07 % y 88,51 %, respectivamente. La duplicación ponderada CPD es 0,6385 % por líneas y 0,6393 % por tokens, sin bloques nuevos detectados. Véanse los apartados 5.18, 5.19 y 7.13. Quedan pendientes las capturas de CU05 en esta página, la revisión independiente y fusión del cliente, SonarQube y los registros finales de planificación.
+**Actualización del 07/12/2026 — Release v0.2.0:** publicada oficialmente tras la integración de la PR #130 en main.
 
+Se han superado las 1529 pruebas del incremento histórico antes y después del versionado y tras la conciliación con main. Las ejecuciones CI #131 y #132 confirmaron los resultados.
+
+La cobertura conjunta es del 94,02 % de líneas y del 84,65 % de ramas. La duplicación global mediante PMD CPD es del 0,4218 %.
+
+Se conserva la trazabilidad entre la planificación, las versiones Maven, los commits históricos y la etiqueta definitiva v0.2.0.
+
+**Actualización del 08/12/2026 — CU05:** servidor integrado mediante el PR [#142](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/142) tras revisión formal aprobada; cliente verificado mediante el PR [#144](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/144), con CI #147 satisfactoria y aprobación independiente y merge pendientes. Se registran 354 ejecuciones JUnit nuevas entre ambas etapas (177 de servidor y 177 de cliente, incluidas las 13 de integración de la etapa cliente). La última regresión local y remota alcanza 3125 ejecuciones superadas, sin fallos, errores ni omisiones. Los nueve recorridos manuales del cliente fueron confirmados por la ingeniera el 08/12/2026. Los defectos ERR03 y ERR04 están corregidos. La cobertura global del cliente es 94,51 % de líneas y 82,20 % de ramas; la del servidor, 96,07 % y 88,51 %, respectivamente. La duplicación ponderada CPD es 0,6385 % por líneas y 0,6393 % por tokens, sin bloques nuevos detectados. Véanse los apartados 5.22, 5.23 y 7.4. Quedan pendientes las capturas de CU05 en esta página, la revisión independiente y fusión del cliente, SonarQube y los registros finales de planificación.
 
 **Actualización del 09/12/2026 — CU04:** servidor y cliente
 implementados, verificados e integrados en develop mediante
@@ -8921,6 +8919,7 @@ La verificación global en `release/0.5.0` (`9d20e69`) ha confirmado **3523 prue
 El análisis local de duplicación mediante PMD CPD 3.26.0 registra un **0,49 % global** (`0,00 %` en `contratos` y `servidor`, y `0,78 %` en `cliente` debido a dos bloques preexistentes), cumpliendo el objetivo inferior al 3 %. Tras publicar la etiqueta `v0.5.0`, se ha ejecutado el retorno a `develop` mediante los dos Pull Requests reglamentarios ([PR #152](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/152) y [PR #153](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/153)), dejando `develop` preparada en `0.6.0-SNAPSHOT` para el inicio de la Iteración 6 y conservando las ramas sin borrar.
 
 Queda pendiente incorporar en el apartado 7 el informe individual de CU02, completar las pruebas mediante SonarQube y actualizar el modelo compartido de Visual Paradigm.
+
 **Actualización del 09/12/2026 — CU18:** servidor
 implementado y verificado mediante la
 [PR #154](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/154),
@@ -8963,6 +8962,7 @@ la fusión del servidor, el desarrollo del cliente CU18,
 la aplicación transversal de los permisos restantes,
 la coordinación con CU19, SonarQube, Visual Paradigm
 y el registro del esfuerzo y coste reales.
+
 **Actualización del 11/12/2026 — CU19:** servidor y cliente implementados, verificados e integrados en develop mediante las PR #158 y #160, correspondientes a la iteración 6 de la fase de Construcción.
 
 Se han superado 562 nuevas invocaciones JUnit asociadas a CU19: 389 correspondientes a la etapa servidor, 168 ejecutadas en el módulo cliente y cinco de integración cliente-servidor.
