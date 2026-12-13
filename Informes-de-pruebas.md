@@ -805,10 +805,9 @@ Ambos módulos superan los mínimos establecidos del 75 %
 de cobertura de líneas y del 65 % de ramas, así como el
 objetivo adicional del 80 % de cobertura de líneas.
 
-La duplicación de código continúa sin medir, puesto que
-no existe una herramienta de análisis de duplicación
-configurada en los POM ni en el flujo de integración
-continua.
+La duplicación de código se ha medido posteriormente mediante PMD CPD 3.26.0 sobre una copia independiente del commit histórico `88be251`, obteniendo un 0,00 % de duplicación tanto en el cliente como en el servidor.
+
+Se cumple el objetivo de duplicación inferior al 3 % según la métrica local utilizada.
 
 El cliente de CU06 se ha integrado en develop mediante
 el PR #87, fusionado el 03/12/2026.
@@ -4356,7 +4355,8 @@ conforme al plan de calidad.
 | Cobertura global de ramas del cliente | ≥ 65 % | 88,96 % | Sí |
 | Cobertura global de líneas del servidor | > 80 % | 91,78 % | Sí |
 | Cobertura global de ramas del servidor | ≥ 65 % | 85,28 % | Sí |
-| Duplicación | < 3 % | No medida | Pendiente |
+| Duplicación mediante PMD CPD | < 3 % | 0,00 % en cliente y servidor | Sí |
+| Comprobación mediante SonarQube | Completada | Pendiente | Pendiente |
 | Verificación global | BUILD SUCCESS | BUILD SUCCESS | Sí |
 | Integración continua | Superada | Superada | Sí |
 
@@ -4490,7 +4490,6 @@ encuentra en el documento de pruebas del cliente.
 - La elaboración de los diagramas y la actualización
   de la Wiki se aplazaron hasta finalizar la
   implementación y la subida del código.
-- La duplicación de código continúa sin medir.
 
 ##### Limitaciones
 
