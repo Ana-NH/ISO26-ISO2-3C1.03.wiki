@@ -218,7 +218,7 @@ Los resultados de cada ejecución corresponden al estado del código existente e
 Las diferencias en el número de pruebas y en los porcentajes de cobertura entre ramas pueden deberse al desarrollo paralelo de los casos de uso.
 Los resultados globales definitivos se obtendrán tras integrar los cambios correspondientes en develop.
 
-### 5.1. Evidencias globales del 01/12/2026
+### 5.1. Evidencias globales del 01/12/2026 — CU00
 
 #### Surefire — Servidor
 <img width="1022" height="620" alt="image" src="https://github.com/user-attachments/assets/1f2e15fb-049d-4bee-9e78-af9750c06fac" />
