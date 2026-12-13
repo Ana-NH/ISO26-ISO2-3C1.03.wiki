@@ -8650,6 +8650,10 @@ y su Pull Request correspondiente.
 | 09/12/2026 | Servidor CU18 | A-05: renovación de actividad en mutaciones administrativas | Renovar la actividad de forma atómica en operaciones confirmadas y SIN_CAMBIO | #149 | #154 | Corregido y verificado |
 | 09/12/2026 | Cliente CU01 | A-06: tratamiento de respuestas correspondientes a activaciones anteriores | Preservar las denegaciones relevantes para la misma sesión y descartar respuestas obsoletas | #149 | #154 | Corregido y verificado |
 | 09/12/2026 | Pruebas CU18 | A-07: limitaciones de testabilidad de las sesiones protegidas | Permitir dependencias controladas de ámbito interno para comprobar expiración y concurrencia | #149 | #154 | Mejora incorporada y verificada |
+| 10/12/2026 | Servidor CU19 | D-01: identificadores opcionales fuera del formato admitido | Omitir selectivamente los identificadores inválidos en la frontera de auditoría, conservando el resultado de negocio y la validación estricta del modelo | #157 | #158 | Corregido en `a5fbcc7` y verificado |
+| 10/12/2026 | Servidor CU19 | D-02: necesidad de diferenciar la creación de un informe de su recuperación equivalente | Incorporar el resultado de la decisión sincronizada del repositorio y ajustar la certeza del efecto auditado | #157 | #158 | Implementado en `a5fbcc7` y verificado; pendiente de ratificación formal |
+| 10/12/2026 | Pruebas servidor CU19 | IM-02: identidad de prueba incorrecta para comprobar un acceso ajeno | Utilizar una identidad realmente ajena al solicitante y al realizador de la prueba | #157 | #158 | Preparación de la prueba corregida y regresión superada |
+| 11/12/2026 | Pruebas cliente CU19 | IN-03: una llamada directa al contrato podía ocultar un fallo de consulta desde la interfaz de CU18 | Eliminar la llamada directa y esperar la carga de los cuatro roles desde la interfaz real; verificar posteriormente el evento de auditoría | #159 | #160 | Oráculo corregido y regresión superada |
 
 ## 9. Seguimiento de la calidad
 
@@ -8857,3 +8861,24 @@ la fusión del servidor, el desarrollo del cliente CU18,
 la aplicación transversal de los permisos restantes,
 la coordinación con CU19, SonarQube, Visual Paradigm
 y el registro del esfuerzo y coste reales.
+**Actualización del 11/12/2026 — CU19:** servidor y cliente implementados, verificados e integrados en develop mediante las PR #158 y #160, correspondientes a la iteración 6 de la fase de Construcción.
+
+Se han superado 562 nuevas invocaciones JUnit asociadas a CU19: 389 correspondientes a la etapa servidor, 168 ejecutadas en el módulo cliente y cinco de integración cliente-servidor.
+
+La regresión final ha obtenido 4729 pruebas superadas, sin fallos, errores ni omisiones.
+
+La cobertura específica de las nuevas clases del servidor alcanza el 99,33 % de líneas y el 98,96 % de ramas. La cobertura específica del nuevo MVC del cliente alcanza el 93,82 % de líneas y el 87,50 % de ramas.
+
+La cobertura global del cliente es del 94,18 % de líneas y del 82,88 % de ramas. La cobertura global del servidor es del 97,38 % de líneas y del 90,79 % de ramas.
+
+La cobertura ponderada conjunta alcanza el 95,18 % de líneas y el 85,81 % de ramas.
+
+Se ha acreditado el 100 % de cobertura Each-Use y Pairwise de las matrices definidas, así como la ejecución satisfactoria de los cinco recorridos manuales.
+
+La duplicación global medida mediante PMD CPD alcanza el 0,690 %, inferior al objetivo del 3 %.
+
+El servidor y el cliente superaron la integración continua mediante los flujos Build con Maven #163 y #165, respectivamente.
+
+La funcionalidad se encuentra incluida en la release oficial [v0.6.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.6.0), publicada el 12/12/2026.
+
+Quedan pendientes la aplicación transversal de la auditoría en #106, la ratificación de D-0014, la comprobación mediante SonarQube, la acreditación de la revisión independiente formal, la actualización del modelo compartido de Visual Paradigm y el registro del esfuerzo y costes reales.
