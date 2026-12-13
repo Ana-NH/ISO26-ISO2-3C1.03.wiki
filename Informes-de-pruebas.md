@@ -209,6 +209,10 @@ de los módulos en cada ejecución relevante.
 | 09/12/2026 | Servidor | 1.8.0 | release/0.5.0 (9d20e69) | 2038 | 0 | 0 | 0 | 97,22 % | 90,84 % |
 | 09/12/2026 | Cliente | 1.16.0-SNAPSHOT | feature/CU18-servidor (3acc9b3) | 1528 | 0 | 0 | 0 | 94,32 % | 82,67 % |
 | 09/12/2026 | Servidor | 1.8.0-SNAPSHOT | feature/CU18-servidor (3acc9b3) | 2519 | 0 | 0 | 0 | 97,18 % | 90,04 % |
+| 10/12/2026 | Cliente | 1.17.0-SNAPSHOT | feature/CU19-servidor (23737a2) | 1633 | 0 | 0 | 0 | 94,11 % | 82,52 % |
+| 10/12/2026 | Servidor | 1.10.0-SNAPSHOT | feature/CU19-servidor (23737a2) | 2923 | 0 | 0 | 0 | 97,35 % | 90,73 % |
+| 11/12/2026 | Cliente | 1.18.0-SNAPSHOT | feature/CU19-cliente (37fed87) | 1801 | 0 | 0 | 0 | 94,18 % | 82,88 % |
+| 11/12/2026 | Servidor | 1.10.0-SNAPSHOT | feature/CU19-cliente (37fed87) | 2928 | 0 | 0 | 0 | 97,38 % | 90,79 % |
 
 Los resultados de cada ejecución corresponden al estado del código existente en la rama indicada en el momento de realizar las pruebas.
 Las diferencias en el número de pruebas y en los porcentajes de cobertura entre ramas pueden deberse al desarrollo paralelo de los casos de uso.
@@ -2790,6 +2794,216 @@ independiente y fusión en develop.
 - [Issue #149](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/149).
 - [Pull Request #154](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/154).
 
+### 5.25. Evidencias globales del 10/12/2026 y 11/12/2026 — CU19 Servidor y cliente
+
+**Rama del servidor:** `feature/CU19-servidor`.
+
+**Commit final del servidor:** `23737a2`.
+
+**Rama del cliente:** `feature/CU19-cliente`.
+
+**Commit de Testing del cliente:** `0e7d157`.
+
+**Commit de documentación del cliente:** `661313b`.
+
+**Commit final del cliente:** `37fed87`.
+
+**Fase:** Construcción.
+
+**Iteración:** 6.
+
+**Release objetivo:** v0.6.0.
+
+**Versión final del cliente:** 1.18.0-SNAPSHOT.
+
+**Versión final del servidor:** 1.10.0-SNAPSHOT.
+
+**Versión de contratos:** 0.10.0-SNAPSHOT.
+
+**Versión del padre:** 0.6.0-SNAPSHOT.
+
+**Comando:** `mvn -B "-Djava.awt.headless=true" clean verify`.
+
+**Resultado:** BUILD SUCCESS.
+
+**Java:** 21.0.4 (Eclipse Adoptium).
+
+**Maven:** 3.9.16.
+
+#### Surefire — Etapa del servidor (10/12/2026)
+
+| Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|---:|
+| Cliente | 1633 | 1633 | 0 | 0 | 0 |
+| Servidor | 2923 | 2923 | 0 | 0 | 0 |
+| Contratos | 0 | 0 | 0 | 0 | 0 |
+| **Total** | **4556** | **4556** | **0** | **0** | **0** |
+
+- Pruebas previas del cliente y servidor: 4167.
+- Nuevas ejecuciones asociadas al servidor CU19: 389.
+- Total de pruebas ejecutadas y superadas: 4556.
+
+**Evidencia de Surefire — Servidor:**
+
+<img width="910" height="178" alt="surefireGlobalCU19" src="https://github.com/user-attachments/assets/07e4a6da-58b4-4f71-adea-2acd674d58d0" />
+
+#### Surefire — Etapa del cliente (11/12/2026)
+
+| Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|---:|
+| Cliente | 1801 | 1801 | 0 | 0 | 0 |
+| Servidor | 2928 | 2928 | 0 | 0 | 0 |
+| Contratos | 0 | 0 | 0 | 0 | 0 |
+| **Total** | **4729** | **4729** | **0** | **0** | **0** |
+
+**Evidencia de Surefire — Cliente:**
+
+<img width="896" height="251" alt="ClienteSurefireCU19" src="https://github.com/user-attachments/assets/e9ecaffa-0fb8-4a84-8540-615563e155a6" />
+
+**Evidencia de Surefire — Servidor:**
+
+<img width="897" height="260" alt="ServidorSurefireCU19" src="https://github.com/user-attachments/assets/72cfcbf3-6205-4a99-af61-caebf2445281" />
+
+#### Resumen de ejecución
+
+- Casos automatizados diseñados para el servidor: 79.
+- Nuevas ejecuciones asociadas al servidor CU19: 389.
+- Casos automatizados diseñados para el cliente: 33.
+- Nuevas ejecuciones del módulo cliente: 168.
+- Nuevas ejecuciones de integración cliente-servidor: 5.
+- Total de nuevas ejecuciones de la etapa cliente: 173.
+- Total de casos automatizados diseñados para CU19: 112.
+- Total de ejecuciones automatizadas asociadas a CU19: 562.
+- Total de pruebas globales ejecutadas y superadas: 4729.
+- Fallos, errores y omitidas: 0.
+- Recorridos de demostración gráfica: 5/5 superados.
+- Módulo contratos: sin ejecución Surefire ni informe JaCoCo propio.
+
+Los recorridos manuales se contabilizan de forma independiente de las invocaciones JUnit.
+
+#### Cobertura global durante la etapa del servidor — 10/12/2026
+
+| Módulo | Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---|---:|---:|---:|---|
+| Cliente | Líneas | 6920/7353 | 94,11 % | 75 % | Sí |
+| Cliente | Ramas | 2426/2940 | 82,52 % | 65 % | Sí |
+| Servidor | Líneas | 3383/3475 | 97,35 % | 75 % | Sí |
+| Servidor | Ramas | 1625/1791 | 90,73 % | 65 % | Sí |
+
+**Evidencia de JaCoCo — Servidor:**
+
+<img width="797" height="182" alt="CU19 Servidor" src="https://github.com/user-attachments/assets/3d897809-bdb1-4a9b-b761-7d24cfb202a6" />
+
+#### Cobertura global del cliente — 11/12/2026
+
+<img width="826" height="152" alt="Cliente CU19" src="https://github.com/user-attachments/assets/e96bda35-5a63-4dcc-b151-434690df8417" />
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---|
+| Líneas | 7149/7591 | 94,18 % | 75 % | Sí |
+| Ramas | 2518/3038 | 82,88 % | 65 % | Sí |
+
+#### Cobertura global del servidor — 11/12/2026
+
+<!-- INSERTAR CAPTURA JACOCO GLOBAL SERVIDOR -->
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---|
+| Líneas | 3384/3475 | 97,38 % | 75 % | Sí |
+| Ramas | 1626/1791 | 90,79 % | 65 % | Sí |
+
+#### Cobertura global conjunta
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---|
+| Líneas | 10533/11066 | 95,18 % | > 80 % | Sí |
+| Ramas | 4144/4829 | 85,81 % | 65 % | Sí |
+
+La cobertura conjunta se calcula mediante la suma de los contadores de cliente y servidor, no mediante la media aritmética de los porcentajes.
+
+Los resultados se han contrastado con los informes XML de Surefire y JaCoCo.
+
+Ambos módulos superan los mínimos establecidos y el objetivo adicional de cobertura de líneas superior al 80 %.
+
+#### Análisis de duplicación de código
+
+Se ha realizado un análisis local mediante Maven PMD Plugin 3.26.0, con un umbral de 100 tokens.
+
+**Comando utilizado:**
+
+    mvn -B org.apache.maven.plugins:maven-pmd-plugin:3.26.0:cpd
+
+**Medición correspondiente a la etapa del servidor:**
+
+| Módulo | Líneas contabilizadas | Líneas duplicadas | Duplicación | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---:|---|
+| Contratos | 1392 | 0 | 0,00 % | < 3 % | Sí |
+| Cliente | 14446 | 136 | 0,941 % | < 3 % | Sí |
+| Servidor | 9154 | 0 | 0,00 % | < 3 % | Sí |
+| **Global ponderado** | **24992** | **136** | **0,544 %** | **< 3 %** | **Sí** |
+
+**Medición correspondiente a la etapa del cliente:**
+
+| Módulo | Líneas contabilizadas | Líneas duplicadas | Duplicación | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---:|---|
+| Contratos | 1392 | 0 | 0,00 % | < 3 % | Sí |
+| Cliente | 14946 | 176 | 1,178 % | < 3 % | Sí |
+| Servidor | 9154 | 0 | 0,00 % | < 3 % | Sí |
+| **Global ponderado** | **25492** | **176** | **0,690 %** | **< 3 %** | **Sí** |
+
+Los porcentajes se han calculado mediante la unión de los intervalos de líneas físicas duplicadas del código Java de producción, incluyendo líneas vacías y comentarios en el denominador. Se excluyen las pruebas y el código generado.
+
+Durante la etapa del servidor se conservaron los tres bloques de duplicación preexistentes.
+
+Durante la etapa del cliente se identificaron dos bloques preexistentes sin cambios, un bloque preexistente ampliado y un nuevo bloque de duplicación en las declaraciones de AplicacionCliente y ControladorAutenticacion.
+
+La duplicación permanece por debajo del objetivo del 3 %. La refactorización de estos bloques queda fuera del alcance de CU19.
+
+Se conserva la medición realizada antes del versionado, dado que el incremento de versión no modificó código Java.
+
+Esta medición local no constituye una comprobación mediante SonarQube.
+
+#### Resultado de Maven
+
+| Módulo | Versión final | Resultado |
+|---|---|---|
+| radiodiagnostico | 0.6.0-SNAPSHOT | SUCCESS |
+| contratos | 0.10.0-SNAPSHOT | SUCCESS |
+| cliente | 1.18.0-SNAPSHOT | SUCCESS |
+| servidor | 1.10.0-SNAPSHOT | SUCCESS |
+
+**Resultado final:** BUILD SUCCESS.
+
+La verificación posterior al versionado del cliente reprodujo las 4729 pruebas superadas y los mismos contadores de cobertura JaCoCo.
+
+#### Integración continua
+
+- [Build con Maven #163 — SUCCESS](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48627687055), correspondiente al servidor CU19 y al PR #158.
+- [Build con Maven #165 — SUCCESS](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48679209820), correspondiente al cliente CU19 y al PR #160.
+
+El servidor se integró en develop el 10/12/2026 y el cliente el 11/12/2026.
+
+Ambas Pull Requests fueron fusionadas por adrianarodriguez22, integrante distinta de la responsable del desarrollo.
+
+#### Observaciones
+
+Las pruebas de integración utilizan los componentes reales del cliente y del servidor mediante contratos Java compartidos, conforme a D-0012 y D-0013.
+
+Se han comprobado la autorización del administrador, el registro de operaciones críticas, la conservación de la identidad del actor, la generación de eventos de auditoría, la ausencia de información clínica sensible en los eventos, la consistencia de las instantáneas y el tratamiento de fallos de registro.
+
+El cliente permite consultar y actualizar el registro de auditoría mediante una interfaz Swing de solo lectura, con operaciones asíncronas y control de respuestas obsoletas.
+
+La integración se realiza dentro de una misma JVM, con repositorios en memoria y dependencias externas controladas.
+
+La auditoría se limita a las operaciones instrumentadas en la composición actual. La integración transversal de los restantes casos de uso se encuentra pendiente en #106.
+
+El diseño, la trazabilidad y los resultados detallados se encuentran registrados en:
+
+- [CU19-casos-prueba.md](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/23737a2/docs/pruebas/CU19-casos-prueba.md).
+- [CU19-casos-prueba-cliente.md](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/37fed87/docs/pruebas/CU19-casos-prueba-cliente.md).
+
+Los resultados de cobertura y duplicación corresponden a las respectivas ramas de trabajo en el momento de su verificación local.
+
 ## 6. Resumen de cobertura por caso de uso
 
 Los resultados se actualizarán conforme avance la
@@ -2818,7 +3032,7 @@ como responsables de cada caso de uso.
 | CU05 | 100 % (servicio) | 97,50 % (servicio) | 177/177 | Modelo 95,00 %; vista 98,01 %; controlador 95,43 % | Modelo 85,71 %; vista 86,11 %; controlador 89,06 % | 164/164 | Servidor (#142) y cliente (#144) integrados en develop y publicados en v0.5.0; 13 ejecuciones adicionales en servidor durante la etapa cliente; MAN01–MAN09 superados; CI satisfactoria |
 | CU04 | 100 % | 98,61 % | 208/208 | 95,29 % | 84,16 % | 190/190 | Servidor (#147) y cliente (#148) integrados en develop y publicados en v0.5.0; 398 pruebas específicas y 10 pruebas manuales superadas |
 | CU18 | 96,90 % (15 nuevas fuentes) | 85,34 % (15 nuevas fuentes) | 481/481 | — | — | — | Servidor implementado y verificado mediante PR #154; 43 pruebas adicionales de regresión del cliente CU01; 524 nuevas ejecuciones y 4047 pruebas globales superadas; CI satisfactoria; revisión independiente, fusión y desarrollo del cliente CU18 pendientes |
-| CU19 | — | — | — | — | — | — | Pendiente de verificar |
+| CU19 | 99,33 % (clases nuevas del servidor) | 98,96 % (clases nuevas del servidor) | 389/389 | 93,82 % (MVC nuevo) | 87,50 % (MVC nuevo) | 168/168 | Servidor y cliente integrados en develop mediante PR #158 y #160; integración cliente-servidor 5/5; 562 ejecuciones automatizadas específicas superadas; 4729 pruebas globales superadas; MAN-01 a MAN-05 superados; CI satisfactoria. Véase apartado 7.16. |
 | CU16 | — | — | — | — | — | — | Pendiente de verificar |
 | CU11 | — | — | — | — | — | — | Pendiente de verificar |
 | CU21 | — | — | — | — | — | — | Pendiente de verificar |
@@ -7903,6 +8117,482 @@ Quedan pendientes la revisión humana independiente,
 la fusión del servidor, el desarrollo del cliente
 Swing mediante MVC, la actualización de Visual
 Paradigm y la coordinación con CU19 y la Issue #106.
+
+### 7.16. CU19 — Auditar actividades y accesos a datos clínicos
+
+#### Implementación y verificación del servidor — 10/12/2026
+
+##### Datos generales
+
+| Campo | Resultado |
+|---|---|
+| Requisito funcional | RF19 |
+| Actor principal | Administrador |
+| Fase / iteración | Construcción / 6 |
+| Release objetivo | v0.6.0 |
+| Rama | `feature/CU19-servidor` |
+| Issue original | #26 |
+| Issue de implementación | [#157](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/157) |
+| Pull Request | [#158](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/158) |
+| Versión final del servidor | 1.10.0-SNAPSHOT |
+| Versión de contratos | 0.10.0-SNAPSHOT |
+| Responsable | Maria-2506 |
+| Decisiones arquitectónicas | D-0012 y D-0013 |
+
+##### Objetivo
+
+Verificar que el sistema registra las operaciones críticas y los accesos a datos clínicos dentro del alcance instrumentado, conservando la identidad del actor, el instante de observación, la operación realizada, el resultado y la certeza de sus efectos.
+
+Comprobar que únicamente los administradores autorizados pueden consultar el registro de auditoría y que los eventos no contienen credenciales, datos clínicos sensibles, imágenes ni textos libres procedentes de las operaciones auditadas.
+
+El registro de auditoría permite consultar una instantánea ordenada por secuencia. La propia consulta genera un evento de auditoría que podrá observarse en una consulta posterior.
+
+##### Diseño de pruebas
+
+El diseño de pruebas se encuentra documentado en:
+
+- `docs/pruebas/CU19-casos-prueba.md`.
+- `docs/diagramas/CU19-diseno-servidor.md`.
+- `docs/diagramas/CU19-diseno-servidor.puml`.
+
+Se han aplicado las siguientes técnicas:
+
+- Clases de equivalencia.
+- Análisis de valores límite.
+- Tablas de decisión.
+- Each-Use.
+- Pairwise.
+- Conjetura de errores.
+- Pruebas de concurrencia.
+- Pruebas de integración entre servicios.
+- Pruebas de regresión.
+
+Se han diseñado 79 casos automatizados, dando lugar a 389 invocaciones JUnit, incluidas 381 invocaciones dirigidas y ocho invocaciones Pairwise.
+
+Los escenarios contemplan:
+
+- Validación de los contratos y del modelo de auditoría.
+- Registro y recuperación de eventos.
+- Secuencias crecientes e instantáneas inmutables.
+- Identificación de usuarios y sistemas.
+- Autorización, permisos y vigencia de sesiones.
+- Registro de operaciones exitosas, rechazadas y fallidas.
+- Operaciones sin cambios y efectos inciertos.
+- Protección de información sensible.
+- Integración con CU00, CU01, CU18, CU07 y CU09.
+- Recuperación ante fallos de reloj o almacenamiento.
+- Concurrencia y ausencia de duplicación de eventos.
+- Auditoría de las propias consultas de CU19.
+
+##### Matriz Pairwise del servidor
+
+La matriz PW-01 comprueba fallos en el registro de auditoría después de confirmar una operación de negocio.
+
+| Caso | Operación confirmada | Fallo de auditoría |
+|---|---|---|
+| PW-01.1 | Abrir sesión CU00 | Reloj |
+| PW-01.2 | Abrir sesión CU00 | Anexado |
+| PW-01.3 | Cerrar sesión CU00 | Reloj |
+| PW-01.4 | Cerrar sesión CU00 | Anexado |
+| PW-01.5 | Cambiar rol CU18 | Reloj |
+| PW-01.6 | Cambiar rol CU18 | Anexado |
+| PW-01.7 | Crear informe CU09 | Reloj |
+| PW-01.8 | Crear informe CU09 | Anexado |
+
+| Indicador | Resultado |
+|---|---:|
+| Niveles Each-Use | 6/6 |
+| Pares factibles | 8/8 |
+| Filas ejecutadas | 8/8 |
+| Cobertura Each-Use | 100 % |
+| Cobertura Pairwise | 100 % |
+| Operaciones instrumentadas verificadas | 22/22 |
+
+Las pruebas verifican que un fallo posterior de auditoría no altera una operación de negocio ya confirmada ni provoca su ejecución repetida.
+
+La consulta específica de CU19 aplica una política más estricta: si no puede registrarse su propio evento, no entrega la instantánea al usuario.
+
+##### Trazabilidad de las pruebas
+
+La relación entre reglas de negocio, criterios de aceptación, operaciones auditadas, casos de prueba e invocaciones JUnit se encuentra en el catálogo del servidor.
+
+Los identificadores de prueba se conservan en los métodos y en los informes Surefire.
+
+Se han contrastado las 389 invocaciones con los informes XML y el CSV de trazabilidad.
+
+##### Resultados de Surefire
+
+| Indicador | Resultado |
+|---|---:|
+| Casos automatizados | 79 |
+| Invocaciones ejecutadas | 389 |
+| Invocaciones superadas | 389 |
+| Fallos | 0 |
+| Errores | 0 |
+| Omitidas | 0 |
+| Pruebas globales del cliente | 1633 |
+| Pruebas globales del servidor | 2923 |
+| Total global | 4556 |
+
+**Resultado:** BUILD SUCCESS.
+
+Las evidencias globales de Surefire se recogen en el apartado 5.25.
+
+##### Resultados de JaCoCo
+
+| Clase / alcance | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
+|---|---:|---:|---:|---:|
+| EstadoAuditoria | 1/1 | 100 % | — | — |
+| EventoAuditoria | 5/5 | 100 % | 2/2 | 100 % |
+| GestionAuditoriaAdaptador | 29/29 | 100 % | 12/12 | 100 % |
+| HechoAuditoria | 77/78 | 98,72 % | 77/78 | 98,72 % |
+| RepositorioEventosAuditoriaEnMemoria | 12/12 | 100 % | — | — |
+| ServicioAuditoria | 24/24 | 100 % | 4/4 | 100 % |
+| **Nuevas clases del servidor CU19** | **148/149** | **99,33 %** | **95/96** | **98,96 %** |
+| Clases existentes modificadas del servidor | 1103/1137 | 97,01 % | 469/521 | 90,02 % |
+
+Las interfaces RegistradorAuditoria y RepositorioEventosAuditoria no contienen código ejecutable propio que deba medirse.
+
+**Evidencia de JaCoCo — Servicio:**
+
+<img width="780" height="184" alt="Captura de pantalla 2026-12-11 011521" src="https://github.com/user-attachments/assets/f3f7a9e9-a69c-4b51-b0c6-400adfce59bb" />
+
+**Evidencia de JaCoCo — Adaptador:**
+
+<img width="850" height="168" alt="Captura de pantalla 2026-12-11 011516" src="https://github.com/user-attachments/assets/db791bf3-393f-4009-8c67-f142b242a847" />
+
+**Evidencia de JaCoCo — Modelo:**
+
+<img width="957" height="151" alt="image" src="https://github.com/user-attachments/assets/5994dbf7-a419-4c2c-ade3-009fa36d5c4a" />
+
+**Evidencia de JaCoCo — Persistencia:**
+
+<img width="746" height="123" alt="image" src="https://github.com/user-attachments/assets/e729bd04-6afa-4c53-9875-b863da24046e" />
+
+La cobertura específica de CU19 supera los objetivos de líneas y ramas establecidos.
+
+Las clases compartidas modificadas se presentan por separado debido a su utilización por otros casos de uso.
+
+##### Correcciones realizadas durante la revisión
+
+| Identificador | Hallazgo | Acción realizada |
+|---|---|---|
+| D-01 | Identificadores opcionales de dominio fuera del formato admitido | Omitir selectivamente dichos identificadores en la frontera de auditoría, conservando la validación estricta del modelo y el resultado original de negocio |
+| D-02 | Necesidad de distinguir la creación efectiva de un informe de la recuperación de uno equivalente | Obtener el resultado de la decisión sincronizada del repositorio y ajustar la certeza del efecto auditado |
+| IM-02 | La cuenta utilizada en una prueba de acceso ajeno pertenecía al solicitante | Corregir la preparación de datos de la prueba utilizando una identidad realmente ajena |
+
+Las correcciones D-01 y D-02 se implementaron en `a5fbcc7`.
+
+La corrección de IM-02 corresponde a la preparación del escenario de prueba, no a un defecto demostrado del servicio.
+
+D-02 se encuentra pendiente de ratificación formal por el equipo.
+
+##### Observaciones y limitaciones del servidor
+
+El servidor utiliza servicios y repositorios reales en memoria y dependencias externas controladas.
+
+La auditoría se integra con las operaciones instrumentadas de CU00, CU01, CU07, CU09, CU18 y CU19.
+
+No se registran contraseñas, tokens, datos clínicos completos, imágenes DICOM ni textos libres procedentes de los datos de negocio.
+
+La secuencia identifica el orden de anexado al registro, no necesariamente el orden de confirmación de las operaciones de negocio.
+
+La operación clínica y el registro de auditoría no constituyen una única transacción atómica.
+
+Los datos del registro se pierden al reiniciar el montaje en memoria.
+
+La persistencia duradera, el transporte entre procesos y la aplicación transversal de la auditoría a los restantes casos de uso quedan fuera del alcance actual. Su integración general se encuentra recogida en #106.
+
+##### Estado del servidor
+
+Servidor implementado, verificado e integrado en develop el 10/12/2026 mediante el PR #158.
+
+Integración continua superada mediante Build con Maven #163.
+
+---
+
+#### Implementación y verificación del cliente — 11/12/2026
+
+##### Datos generales
+
+| Campo | Resultado |
+|---|---|
+| Rama | `feature/CU19-cliente` |
+| Issue | [#159](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/159) |
+| Pull Request | [#160](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/160) |
+| Versión final del cliente | 1.18.0-SNAPSHOT |
+| Versión del servidor | 1.10.0-SNAPSHOT |
+| Arquitectura | Java 21, Swing y MVC |
+| Contrato compartido | GestionAuditoria |
+| Responsable | Maria-2506 |
+
+##### Objetivo
+
+Verificar que el administrador puede acceder al registro de auditoría desde el área común de administración, consultar los eventos y actualizar explícitamente la información.
+
+La interfaz debe presentar los doce campos de cada evento de manera legible, respetar el orden de secuencia y permanecer en modo de solo lectura.
+
+Se debe comprobar que las consultas no bloquean el hilo de eventos de Swing y que las respuestas correspondientes a activaciones anteriores se descartan correctamente.
+
+##### Diseño de pruebas
+
+El diseño se encuentra documentado en:
+
+- `docs/pruebas/CU19-casos-prueba-cliente.md`.
+- `docs/diagramas/CU19-diseno-cliente.md`.
+- `docs/diagramas/CU19-diseno-cliente.puml`.
+
+Se han diseñado 33 casos automatizados, con 173 invocaciones JUnit, y cinco recorridos manuales.
+
+| Grupo de pruebas | Casos automatizados | Invocaciones |
+|---|---:|---:|
+| Composición | 3 | 14 |
+| Controlador y concurrencia | 7 | 51 |
+| Autenticación | 3 | 7 |
+| Modelo | 6 | 9 |
+| Navegación | 3 | 9 |
+| Vista | 6 | 78 |
+| Integración cliente-servidor | 5 | 5 |
+| **Total** | **33** | **173** |
+
+Las técnicas utilizadas incluyen clases de equivalencia, valores límite, Each-Use, Pairwise, pruebas de concurrencia, integración, regresión y comprobación gráfica.
+
+##### Matrices Each-Use y Pairwise del cliente
+
+| Matriz | Ámbito | Filas superadas | Niveles cubiertos | Pares factibles cubiertos |
+|---|---|---:|---:|---:|
+| NAV | Composición y navegación | 10/10 | 9/9 | 19/19 |
+| PRE | Presentación de los datos | 6/6 | 9/9 | 30/30 |
+| ASI | Ejecución asíncrona | 35/35 | 14/14 | 59/59 |
+| **Total** | | **51/51** | **32/32** | **108/108** |
+
+- Cobertura Each-Use ejecutada: 100 %.
+- Cobertura Pairwise ejecutada: 100 %.
+
+Las matrices, sus factores, restricciones y variantes se encuentran definidos en el catálogo de pruebas del cliente.
+
+Las 51 invocaciones correspondientes a las matrices están incluidas en las 173 invocaciones totales.
+
+##### Trazabilidad de las pruebas
+
+| Requisito | Invocaciones superadas | Criterio de aceptación | Invocaciones superadas |
+|---|---:|---|---:|
+| CL-01 | 30 | CA-C01 | 28 |
+| CL-02 | 55 | CA-C02 | 55 |
+| CL-03 | 117 | CA-C03 | 117 |
+| CL-04 | 59 | CA-C04 | 58 |
+| CL-05 | 53 | CA-C05 | 53 |
+| | | CA-C06 | 16 |
+
+Una misma invocación puede acreditar varios requisitos y criterios de aceptación. Por tanto, las filas no se suman para calcular el número total de pruebas.
+
+##### Resultados de Surefire
+
+| Clase de pruebas | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|---:|
+| AplicacionClienteCu19Test | 14 | 14 | 0 | 0 | 0 |
+| ControladorAuditoriaTest | 51 | 51 | 0 | 0 | 0 |
+| ControladorAutenticacionCu19Test | 7 | 7 | 0 | 0 | 0 |
+| ModeloTablaAuditoriaTest | 9 | 9 | 0 | 0 | 0 |
+| NavegadorAuditoriaTest | 9 | 9 | 0 | 0 | 0 |
+| VistaAuditoriaTest | 78 | 78 | 0 | 0 | 0 |
+| **Total módulo cliente CU19** | **168** | **168** | **0** | **0** | **0** |
+| Cu19AuditoriaSwingIntegracionTest | 5 | 5 | 0 | 0 | 0 |
+| **Total etapa cliente** | **173** | **173** | **0** | **0** | **0** |
+
+Junto con las 389 invocaciones correspondientes a la etapa servidor, se obtienen 562 invocaciones automatizadas asociadas a CU19.
+
+La regresión final del sistema registra 4729 pruebas superadas, sin fallos, errores ni omisiones.
+
+Las evidencias globales de Surefire se recogen en el apartado 5.25.
+
+##### Resultados de JaCoCo
+
+| Clase / alcance | Líneas cubiertas | Cobertura de líneas | Ramas cubiertas | Cobertura de ramas |
+|---|---:|---:|---:|---:|
+| ModeloTablaAuditoria | 29/29 | 100 % | 13/13 | 100 % |
+| VistaAuditoria | 73/73 | 100 % | 13/13 | 100 % |
+| ControladorAuditoria | 65/76 | 85,53 % | 37/46 | 80,43 % |
+| **MVC nuevo CU19** | **167/178** | **93,82 %** | **63/72** | **87,50 %** |
+| AplicacionCliente | 245/303 | 80,86 % | 43/56 | 76,79 % |
+| ControladorAutenticacion | 228/263 | 86,69 % | 150/176 | 85,23 % |
+| NavegadorAplicacion | 543/567 | 95,77 % | 195/250 | 78,00 % |
+| Clases compartidas | 1016/1133 | 89,67 % | 388/482 | 80,50 % |
+| Código ejecutable cambiado en clases compartidas | 62/62 | 100 % | 25/26 | 96,15 % |
+
+La cobertura específica del cliente CU19 se calcula sobre las tres clases nuevas del modelo, vista y controlador.
+
+Las clases compartidas se presentan por separado.
+
+**Evidencia de JaCoCo — Modelo:**
+
+<img width="668" height="260" alt="Captura de pantalla 2026-12-11 011319" src="https://github.com/user-attachments/assets/0c85f221-1466-48fe-90bf-bb0fc01f0d69" />
+
+**Evidencia de JaCoCo — Vista:**
+
+<img width="789" height="231" alt="Captura de pantalla 2026-12-11 011304" src="https://github.com/user-attachments/assets/9b32bb08-49c8-4e6c-9da4-22603c9daf6a" />
+
+**Evidencia de JaCoCo — Controlador:**
+
+<img width="880" height="251" alt="Captura de pantalla 2026-12-11 011238" src="https://github.com/user-attachments/assets/1ceab3e9-e28d-408b-ae0f-27ee0ec2e518" />
+
+##### Pruebas de integración cliente-servidor
+
+Las pruebas de integración utilizan el montaje auditado real del servidor y los componentes Swing del cliente en una misma JVM.
+
+| Caso | Escenario verificado | Resultado |
+|---|---|---|
+| IN-01 | Consulta de los doce campos y actualización de instantáneas | Superado |
+| IN-02 | Revocación real de sesión y denegación de acceso | Superado |
+| IN-03 | Coexistencia de CU18 y CU19 con una misma sesión | Superado |
+| IN-04 | Flujo común de cierre y descarte de una respuesta retenida | Superado |
+| IN-05 | Fallo de anexado del evento y recuperación mediante Actualizar | Superado |
+
+Durante la revisión de IN-03 se eliminó una invocación directa al contrato que podía ocultar un funcionamiento incorrecto de la interfaz.
+
+La prueba corregida abre CU18, espera la carga real de sus cuatro roles y comprueba posteriormente la existencia de un único evento exitoso CU18_CONSULTAR_ROLES en CU19.
+
+Se mantuvo intacto el código de producción.
+
+##### Verificación gráfica
+
+Se ha ejecutado la demostración mediante el lanzador DemoAuditoriaCu19, utilizando datos sintéticos, el cliente Swing y los servicios reales del servidor.
+
+La responsable ha confirmado los cinco recorridos manuales el 11/12/2026.
+
+| Caso | Comprobación | Resultado |
+|---|---|---|
+| MAN-01 | Inicio de sesión, acceso desde el área administrativa y consulta inicial | Superado |
+| MAN-02 | Actualización del registro y aparición del evento correspondiente a la consulta anterior | Superado |
+| MAN-03 | Presentación de los doce campos, desplazamiento horizontal, UTC y ayudas contextuales | Superado |
+| MAN-04 | Vuelta al menú, reentrada en auditoría y cierre de sesión | Superado |
+| MAN-05 | Cierre de la ventana durante una respuesta retenida y liberación posterior sin reapertura | Superado |
+
+**Resultado:** 5/5 recorridos manuales superados según confirmación de la responsable.
+
+**Evidencia MAN-01 — Área inicial del administrador:**
+
+<img width="956" height="505" alt="MAN01" src="https://github.com/user-attachments/assets/c3543542-2029-4eb1-9126-4d48ce912f4a" />
+
+**Evidencia MAN-01 — Consulta inicial del registro:**
+
+<img width="959" height="505" alt="MAN01 2" src="https://github.com/user-attachments/assets/9e8edf72-fcce-48da-a9f0-3384e85ff088" />
+
+En la consulta inicial aparecen cuatro eventos correspondientes a la preparación del entorno de demostración y al inicio de sesión del administrador.
+
+**Evidencia MAN-02 — Actualización del registro:**
+
+<img width="959" height="503" alt="MAN02" src="https://github.com/user-attachments/assets/3cf73cf2-e760-4dbf-92ec-9f8b273671f2" />
+
+Al actualizar aparece el quinto evento, correspondiente a la consulta anterior de CU19.
+
+El evento generado por la propia actualización queda disponible en una consulta posterior.
+
+**Evidencias MAN-03 — Presentación de los datos y ayudas contextuales:**
+
+<img width="959" height="506" alt="MAN03" src="https://github.com/user-attachments/assets/db59e3dc-376b-40ad-a1a5-571dd750d573" />
+
+<img width="958" height="197" alt="MAN03 2" src="https://github.com/user-attachments/assets/1b899fb4-1c7d-467f-8b8c-93d966e20364" />
+
+Los doce campos se pueden consultar mediante desplazamiento horizontal. Los instantes se representan en UTC y conservan la precisión disponible. Los campos ausentes se muestran mediante un guion y las ayudas contextuales permiten consultar los valores completos.
+
+Los identificadores utilizados en la demostración tienen 36 caracteres. La presentación de identificadores de 128 caracteres se verifica mediante la prueba automatizada VI-04.
+
+**Evidencias MAN-04 — Navegación y cierre de sesión:**
+
+<img width="959" height="506" alt="MAN04" src="https://github.com/user-attachments/assets/025e2ab5-a0ae-48d0-bb0e-4c8e588c68df" />
+
+**Evidencias MAN-05 — Cierre durante una consulta:**
+
+<img width="959" height="501" alt="MAN05" src="https://github.com/user-attachments/assets/2d06e842-0ff2-474b-9a2c-71706c5c7132" />
+
+<img width="363" height="34" alt="MAN05terminal" src="https://github.com/user-attachments/assets/8b95481c-fb61-47e5-b70d-29144935c325" />
+
+El lanzador permite retener temporalmente la entrega de una respuesta para comprobar que la ventana puede cerrarse sin esperar a que finalice la consulta.
+
+Tras liberar la respuesta, la interfaz no vuelve a abrirse.
+
+##### Cumplimiento de los criterios de calidad
+
+| Indicador | Objetivo | Resultado | Cumplimiento |
+|---|---:|---:|---|
+| Pruebas automatizadas CU19 | 100 % | 562/562 | Sí |
+| Pruebas globales | 100 % | 4729/4729 | Sí |
+| Fallos | 0 | 0 | Sí |
+| Errores | 0 | 0 | Sí |
+| Omitidas | 0 | 0 | Sí |
+| Cobertura específica de líneas del servidor | > 80 % | 99,33 % | Sí |
+| Cobertura específica de ramas del servidor | ≥ 65 % | 98,96 % | Sí |
+| Cobertura específica de líneas del cliente | > 80 % | 93,82 % | Sí |
+| Cobertura específica de ramas del cliente | ≥ 65 % | 87,50 % | Sí |
+| Cobertura global de líneas del cliente | > 80 % | 94,18 % | Sí |
+| Cobertura global de ramas del cliente | ≥ 65 % | 82,88 % | Sí |
+| Cobertura global de líneas del servidor | > 80 % | 97,38 % | Sí |
+| Cobertura global de ramas del servidor | ≥ 65 % | 90,79 % | Sí |
+| Each-Use y Pairwise aplicables | 100 % | 100 % | Sí |
+| Pruebas de integración cliente-servidor | 100 % | 5/5 | Sí |
+| Pruebas manuales | 100 % | 5/5 | Sí |
+| Duplicación mediante PMD CPD | < 3 % | 0,690 % global | Sí |
+| Integración continua | SUCCESS | SUCCESS | Sí |
+| Verificación mediante SonarQube | Completada | Pendiente | Pendiente |
+
+##### Trazabilidad de commits
+
+Servidor:
+
+| Commit | Contenido |
+|---|---|
+| 36ecd42 | Requisitos, análisis y diseño |
+| a9e6faf | Núcleo de auditoría |
+| e5a7c57 | Integración con seguridad |
+| 32c7dbf | Integración con operaciones clínicas |
+| b975990 | Revisión del diseño y catálogo de pruebas |
+| a5fbcc7 | Correcciones D-01 y D-02 |
+| 25810a9 | Primer bloque de pruebas |
+| 1a466d1 | Pruebas restantes e integración |
+| d69ca5c | Documentación de resultados |
+| 23737a2 | Versionado del servidor y contratos |
+
+Cliente:
+
+| Commit | Contenido |
+|---|---|
+| e2eb306 | Requisitos, análisis y diseño |
+| 0bc6a85 | Implementación MVC e integración con CU00 |
+| d8ff8ff | Diseño de pruebas y matrices combinatorias |
+| 0e7d157 | Implementación de pruebas e integración real |
+| 661313b | Documentación de resultados |
+| 37fed87 | Versionado del cliente |
+
+##### Limitaciones
+
+La integración se realiza dentro de una misma JVM y no acredita una comunicación de red entre procesos independientes.
+
+La sustitución artificial del contrato durante una misma activación se contempla mediante una prueba defensiva. El resultado obsoleto se descarta y la recuperación se realiza mediante salida y reentrada.
+
+La cancelación local de un SwingWorker no garantiza la interrupción de una operación ya iniciada en el servidor.
+
+La auditoría se limita a las operaciones instrumentadas. Queda pendiente su integración transversal en #106.
+
+D-0014 permanece pendiente de ratificación.
+
+La medición de duplicación mediante PMD CPD no sustituye la comprobación oficial mediante SonarQube.
+
+##### Estado final
+
+El servidor y el cliente se encuentran implementados, verificados e integrados en develop mediante las PR #158 y #160.
+
+Ambas Pull Requests fueron fusionadas por adrianarodriguez22, integrante distinta de la responsable del desarrollo.
+
+La integración continua de ambas ramas ha finalizado satisfactoriamente.
+
+No consta una aprobación formal registrada mediante el mecanismo de revisión de Pull Requests de GitHub.
+
+La funcionalidad se encuentra incluida en la release v0.6.0, publicada el 12/12/2026.
+
+Se ha utilizado ChatGPT y Codex como herramientas de asistencia durante el desarrollo, pruebas y documentación, bajo supervisión humana.
+
+Quedan pendientes la consolidación del esfuerzo y coste reales, la actualización del modelo compartido de Visual Paradigm y los controles generales de calidad e integración indicados anteriormente.
 
 ## 8. Defectos detectados y acciones correctivas
 
