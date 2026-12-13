@@ -2121,18 +2121,19 @@ Los resultados de este apartado se conservan como evidencia histórica de la eta
 
 #### Surefire — Cliente y servidor
 
-| Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
+| **Módulo** | **Ejecutadas** | **Superadas** | **Fallos** | **Errores** | **Omitidas** |
 |---|---:|---:|---:|---:|---:|
 | Cliente | 900 | 900 | 0 | 0 | 0 |
-| Servidor | 142
-4 | 1424 | 0 | 0 | 0 |
+| Servidor | 1424 | 1424 | 0 | 0 | 0 |
 | **Total** | **2324** | **2324** | **0** | **0** | **0** |
 
 **Evidencia de Surefire — Cliente:**
-<img width="1326" height="456" alt="CU09-cliente-final-surefire" src="https://github.com/user-attachments/assets/7fbc99ea-308b-4a20-8935-c442c10e545f" />
+
+![Surefire global cliente CU09](evidencias/CU09/CU09-cliente-final-surefire.webp)
 
 **Evidencia de Surefire — Servidor:**
-<img width="1777" height="942" alt="CU09-servidor-surefire" src="https://github.com/user-attachments/assets/8e50c40d-f4c9-43c3-817a-62e1644fc7bc" />
+
+![Surefire global servidor CU09](evidencias/CU09/CU09-servidor-final-surefire.webp)
 
 #### Resumen de ejecución
 
@@ -2147,15 +2148,25 @@ Los resultados de este apartado se conservan como evidencia histórica de la eta
 
 #### Cobertura global del cliente
 
+| **Indicador** | **Elementos cubiertos** | **Cobertura** | **Objetivo** | **Cumplimiento** |
+|---|---:|---:|---:|---|
+| Líneas | 4462/4748 | 93,98 % | 75 % | Sí |
+| Ramas | 1537/1890 | 81,32 % | 65 % | Sí |
+
 **Evidencia JaCoCo — Cliente:**
 
-<img width="1125" height="295" alt="CU09-cliente-final-jacoco" src="https://github.com/user-attachments/assets/2cf54393-ba8a-4f9e-9f39-287097bcae95" />
+![JaCoCo global cliente CU09](evidencias/CU09/CU09-cliente-final-jacoco.png)
 
 #### Cobertura global del servidor
 
+| **Indicador** | **Elementos cubiertos** | **Cobertura** | **Objetivo** | **Cumplimiento** |
+|---|---:|---:|---:|---|
+| Líneas | 1919/2012 | 95,38 % | 75 % | Sí |
+| Ramas | 899/1028 | 87,45 % | 65 % | Sí |
+
 **Evidencia JaCoCo — Servidor:**
 
-<img width="1122" height="262" alt="CU09-servidor-final-jacoco" src="https://github.com/user-attachments/assets/4330ac67-c40a-4d8a-b214-62ad8ee83451" />
+![JaCoCo global servidor CU09](evidencias/CU09/CU09-servidor-final-jacoco.png)
 
 #### Cobertura global conjunta
 
@@ -2230,15 +2241,55 @@ Rama feature/CU08-servidor · [#120](https://github.com/Ana-NH/ISO26-ISO2-3C1.03
 
 #### Surefire de la ejecución de integración continua
 
-| Modulo | Ejecutadas | Fallos | Errores | Omitidas |
-|---|---|---|---|---|
-| Cliente | 900 | 0 | 0 | 0 |
-| Servidor | 1510 | 0 | 0 | 0 |
+| **Módulo** | **Ejecutadas** | **Superadas** | **Fallos** | **Errores** | **Omitidas** |
+|---|---:|---:|---:|---:|---:|
+| Cliente | 900 | 900 | 0 | 0 | 0 |
+| Servidor | 1510 | 1510 | 0 | 0 | 0 |
+| **Total** | **2410** | **2410** | **0** | **0** | **0** |
 
-Total contabilizado en el job, **2410**. BUILD SUCCESS.
+**Resultado:** BUILD SUCCESS.
+
+**Evidencia de Surefire — Cliente:**
+
+![Surefire global cliente durante la etapa servidor CU08](evidencias/CU08/CU08-etapa-servidor-Surefire-cliente.webp)
+
+**Evidencia de Surefire — Servidor:**
+
+![Surefire global servidor durante la etapa servidor CU08](evidencias/CU08/CU08-etapa-servidor-Surefire-servidor.webp)
+
+#### Cobertura global del cliente — Reproducción local
+
+| **Indicador** | **Elementos cubiertos** | **Cobertura** | **Objetivo** | **Cumplimiento** |
+|---|---:|---:|---:|---|
+| Líneas | 4462/4748 | 93,98 % | 75 % | Sí |
+| Ramas | 1537/1890 | 81,32 % | 65 % | Sí |
+
+**Evidencia de JaCoCo — Cliente:**
+
+![JaCoCo global cliente durante la etapa servidor CU08](evidencias/CU08/CU08-etapa-servidor-JaCoCo-cliente.png)
+
+#### Cobertura global del servidor — Reproducción local
+
+| **Indicador** | **Elementos cubiertos** | **Cobertura** | **Objetivo** | **Cumplimiento** |
+|---|---:|---:|---:|---|
+| Líneas | 1994/2087 | 95,54 % | 75 % | Sí |
+| Ramas | 911/1040 | 87,60 % | 65 % | Sí |
+
+**Evidencia de JaCoCo — Servidor:**
+
+![JaCoCo global servidor durante la etapa servidor CU08](evidencias/CU08/CU08-etapa-servidor-JaCoCo-servidor.png)
+
 #### Alcance de las mediciones
 
-La tabla histórica registra 1510 pruebas del servidor. El job recupera también las 900 de cliente de la misma ejecución. La PR acredita 30 de servicio, 45 de adaptador y 11 de integración, con 100 % de líneas y ramas de servicio y adaptador. La PR declara 96,33 % y 89,46 % globales del servidor. La tabla de la Wiki indica 95,54 % y 87,60 %. Conservar la discrepancia hasta identificar XML y alcance. No reutilizar el cierre de 2611.
+La ejecución histórica de integración continua registra 900 pruebas de cliente y 1510 pruebas de servidor, con un total de 2410 pruebas superadas.
+
+La PR #120 acredita 30 pruebas de servicio, 45 de adaptador y 11 de integración, con una cobertura del 100 % de líneas y ramas de servicio y adaptador.
+
+Las capturas añadidas corresponden a la reproducción local del commit histórico `1e2601e`.
+
+La reproducción local de JaCoCo confirma los porcentajes históricos registrados en la Wiki para el servidor: 95,54 % de líneas y 87,60 % de ramas.
+
+La PR #120 declara una cobertura global del servidor del 96,33 % de líneas y 89,46 % de ramas. Se conserva esta discrepancia documental, al no disponer de los informes originales necesarios para explicar su origen.
 
 #### Fuentes de contraste
 
