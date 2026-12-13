@@ -2251,11 +2251,11 @@ Rama feature/CU08-servidor · [#120](https://github.com/Ana-NH/ISO26-ISO2-3C1.03
 
 **Evidencia de Surefire — Cliente:**
 
-![Surefire global cliente durante la etapa servidor CU08](evidencias/CU08/CU08-etapa-servidor-Surefire-cliente.webp)
+<img width="1680" height="482" alt="image" src="https://github.com/user-attachments/assets/1a7e6ad5-61a2-4986-8ef8-0705ecb5eb0e" />
 
 **Evidencia de Surefire — Servidor:**
 
-![Surefire global servidor durante la etapa servidor CU08](evidencias/CU08/CU08-etapa-servidor-Surefire-servidor.webp)
+<img width="1625" height="447" alt="image" src="https://github.com/user-attachments/assets/5d32096f-9009-4233-a59e-cc61d8c9db53" />
 
 #### Cobertura global del cliente — Reproducción local
 
@@ -2266,7 +2266,7 @@ Rama feature/CU08-servidor · [#120](https://github.com/Ana-NH/ISO26-ISO2-3C1.03
 
 **Evidencia de JaCoCo — Cliente:**
 
-![JaCoCo global cliente durante la etapa servidor CU08](evidencias/CU08/CU08-etapa-servidor-JaCoCo-cliente.png)
+<img width="1496" height="277" alt="image" src="https://github.com/user-attachments/assets/a1b02e2b-adae-46d8-b1aa-ecf4075ebd14" />
 
 #### Cobertura global del servidor — Reproducción local
 
@@ -2277,7 +2277,7 @@ Rama feature/CU08-servidor · [#120](https://github.com/Ana-NH/ISO26-ISO2-3C1.03
 
 **Evidencia de JaCoCo — Servidor:**
 
-![JaCoCo global servidor durante la etapa servidor CU08](evidencias/CU08/CU08-etapa-servidor-JaCoCo-servidor.png)
+<img width="1427" height="316" alt="image" src="https://github.com/user-attachments/assets/27e62220-85a6-4a7c-8afe-b98df1822891" />
 
 #### Alcance de las mediciones
 
