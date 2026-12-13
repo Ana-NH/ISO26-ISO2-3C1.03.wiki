@@ -742,6 +742,20 @@ La implementación se encuentra registrada en la Issue #85 y en el PR #89, pendi
 | Servidor | 718 | 718 | 0 | 0 | 0 |
 | **Total** | **975** | **975** | **0** | **0** | **0** |
 
+**Evidencia de Surefire — Cliente:**
+
+<img width="896" height="248" alt="surefireCU06cliente" src="https://github.com/user-attachments/assets/4ec6f077-60dd-4aa2-9da9-87274485ffdd" />
+
+**Evidencia de Surefire — Servidor:**
+
+<img width="906" height="248" alt="surefireCU06servidor" src="https://github.com/user-attachments/assets/bced6672-a767-4501-9fd2-cbdaedfebb5e" />
+
+Las capturas de Surefire se han obtenido el 13/12/2026 mediante la reproducción de la ejecución histórica del commit `88be251`, correspondiente al desarrollo de CU06.
+
+La verificación se ha realizado en una copia independiente del repositorio, sin modificar el código fuente, los POM ni las ramas del proyecto compartido.
+
+Los resultados coinciden con la ejecución original del 03/12/2026: 975 pruebas superadas, distribuidas en 257 del cliente y 718 del servidor, sin fallos, errores ni omisiones.
+
 #### Resumen de ejecución
 
 - Pruebas unitarias del servicio CU06: 40.
@@ -1836,11 +1850,17 @@ La documentación detallada y las evidencias se encuentran en:
 
 **Evidencia de Surefire — Cliente:**
 
-<!-- INSERTAR CAPTURA SUREFIRE CLIENTE -->
+<img width="894" height="251" alt="surefireCU07cliente" src="https://github.com/user-attachments/assets/52da29f7-ac81-4847-b3d2-3fb901833a2d" />
 
 **Evidencia de Surefire — Servidor:**
 
-<!-- INSERTAR CAPTURA SUREFIRE SERVIDOR -->
+<img width="901" height="261" alt="surefireCU07servidor" src="https://github.com/user-attachments/assets/5b9ec1f3-bff8-4c39-becd-8545acd8a426" />
+
+Las capturas de Surefire se han obtenido el 13/12/2026 mediante la reproducción de la ejecución histórica del commit `db4ddef`, correspondiente al desarrollo de CU07.
+
+La verificación se ha realizado en una copia independiente del repositorio, sin modificar el código fuente, los POM ni las ramas del proyecto compartido.
+
+Los resultados coinciden con la ejecución original del 05/12/2026: 1866 pruebas superadas, distribuidas en 705 del cliente y 1161 del servidor, sin fallos, errores ni omisiones.
 
 #### Resumen de ejecución
 
@@ -4225,8 +4245,6 @@ en estos totales.
 **Evidencia de Surefire:**
 
 [Ejecución de GitHub Actions — PR #87](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/47210242433).
-
-<!-- INSERTAR CAPTURA SUREFIRE SI ESTÁ DISPONIBLE -->
 
 ##### Resultados de JaCoCo
 
