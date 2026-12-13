@@ -1073,7 +1073,7 @@ Quedan pendientes la actualización del modelo compartido de Visual Paradigm, la
 | Commit de fusión del cliente | `996627c` |
 | Responsable del desarrollo | Maria-2506 |
 | Responsable de ambas fusiones | LuciaVilloldo |
-| Estado | Servidor y cliente implementados, verificados e integrados en develop; cierre documental pendiente |
+| Estado | Servidor y cliente implementados, verificados, integrados en develop y publicados en v0.3.0; cierre documental pendiente |
 
 ##### Seguimiento de actividades
 
@@ -1190,7 +1190,9 @@ Los resultados detallados y las evidencias se recogen en [[Informes de pruebas]]
 
 Respecto a la replanificación del 30/11/2026, se registra una desviación temporal de un día, puesto que la finalización prevista de la iteración 3 era el 04/12/2026 y la integración definitiva de CU07 se produjo el 05/12/2026.
 
-Quedan pendientes la consolidación del esfuerzo y coste reales, la actualización del modelo compartido de Visual Paradigm, la finalización de las evidencias documentales, el cierre de las issues y la publicación de la release v0.3.0.
+El servidor y el cliente de CU07 se encuentran incluidos en la release oficial [v0.3.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.3.0), publicada el 07/12/2026.
+
+Quedan pendientes la consolidación del esfuerzo y coste reales, la actualización del modelo compartido de Visual Paradigm, la acreditación de la revisión independiente formal y la comprobación mediante SonarQube.
 
 ### 4.4. Iteración 4 — Construcción
 
