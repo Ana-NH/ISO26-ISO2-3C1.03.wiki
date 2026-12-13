@@ -3163,10 +3163,6 @@ El historial local sitúa HEAD en **bf7ffb42eed753b9ea4b4b75022aef0321ff0d1b** d
 
 Total local **4165/4165**. La CI confirmó el mismo total. Ambas ejecuciones se registran por separado y no se suman.
 
-**Reconstrucción documental del 13/12/2026** a partir de Surefire XML · JaCoCo XML y HTML. No es una captura original.
-
-![Reconstrucción CU18 Cliente](evidencias/CU18/Reconstruccion-Cliente.svg)
-
 **Surefire — cliente (1633/1633)**. Captura del resumen calculado el 13/12/2026 a partir de los XML originales archivados; no es una captura del informe HTML de Surefire.
 
 ![CU18 etapa cliente — Surefire cliente](evidencias/CU18/CU18-etapa-cliente-Surefire-cliente-resumen-XML.png)
