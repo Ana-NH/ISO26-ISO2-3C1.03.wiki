@@ -315,15 +315,8 @@ pendiente de integración en develop.
 **Maven:** 3.9.16.
 
 #### Surefire — Servidor
-
-502 pruebas ejecutadas y superadas, 0 fallos, 0 errores y 0 omitidas.
-
-```text
-tests = 502
-failures = 0
-errors = 0
-skipped = 0
-```
+**Evidencia de Surefire — Servidor:**
+<img width="1535" height="890" alt="image" src="https://github.com/user-attachments/assets/01c45e2d-4ff6-4a7b-9d15-7058cc9db10a" />
 
 #### JaCoCo — Servidor
 
@@ -1053,11 +1046,11 @@ El registro distingue 4 pruebas de vista, 10 de controlador y 2 de navegación. 
 
 #### Surefire — Cliente y servidor
 
-| **Módulo** | **Ejecutadas** | **Superadas** | **Fallos** | **Errores** | **Omitidas** |
-|---|---:|---:|---:|---:|---:|
-| Cliente | 417 | 417 | 0 | 0 | 0 |
-| Servidor | 772 | 772 | 0 | 0 | 0 |
-| **Total** | **1189** | **1189** | **0** | **0** | **0** |
+**Evidencia de Surefire — Cliente:**
+<img width="1535" height="476" alt="image" src="https://github.com/user-attachments/assets/ea9bfbb5-6e2e-4aca-b2d5-5b4092299f75" />
+
+**Evidencia de Surefire — Servidor**
+<img width="1607" height="512" alt="image" src="https://github.com/user-attachments/assets/95e730f8-c29e-448f-9685-a4f373e32478" />
 
 #### Resumen de ejecución
 
@@ -2237,13 +2230,12 @@ Rama feature/CU08-servidor · [#120](https://github.com/Ana-NH/ISO26-ISO2-3C1.03
 
 #### Surefire de la ejecución de integración continua
 
-| Módulo | Ejecutadas | Fallos | Errores | Omitidas |
+| Modulo | Ejecutadas | Fallos | Errores | Omitidas |
 |---|---|---|---|---|
 | Cliente | 900 | 0 | 0 | 0 |
 | Servidor | 1510 | 0 | 0 | 0 |
 
 Total contabilizado en el job, **2410**. BUILD SUCCESS.
-
 #### Alcance de las mediciones
 
 La tabla histórica registra 1510 pruebas del servidor. El job recupera también las 900 de cliente de la misma ejecución. La PR acredita 30 de servicio, 45 de adaptador y 11 de integración, con 100 % de líneas y ramas de servicio y adaptador. La PR declara 96,33 % y 89,46 % globales del servidor. La tabla de la Wiki indica 95,54 % y 87,60 %. Conservar la discrepancia hasta identificar XML y alcance. No reutilizar el cierre de 2611.
@@ -2281,11 +2273,11 @@ La tabla histórica registra 1510 pruebas del servidor. El job recupera también
 
 #### Surefire — Cliente y servidor
 
-| Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
-|---|---:|---:|---:|---:|---:|
-| Cliente | 1084 | 1084 | 0 | 0 | 0 |
-| Servidor | 1527 | 1527 | 0 | 0 | 0 |
-| **Total** | **2611** | **2611** | **0** | **0** | **0** |
+**Evidencia de Surefire — Cliente:**
+<img width="1542" height="536" alt="image" src="https://github.com/user-attachments/assets/3e8679bc-a3c9-4a53-a2b0-9c8677167f60" />
+
+**Evidencia de Surefire — Servidor:**
+<img width="1626" height="505" alt="image" src="https://github.com/user-attachments/assets/4655ee1e-881e-425c-b0f8-6fe14cf9bf09" />
 
 #### Resumen de ejecución
 
@@ -2302,12 +2294,16 @@ La tabla histórica registra 1510 pruebas del servidor. El job recupera también
 
 #### Cobertura global del cliente — 06/12/2026
 
+<img width="1382" height="267" alt="image" src="https://github.com/user-attachments/assets/8616ea5b-9e5e-456b-9146-3c83a55519ad" />
+
 | Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
 |---|---:|---:|---:|---|
 | Líneas | 4786/5098 | 93,88 % | 75 % | Sí |
 | Ramas | 1612/1982 | 81,33 % | 65 % | Sí |
 
 #### Cobertura global del servidor — 06/12/2026
+
+<img width="1435" height="360" alt="image" src="https://github.com/user-attachments/assets/0730aee9-184e-48e0-aa7f-84fd3439e8e3" />
 
 | Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
 |---|---:|---:|---:|---|
