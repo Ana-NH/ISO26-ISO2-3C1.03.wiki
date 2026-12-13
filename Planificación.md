@@ -461,7 +461,7 @@ Quedan pendientes de consolidar en esta ficha las referencias exactas a los issu
 | Cobertura global de ramas del módulo cliente | 88,96 % |
 | Cobertura global de líneas del módulo servidor | 91,78 % |
 | Cobertura global de ramas del módulo servidor | 85,28 % |
-| Duplicación de código | Pendiente de medición |
+| Duplicación de código mediante PMD CPD | 0,00 % en cliente y servidor, medida sobre el commit histórico 88be251 |
 | Issue del servidor | [#66](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/66) |
 | Pull Request del servidor | [#70](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/70) |
 | Issue del cliente | [#78](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/78) |
@@ -487,7 +487,7 @@ La verificación global del 03/12/2026 mediante `mvn clean verify` con Java 21 h
 
 Respecto a la replanificación del 30/11/2026, se ha producido una desviación temporal de un día, puesto que la finalización prevista de la iteración 1 era el 02/12/2026 y el cliente CU06 se ha integrado el 03/12/2026. Los resultados y las evidencias se encuentran en la página [[Informes de pruebas]].
 
-El servidor se ha integrado mediante el PR #70 y el cliente mediante el PR #87, fusionado por adrianarodriguez22. Quedan pendientes la medición de duplicación, la coordinación del versionado, el registro del esfuerzo y coste reales, la confirmación de la revisión independiente y la actualización del modelo compartido de Visual Paradigm.
+El servidor se ha integrado mediante el PR #70 y el cliente mediante el PR #87, fusionado por adrianarodriguez22. Quedan pendientes el registro del esfuerzo y coste reales, la confirmación de la revisión independiente y la actualización del modelo compartido de Visual Paradigm.
 
 #### Seguimiento de CU20 — Integrar el sistema con otros sistemas hospitalarios
 
