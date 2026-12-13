@@ -3050,7 +3050,7 @@ como responsables de cada caso de uso.
 | CU02 | — | — | — | — | — | — | Servidor y cliente implementados, integrados en develop y publicados en v0.5.0 (Iteración 5); desglose individual de cobertura pendiente de incorporar en el apartado 7 |
 | CU05 | 100 % (servicio) | 97,50 % (servicio) | 177/177 | Modelo 95,00 %; vista 98,01 %; controlador 95,43 % | Modelo 85,71 %; vista 86,11 %; controlador 89,06 % | 164/164 | Servidor (#142) y cliente (#144) integrados en develop y publicados en v0.5.0; 13 ejecuciones adicionales en servidor durante la etapa cliente; MAN01–MAN09 superados; CI satisfactoria |
 | CU04 | 100 % | 98,61 % | 208/208 | 95,29 % | 84,16 % | 190/190 | Servidor (#147) y cliente (#148) integrados en develop y publicados en v0.5.0; 398 pruebas específicas y 10 pruebas manuales superadas |
-| CU18 | 96,90 % (15 nuevas fuentes) | 85,34 % (15 nuevas fuentes) | 481/481 | — | — | — | Servidor implementado y verificado mediante PR #154; 43 pruebas adicionales de regresión del cliente CU01; 524 nuevas ejecuciones y 4047 pruebas globales superadas; CI satisfactoria; revisión independiente, fusión y desarrollo del cliente CU18 pendientes |
+| CU18 | 96,90 % (15 nuevas fuentes) | 85,34 % (15 nuevas fuentes) | 481/481 | 92,15 % | 83,48 % | 118/118 (incluidas 13 de integración) | Servidor y cliente implementados, verificados e integrados en develop mediante PR #154 y #156; 43 pruebas adicionales de regresión del cliente CU01; 4165 pruebas globales superadas; Each-Use y Pairwise al 100 %; CI satisfactoria; 12/12 pruebas manuales registradas como superadas |
 | CU19 | 99,33 % (clases nuevas del servidor) | 98,96 % (clases nuevas del servidor) | 389/389 | 93,82 % (MVC nuevo) | 87,50 % (MVC nuevo) | 168/168 | Servidor y cliente integrados en develop mediante PR #158 y #160; integración cliente-servidor 5/5; 562 ejecuciones automatizadas específicas superadas; 4729 pruebas globales superadas; MAN-01 a MAN-05 superados; CI satisfactoria. Véase apartado 7.16. |
 | CU16 | — | — | — | — | — | — | Pendiente de verificar |
 | CU11 | — | — | — | — | — | — | Pendiente de verificar |
@@ -7972,34 +7972,52 @@ independiente.
 |---|---|
 | Requisito funcional | RF18 |
 | Actor principal | Administrador |
-| Fecha | 09/12/2026 |
+| Fecha de desarrollo y verificación | 09/12/2026 - 10/12/2026 |
 | Fase | Construcción |
 | Iteración original | 18 |
 | Iteración replanificada | 6 |
 | Release objetivo | v0.6.0 |
-| Issue general | #25 |
-| Issue del servidor | #149 |
-| Pull Request del servidor | #154 |
-| Rama | feature/CU18-servidor |
+| Issue general | [#25](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/25) |
+| Issue del servidor | [#149](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/149) |
+| Issue del cliente | [#155](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/155) |
+| Pull Request del servidor | [#154](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/154) |
+| Pull Request del cliente | [#156](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/156) |
+| Rama del servidor | `feature/CU18-servidor` |
+| Rama del cliente | `feature/CU18-cliente` |
+| Estado | Servidor y cliente integrados en develop |
+#### Estado de implementación
 
 #### Estado de implementación
 
 | Actividad | Servidor | Cliente |
 |---|---|---|
-| Requisitos y análisis | Completados | En desarrollo |
-| Diseño | Completado | En desarrollo |
-| Implementación | Completada | Pendiente |
-| Diseño e implementación de pruebas | Completados | Pendiente |
-| Pruebas del servidor | 481/481 | — |
+| Requisitos y análisis | Completados | Completados |
+| Diseño | Completado | Completado |
+| Implementación | Completada | Completada |
+| Diseño e implementación de pruebas | Completados | Completados |
+| Pruebas automatizadas específicas | 481/481 | 118/118, incluidas 13 de integración |
 | Regresiones del cliente CU01 | 43/43 | — |
-| Verificación y regresión | Superadas | Pendiente |
-| Diagramas PlantUML | Elaborados | Pendiente |
+| Cobertura Each-Use | 90/90 (100 %) | 73/73 (100 %) |
+| Cobertura Pairwise | 503/503 (100 %) | 240/240 (100 %) |
+| Verificación y regresión | Superadas | Superadas |
+| Cobertura específica de líneas | 96,90 % | 92,15 % |
+| Cobertura específica de ramas | 85,34 % | 83,48 % |
+| Diagramas PlantUML | Elaborados | Elaborados |
 | Actualización de Visual Paradigm | Pendiente | Pendiente |
-| Documentación de pruebas | Completada | Pendiente |
-| Versionado Maven | 1.9.0-SNAPSHOT | Pendiente |
-| Integración continua | Superada | Pendiente |
-| Revisión humana independiente | Pendiente | Pendiente |
-| Integración en develop | Pendiente | Pendiente |
+| Documentación de pruebas | Completada | Completada |
+| Versionado Maven | 1.9.0-SNAPSHOT | 1.17.0-SNAPSHOT |
+| Integración continua | Superada | Superada |
+| Verificación gráfica | No aplica | 12/12 pruebas manuales registradas como superadas |
+| Revisión humana independiente formal | Pendiente de acreditación | Pendiente de acreditación |
+| Integración en develop | Completada mediante PR #154 | Completada mediante PR #156 |
+
+Tras finalizar la implementación del servidor y del cliente,
+se han superado 4165 pruebas globales, sin fallos, errores
+ni omisiones.
+
+La cobertura global ponderada alcanza el 94,96 % de líneas
+y el 84,98 % de ramas. La duplicación de código medida
+mediante PMD CPD es del 0,5771 %.
 
 #### Funcionalidades implementadas
 
@@ -8112,28 +8130,55 @@ cliente propio de CU18.
 | Coste estimado sin IA | 1078 € |
 | Coste estimado con IA | 848 € |
 | Esfuerzo real del servidor | Pendiente de registro |
-| Esfuerzo real del cliente | Pendiente |
-| Coste real total | Pendiente |
+| Esfuerzo real del cliente | Pendiente de registro |
+| Esfuerzo real total | Pendiente de registro |
+| Coste real total | Pendiente de registro |
+
+Las estimaciones originales corresponden al caso de uso
+completo, incluyendo servidor y cliente.
+
+El coste real se calculará aplicando una tarifa de 25 €/hora.
 
 Las estimaciones originales corresponden al caso
 de uso completo, incluyendo servidor y cliente.
 
 #### Observaciones
 
-Se ha completado la implementación y verificación
-del servidor de CU18, superando los objetivos
-cuantitativos de calidad establecidos.
+Se ha completado la implementación del servidor y del
+cliente Swing del CU18, utilizando una arquitectura MVC
+y reutilizando los contratos compartidos del proyecto.
 
-Durante la auditoría técnica se han identificado
-y tratado los hallazgos A-01 a A-07.
+Durante la etapa del servidor se han incorporado 481
+pruebas específicas y 43 pruebas de regresión del cliente
+CU01.
 
-La integración continua de la PR #154 ha finalizado
+Durante la etapa del cliente se han incorporado 118
+pruebas automatizadas, de las cuales 13 corresponden
+a pruebas de integración con el servidor real.
+
+En conjunto, ambas etapas han añadido 642 ejecuciones
+automatizadas, alcanzando un total de 4165 pruebas
+globales superadas.
+
+Se ha alcanzado el 100 % de cobertura Each-Use y Pairwise
+de los elementos factibles definidos en cada etapa.
+
+Se han registrado 12 comprobaciones manuales del cliente
+como satisfactorias mediante el lanzador
+DemoGestionRolesPermisosCu18.
+
+El servidor se encuentra integrado en develop mediante
+la PR #154 y el cliente mediante la PR #156.
+Ambas integraciones continuas han finalizado
 satisfactoriamente.
 
-Quedan pendientes la revisión humana independiente,
-la fusión del servidor, el desarrollo del cliente
-Swing mediante MVC, la actualización de Visual
-Paradigm y la coordinación con CU19 y la Issue #106.
+Se mantiene la distinción entre los cuatro permisos
+aplicados y los 22 pendientes de integración transversal.
+
+Quedan pendientes la comprobación oficial mediante
+SonarQube, la actualización de Visual Paradigm,
+la acreditación de la revisión humana independiente
+y la composición ejecutable final del producto (#106).
 
 ### 7.16. CU19 — Auditar actividades y accesos a datos clínicos
 
