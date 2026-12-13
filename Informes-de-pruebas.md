@@ -2997,17 +2997,11 @@ adaptaciones de CU01 derivadas de la implementación de CU18.
 
 #### Cobertura global del cliente — 09/12/2026
 
-| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
-|---|---:|---:|---:|---|
-| Líneas | 6325/6706 | 94,32 % | 75 % | Sí |
-| Ramas | 2128/2574 | 82,67 % | 65 % | Sí |
+<img width="1420" height="300" alt="image" src="https://github.com/user-attachments/assets/c0258ab1-8a43-4302-b879-a03296cab670" />
 
 #### Cobertura global del servidor — 09/12/2026
 
-| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
-|---|---:|---:|---:|---|
-| Líneas | 2790/2871 | 97,18 % | 75 % | Sí |
-| Ramas | 1274/1415 | 90,04 % | 65 % | Sí |
+<img width="1327" height="331" alt="image" src="https://github.com/user-attachments/assets/2eb82f20-ae3e-45da-ac34-7de9fb52f09e" />
 
 #### Cobertura global conjunta
 
