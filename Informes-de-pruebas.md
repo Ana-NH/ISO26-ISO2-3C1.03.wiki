@@ -1297,19 +1297,38 @@ Ambos módulos superan los mínimos establecidos y el objetivo adicional de cobe
 
 #### Análisis de duplicación de código
 
-Se ha intentado reproducir el procedimiento utilizado en CU13 mediante PMD CPD 3.26.0:
+Se ha reproducido retrospectivamente el procedimiento utilizado en CU13 mediante PMD CPD 3.26.0.
 
-`mvn org.apache.maven.plugins:maven-pmd-plugin:3.26.0:cpd`
+- **Commit de referencia:** `529b0f2`.
+- **Fecha de medición retrospectiva:** 13/12/2026.
+- **Umbral mínimo:** 100 tokens.
+- **Resultado:** BUILD SUCCESS.
+
+**Comando utilizado:**
+
+    mvn org.apache.maven.plugins:maven-pmd-plugin:3.26.0:cpd -DminimumTokens=100 -DincludeTests=false
 
 | Módulo | Líneas contabilizadas | Líneas duplicadas | Duplicación | Objetivo | Cumplimiento |
-|---|---:|---:|---:|---:|---|
-| Cliente | — | — | Pendiente | Inferior al 3 % | Pendiente |
-| Servidor | — | — | Pendiente | Inferior al 3 % | Pendiente |
-| Contratos | — | — | Pendiente | Inferior al 3 % | Pendiente |
+|---|---:|---:|---:|---|---|
+| Cliente | 3892 | 38 | 0,98 % | Inferior al 3 % | Sí |
+| Servidor | 2698 | 0 | 0,00 % | Inferior al 3 % | Sí |
+| Contratos | 362 | 0 | 0,00 % | Inferior al 3 % | Sí |
+| **Global ponderado** | **6952** | **38** | **0,55 %** | Inferior al 3 % | **Sí** |
 
-La ejecución no pudo completarse debido a la indisponibilidad del plugin en la caché local y a problemas de acceso mediante proxy a Maven Central.
+Se ha identificado un único bloque duplicado de 112 tokens, con dos apariciones de 19 líneas en las siguientes clases:
 
-El análisis mediante SonarQube permanece pendiente.
+- `VistaGestionIntegraciones.java`, líneas 110-128.
+- `VistaGestionPacientes.java`, líneas 114-132.
+
+La duplicación detectada es preexistente. No se han identificado bloques duplicados en los módulos servidor y contratos.
+
+Los porcentajes se han calculado a partir de las líneas físicas duplicadas únicas y las líneas no vacías del código Java de producción, excluyendo las pruebas y el código generado.
+
+Los tres módulos cumplen el objetivo de duplicación inferior al 3 % establecido en el Plan de Gestión de la Calidad.
+
+La medición original no pudo completarse debido a la indisponibilidad del plugin en la caché local y a problemas de acceso mediante proxy a Maven Central. Esta incidencia ha quedado resuelta mediante la ejecución retrospectiva del 13/12/2026 sobre el commit histórico de referencia.
+
+La validación mediante SonarQube permanece pendiente.
 
 #### Integración continua
 
@@ -1399,19 +1418,40 @@ Ambos módulos superan los mínimos establecidos y el objetivo adicional de cobe
 
 #### Análisis de duplicación de código
 
-Se ha intentado reproducir el procedimiento utilizado en CU13 mediante PMD CPD 3.26.0:
+Se ha reproducido retrospectivamente el procedimiento utilizado en CU13 mediante PMD CPD 3.26.0.
 
-`mvn org.apache.maven.plugins:maven-pmd-plugin:3.26.0:cpd`
+- **Commit de referencia:** `6cc7778`.
+- **Fecha de medición retrospectiva:** 13/12/2026.
+- **Umbral mínimo:** 100 tokens.
+- **Resultado:** BUILD SUCCESS.
+
+**Comando utilizado:**
+
+    mvn org.apache.maven.plugins:maven-pmd-plugin:3.26.0:cpd -DminimumTokens=100 -DincludeTests=false
 
 | Módulo | Líneas contabilizadas | Líneas duplicadas | Duplicación | Objetivo | Cumplimiento |
 |---|---:|---:|---:|---|---|
-| Cliente | — | — | Pendiente | Inferior al 3 % | Pendiente |
-| Servidor | — | — | Pendiente | Inferior al 3 % | Pendiente |
-| Contratos | — | — | Pendiente | Inferior al 3 % | Pendiente |
+| Cliente | 4558 | 38 | 0,83 % | Inferior al 3 % | Sí |
+| Servidor | 2698 | 0 | 0,00 % | Inferior al 3 % | Sí |
+| Contratos | 362 | 0 | 0,00 % | Inferior al 3 % | Sí |
+| **Global ponderado** | **7618** | **38** | **0,50 %** | Inferior al 3 % | **Sí** |
 
-La ejecución no pudo completarse debido a la indisponibilidad del plugin en la caché local y a problemas de acceso mediante proxy a Maven Central.
+Se ha identificado un único bloque duplicado de 112 tokens, con dos apariciones de 19 líneas en las siguientes clases:
 
-El análisis mediante SonarQube permanece pendiente.
+- `VistaGestionIntegraciones.java`, líneas 110-128.
+- `VistaGestionPacientes.java`, líneas 114-132.
+
+La duplicación detectada es preexistente. No se han introducido nuevos bloques duplicados durante la implementación del cliente CU01.
+
+Respecto a la etapa del servidor, el código Java de producción del cliente aumenta en 666 líneas contabilizadas, manteniéndose las mismas 38 líneas duplicadas.
+
+Los porcentajes se han calculado a partir de las líneas físicas duplicadas únicas y las líneas no vacías del código Java de producción, excluyendo las pruebas y el código generado.
+
+Los tres módulos cumplen el objetivo de duplicación inferior al 3 % establecido en el Plan de Gestión de la Calidad.
+
+La medición original no pudo completarse debido a la indisponibilidad del plugin en la caché local y a problemas de acceso mediante proxy a Maven Central. Esta incidencia ha quedado resuelta mediante la ejecución retrospectiva del 13/12/2026 sobre el commit histórico de referencia.
+
+La validación mediante SonarQube permanece pendiente.
 
 #### Integración continua y estado definitivo
 
