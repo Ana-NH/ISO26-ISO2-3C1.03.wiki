@@ -317,6 +317,15 @@ De esta manera, la replanificación permite adaptar el desarrollo a las circunst
 | It8 | Transición | — | 12/12/26 | 13/12/26 | — | Pendiente | 80,0 | — | 2.000,00 | — | — | v1.0.0 | Pendiente |
 | **Total** | **4 fases** | **22 CDU** | **28/09/26** | **13/12/26** | **28/09/26** | **En curso** | **897,2** | **81,4 *(parcial)*** | **22.430,00** | **2.035,00 *(parcial)*** | — | **4/8 publicadas** | **En curso** |
 
+### Verificación técnica del cierre asignado
+
+- `mvn "-Djava.awt.headless=true" clean verify`: `BUILD SUCCESS`.
+- JaCoCo bloqueante: líneas `≥80 %`, ramas `≥80 %`.
+- Cliente: 94,34 % líneas y 83,04 % ramas.
+- Servidor: 97,35 % líneas y 90,50 % ramas.
+- PMD CPD producción: cliente 1,689 % y servidor 0,270 %.
+- CU03, CU11 y CU17 mantienen catálogos, implementaciones y trazabilidad actualizados.
+
 ---
 
 ### 4.1. Iteración 1 — Elaboración
