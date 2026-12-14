@@ -6,30 +6,61 @@ El sistema de radiodiagnóstico está compuesto por 22 requisitos funcionales, a
 
 La siguiente matriz relaciona los requisitos funcionales con los casos de uso, sus actores, la planificación inicial, la replanificación realizada durante el desarrollo y la release correspondiente.
 
-| RF | Descripción | Actor | CdU | Iteración inicial | Iteración replanificada | Release |
-| :--- | :--- | :--- | :---: | :---: | :---: | :---: |
-| **RF00** | Iniciar sesión en el sistema | Todos | CU00 | It1 | It1 | v0.1.0 |
-| **RF01** | Consultar y gestionar sus citas programadas | Paciente | CU01 | It8 | It2 | v0.2.0 |
-| **RF02** | Recibir notificaciones y recordatorios para las citas, informes y preparación previa | Paciente | CU02 | It15 | It5 | v0.5.0 |
-| **RF03** | Consultar su historial de pruebas realizadas | Paciente | CU03 | It14 | It4 | v0.4.0 |
-| **RF04** | Comunicar incidencias y completar encuestas | Paciente | CU04 | It17 | It5 | v0.5.0 |
-| **RF05** | Consultar información sobre pruebas de seguimiento y revisiones | Paciente | CU05 | It16 | It5 | v0.5.0 |
-| **RF06** | Solicitar pruebas diagnósticas justificadas indicando prioridad | Médico | CU06 | It4 | It1 | v0.1.0 |
-| **RF07** | Prescribir pruebas de seguimiento periódico | Médico | CU07 | It10 | It3 | v0.3.0 |
-| **RF08** | Consultar estado de solicitudes y agendas disponibles | Médico | CU08 | It13 | It4 | v0.4.0 |
-| **RF09** | Crear y consultar informes e imágenes médicas | Médico | CU09 | It12 | It4 | v0.4.0 |
-| **RF10** | Registrar la realización de la prueba e incidencias | Médico | CU10 | It11 | It4 | v0.4.0 |
-| **RF11** | Consultar estadísticas de uso de recursos y tiempos de espera para sus solicitudes | Médico | CU11 | It21 | It7 | v0.7.0 (prevista) |
-| **RF12** | Gestionar la modificación, alta y baja de los pacientes | Administrativo | CU12 | It2 | It1 | v0.1.0 |
-| **RF13** | Asignar, reprogramar y cancelar citas | Administrativo | CU13 | It7 | It2 | v0.2.0 |
-| **RF14** | Gestionar las agendas diarias de los médicos | Administrativo | CU14 | It6 | It1 | v0.1.0 |
-| **RF15** | Gestionar listas de espera, prioridades y huecos de agenda | Administrativo | CU15 | It9 | It3 | v0.3.0 |
-| **RF16** | Generar informes sobre la ocupación de las agendas, esperas y cancelaciones | Administrativo | CU16 | It20 | It7 | v0.7.0 (prevista) |
-| **RF17** | Configurar parámetros del sistema | Administrador | CU17 | It3 | It1 | v0.1.0 |
-| **RF18** | Gestionar roles y permisos de usuarios | Administrador | CU18 | It18 | It6 | v0.6.0 |
-| **RF19** | Auditar actividades y accesos a datos clínicos | Administrador | CU19 | It19 | It6 | v0.6.0 |
-| **RF20** | Integrar el sistema con otros sistemas hospitalarios | Administrador | CU20 | It5 | It1 | v0.1.0 |
-| **RF21** | Generar estadísticas globales y reportes de uso | Administrador | CU21 | It22 | It7 | v0.7.0 (prevista) |
+| RF | Descripción | Actor | CdU | Iteración inicial | Iteración replanificada | Release | Implementación | Documentación UML |
+|---|---|---|---|---|---|---|---|---|
+| RF00 | Iniciar sesión en el sistema | Todos | CU00 | It1 | It1 | v0.1.0 | Integrada | Análisis y diseño S/C |
+| RF01 | Consultar y gestionar sus citas programadas | Paciente | CU01 | It8 | It2 | v0.2.0 | Integrada | Análisis y diseño S/C |
+| RF02 | Recibir notificaciones y recordatorios para las citas, informes y preparación previa | Paciente | CU02 | It15 | It5 | v0.5.0 | Integrada | Diseño S/C |
+| RF03 | Consultar su historial de pruebas realizadas | Paciente | CU03 | It14 | It4 | v0.4.0 | Integrada | Diseño y secuencias S/C |
+| RF04 | Comunicar incidencias y completar encuestas | Paciente | CU04 | It17 | It5 | v0.5.0 | Integrada | Análisis, diseño y secuencias S/C |
+| RF05 | Consultar información sobre pruebas de seguimiento y revisiones | Paciente | CU05 | It16 | It5 | v0.5.0 | Integrada | Análisis, diseño y secuencias S/C |
+| RF06 | Solicitar pruebas diagnósticas justificadas indicando prioridad | Médico | CU06 | It4 | It1 | v0.1.0 | Integrada | Análisis, diseño y secuencias S/C |
+| RF07 | Prescribir pruebas de seguimiento periódico | Médico | CU07 | It10 | It3 | v0.3.0 | Integrada | Análisis y diseño S/C |
+| RF08 | Consultar estado de solicitudes y agendas disponibles | Médico | CU08 | It13 | It4 | v0.4.0 | Integrada | Análisis, diseño y secuencias S/C |
+| RF09 | Crear y consultar informes e imágenes médicas | Médico | CU09 | It12 | It4 | v0.4.0 | Integrada | Análisis y diseño S/C |
+| RF10 | Registrar la realización de la prueba e incidencias | Médico | CU10 | It11 | It4 | v0.4.0 | Integrada | Análisis, diseño y secuencias S/C |
+| RF11 | Consultar estadísticas de uso de recursos y tiempos de espera para sus solicitudes | Médico | CU11 | It21 | It7 | v0.7.0 | Integrada | Diseño y secuencias S/C |
+| RF12 | Gestionar la modificación, alta y baja de los pacientes | Administrativo | CU12 | It2 | It1 | v0.1.0 | Integrada | Análisis, diseño y secuencias S/C |
+| RF13 | Asignar, reprogramar y cancelar citas | Administrativo | CU13 | It7 | It2 | v0.2.0 | Integrada | Análisis, diseño y secuencias S/C |
+| RF14 | Gestionar las agendas diarias de los médicos | Administrativo | CU14 | It6 | It1 | v0.1.0 | Integrada | Análisis, diseño y secuencias S/C |
+| RF15 | Gestionar listas de espera, prioridades y huecos de agenda | Administrativo | CU15 | It9 | It3 | v0.3.0 | Integrada | Diseño S/C |
+| RF16 | Generar informes sobre la ocupación de las agendas, esperas y cancelaciones | Administrativo | CU16 | It20 | It7 | v0.7.0 | Integrada | Análisis, diseño y secuencias S/C |
+| RF17 | Configurar parámetros del sistema | Administrador | CU17 | It3 | It1 | v0.1.0 | Integrada | Diseño y secuencias S/C |
+| RF18 | Gestionar roles y permisos de usuarios | Administrador | CU18 | It18 | It6 | v0.6.0 | Integrada | Análisis y diseño S/C |
+| RF19 | Auditar actividades y accesos a datos clínicos | Administrador | CU19 | It19 | It6 | v0.6.0 | Integrada | Análisis y diseño S/C |
+| RF20 | Integrar el sistema con otros sistemas hospitalarios | Administrador | CU20 | It5 | It1 | v0.1.0 | Integrada | Análisis, diseño y secuencias S/C |
+| RF21 | Generar estadísticas globales y reportes de uso | Administrador | CU21 | It22 | It7 | v0.7.0 | Integrada | Análisis, diseño y secuencias S/C |
+
+**Leyenda:** S/C hace referencia al servidor y al cliente. La columna de documentación UML identifica los archivos PlantUML individuales localizados en el repositorio. La ausencia de una categoría no implica necesariamente que no existan diagramas de ese tipo dentro de otros archivos o en Visual Paradigm.
+
+### Estado final de los requisitos funcionales
+
+Con la publicación de la release v0.7.0 el 14/12/2026, se completa la implementación de los 22 casos de uso correspondientes a los requisitos funcionales del sistema.
+
+| Indicador | Resultado |
+|---|---:|
+| Requisitos funcionales identificados | 22/22 |
+| Casos de uso implementados e integrados | 22/22 |
+| Casos de uso con diseño del servidor y del cliente | 22/22 |
+| Casos de uso con archivos específicos de análisis S/C | 17/22 |
+| Casos de uso con archivos específicos de secuencias S/C | 13/22 |
+| Casos de uso con catálogos de pruebas S/C | 22/22 |
+| Releases publicadas | 7 |
+| Última release | v0.7.0 |
+| Pruebas automatizadas superadas | 5.007 |
+| Fallos, errores y omisiones | 0 |
+
+La verificación final del proyecto mediante Maven ha finalizado correctamente, con 1.952 pruebas del cliente y 3.055 pruebas del servidor. La cobertura de líneas alcanza el 94,43 % en el cliente y el 97,37 % en el servidor, superando el objetivo establecido del 80 %.
+
+La implementación funcional se encuentra integrada, aunque la aceptación definitiva debe considerar las limitaciones técnicas y las actividades correspondientes a la fase de Transición.
+
+**Referencias:**
+
+- [Release v0.7.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.7.0)
+- [Modelos UML](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/tree/develop/docs/diagramas)
+- [Catálogos de pruebas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/tree/develop/docs/pruebas)
+- [Informes de pruebas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Informes-de-pruebas)
+- [Arquitectura y diseño](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Arquitectura-y-diseño)
 
 ### Trazabilidad completa asignada
 
@@ -129,16 +160,17 @@ Estos modelos permiten establecer la trazabilidad entre los requisitos funcional
 <tr>
 <td>RF21</td>
 <td>CU21</td>
-<td><a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/docs/CU21-plantuml/docs/diagramas/CU21-analisis-servidor.puml">Servidor</a> · <a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/docs/CU21-plantuml/docs/diagramas/CU21-analisis-cliente.puml">Cliente</a></td>
+<td><a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU21-analisis-servidor.puml">Servidor</a> · <a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU21-analisis-cliente.puml">Cliente</a></td>
 <td><a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU21-diseno-servidor.puml">Servidor</a> · <a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU21-diseno-cliente.puml">Cliente</a></td>
-<td><a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/docs/CU21-plantuml/docs/diagramas/CU21-secuencias-servidor.puml">Servidor</a> · <a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/docs/CU21-plantuml/docs/diagramas/CU21-secuencias-cliente.puml">Cliente</a></td>
+<td><a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU21-secuencias-servidor.puml">Servidor</a> · <a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU21-secuencias-cliente.puml">Cliente</a></td>
 </tr>
 </tbody>
 </table>
 
 Los modelos se han elaborado tomando como referencia la implementación, los contratos compartidos y los catálogos de pruebas correspondientes. Su incorporación se ha gestionado mediante Pull Requests independientes, manteniendo la trazabilidad documental y el control de cambios.
 
-Los modelos de CU04, CU08 y CU14 se encuentran integrados en `develop`. Los diagramas de análisis y secuencia del CU21 están disponibles en la rama `docs/CU21-plantuml`, pendientes de su integración definitiva. Los diagramas de diseño y la implementación funcional del CU21 ya se encuentran integrados en `develop`.
+Los modelos de análisis, diseño y secuencia de CU04, CU08, CU14 y CU21 se encuentran integrados en `develop`, completando la documentación UML complementaria del servidor y del cliente de estos casos de uso.
+
 ### Trazabilidad de la implementación del CU21
 
 El RF21 permite al administrador consultar estadísticas globales sobre las solicitudes, las citas, las pruebas realizadas y la ocupación de las agendas.
@@ -154,8 +186,8 @@ La implementación mantiene la separación entre cliente y servidor mediante los
 | Pruebas del servidor | [Diseño de pruebas CU21](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/CU21-casos-prueba.md) |
 | Pruebas del cliente | [Diseño de pruebas CU21 Cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/CU21-casos-prueba-cliente.md) |
 | Estado de la implementación | Servidor y cliente integrados en `develop` |
-| Documentación UML | Diseño integrado; análisis y secuencias elaborados y pendientes de integración || Iteración replanificada | It7 |
-| Release prevista | v0.7.0 |
+| Documentación UML | Análisis, diseño y secuencias del servidor y del cliente integrados |
+| Release publicada | [v0.7.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.7.0) |
 
 La implementación del servidor y del cliente ha superado las pruebas específicas y la verificación completa del proyecto mediante Maven. La cobertura general de líneas del cliente alcanza el 94,43 %, superando el objetivo de calidad establecido del 80 %.
 
