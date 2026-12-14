@@ -66,6 +66,40 @@ Los modelos originales de Visual Paradigm y los modelos complementarios de Plant
 
 La documentación de los casos de uso se organiza siguiendo las disciplinas del Proceso Unificado de Desarrollo (PUD), estableciendo relaciones entre los requisitos funcionales, los modelos de análisis, el diseño, la implementación y las pruebas.
 
+### Trazabilidad específica de CU16 y CU20
+
+Se ha completado la documentación UML complementaria de los casos de uso CU16 y CU20, incorporando modelos de análisis BCE y diagramas de diseño y secuencia para el servidor y el cliente.
+
+<table>
+<thead>
+<tr>
+<th>Requisito</th>
+<th>Caso de uso</th>
+<th>Análisis</th>
+<th>Diseño</th>
+<th>Secuencias</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RF16</td>
+<td>CU16</td>
+<td><a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU16-analisis-servidor.puml">Servidor</a> · <a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU16-analisis-cliente.puml">Cliente</a></td>
+<td><a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU16-diseno-servidor.puml">Servidor</a> · <a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU16-diseno-cliente.puml">Cliente</a></td>
+<td><a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU16-secuencias-servidor.puml">Servidor</a> · <a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU16-secuencias-cliente.puml">Cliente</a></td>
+</tr>
+<tr>
+<td>RF20</td>
+<td>CU20</td>
+<td><a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU20-analisis-servidor.puml">Servidor</a> · <a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU20-analisis-cliente.puml">Cliente</a></td>
+<td><a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU20-diseno-servidor.puml">Servidor</a> · <a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU20-diseno-cliente.puml">Cliente</a></td>
+<td><a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU20-secuencias-servidor.puml">Servidor</a> · <a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU20-secuencias-cliente.puml">Cliente</a></td>
+</tr>
+</tbody>
+</table>
+
+Los modelos se han contrastado con la implementación, los contratos compartidos y los catálogos de pruebas correspondientes. Su incorporación se ha realizado mediante Pull Requests independientes.
+
 ```mermaid
 flowchart TD
     RF["Requisito funcional"]
