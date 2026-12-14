@@ -9494,6 +9494,25 @@ correspondientes.
 La verificación posterior mediante `mvn clean verify`
 finalizó con BUILD SUCCESS.
 
+#### Evidencias gráficas de cobertura (JaCoCo)
+
+Las siguientes capturas corresponden a la ejecución de pruebas documentada para CU20 y muestran la cobertura global de los módulos cliente y servidor.
+
+**Figura 1. Cobertura global del módulo cliente.**
+
+Se alcanzó una cobertura del 95,95 % de líneas (1562/1628) y del 84,74 % de ramas (422/498).
+
+<img width="1905" height="337" alt="image" src="https://github.com/user-attachments/assets/45b955c3-0001-49cd-9ef3-a721581d1ecb" />
+
+
+**Figura 2. Cobertura global del módulo servidor.**
+
+Se alcanzó una cobertura del 92,40 % de líneas (681/737) y del 86,20 % de ramas (331/384).
+
+<img width="1910" height="345" alt="image" src="https://github.com/user-attachments/assets/269606c2-ff16-4826-945a-8099ce366d6e" />
+
+Estas métricas corresponden a la totalidad de cada módulo y no exclusivamente a las clases implementadas para CU20.
+
 #### Cliente — 03/12/2026
 
 ##### Datos generales
@@ -10334,171 +10353,4 @@ implementados, verificados e integrados en develop mediante
 las PR #97 y #100, respectivamente.
 
 Se han diseñado 110 casos de prueba automatizados y se han
-superado 114 ejecuciones específicas del CU15, incluyendo
-38 ejecuciones del servidor, 70 del cliente y 6 pruebas
-de integración cliente-servidor.
-
-La verificación global del 05/12/2026 ha finalizado con
-1643 pruebas superadas, sin fallos, errores ni omisiones.
-
-La cobertura específica del servidor alcanza el 100 %
-de líneas y el 93,75 % de ramas, considerando el servicio
-y el adaptador del CU15.
-
-La cobertura específica del cliente alcanza el 97,94 %
-de líneas y el 89,58 % de ramas, considerando la vista,
-el controlador, el modelo de estado y sus clases anidadas.
-
-Ambos módulos superan los objetivos de cobertura establecidos
-en el Plan de Gestión de la Calidad.
-
-Se han superado las 11 comprobaciones manuales de la
-demostración gráfica del cliente, documentadas mediante
-9 capturas de pantalla en el apartado 7.15.
-
-El análisis local mediante PMD CPD ha obtenido una duplicación
-global del módulo cliente del 0,72 % y una duplicación del
-0,00 % en las tres clases principales del cliente CU15.
-
-La duplicación detectada es preexistente y corresponde
-a clases ajenas al desarrollo del CU15.
-
-Durante la verificación se ha resuelto mediante una solución
-local la incidencia de generación de los archivos de
-ejecución de JaCoCo, sin modificar los controles de calidad
-configurados en el proyecto.
-
-Las versiones finales correspondientes al desarrollo del CU15
-son servidor 1.3.0-SNAPSHOT, cliente 1.9.0-SNAPSHOT y
-contratos 0.3.0-SNAPSHOT, dentro de la iteración 3 y con
-release objetivo v0.3.0.
-
-Quedan pendientes la actualización del modelo compartido
-de Visual Paradigm, el registro del esfuerzo y coste reales
-en la planificación, la comprobación oficial mediante
-SonarQube, la confirmación de la revisión humana independiente
-y la acreditación de la integración continua de ambos PR.
-
-La integración continua ha sido superada en ambas Pull Requests.
-El esfuerzo real aproximado ha sido de 3 horas, con un coste
-estimado de 75 €, registrado en la planificación del proyecto.
-
-Quedan pendientes la confirmación de la revisión humana
-independiente, el análisis oficial mediante SonarQube,
-la actualización de Visual Paradigm, la acreditación de
-la fuente real de identidad profesional y la coordinación
-definitiva del versionado con el equipo.
-
-**Actualización del 07/12/2026 — Release v0.2.0:** publicada oficialmente tras la integración de la PR #130 en main.
-
-Se han superado las 1529 pruebas del incremento histórico antes y después del versionado y tras la conciliación con main. Las ejecuciones CI #131 y #132 confirmaron los resultados.
-
-La cobertura conjunta es del 94,02 % de líneas y del 84,65 % de ramas. La duplicación global mediante PMD CPD es del 0,4218 %.
-
-Se conserva la trazabilidad entre la planificación, las versiones Maven, los commits históricos y la etiqueta definitiva v0.2.0.
-
-**Actualización del 08/12/2026 — CU05:** servidor integrado mediante el PR [#142](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/142) tras revisión formal aprobada; cliente verificado mediante el PR [#144](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/144), con CI #147 satisfactoria y aprobación independiente y merge pendientes. Se registran 354 ejecuciones JUnit nuevas entre ambas etapas (177 de servidor y 177 de cliente, incluidas las 13 de integración de la etapa cliente). La última regresión local y remota alcanza 3125 ejecuciones superadas, sin fallos, errores ni omisiones. Los nueve recorridos manuales del cliente fueron confirmados por la ingeniera el 08/12/2026. Los defectos ERR03 y ERR04 están corregidos. La cobertura global del cliente es 94,51 % de líneas y 82,20 % de ramas; la del servidor, 96,07 % y 88,51 %, respectivamente. La duplicación ponderada CPD es 0,6385 % por líneas y 0,6393 % por tokens, sin bloques nuevos detectados. Véanse los apartados 5.36, 5.37 y 7.6. Quedan pendientes las capturas de CU05 en esta página, la revisión independiente y fusión del cliente, SonarQube y los registros finales de planificación.
-
-**Actualización del 09/12/2026 — CU04:** servidor y cliente
-implementados, verificados e integrados en develop mediante
-las PR #147 y #148, fusionadas el 08/12/2026 y el 09/12/2026,
-respectivamente.
-
-Se han superado 398 pruebas automatizadas específicas del CU04,
-correspondientes a 208 pruebas del servidor, 170 pruebas unitarias
-del cliente y 20 pruebas de integración cliente-servidor.
-
-La última verificación global ha finalizado con 3523 pruebas
-superadas, sin fallos, errores ni omisiones.
-
-La cobertura específica del servidor CU04 alcanza el 100 %
-de líneas y el 98,61 % de ramas. La cobertura de las clases
-principales MVC del cliente alcanza el 95,29 % de líneas
-y el 84,16 % de ramas.
-
-La cobertura global del cliente es del 94,32 % de líneas
-y del 82,46 % de ramas, mientras que la del servidor es
-del 97,22 % y del 90,84 %, respectivamente.
-
-Se han superado las 10 pruebas manuales del cliente,
-incorporando 11 capturas de la aplicación y 6 capturas
-de los resultados de calidad.
-
-El análisis local mediante PMD CPD no ha detectado
-duplicaciones en el servidor. En el cliente se han identificado
-dos bloques duplicados preexistentes, ajenos al CU04.
-
-El defecto DEF-CU04-CLI-01 ha sido corregido y verificado
-mediante la prueba de regresión REG01.
-
-La integración continua ha sido superada en ambas Pull Requests.
-
-El esfuerzo real aproximado ha sido de 3 horas, correspondientes
-a 1 hora del servidor y 2 horas del cliente, con un coste
-total estimado de 75 €.
-
-Quedan pendientes la validación oficial mediante SonarQube,
-la actualización de Visual Paradigm, la confirmación documental
-de la revisión independiente, la coordinación definitiva del
-versionado con el equipo y la actualización de la planificación.
-
-**Actualización del 09/12/2026 — Release v0.5.0 (Iteración 5):** publicada oficialmente en `main` tras la integración de la [PR #151](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/151) (issue [#150](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/150)), cerrando el incremento de la Iteración 5 con los casos de uso CU02, CU05 y CU04 y las versiones definitivas sin `-SNAPSHOT` (`padre 0.5.0`, `contratos 0.8.0`, `cliente 1.16.0` y `servidor 1.8.0`).
-
-La verificación global en `release/0.5.0` (`9d20e69`) ha confirmado **3523 pruebas superadas** (`1485` en cliente y `2038` en servidor), con cero fallos, errores ni omisiones. La cobertura global JaCoCo alcanza el **94,32 % de líneas y 82,46 % de ramas** en el cliente, y el **97,22 % de líneas y 90,84 % de ramas** en el servidor (`95,10 %` de líneas y `85,13 %` de ramas en el reactor).
-
-El análisis local de duplicación mediante PMD CPD 3.26.0 registra un **0,49 % global** (`0,00 %` en `contratos` y `servidor`, y `0,78 %` en `cliente` debido a dos bloques preexistentes), cumpliendo el objetivo inferior al 3 %. Tras publicar la etiqueta `v0.5.0`, se ha ejecutado el retorno a `develop` mediante los dos Pull Requests reglamentarios ([PR #152](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/152) y [PR #153](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/153)), dejando `develop` preparada en `0.6.0-SNAPSHOT` para el inicio de la Iteración 6 y conservando las ramas sin borrar.
-
-**CU02 — RF02: Recibir notificaciones y recordatorios del paciente**
-
-Estado: informe individual disponible. Implementación del servidor y del cliente integrada en `develop` mediante las PR #138 y #140.
-
-Informes de pruebas:
-- [CU02 — Servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/CU02-casos-prueba.md).
-- [CU02 — Cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/CU02-casos-prueba-cliente.md).
-
-Resultados documentados: 168 ejecuciones específicas superadas (96 del servidor y 72 correspondientes al cliente y su integración). La regresión global registrada el 08/12/2026 fue de 2771 pruebas superadas, sin fallos, errores ni omisiones.
-
-Estado de las evidencias: completado. Se han incorporado las capturas de cobertura JaCoCo del servidor y del cliente, así como las evidencias funcionales de la aplicación Swing, en el apartado 7.3.
-
-**Actualización del 09/12/2026 — CU18:** servidor
-implementado y verificado mediante la
-[PR #154](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/154),
-correspondiente a la iteración 6 y release objetivo v0.6.0.
-
-Se han superado 524 nuevas invocaciones JUnit,
-correspondientes a 481 ejecuciones en servidor
-y 43 regresiones del cliente CU01.
-
-La verificación global ha finalizado con 4047 pruebas
-superadas, sin fallos, errores ni omisiones.
-
-La cobertura específica de las 15 nuevas fuentes
-del servidor alcanza el 96,90 % de líneas y el
-85,34 % de ramas.
-
-La cobertura global del cliente es del 94,32 %
-de líneas y del 82,67 % de ramas, mientras que
-la del servidor alcanza el 97,18 % y el 90,04 %,
-respectivamente.
-
-Se ha acreditado el 100 % de cobertura Each-Use
-(90/90 niveles) y Pairwise (503/503 pares factibles).
-
-La duplicación global medida mediante PMD CPD
-es del 0,4625 %, inferior al objetivo del 3 %.
-
-Se han tratado los hallazgos de auditoría A-01 a A-07
-y se han comunicado resultados satisfactorios para
-los cinco escenarios manuales definidos.
-
-La rama se ha sincronizado con develop, incorporando
-las versiones Maven correspondientes a la iteración 6.
-
-La integración continua ha finalizado correctamente
-mediante el flujo Build con Maven #159.
-
-En el corte del 09/12/2026 quedaban pendientes la fusión del servidor y el desarrollo del cliente. El estado se actualiza a continuación.
-
-**Actualización del 10/12/2026 — CU18 Cliente:** servidor y cliente integrados en develop mediante las PR [#154](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/154) y [#156](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/156), respectivamente. La etapa cliente añadió 118 ejecuciones (105 del cliente y 13 de integración en el servidor), con 4165/4165 pruebas globales superadas y sin fallos, errores ni omisiones.
-
-Each-Use: 73/73 niveles; Pairwise: 240/240 pares factibles. La cobertura específica del MVC cliente alcanza el 92,15 % de líneas y el 83,48 % de ramas. La cobertura ponderada global es del 94,96 % de líneas y 84,98 % de ramas. PMD CPD registra 0,5771 % de duplicación global. [Build con Maven #161](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48430647537) finalizó satisfactoriamente. Las 12/12 verificaciones manuales se registraron como superadas según co
+superado 114 ejecuciones específicas
