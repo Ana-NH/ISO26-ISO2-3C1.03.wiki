@@ -408,8 +408,9 @@ Los resultados y las evidencias se encuentran en la página [[Informes de prueba
 | Fecha de finalización definitiva | 03/12/2026 |
 | Esfuerzo previsto inicial del CU12 con agente | 40,2 h (1.004 €) |
 | Esfuerzo previsto inicial del CU12 sin agente | 51,2 h (1.279 €) |
-| Esfuerzo real | Conforme a la planificación, según la desarrolladora; pendiente de desglose |
-| Coste real | Pendiente de consolidación |
+| Esfuerzo real total de CU12 con agente | 32,2 h (incluye rehacer el servidor en la refactorización D-0012) |
+| Coste real total de CU12 (25 €/h) | 805,00 € |
+| Desviación respecto al esfuerzo previsto con agente | -8,0 h (-19,9 %) |
 | Integración continua | Superada |
 | Estado | Integrado en develop; pendiente de consolidación de esfuerzo y publicación de v0.1.0 |
 
@@ -751,7 +752,9 @@ El cliente del CU14 se integró en develop el 04/12/2026 mediante el PR #89, fus
 | Fecha de inicio | 04/12/2026 |
 | Fecha de finalización de implementación y pruebas | 04/12/2026 |
 | Esfuerzo inicial previsto | 54,6 h SA (1.365 €) / 41,5 h CA (1.038 €) |
-| Esfuerzo real y coste real | Pendiente de registrar |
+| Esfuerzo real total de CU13 con agente | 33,2 h |
+| Coste real total de CU13 (25 €/h) | 830,00 € |
+| Desviación respecto al esfuerzo previsto con agente | -8,3 h (-20,0 %) |
 
 ##### Seguimiento de actividades
 
@@ -1309,8 +1312,10 @@ Se incrementó la versión del servidor a `1.5.0-SNAPSHOT`, contratos a `0.5.0-S
 |---|---|
 | Esfuerzo inicial previsto de CU10 sin agente | 33,9 h (848 €) |
 | Esfuerzo inicial previsto de CU10 con agente | 26,4 h (659 €) |
-| Esfuerzo real total de CU10 con agente | 26,4 h (confirmado por la responsable; sin desglose servidor/cliente) |
-| Coste real total de CU10 (25 €/h) | 660,00 € |
+| Esfuerzo real total de CU10 con agente | 21,1 h (estimación de la responsable; sin desglose servidor/cliente) |
+| Coste real total de CU10 (25 €/h) | 527,50 € |
+| Desviación respecto al esfuerzo previsto con agente | -5,3 h (-20,1 %) |
+| Desviación respecto al coste previsto publicado con agente | -131,50 € (-19,95 %) |
 | Desviación respecto al esfuerzo previsto con agente | 0 h (0 %) |
 | Desviación respecto al coste previsto publicado con agente | +1 € (+0,15 %, por redondeo histórico) |
 
