@@ -74,9 +74,11 @@ Los modelos originales de Visual Paradigm y los modelos complementarios de Plant
 
 La documentación de los casos de uso se organiza siguiendo las disciplinas del Proceso Unificado de Desarrollo (PUD), estableciendo relaciones entre los requisitos funcionales, los modelos de análisis, el diseño, la implementación y las pruebas.
 
-### Trazabilidad específica de CU16, CU20 y CU21
+### Trazabilidad específica de CU04, CU08, CU14, CU16, CU20 y CU21
 
-Se ha ampliado la documentación UML complementaria de los casos de uso CU16, CU20 y CU21. Para CU16 y CU20 se han incorporado modelos de análisis BCE y diagramas de diseño y secuencia del servidor y del cliente. Para CU21 se han incorporado los diagramas de diseño del servidor y del cliente, manteniendo la trazabilidad con los contratos compartidos, la implementación y las pruebas realizadas.
+Se ha ampliado la documentación UML complementaria de los casos de uso CU04, CU08, CU14, CU16, CU20 y CU21 mediante modelos de análisis BCE, diagramas de diseño de clases y diagramas de secuencia del servidor y del cliente.
+
+Estos modelos permiten establecer la trazabilidad entre los requisitos funcionales, los contratos compartidos, la implementación y las pruebas realizadas. Los diagramas de análisis se han elaborado retrospectivamente a partir de la implementación existente.
 
 <table>
 <thead>
@@ -89,6 +91,27 @@ Se ha ampliado la documentación UML complementaria de los casos de uso CU16, CU
 </tr>
 </thead>
 <tbody>
+<tr>
+<td>RF04</td>
+<td>CU04</td>
+<td><a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU04-analisis-servidor.puml">Servidor</a> · <a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU04-analisis-cliente.puml">Cliente</a></td>
+<td><a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU04-diseno-servidor.puml">Servidor</a> · <a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU04-diseno-cliente.puml">Cliente</a></td>
+<td><a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU04-secuencias-servidor.puml">Servidor</a> · <a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU04-secuencias-cliente.puml">Cliente</a></td>
+</tr>
+<tr>
+<td>RF08</td>
+<td>CU08</td>
+<td><a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU08-analisis-servidor.puml">Servidor</a> · <a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU08-analisis-cliente.puml">Cliente</a></td>
+<td><a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU08-diseno-servidor.puml">Servidor</a> · <a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU08-diseno-cliente.puml">Cliente</a></td>
+<td><a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU08-secuencias-servidor.puml">Servidor</a> · <a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU08-secuencias-cliente.puml">Cliente</a></td>
+</tr>
+<tr>
+<td>RF14</td>
+<td>CU14</td>
+<td><a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU14-analisis-servidor.puml">Servidor</a> · <a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU14-analisis-cliente.puml">Cliente</a></td>
+<td><a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU14-diseno-servidor.puml">Servidor</a> · <a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU14-diseno-cliente.puml">Cliente</a></td>
+<td><a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU14-secuencias-servidor.puml">Servidor</a> · <a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU14-secuencias-cliente.puml">Cliente</a></td>
+</tr>
 <tr>
 <td>RF16</td>
 <td>CU16</td>
@@ -106,14 +129,16 @@ Se ha ampliado la documentación UML complementaria de los casos de uso CU16, CU
 <tr>
 <td>RF21</td>
 <td>CU21</td>
-<td>Pendiente de documentación UML específica</td>
-<td><a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU21-diseno-servidor.puml">Servidor</a> · <a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/feature/CU21-cliente/docs/diagramas/CU21-diseno-cliente.puml">Cliente</a></td>
-<td>Pendiente de documentación UML específica</td>
+<td><a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/docs/CU21-plantuml/docs/diagramas/CU21-analisis-servidor.puml">Servidor</a> · <a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/docs/CU21-plantuml/docs/diagramas/CU21-analisis-cliente.puml">Cliente</a></td>
+<td><a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU21-diseno-servidor.puml">Servidor</a> · <a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU21-diseno-cliente.puml">Cliente</a></td>
+<td><a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/docs/CU21-plantuml/docs/diagramas/CU21-secuencias-servidor.puml">Servidor</a> · <a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/docs/CU21-plantuml/docs/diagramas/CU21-secuencias-cliente.puml">Cliente</a></td>
 </tr>
 </tbody>
 </table>
 
-Los modelos se han contrastado con la implementación, los contratos compartidos y los catálogos de pruebas correspondientes. Su incorporación se ha realizado mediante Pull Requests independientes.
+Los modelos se han elaborado tomando como referencia la implementación, los contratos compartidos y los catálogos de pruebas correspondientes. Su incorporación se ha gestionado mediante Pull Requests independientes, manteniendo la trazabilidad documental y el control de cambios.
+
+Los modelos de CU04, CU08 y CU14 se encuentran integrados en `develop`. Los diagramas de análisis y secuencia del CU21 están disponibles en la rama `docs/CU21-plantuml`, pendientes de su integración definitiva. Los diagramas de diseño y la implementación funcional del CU21 ya se encuentran integrados en `develop`.
 ### Trazabilidad de la implementación del CU21
 
 El RF21 permite al administrador consultar estadísticas globales sobre las solicitudes, las citas, las pruebas realizadas y la ocupación de las agendas.
@@ -127,8 +152,9 @@ La implementación mantiene la separación entre cliente y servidor mediante los
 | Implementación del servidor | [Issue #173](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/173) |
 | Implementación del cliente | [Issue #176](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/176) |
 | Pruebas del servidor | [Diseño de pruebas CU21](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/CU21-casos-prueba.md) |
-| Pruebas del cliente | [Diseño de pruebas CU21 Cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/feature/CU21-cliente/docs/pruebas/CU21-casos-prueba-cliente.md) |
-| Iteración replanificada | It7 |
+| Pruebas del cliente | [Diseño de pruebas CU21 Cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/CU21-casos-prueba-cliente.md) |
+| Estado de la implementación | Servidor y cliente integrados en `develop` |
+| Documentación UML | Diseño integrado; análisis y secuencias elaborados y pendientes de integración || Iteración replanificada | It7 |
 | Release prevista | v0.7.0 |
 
 La implementación del servidor y del cliente ha superado las pruebas específicas y la verificación completa del proyecto mediante Maven. La cobertura general de líneas del cliente alcanza el 94,43 %, superando el objetivo de calidad establecido del 80 %.
