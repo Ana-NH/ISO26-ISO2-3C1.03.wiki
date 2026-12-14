@@ -1,3 +1,0 @@
-- Tener un paquete por funcionalidad
-- Revisar la calidad de la aplicación
-- Explicar ruptura de la planificación
