@@ -31,6 +31,7 @@ El equipo desarrolla una aplicación cliente-servidor siguiendo el Proceso Unifi
 ## Verificación y entrega
 
 - [Informes de pruebas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Informes-de-pruebas) · histórico por ejecución y CU. [Catálogos y matrices](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/tree/a4301d450dbaf66deb1c3ad7ae290849b9aa325b/docs/pruebas).
+- [Parte Testing](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Parte-Testing) · repositorios independientes de los Problemas 1, 2 y 3 del Ejercicio Teórico 2.
 - [Manual de instalación y usuario](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Manual-de-instalación-y-usuario) · provisional, con demostraciones por perfil.
 - [Entrega final y evaluación del cumplimiento](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Entrega-final-y-evaluación-del-cumplimiento) · provisional, con matriz docente y lista de cierre.
 
