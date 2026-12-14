@@ -3592,6 +3592,42 @@ Tras reforzar CP-16 se cuentan en CI 17 invocaciones del servicio, 2 de integrac
 - [docs/diagramas/CU16-diseno-servidor.puml](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a9cd393/docs/diagramas/CU16-diseno-servidor.puml)
 - [docs/pruebas/CU16-casos-prueba.md](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a9cd393/docs/pruebas/CU16-casos-prueba.md)
 
+### 5.47. Verificación global de develop — 14/12/2026, CU11 y CU21
+
+El servidor de CU21 se integró mediante [PR #175](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/175), antes de la ejecución de integración continua del commit `042cf25`. El corte anterior de la Wiki (`a4301d4`) no incluía esa integración. La diferencia entre los totales de ambos cortes no se atribuye íntegramente a CU21 sin comparar cada clase de prueba.
+
+La última ejecución de `develop` consultada es [Actions #189, job 151670522248](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/49294590144/job/151670522248), sobre `9a78501`, con resultado `success`. El job con desglose Surefire disponible es [Actions #182, job 151627005835](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/49282016010/job/151627005835), sobre `042cf25`, también satisfactorio.
+
+Se repitió localmente `mvn "-Djava.awt.headless=true" clean verify` con Java 21.0.12.1 y Maven 3.9.16 sobre el código de `develop` disponible en `2b4a944`. Resultado: `BUILD SUCCESS`. Los commits posteriores hasta `9a78501` incorporan documentación, no cambios de código de producción.
+
+| Módulo | Versión del POM | Ejecutadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|---:|
+| contratos | 0.12.0-SNAPSHOT | Sin suite Surefire propia | — | — | — |
+| cliente | 1.19.2-SNAPSHOT | 1884 | 0 | 0 | 0 |
+| servidor | 1.12.0-SNAPSHOT | 3047 | 0 | 0 | 0 |
+| **Total** | Padre 0.6.0-SNAPSHOT | **4931** | **0** | **0** | **0** |
+
+La ejecución local generó los informes Surefire y JaCoCo en `cliente/target/` y `servidor/target/`. Contratos no genera un CSV JaCoCo independiente. Las comprobaciones `jacoco:check` de cliente y servidor finalizaron correctamente.
+
+| Ámbito JaCoCo | Instrucciones | Líneas | Ramas | Métodos |
+|---|---:|---:|---:|---:|
+| Cliente — módulo | 95,28 % (37034/38869) | 94,36 % (7867/8337) | 83,04 % (2697/3248) | 96,38 % (1653/1715) |
+| Servidor — módulo | 97,52 % (18696/19172) | 97,43 % (3823/3924) | 90,50 % (1800/1989) | 98,39 % (1039/1056) |
+| **Ponderado cliente + servidor** | **96,02 % (55730/58041)** | **95,34 % (11690/12261)** | **85,87 % (4497/5237)** | **97,15 % (2692/2771)** |
+
+La ponderación incluye únicamente cliente y servidor, que disponen de informes JaCoCo.
+
+PMD CPD 3.26.0 / PMD 7.7.0 se ejecutó localmente con `-DminimumTokens=100 -DincludeTests=false`. Se cuentan líneas físicas duplicadas únicas por fichero y líneas físicas analizadas; las pruebas se excluyen.
+
+| Módulo | Bloques CPD | Líneas duplicadas / físicas analizadas | Duplicación |
+|---|---:|---:|---:|
+| contratos | 0 | 0/1596 | 0,0000 % |
+| cliente | 12 | 330/16346 | 2,0188 % |
+| servidor | 1 | 88/10366 | 0,8489 % |
+| **Ponderado** | **13** | **418/28308** | **1,4766 %** |
+
+El resultado ponderado queda por debajo del objetivo del 3 %. CPD es una medición local; no se ha localizado una ejecución CPD asociada a GitHub Actions. No se infiere que el porcentaje global corresponda exclusivamente a CU11.
+
 ## 6. Resumen de cobertura por caso de uso
 
 Los resultados se actualizarán conforme avance la
@@ -3613,8 +3649,7 @@ como responsables de cada caso de uso.
 | CU08 | 100 % (servicio y adaptador) | 100 % (servicio y adaptador) | 86/86 | 97,86 % | 82,26 % | 184/184 | Servidor y cliente integrados en develop mediante PR #120 y #121; integración continua superada; integración cliente-servidor 17/17; 287 pruebas específicas en total; 2611 pruebas globales superadas; MAN01 a MAN08 superados; revisión independiente formal pendiente de confirmación |
 | CU09 | 92,20 % | 82,06 % | 114/114 | 89,82 % | 73,84 % | 77/77 | Servidor y cliente integrados mediante PR #113 y #115; integración cliente-servidor 3/3; 194 ejecuciones nuevas entre ambas etapas; 2324 pruebas globales superadas; CI satisfactoria; publicado en v0.4.0; verificación manual parcialmente acreditada. Véase apartado 7.10. |
 | CU10 | 97,78 % | 94,23 % | 141/141 | 95,26 % | 85,63 % | 118/118 | Servidor integrado (#108); cliente integrado (#110), 5 pruebas adicionales de integración en servidor, 264 nuevas ejecuciones entre ambas etapas; MAN-01 a MAN-05 superados; CI satisfactoria |
-| CU11 | — | — | — | — | — | — | Pendiente de verificar |
-| CU12 | 100 % | 100 % | 248/248 | 98,37 % | 95,10 % | 123/123 | Servidor integrado; cliente integrado mediante #81; integración simulada 38/38; verificación global superada el 03/12/2026 |
+| CU11 | 98,27 % | 87,84 % | 16/16 | 98,67 % | 89,22 % | 23/23 | 39/39 ejecuciones específicas superadas; servidor y cliente integrados. Cobertura manual y matrices Each-Use/Pairwise sin acreditar. Véase 7.21. || CU12 | 100 % | 100 % | 248/248 | 98,37 % | 95,10 % | 123/123 | Servidor integrado; cliente integrado mediante #81; integración simulada 38/38; verificación global superada el 03/12/2026 |
 | CU13 | 96,72 % | 91,00 % | 102/102 | 96,39 % | 85,47 % | 49/49 | Servidor integrado (#91); cliente integrado (#93); 23 pruebas adicionales en servidor durante la etapa cliente (incluidas 5 de integración); 174 nuevas pruebas en total; comprobaciones manuales pendientes |
 | CU14 | 100 % | 98,53 % | 114/114 | 94,89 % | 84,91 % | 119/119 | Servidor integrado; cliente integrado mediante #89; integración simulada 21/21; verificación global superada el 04/12/2026 |
 | CU15 | 100 % | 93,75 % | 38/38 | 97,94 % | 89,58 % | 70/70 | Servidor y cliente integrados en develop (#97 y #100); integración cliente-servidor 6/6; 114 ejecuciones específicas superadas; 1643 pruebas globales superadas el 05/12/2026; 11/11 comprobaciones gráficas superadas; CI no acreditada |
@@ -9572,6 +9607,72 @@ esta ejecución histórica.
 
 La actualización de Visual Paradigm se aplazó hasta
 el final del desarrollo por acuerdo del equipo.
+
+### 7.21. CU11 — Consultar estadísticas de uso de recursos y tiempos de espera para sus solicitudes
+
+#### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Fecha de verificación local | 14/12/2026 |
+| Rama y corte local | `develop`, `2b4a944` |
+| Último corte remoto consultado | `develop`, `9a78501` |
+| Entorno de verificación | Windows 11, Java 21.0.12.1, Maven 3.9.16 |
+| POM padre / contratos / cliente / servidor | `0.6.0-SNAPSHOT` / `0.12.0-SNAPSHOT` / `1.19.2-SNAPSHOT` / `1.12.0-SNAPSHOT` |
+| Verificación | `mvn "-Djava.awt.headless=true" clean verify` — `BUILD SUCCESS` |
+| Actor | Médico |
+| Release | `v0.7.0` prevista; la última release publicada consultada es `v0.6.0` |
+
+#### Objetivo, alcance y diseño de pruebas
+
+Se verifica la consulta de estadísticas agregadas de las solicitudes del médico autenticado, incluyendo tiempos de espera, uso de recursos y adherencia al seguimiento. El cliente envía filtros a través del contrato compartido; el adaptador servidor valida sesión, rol e identidad profesional antes de invocar el servicio.
+
+Las pruebas cubren filtros y límites, sesión/rol, identidad profesional propia, errores, ejecución asíncrona, bloqueo de consultas simultáneas y descarte de respuestas obsoletas. La integración compone cliente y servidor en la misma JVM; no acredita transporte por red.
+
+No se ha localizado una matriz formal Each-Use o Pairwise ni un cálculo de pares factibles. No se asigna porcentaje de cobertura combinatoria.
+
+#### Trazabilidad de las pruebas automatizadas
+
+| Componente | Clase de prueba | Ejecuciones | Resultado |
+|---|---|---:|---|
+| Cliente — vista | [VistaEstadisticasMedicoTest](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/9a78501f5a89cdca6371a9c551b25e42749cb0b9/cliente/src/test/java/es/uclm/esi/iso2/cliente/vista/VistaEstadisticasMedicoTest.java) | 4 | 4 superadas |
+| Cliente — controlador | [ControladorEstadisticasMedicoTest](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/9a78501f5a89cdca6371a9c551b25e42749cb0b9/cliente/src/test/java/es/uclm/esi/iso2/cliente/controlador/ControladorEstadisticasMedicoTest.java) | 15 | 15 superadas |
+| Cliente — navegación y composición | [NavegacionEstadisticasMedicoTest](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/9a78501f5a89cdca6371a9c551b25e42749cb0b9/cliente/src/test/java/es/uclm/esi/iso2/cliente/configuracion/NavegacionEstadisticasMedicoTest.java) | 4 | 4 superadas |
+| Servidor — servicio | [ServicioEstadisticasMedicoTest](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/9a78501f5a89cdca6371a9c551b25e42749cb0b9/servidor/src/test/java/es/uclm/esi/iso2/servicio/ServicioEstadisticasMedicoTest.java) | 6 | 6 superadas |
+| Servidor — adaptador y autorización | [GestionEstadisticasMedicoAdaptadorTest](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/9a78501f5a89cdca6371a9c551b25e42749cb0b9/servidor/src/test/java/es/uclm/esi/iso2/controlador/GestionEstadisticasMedicoAdaptadorTest.java) | 6 | 6 superadas |
+| Servidor — integración cliente-servidor | [EstadisticasMedicoClienteIntegracionTest](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/9a78501f5a89cdca6371a9c551b25e42749cb0b9/servidor/src/test/java/es/uclm/esi/iso2/integracion/cu11/EstadisticasMedicoClienteIntegracionTest.java) | 4 | 4 superadas |
+| **Total CU11** | | **39** | **39 superadas; 0 fallos, errores u omitidas** |
+
+#### Cobertura JaCoCo específica
+
+| Módulo y clases CU11 identificadas | Instrucciones | Líneas | Ramas | Métodos |
+|---|---:|---:|---:|---:|
+| Servidor — servicio y adaptador | 99,18 % (1092/1101) | 98,27 % (227/231) | 87,84 % (130/148) | 100 % (33/33) |
+| Cliente — vista y controlador | 98,87 % (1660/1679) | 98,67 % (371/376) | 89,22 % (91/102) | 100 % (50/50) |
+
+Los resultados globales por módulo y la ponderación se muestran en 5.47. Contratos no aporta un CSV JaCoCo independiente. Las clases compartidas de composición y navegación no se atribuyen íntegramente a CU11.
+
+#### Concurrencia, autorización, fallos e integración
+
+El controlador cliente comprueba que no se inicie una segunda consulta mientras hay una activa y descarta resultados si cambia el contexto de sesión. El adaptador servidor rechaza sesiones inválidas, roles distintos de médico, identidades no resolubles y consultas de otro profesional. La integración verifica también la revocación de sesión.
+
+No se ha localizado una prueba CU11 específica de expiración temporal de sesión ni de restauración ante fallo del repositorio. No se declara cobertura de esos escenarios.
+
+#### Evidencia de CI y trazabilidad
+
+- Servidor: [PR #171](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/171) · [Actions run #175, job 151337695082](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/49194665885/job/151337695082).
+- Cliente: [PR #172](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/172) · [Actions run #177, job 151510370393](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/49247903652/job/151510370393).
+- CI con desglose global: [Actions run #182, job 151627005835](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/49282016010/job/151627005835), commit `042cf25`; 4931 pruebas, sin fallos, errores ni omisiones.
+- Último push a develop consultado: [Actions run #189, job 151670522248](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/49294590144/job/151670522248), commit `9a78501`; `success`.
+- Las PR #171 y #172 están fusionadas, pero sus endpoints públicos de revisiones no contienen registros `APPROVED`. Se deja constancia de la ausencia de evidencia de aprobación independiente previa.
+- Issues [#169](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/169) y [#170](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/170) cerradas.
+
+#### Diagramas y verificación manual
+
+- [Diseño servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/9a78501f5a89cdca6371a9c551b25e42749cb0b9/docs/diagramas/CU11-diseno-servidor.puml) · [Diseño cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/9a78501f5a89cdca6371a9c551b25e42749cb0b9/docs/diagramas/CU11-diseno-cliente.puml)
+- [Secuencia servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/9a78501f5a89cdca6371a9c551b25e42749cb0b9/docs/diagramas/CU11-secuencias-servidor.puml) · [Secuencia cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/9a78501f5a89cdca6371a9c551b25e42749cb0b9/docs/diagramas/CU11-secuencias-cliente.puml)
+
+Existe el lanzador `DemoEstadisticasMedicoCu11`, pero no se ha localizado evidencia de ejecución manual, acta MAN-XX ni capturas en `docs/pruebas/evidencias/`. No se declara superada la verificación gráfica. Los informes locales están en `cliente/target/surefire-reports/`, `servidor/target/surefire-reports/` y los respectivos `target/site/jacoco/`; son artefactos generados y no enlaces permanentes de GitHub.
 
 ## 8. Defectos detectados y acciones correctivas
 
