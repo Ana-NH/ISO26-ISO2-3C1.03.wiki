@@ -8600,6 +8600,11 @@ del servidor realizada el 13/12/2026.
 | Actor | Administrativo |
 | Fecha de verificación | 13/12/2026 |
 | Rama | feature/CU16-cliente |
+| Versión del cliente | 1.19.0-SNAPSHOT |
+| Versión del servidor | 1.11.0-SNAPSHOT |
+| Pull Request del cliente | [#168](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/168) |
+| Integración continua | Superada — GitHub Actions #173 |
+| Revisión humana independiente | APPROVED |
 | Arquitectura | Java Swing, MVC |
 | Entorno | Java 21, Maven y JUnit Jupiter 6.1.3 |
 | Resultado | BUILD SUCCESS |
@@ -8742,6 +8747,125 @@ de error y de control de acceso.
 Las evidencias muestran la presentación de resultados,
 los avisos de ausencia de datos, la gestión de errores
 técnicos y la denegación de acceso a los informes.
+
+#### Integración continua y revisión humana
+
+La implementación del CU16 se encuentra integrada en develop
+tanto en el servidor como en el cliente.
+
+| Módulo | Pull Request | GitHub Actions | Resultado | Revisión humana |
+|---|---|---|---|---|
+| Servidor | [#165](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/165) | [Build con Maven #171](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/49154648225) | SUCCESS | No acreditada |
+| Cliente | [#168](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/168) | [Build con Maven #173](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/49179633678) | SUCCESS | APPROVED |
+
+La PR #165 del servidor se fusionó el 13/12/2026.
+La PR #168 del cliente se fusionó el 14/12/2026,
+en horario de España.
+
+La revisión humana independiente del cliente fue aprobada
+por Ana-NH el 14/12/2026, en horario de España.
+
+##### Documentación complementaria
+
+La PR [#179](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/179)
+incorporó cinco diagramas PlantUML adicionales:
+
+- Análisis del servidor.
+- Análisis del cliente.
+- Diseño del cliente.
+- Secuencias del servidor.
+- Secuencias del cliente.
+
+Esta PR se integró en develop el 14/12/2026.
+
+##### Evaluación de los criterios de calidad
+
+| Criterio | Resultado obtenido | Cumplimiento |
+|---|---|---|
+| Pruebas automatizadas | 4838 ejecuciones superadas | Sí |
+| Fallos, errores y omisiones | 0 | Sí |
+| Cobertura global de líneas del cliente | 94,22 % | Sí |
+| Cobertura global de ramas del cliente | 82,96 % | Sí |
+| Cobertura global de líneas del servidor | 97,43 % | Sí |
+| Cobertura global de ramas del servidor | 90,71 % | Sí |
+| Controles JaCoCo configurados | Superados | Sí |
+| Demostración gráfica del cliente | 8 capturas documentadas | Acreditada |
+| Integración continua del servidor | SUCCESS | Sí |
+| Integración continua del cliente | SUCCESS | Sí |
+| Revisión humana del cliente | APPROVED | Sí |
+| Revisión humana del servidor | Revisión interna del código y las pruebas realizada el 13/12/2026 | Realizada |
+| Análisis local PMD CPD | Medición posterior del 14/12/2026: cliente 1,689 % y servidor 0,270 % por tokens | Documentado con alcance temporal diferenciado |
+| Análisis oficial SonarQube | Sin evidencia disponible | Pendiente de acreditación |
+
+##### Análisis de duplicación de código (PMD CPD)
+
+Se han diferenciado las verificaciones originales del CU16,
+realizadas el 13/12/2026, de una medición posterior
+recuperada del repositorio.
+
+**Verificaciones originales del CU16 — 13/12/2026**
+
+No se han recuperado informes CPD que permitan acreditar
+el porcentaje de duplicación del servidor o del cliente
+en las ejecuciones originales del CU16.
+
+Por tanto, no se atribuyen a estas ejecuciones los
+porcentajes obtenidos posteriormente.
+
+**Medición posterior recuperada — 14/12/2026**
+
+| Módulo | Versión del informe | Tokens duplicados / totales | Duplicación | Grupos CPD |
+|---|---|---|---|---:|
+| Cliente | 1.19.2-SNAPSHOT | 1370/81122 | 1,689 % | 12 |
+| Servidor | 1.12.0-SNAPSHOT | 130/48201 | 0,270 % | 1 |
+
+Los porcentajes se calcularon sobre tokens y no sobre
+líneas físicas de código.
+
+En el cliente se identifica una duplicación que afecta a
+los tres modelos de tablas del CU16:
+ModeloTablaCancelaciones, ModeloTablaDisponibilidadEspera
+y ModeloTablaOcupacionAgendas. El informe muestra un
+fragmento de 15 líneas.
+
+En el servidor, el grupo detectado corresponde a la clase
+compartida ComposicionCitasAdministrativas e incluye el
+montaje ConInformesOperativos del CU16. El informe muestra
+un fragmento de 44 líneas.
+
+Las longitudes de los fragmentos no representan un total
+global acreditado de líneas físicas duplicadas.
+
+**Trazabilidad del análisis**
+
+- [Resumen de evidencias de calidad](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/README.md)
+- [Informe CPD del cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU17/cpd-cliente.html)
+- [Informe CPD del servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU17/cpd-servidor.html)
+
+La medición recuperada es posterior a las verificaciones
+originales del CU16 y no debe interpretarse como su
+resultado histórico.
+
+No se dispone de una comprobación oficial de SonarQube
+específica del CU16.
+
+##### Observaciones finales
+
+El CU16 dispone de implementación y pruebas del servidor
+y del cliente, con integración continua satisfactoria.
+
+La verificación conjunta del 13/12/2026 registró
+4838 pruebas superadas, sin fallos, errores ni omisiones.
+
+Se han incorporado tres capturas JaCoCo del servidor
+y ocho capturas de la demostración funcional del cliente.
+
+Quedan pendientes de acreditación la comprobación oficial
+mediante SonarQube y la revisión independiente del servidor.
+
+La actualización del modelo compartido de Visual Paradigm
+se ha aplazado hasta el final del desarrollo por acuerdo
+del equipo.
 
 ### 7.17. CU17 — Configurar parámetros del sistema
 
@@ -10534,24 +10658,4 @@ Cada defecto deberá vincularse con su rama de corrección y su Pull Request cor
 | 05/12/2026 | Cliente | CU10: respuesta de consulta incoherente | Rechazar respuesta completa antes de presentarla | [#109](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/109) | [#110](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/110) | Corregido en `f84130b`; verificado |
 | 05/12/2026 | Cliente | CU10: interpretación HTML de valores recibidos | Mostrar valores como texto plano | [#109](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/109) | [#110](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/110) | Corregido en `f84130b`; verificado |
 | 05/12/2026 | Cliente | CU10: clasificación incorrecta del fallo local al lanzar worker | Distinguir fallo local y liberar pendiente | [#109](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/109) | [#110](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/110) | Corregido en `f84130b`; verificado |
-| 05/12/2026 | Cliente | CU10: excepción de factoría interpretada como error de campos | Tratar como fallo de composición y revocar referencia emitida | [#109](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/109) | [#110](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/110) | Corregido en `f84130b`; verificado |
-| 06/12/2026 | Pruebas cliente | CU10: espera de login dependiente de etiqueta cambiante | Corregir sincronización de la prueba | [#109](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/109) | [#110](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/110) | Resuelto; regresión superada |
-| 06/12/2026 | Compilación | CU10: resolución de tipos en compilación incremental del lanzador | Ejecutar `mvn -pl servidor -am clean test-compile` | [#109](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/109) | [#110](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/110) | Resuelto; BUILD SUCCESS |
-| 06/12/2026 | Servidor | CU09: aceptación de longitudes incoherentes en la metainformación DICOM Part 10 | Reforzar la validación e incorporar dos regresiones | [#112](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/112) | [#113](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/113) | Corregido e integrado |
-| 06/12/2026 | Servidor | CU09: ordenación de pruebas con fechas iguales | Incorporar desempate por identificador y prueba de regresión | [#112](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/112) | [#113](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/113) | Corregido e integrado |
-| 06/12/2026 | Cliente | CU09: riesgo de repetir una escritura incierta tras salir y reentrar | Mantener el bloqueo hasta reconciliar el estado mediante una lectura completa; incorporar regresión | [#114](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/114) | [#115](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/115) | Corregido e integrado |
-| 06/12/2026 | Cliente | CU09: mejoras de legibilidad y accesibilidad del visor | Mejorar fechas, tooltips, ordenación, origen y mnemónicos; incorporar regresión | [#114](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/114) | [#115](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/115) | Corregido e integrado |
-| 06/12/2026 | Cliente | CU08: modificación de componentes Swing durante la notificación de un DocumentListener | Diferir la actualización mediante SwingUtilities.invokeLater y comprobar la vigencia del contexto | [#117](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/117) | [#121](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/121) | Corregido y verificado |
-| 06/12/2026 | Cliente | CU08: fallo al iniciar una consulta mediante SwingWorker | Liberar el estado de consulta, invalidar la operación y mostrar el mensaje correspondiente | [#117](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/117) | [#121](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/121) | Corregido y verificado |
-| 06/12/2026 | Pruebas cliente | CU08: comprobación del fallo de lanzamiento de consultas asíncronas | Incorporar un mecanismo de ejecución inyectable y pruebas de regresión | [#117](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/117) | [#121](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/121) | Pruebas superadas |
-| 06/12/2026 | Compilación | CU08: incidencias en la compilación incremental del entorno VS Code | Compilar mediante Maven y ejecutar el lanzador desde la terminal con las clases compiladas | [#117](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/117) | [#121](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/121) | Verificación Maven y demostración superadas |
-| 06/12/2026 | Pruebas | CU01: advertencia relacionada con el uso de System.in en la demostración | Documentar la propiedad del recurso y limitar la supresión de la advertencia | [#95](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/95) | [#111](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/111) | Corregido e integrado |
-| 08/12/2026 | Cliente | CU05 ERR03: pérdida del aviso de información desactualizada | Separar vigencia de página y fase de interfaz; prueba de regresión superada | [#143](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/143) | [#144](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/144) | Corregido en `e08157a`; verificado |
-| 08/12/2026 | Cliente | CU05 ERR04: mensaje incorrecto tras salto directo fallido | Indicar Ir para repetir el salto; prueba de regresión superada | [#143](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/143) | [#144](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/144) | Corregido en `e08157a`; verificado |
-| 08/12/2026 | Cliente CU04 | DEF-CU04-CLI-01: tratamiento incorrecto de IllegalArgumentException durante la consulta de incidencias y encuestas | Diferenciación de las fases de consulta y registro en el controlador e incorporación de la prueba de regresión REG01. Tras la corrección se superaron las 87 pruebas del controlador | [#146](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/146) | [#148](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/148) | Corregido, verificado e integrado en develop |
-| 09/12/2026 | Cliente CU01 | A-01: pérdida de la denegación de gestión al reentrar en Mis citas | Conservar la restricción durante la misma sesión e incorporar pruebas de regresión | [#149](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/149) | [#154](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/154) | Corregido y verificado |
-| 09/12/2026 | Servidor CU18 | A-02: posible discrepancia entre permisos declarados y aplicados | Verificar las rutas ejecutables mediante el despacho protegido | [#149](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/149) | [#154](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/154) | Corregido y verificado |
-| 09/12/2026 | Servidor CU18 | A-03: accesores redundantes sin consumidores | Eliminar métodos innecesarios conservando las validaciones | [#149](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/149) | [#154](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/154) | Corregido |
-| 09/12/2026 | Contratos CU18 | A-04: interpretación insuficiente de la editabilidad del perfil | Documentar las condiciones de aplicación, elegibilidad y edición | [#149](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/149) | [#154](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/154) | Documentado y verificado |
-| 09/12/2026 | Servidor CU18 | A-05: renovación de actividad en mutaciones administrativas | Renovar la actividad de forma atómica en operaciones confirmadas y SIN_CAMBIO | [#149](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/149) | [#154](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/154) | Corregido y verificado |
-| 09/12/2026 | Cliente CU01 | A-06: tratamiento de respuestas correspondientes a activaciones anteriores | Preservar las denegaciones relevantes para la mis
+| 05/12/2026 | Cliente | CU10: excepción de factoría interpretada como error de campos | Tratar como fallo de composición y revocar referencia emitida | [#1
