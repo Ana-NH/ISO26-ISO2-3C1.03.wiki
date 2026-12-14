@@ -83,7 +83,7 @@ Estos resultados corresponden a diferentes momentos del desarrollo del proyecto 
 
 Como resultados específicos de mis desarrollos, cabe destacar:
 
-- En CU06 se realizaron 36 ejecuciones JUnit específicas del servicio refactorizado.
+- En CU06 se realizaron inicialmente 36 ejecuciones JUnit específicas del servicio refactorizado. Tras las ampliaciones posteriores se alcanzaron 130 ejecuciones asociadas al caso de uso: 40 del servicio, 12 del adaptador, 65 del cliente y 13 de integración.
 - En CU07 se realizaron 106 ejecuciones JUnit específicas del servidor y 117 nuevas ejecuciones correspondientes al desarrollo del cliente y su integración.
 - En CU19 se realizaron 389 invocaciones específicas del servidor y 173 correspondientes al desarrollo del cliente.
 - En el cliente de CU19 se alcanzó el 100 % de cobertura de los niveles y pares factibles definidos en las matrices Each-Use y Pairwise, con 32/32 niveles y 108/108 pares cubiertos. También se superaron los cinco recorridos de demostración gráfica definidos.
@@ -97,14 +97,68 @@ Durante el proyecto he trabajado siguiendo el flujo de trabajo Git Flow establec
 Mis principales aportaciones en este ámbito han sido:
 
 - Creación de Issues para la organización y seguimiento de los casos de uso.
-- Gestión de ramas `feature` y `bugfix`.
+- Gestión de ramas `feature`, `bugfix` y `docs`.
 - Sincronización de los desarrollos con la rama `develop`.
-- Elaboración de siete Pull Requests, posteriormente integrados en el proyecto.
+- Elaboración de nueve Pull Requests, siete correspondientes al desarrollo y refactorización de funcionalidades y dos correspondientes a la ampliación documental.
+- Elaboración y validación de diagramas de análisis y diseño mediante PlantUML.
 - Actualización del versionado de los módulos Maven correspondientes a mis desarrollos.
-- Elaboración de diagramas de diseño mediante PlantUML.
 - Documentación de los casos de prueba, matrices combinatorias, resultados y limitaciones.
 - Actualización de las páginas de Planificación e Informes de pruebas de la Wiki durante la refactorización de CU06.
 - Registro de decisiones, dependencias y evidencias técnicas en los Issues y Pull Requests.
+
+### Revisión y ampliación de la documentación arquitectónica
+
+Durante la preparación de la entrega final del proyecto he revisado y completado la documentación UML de mis tres casos de uso, desarrollados en distintas iteraciones:
+
+- CU06 — Iteración 1 (v0.1.0).
+- CU07 — Iteración 3 (v0.3.0).
+- CU19 — Iteración 6 (v0.6.0).
+
+La ampliación documental ha incluido las siguientes actividades:
+
+- Elaboración de diagramas de clases de análisis mediante el modelo BCE.
+- Elaboración de diagramas de secuencia de análisis, incluyendo flujos principales, alternativos y excepcionales.
+- Elaboración de los diagramas de clases y secuencias de diseño pendientes de CU06.
+- Revisión, actualización y conservación de los modelos de diseño existentes de CU07 y CU19.
+- Comprobación de la correspondencia entre requisitos, contratos, implementación y pruebas.
+- Validación sintáctica y renderizado de los modelos PlantUML.
+
+#### Inventario documental
+
+| Tipo de diagrama | CU06 | CU07 | CU19 | Total |
+|---|---:|---:|---:|---:|
+| Clases de análisis BCE | 2 | 2 | 2 | 6 |
+| Secuencias de análisis | 3 | 4 | 5 | 12 |
+| Diseño estructural y estados | 4 | 3 | 3 | 10 |
+| Secuencias de diseño | 7 | 4 | 8 | 19 |
+| **Total** | **16** | **13** | **18** | **47** |
+
+De los 47 diagramas del inventario final, 29 se han elaborado durante la ampliación documental y 18 corresponden a modelos de diseño existentes que se han conservado.
+
+La ampliación ha supuesto:
+
+- 10 archivos nuevos.
+- 3 archivos modificados.
+- 1.207 líneas añadidas.
+- 4 líneas eliminadas.
+- Ninguna modificación funcional del sistema.
+
+Los 47 diagramas han superado la validación sintáctica y el renderizado mediante PlantUML 1.2025.10.
+
+Las contribuciones documentales se han integrado en develop mediante las siguientes Pull Requests:
+
+- CU06: [PR #185](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/185).
+- CU07 y CU19: [PR #192](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/192).
+
+Para realizar estas tareas he utilizado Codex como herramienta de apoyo en la elaboración y validación de los modelos, contrastando su correspondencia con la implementación existente.
+
+Los nuevos modelos se identifican como ampliaciones documentales retrospectivas realizadas el 14/12/2026, sin alterar las iteraciones de implementación ni las releases originales.
+
+No se han localizado mockups independientes versionados de CU07 y CU19. Se conservan las evidencias de ejecución de las interfaces gráficas documentadas en los informes de pruebas.
+
+Esta actividad me ha permitido comprender mejor la diferencia entre el análisis funcional y el diseño técnico, así como la importancia de mantener la trazabilidad y la documentación arquitectónica actualizadas a lo largo de todas las iteraciones.
+
+La documentación puede consultarse en [Arquitectura y diseño del sistema](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Arquitectura-y-dise%C3%B1o-del-sistema).
 
 ### Uso y revisión de herramientas de inteligencia artificial
 
