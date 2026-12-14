@@ -1,4 +1,4 @@
-> **Manual de instalación y usuario · Actualización del 14/12/2026.** La release [v0.7.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.7.0) incorpora la implementación de los 22 casos de uso del sistema. Este manual permite construir el proyecto, ejecutar las pruebas automatizadas y explorar las demostraciones gráficas con datos sintéticos. La composición ejecutable definitiva del producto continúa en seguimiento mediante la [issue #106](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/106), correspondiente a la fase de Transición. Los recorridos no requieren sistemas hospitalarios reales ni deben utilizar datos personales reales.
+> **Manual de instalación y usuario · Actualización del 14/12/2026.** La release final [v1.0.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.0) incorpora la implementación de los 22 casos de uso del sistema. Este manual permite construir el proyecto, ejecutar las pruebas automatizadas y explorar las demostraciones gráficas con datos sintéticos. **La v1.0.0 no incluye un lanzador único del producto completo:** cada funcionalidad se ejecuta mediante su demostración, como se explica en el apartado 6 y en la [issue #106](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/106). Los recorridos no requieren sistemas hospitalarios reales ni deben utilizar datos personales reales.
 
 ## 1. Preparar una copia
 
@@ -199,9 +199,9 @@ Al comunicar una incidencia, conservar la salida de Maven, la versión utilizada
 
 ## 6. Estado de la composición ejecutable final
 
-A fecha de 14/12/2026, los 22 casos de uso disponen de implementación de servidor y cliente integrada y la release v0.7.0 se encuentra publicada.
+A fecha de 14/12/2026, los 22 casos de uso disponen de implementación de servidor y cliente integrada y la release final v1.0.0 se encuentra publicada.
 
-Sin embargo, la composición ejecutable definitiva del producto continúa pendiente, tal como se recoge en la [issue #106](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/106) y en el [README de la release](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/v0.7.0/README.md).
+Sin embargo, la composición ejecutable definitiva del producto continúa pendiente, tal como se recoge en la [issue #106](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/106) y en el [README de la release](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/v1.0.0/README.md).
 
 | Elemento | Estado |
 |---|---|
