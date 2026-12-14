@@ -663,3 +663,174 @@ Este proyecto me ha permitido aplicar de manera práctica los conocimientos adqu
 - La utilización responsable de herramientas de inteligencia artificial.
 
 Mi principal aprendizaje ha sido comprender que desarrollar un producto software implica mucho más que conseguir que el código funcione. Es necesario planificar, diseñar, implementar, probar y documentar cada funcionalidad, teniendo en cuenta su integración con el resto del sistema y la coordinación entre las personas que participan en el proyecto.
+
+
+## Lucía Villoldo Jiménez (@LuciaVilloldo)
+
+- **Rol principal en el equipo:** Desarrollo Full-Stack (contratos compartidos, servicios de servidor y cliente Swing MVC), diseño e implementación de pruebas, aseguramiento de la calidad, integración mediante Pull Requests y elaboración de la documentación técnica de mis casos de uso.
+
+### Participación inicial y refactorización del proyecto
+
+Antes de la refactorización implementé la primera versión del servidor del CU12, con la gestión de alta, modificación y baja de pacientes y sus pruebas unitarias (Issue #19).
+
+Tras la reunión de seguimiento del 30/11/2026 con la profesora, adapté mi trabajo a las nuevas directrices arquitectónicas acordadas por el equipo (D-0012). Rehíce el servicio de gestión de pacientes como servicio real, saqué la lógica de negocio de los mocks y adapté el servicio a los contratos compartidos antes de desarrollar el cliente (PR #65).
+
+Esta refactorización me hizo entender que, si la arquitectura no está clara desde el principio, luego hay que rehacer trabajo, y que todas las integrantes tenemos que seguir los mismos criterios para que los módulos encajen.
+
+### Desarrollo de casos de uso
+
+He sido responsable del desarrollo de cuatro casos de uso, trabajando tanto en el módulo servidor como en el módulo cliente y aplicando las distintas disciplinas del Proceso Unificado de Desarrollo (PUD).
+
+- **CU12 — Alta, modificación y baja de pacientes:** Servicio real de gestión de pacientes con validación de los datos obligatorios, rechazo de DNI duplicados, baja lógica y consulta por DNI. Cliente Swing MVC con búsqueda, formulario de alta y modificación, confirmación de la baja e integración en la navegación administrativa común (PR #65 y #81).
+
+- **CU13 — Asignar, reprogramar y cancelar citas:** Gestión administrativa de citas reutilizando `OperacionesCitas` junto con CU01 y CU14, de modo que cada operación actualiza a la vez la cita, la solicitud y el hueco de agenda. Cliente Swing MVC para consultar las solicitudes pendientes y los huecos disponibles, con recarga automática de los listados después de cada operación (PR #91 y #93).
+
+- **CU10 — Registrar la realización de la prueba e incidencias:** Servicio de registro de realización con identificación del médico a partir de su sesión. Comprueba que la cita está asignada al médico, que no ha cambiado desde que la consultó y que ya ha llegado la hora programada, y después marca como realizadas la cita y la solicitud. Cliente Swing MVC con consulta por fecha, confirmación del registro y tratamiento de los resultados inciertos (PR #108 y #110).
+
+- **CU05 — Consultar información sobre pruebas de seguimiento y revisiones periódicas:** Servicio de consulta de las prescripciones de seguimiento del paciente autenticado. Muestra las ocurrencias por páginas y verifica las relaciones entre solicitud, cita y realización. Cliente Swing MVC con navegación entre páginas, salto a una ocurrencia concreta y actualización de los datos (PR #142 y #144).
+
+### Diseño de pruebas y aseguramiento de la calidad
+
+En mis casos de uso he aplicado las técnicas de diseño de pruebas estudiadas en la asignatura, verificando tanto el funcionamiento esperado como los escenarios de error.
+
+Entre las principales técnicas y herramientas utilizadas destacan:
+
+- Particiones de equivalencia.
+- Análisis de valores límite.
+- Técnicas combinatorias Each-Use y Pairwise.
+- Pruebas unitarias y parametrizadas mediante JUnit.
+- Pruebas de integración entre cliente y servidor.
+- Pruebas de concurrencia y tratamiento de respuestas obsoletas.
+- Pruebas de regresión.
+- Demostraciones gráficas de las interfaces Swing.
+- Informes de ejecución mediante Maven Surefire.
+- Análisis de cobertura mediante JaCoCo.
+
+#### Resultados documentados
+
+| **Indicador** | **CU12** | **CU13** | **CU10** |
+|---|---:|---:|---:|
+| Ejecuciones superadas asociadas al caso de uso | 409 | 102 (servidor) | 264 |
+| Cobertura de líneas | 99,30 % (cliente) · 100 % (servidor) | 96,72 % | 97,78 % (servidor) |
+| Cobertura de ramas | 94,79 % (cliente) · 100 % (servidor) | 91,00 % | 94,23 % (servidor) |
+
+En CU05 diseñé casos Each-Use y Pairwise para el servidor y el cliente, y superé las pruebas de concurrencia, integración y demostración gráfica con el servidor real.
+
+Además, hice bloqueantes los umbrales de cobertura de JaCoCo (#61), de modo que la construcción falla si las líneas o las ramas bajan del 80 %. También corregí la ejecución sin entorno gráfico (headless) de las pruebas Swing de CU10, que fallaban en la integración continua.
+
+### Gestión de la configuración, integración y documentación
+
+Durante el proyecto he trabajado con el flujo Git Flow del equipo, usando ramas independientes para el servidor y el cliente de cada caso de uso.
+
+Mis principales aportaciones en este ámbito han sido:
+
+- Gestión de ramas `feature`, `bugfix` y `docs`.
+- Commits diferenciados por finalidad (`feat`, `test`, `docs`, `chore`) y vinculados a su Issue.
+- Elaboración de nueve Pull Requests: ocho de desarrollo y refactorización, y una de ampliación documental.
+- Actualización del versionado de los módulos Maven siguiendo Semantic Versioning.
+- Documentación de los casos de prueba, sus resultados y evidencias.
+- Colaboración en la preparación de las versiones definitivas de la release `v0.1.0`.
+
+### Revisión y ampliación de la documentación arquitectónica
+
+En la preparación de la entrega final completé la documentación UML de mis cuatro casos de uso, desarrollados en distintas iteraciones:
+
+- CU12 — Iteración 1 (v0.1.0).
+- CU13 — Iteración 2 (v0.2.0).
+- CU10 — Iteración 4 (v0.4.0).
+- CU05 — Iteración 5 (v0.5.0).
+
+La ampliación documental ha incluido las siguientes actividades:
+
+- Elaboración de diagramas de clases de análisis mediante el modelo BCE para servidor y cliente.
+- Elaboración de diagramas de secuencia de análisis, con flujos principales, alternativos y de error.
+- Elaboración de diagramas de secuencia de diseño a partir de las clases y métodos reales.
+- Conservación sin cambios de los modelos de diseño existentes.
+- Comprobación de que los nombres de clases y métodos de los diagramas coinciden con el código integrado en `develop`.
+
+#### Inventario documental
+
+| Tipo de diagrama | CU05 | CU10 | CU12 | CU13 | Total |
+|---|---:|---:|---:|---:|---:|
+| Clases de análisis BCE | 2 | 2 | 2 | 2 | 8 |
+| Secuencias de análisis | 3 | 3 | 5 | 4 | 15 |
+| Secuencias de diseño (nuevas) | 4 | 5 | 8 | 6 | 23 |
+| Diseño existente conservado | 12 | 11 | 6 | 9 | 38 |
+| **Total** | **21** | **21** | **21** | **21** | **84** |
+
+De los 84 diagramas, 46 se han elaborado en la ampliación documental y 38 corresponden a modelos de diseño existentes que se han conservado.
+
+La ampliación ha supuesto:
+
+- 16 archivos nuevos.
+- 0 archivos modificados.
+- 2.028 líneas añadidas.
+- 0 líneas eliminadas.
+- Ninguna modificación funcional del sistema.
+
+La contribución se ha integrado en `develop` mediante la [PR #191](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/191).
+
+Para elaborar los modelos he utilizado Claude como herramienta de apoyo y he revisado su correspondencia con la implementación existente. Los nuevos modelos se identifican como ampliaciones documentales retrospectivas realizadas el 14/12/2026, sin alterar las iteraciones de implementación ni las releases originales.
+
+Al revisar los modelos detecté que los adaptadores del servidor de CU12 y CU13 no comprueban la sesión ni el rol administrativo. Ese control solo se hace en el cliente, a diferencia de CU05 y CU10. Lo he dejado anotado en los diagramas como limitación conocida.
+
+La documentación puede consultarse en [Arquitectura y diseño del sistema](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Arquitectura-y-dise%C3%B1o-del-sistema).
+
+### Seguimiento del esfuerzo y planificación
+
+| **Caso de uso** | **Previsto con agente** | **Esfuerzo real** | **Coste real** | **Desviación** |
+|---|---:|---:|---:|---:|
+| CU12 | 40,2 h | 32,2 h | 805,00 € | −19,9 % |
+| CU13 | 41,5 h | 33,2 h | 830,00 € | −20,0 % |
+| CU10 | 26,4 h | 21,1 h | 527,50 € | −20,1 % |
+| CU05 | 18,6 h | 14,9 h | 372,50 € | −19,9 % |
+| **Total** | **126,7 h** | **101,4 h** | **2.535,00 €** | **−20,0 %** |
+
+No fui apuntando las horas durante el desarrollo, así que son una estimación que hice al cierre del proyecto. El esfuerzo real fue menor que el previsto porque el agente redujo el tiempo de codificación. Aun así, el ahorro fue moderado porque tuve que revisar con detalle todo lo que generaba.
+
+### Uso y revisión de herramientas de inteligencia artificial
+
+Durante el desarrollo he utilizado GitHub Copilot para generar la implementación y las pruebas a partir de los contratos y del diseño. Para la ampliación documental final he utilizado Claude.
+
+Su utilización se ha centrado principalmente en:
+
+- Generación de la implementación de servicios, adaptadores y clientes Swing.
+- Generación de pruebas unitarias y de integración.
+- Resolución de errores de compilación y de ejecución.
+- Elaboración de diagramas PlantUML a partir del código.
+
+La IA me ha ahorrado mucho tiempo de programación, pero no podía fiarme de lo que generaba sin revisarlo. A veces añadía funcionalidades que nadie había pedido y otras veces se olvidaba de algunas que sí estaban en el caso de uso. Por eso tenía que comparar siempre lo generado con el requisito y con el diseño: quitar lo que sobraba y pedirle lo que faltaba.
+
+Esta experiencia me ha permitido entender por qué el ingeniero diseña y la IA solo implementa: la responsabilidad de que el resultado sea correcto sigue siendo mía.
+
+### Valoración del trabajo en equipo
+
+Considero que mi principal aportación al equipo ha sido el desarrollo completo de cuatro casos de uso de tres perfiles distintos (paciente, médico y administrativo), con el servidor, el cliente, las pruebas y la documentación.
+
+Lo más difícil ha sido coordinarnos para definir la arquitectura y la planificación. CU13, CU10 y CU05 comparten citas, solicitudes y agendas con casos de uso de otras compañeras (CU01, CU07, CU14 y CU15), así que cualquier cambio de una afectaba a las demás. Las reuniones, las actas y la revisión de los Pull Requests nos han ayudado a ponernos de acuerdo, aunque al principio nos costó.
+
+### Autocrítica y aspectos de mejora
+
+Como valoración personal, considero que he cumplido con el desarrollo de mis casos de uso y con su verificación. Aun así, hay aspectos que mejoraría:
+
+- Cambiar cómo abordamos el inicio del proyecto, definiendo la arquitectura común antes de empezar a implementar.
+- Registrar las horas reales de cada tarea en el momento, en lugar de estimarlas al final.
+- Elaborar los modelos de análisis antes de implementar, como pide el PUD, y no al final.
+- Repartir mejor el trabajo en el tiempo, porque concentré mi actividad entre el 1 y el 8 de diciembre.
+- Comprobar en el servidor, y no solo en el cliente, los permisos de acceso de los casos de uso administrativos.
+
+### Aprendizajes clave
+
+Este proyecto me ha permitido aplicar de manera práctica los conocimientos adquiridos durante la asignatura, especialmente:
+
+- El Proceso Unificado de Desarrollo y sus disciplinas.
+- El desarrollo iterativo e incremental dirigido por casos de uso.
+- La arquitectura cliente-servidor y el patrón Modelo-Vista-Controlador.
+- La separación de contratos, servicios y dependencias externas.
+- La gestión de la configuración mediante Git Flow.
+- El versionado semántico y la integración continua.
+- El diseño sistemático de casos de prueba.
+- La trazabilidad entre requisitos, análisis, diseño, implementación y pruebas.
+- La utilización responsable de herramientas de inteligencia artificial.
+
+Creo que sí he aprendido, sobre todo porque nos hemos equivocado mucho y cada error nos ha servido para mejorar: la refactorización, la regularización de las releases o la falta de seguimiento de las horas. Mi principal aprendizaje ha sido comprender que desarrollar un producto software no consiste solo en que el código funcione. Hay que planificarlo, diseñarlo, probarlo, controlar sus versiones y documentarlo para que otras personas puedan seguirlo y hacerlo evolucionar.
