@@ -211,6 +211,8 @@ de los módulos en cada ejecución relevante. Las menciones a trabajo pendiente 
 | 10/12/2026 | Servidor | 1.10.0-SNAPSHOT | feature/CU19-servidor (23737a2) | 2923 | 0 | 0 | 0 | 97,35 % | 90,73 % |
 | 11/12/2026 | Cliente | 1.18.0-SNAPSHOT | feature/CU19-cliente (37fed87) | 1801 | 0 | 0 | 0 | 94,18 % | 82,88 % |
 | 11/12/2026 | Servidor | 1.10.0-SNAPSHOT | feature/CU19-cliente (37fed87) | 2928 | 0 | 0 | 0 | 97,38 % | 90,79 % |
+| 14/12/2026 | Cliente | 1.19.2-SNAPSHOT | develop (2b4a944) | 1884 | 0 | 0 | 0 | 94,36 % | 83,04 % |
+| 14/12/2026 | Servidor | 1.12.0-SNAPSHOT | develop (2b4a944) | 3047 | 0 | 0 | 0 | 97,43 % | 90,50 % |
 
 Los resultados de cada ejecución corresponden al estado del código existente en la rama indicada en el momento de realizar las pruebas.
 Las diferencias en el número de pruebas y en los porcentajes de cobertura entre ramas pueden deberse al desarrollo paralelo de los casos de uso.
@@ -3628,6 +3630,80 @@ PMD CPD 3.26.0 / PMD 7.7.0 se ejecutó localmente con `-DminimumTokens=100 -Dinc
 
 El resultado ponderado queda por debajo del objetivo del 3 %. CPD es una medición local; no se ha localizado una ejecución CPD asociada a GitHub Actions. No se infiere que el porcentaje global corresponda exclusivamente a CU11.
 
+### 5.48. Evidencias globales del 14/12/2026 — CU21 Cliente
+
+**Rama:** `feature/CU21-cliente`.
+
+**Fase:** Construcción.
+
+**Iteración:** 7.
+
+**Release objetivo:** v0.7.0.
+
+**Versión del cliente durante la verificación:** 1.19.2-SNAPSHOT.
+
+**Versión del cliente entregada:** 1.20.0-SNAPSHOT.
+
+**Versión del servidor:** 1.12.0-SNAPSHOT.
+
+**Comando:** `mvn clean verify`.
+
+**Resultado:** BUILD SUCCESS.
+
+#### Resumen de las nuevas pruebas
+
+| Tipo de prueba | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|---:|
+| Vista del cliente | 24 | 24 | 0 | 0 | 0 |
+| Controlador del cliente | 22 | 22 | 0 | 0 | 0 |
+| Navegación | 12 | 12 | 0 | 0 | 0 |
+| Composición del cliente | 10 | 10 | 0 | 0 | 0 |
+| Integración cliente-servidor | 8 | 8 | 0 | 0 | 0 |
+| **Total** | **76** | **76** | **0** | **0** | **0** |
+
+Las ocho pruebas de integración cliente-servidor se ejecutan dentro del módulo servidor.
+
+#### Cobertura global del cliente
+
+| Indicador | Cobertura | Objetivo | Cumplimiento |
+|---|---:|---:|---:|
+| Instrucciones | 95,33 % | — | — |
+| Líneas | 94,43 % | 75 % | Sí |
+| Ramas | 83,04 % | 65 % | Sí |
+| Líneas (objetivo adicional) | 94,43 % | > 80 % | Sí |
+
+#### Cobertura específica del cliente
+
+| Clase | Cobertura de líneas |
+|---|---:|
+| VistaEstadisticasGlobales | 100 % |
+| ControladorEstadisticasGlobales | 98,39 % |
+| NavegadorAplicacion | 96,28 % |
+| AplicacionCliente | 83,76 % |
+
+Las clases específicas del CU21 superan el objetivo adicional del 80 % de cobertura de líneas. Las clases compartidas de navegación y composición también superan dicho objetivo.
+
+#### Resultado de Maven
+
+| Módulo | Versión durante la verificación | Resultado |
+|---|---|---|
+| radiodiagnostico | 0.6.0-SNAPSHOT | SUCCESS |
+| contratos | 0.12.0-SNAPSHOT | SUCCESS |
+| cliente | 1.19.2-SNAPSHOT | SUCCESS |
+| servidor | 1.12.0-SNAPSHOT | SUCCESS |
+
+**Resultado final:** BUILD SUCCESS.
+
+#### Observaciones
+
+Las pruebas verifican la presentación de estadísticas globales, el control de acceso, la gestión de errores, la actualización de datos, la navegación y la vinculación de la fachada a la sesión autenticada.
+
+Las pruebas de integración utilizan los servicios reales del servidor y simulan el proveedor externo de autenticación SSO.
+
+La verificación gráfica se ha realizado mediante tres escenarios: datos poblados, ausencia total de datos y ausencia parcial de datos.
+
+La duplicación específica de esta nueva versión deberá contrastarse mediante la herramienta de medición correspondiente.
+
 ## 6. Resumen de cobertura por caso de uso
 
 Los resultados se actualizarán conforme avance la
@@ -3658,7 +3734,7 @@ como responsables de cada caso de uso.
 | CU18 | 96,90 % (15 nuevas fuentes) | 85,34 % (15 nuevas fuentes) | 481/481 | 92,15 % | 83,48 % | 118/118 (incluidas 13 de integración) | Servidor y cliente implementados, verificados e integrados en develop mediante PR #154 y #156; 43 pruebas adicionales de regresión del cliente CU01; 4165 pruebas globales superadas; Each-Use y Pairwise al 100 %; CI satisfactoria; 12/12 pruebas manuales registradas como superadas |
 | CU19 | 99,33 % (clases nuevas del servidor) | 98,96 % (clases nuevas del servidor) | 389/389 | 93,82 % (MVC nuevo) | 87,50 % (MVC nuevo) | 168/168 | Servidor y cliente integrados en develop mediante PR #158 y #160; integración cliente-servidor 5/5; 562 ejecuciones automatizadas específicas superadas; 4729 pruebas globales superadas; MAN-01 a MAN-05 superados; CI satisfactoria. Véase apartado 7.19. |
 | CU20 | 100 % | 100 % | 51/51 | 93,24 % | 75,97 % | 41/41 | Servidor y cliente integrados en develop; integración simulada 5/5; verificación global superada el 03/12/2026; PR #88 fusionado |
-| CU21 | — | — | — | — | — | — | Pendiente de verificar |
+| CU21 | 98,21 % (servicio); 100 % (adaptador) | 80 % (servicio) | 52/52 | Vista 100 %; controlador 98,39 % | — | 68/68 | Servidor integrado mediante PR #175; cliente implementado y verificado; integración cliente-servidor 8/8; 128 ejecuciones específicas superadas entre ambas etapas; tres escenarios gráficos verificados. Véase apartado 7.22. |
 
 La cobertura global de cada módulo se obtiene
 directamente de JaCoCo y no mediante la media
@@ -9674,6 +9750,181 @@ No se ha localizado una prueba CU11 específica de expiración temporal de sesi�
 
 Existe el lanzador `DemoEstadisticasMedicoCu11`, pero no se ha localizado evidencia de ejecución manual, acta MAN-XX ni capturas en `docs/pruebas/evidencias/`. No se declara superada la verificación gráfica. Los informes locales están en `cliente/target/surefire-reports/`, `servidor/target/surefire-reports/` y los respectivos `target/site/jacoco/`; son artefactos generados y no enlaces permanentes de GitHub.
 
+### 7.22. CU21 — Generar estadísticas globales y reportes de uso
+
+#### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Fecha de verificación | 14/12/2026 |
+| Caso de uso | CU21 |
+| Requisito funcional | RF21 |
+| Actor principal | Administrador |
+| Fase | Construcción |
+| Iteración | 7 |
+| Release objetivo | v0.7.0 |
+| Rama del servidor | feature/CU21-servidor |
+| Rama del cliente | feature/CU21-cliente |
+| Versión de contratos | 0.12.0-SNAPSHOT |
+| Versión del servidor | 1.12.0-SNAPSHOT |
+| Versión del cliente entregada | 1.20.0-SNAPSHOT |
+| Issue principal | #28 |
+| Issue del servidor | #173 |
+| Issue del cliente | #176 |
+
+#### Objetivo y alcance de las pruebas
+
+Verificar que el administrador puede consultar las estadísticas globales del sistema, incluyendo solicitudes, citas, pruebas realizadas, ocupación de agendas, distribución de solicitudes por prioridad y pruebas realizadas por tipo.
+
+Se comprueba la exactitud de los indicadores calculados por el servidor, su presentación en el cliente y el cumplimiento de las restricciones de acceso mediante sesión, rol y permiso funcional.
+
+#### Técnicas de diseño de pruebas
+
+- Clases de equivalencia.
+- Análisis de valores límite.
+- Each-Use.
+- Pairwise.
+- Conjetura de errores.
+- Cobertura estructural de líneas y ramas.
+- Pruebas de integración cliente-servidor.
+- Verificación manual de la interfaz gráfica.
+
+Los diseños de pruebas y su trazabilidad se encuentran documentados en:
+
+- `docs/pruebas/CU21-casos-prueba.md`.
+- `docs/pruebas/CU21-casos-prueba-cliente.md`.
+
+#### Resultados de las pruebas del servidor
+
+| Componente | Ejecutadas | Superadas |
+|---|---:|---:|
+| Servicio de estadísticas globales | 33 | 33 |
+| Adaptador | 6 | 6 |
+| Seguridad y autorización | 13 | 13 |
+| **Total** | **52** | **52** |
+
+No se han registrado fallos, errores ni pruebas omitidas.
+
+Las pruebas verifican el cálculo de los indicadores, las agrupaciones por prioridad y tipo de prueba, el tratamiento de conjuntos vacíos y la autorización de las consultas.
+
+#### Cobertura específica del servidor
+
+| Clase | Líneas | Ramas |
+|---|---:|---:|
+| ServicioEstadisticasGlobales | 98,21 % | 80,00 % |
+| GestionEstadisticasGlobalesAdaptador | 100 % | No aplicable |
+| ComposicionSeguridad | 100 % | 100 % |
+| ComposicionCitasAdministrativas | 98,67 % | 83,33 % |
+
+Las mediciones de las clases compartidas de composición corresponden a su cobertura completa y no exclusivamente al CU21.
+
+#### Resultados de las pruebas del cliente
+
+| Clase de prueba | Ejecutadas | Superadas |
+|---|---:|---:|
+| VistaEstadisticasGlobalesTest | 24 | 24 |
+| ControladorEstadisticasGlobalesTest | 22 | 22 |
+| NavegadorEstadisticasGlobalesTest | 12 | 12 |
+| AplicacionClienteEstadisticasGlobalesTest | 10 | 10 |
+| **Total** | **68** | **68** |
+
+No se han registrado fallos, errores ni pruebas omitidas.
+
+Las pruebas comprueban:
+
+- Presentación de los indicadores globales.
+- Visualización de estadísticas vacías y parcialmente pobladas.
+- Actualización de los resultados.
+- Restricción de acceso a usuarios no autorizados.
+- Gestión de errores técnicos y denegaciones de acceso.
+- Prevención de consultas simultáneas.
+- Ejecución de las consultas fuera del EDT.
+- Descarte de respuestas correspondientes a sesiones anteriores.
+- Navegación, retorno al menú y cierre de sesión.
+
+#### Cobertura específica del cliente
+
+| Clase | Cobertura de líneas | Objetivo | Cumplimiento |
+|---|---:|---:|---|
+| VistaEstadisticasGlobales | 100 % | > 80 % | Sí |
+| ControladorEstadisticasGlobales | 98,39 % | > 80 % | Sí |
+
+#### Pruebas de integración cliente-servidor
+
+La clase `Cu21EstadisticasGlobalesSwingIntegracionTest` contiene ocho ejecuciones de prueba que verifican la interacción entre la interfaz Swing, la autenticación, los servicios reales del servidor y los repositorios en memoria.
+
+| Indicador | Resultado |
+|---|---:|
+| Pruebas ejecutadas | 8 |
+| Pruebas superadas | 8 |
+| Fallos | 0 |
+| Errores | 0 |
+| Omitidas | 0 |
+
+#### Resumen de resultados específicos del CU21
+
+| Etapa | Pruebas ejecutadas | Pruebas superadas |
+|---|---:|---:|
+| Servidor | 52 | 52 |
+| Cliente | 68 | 68 |
+| Integración cliente-servidor | 8 | 8 |
+| **Total** | **128** | **128** |
+
+El 100 % de las ejecuciones específicas del CU21 ha sido superado.
+
+#### Verificación manual
+
+Se ha utilizado el lanzador `DemoEstadisticasGlobalesCu21` para comprobar el funcionamiento de la interfaz gráfica con datos ficticios y servicios reales del servidor.
+
+| Identificador | Escenario | Resultado esperado | Resultado obtenido |
+|---|---|---|---|
+| MAN-CU21-01 | Estadísticas pobladas | Mostrar los indicadores y agrupaciones correspondientes a los datos registrados | Superado |
+| MAN-CU21-02 | Estadísticas vacías | Mostrar indicadores a cero y mensajes de ausencia de datos | Superado |
+| MAN-CU21-03 | Estadísticas parcialmente pobladas | Mostrar los datos disponibles y los mensajes correspondientes a las secciones vacías | Superado |
+
+##### MAN-CU21-01 — Estadísticas pobladas
+
+<img width="663" height="503" alt="CU21-estadisticas-pobladas" src="https://github.com/user-attachments/assets/91b8bd9b-ef3b-4912-8478-230c9b61d076" />
+
+Se comprueba la presentación de cuatro solicitudes, tres citas, una prueba realizada, una ocupación del 66,67 % y una tasa de cancelación del 33,33 %.
+
+##### MAN-CU21-02 — Estadísticas vacías
+<img width="665" height="505" alt="CU21-estadisticas-vacias" src="https://github.com/user-attachments/assets/cf73767d-6a77-46f0-b2f5-48f4f3a754e8" />
+
+
+Se comprueba que la interfaz muestra valores a cero y mensajes informativos cuando no existen solicitudes, citas ni pruebas realizadas.
+
+##### MAN-CU21-03 — Estadísticas parcialmente pobladas
+<img width="661" height="504" alt="CU21-estadisticas-parciales" src="https://github.com/user-attachments/assets/4a70f598-8e94-4c03-a508-593f8e39131c" />
+
+
+Se comprueba la presentación de una solicitud pendiente de prioridad ordinaria, manteniendo a cero los indicadores restantes y mostrando la ausencia de pruebas realizadas.
+
+#### Trazabilidad y documentación
+
+- [Issue principal CU21 #28](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/28).
+- [Issue del servidor #173](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/173).
+- [Issue del cliente #176](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/176).
+- [Pull Request del servidor #175](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/175).
+- `docs/diagramas/CU21-diseno-servidor.puml`.
+- `docs/diagramas/CU21-diseno-cliente.puml`.
+- `docs/pruebas/CU21-casos-prueba.md`.
+- `docs/pruebas/CU21-casos-prueba-cliente.md`.
+
+#### Limitaciones
+
+La funcionalidad permite consultar y actualizar estadísticas agregadas. No incorpora exportación de informes a archivos ni filtros por intervalos temporales.
+
+No se declara verificada específicamente la expiración temporal de la sesión ni la recuperación ante fallos de los repositorios.
+
+La medición de duplicación de la nueva versión y la acreditación de la revisión independiente se completarán con las evidencias correspondientes.
+
+#### Conclusiones
+
+El CU21 ha superado las 128 ejecuciones automatizadas específicas y las tres comprobaciones gráficas realizadas.
+
+Las clases principales del servidor y del cliente superan el objetivo adicional de cobertura de líneas del 80 %. La verificación mediante Maven ha finalizado correctamente, manteniendo la separación entre cliente, contratos y servidor.
+
 ## 8. Defectos detectados y acciones correctivas
 
 Los defectos e incidencias detectados durante las pruebas deberán registrarse mediante Issues de GitHub.
@@ -10008,3 +10259,19 @@ El historial de develop hasta a9cd393 acredita las siguientes fusiones. Cada col
 | CU18 | #154 · 745cf9a | #156 · 8fe585a |
 | CU19 | #158 · 242b676 | #160 · 0aff4b8 |
 | CU20 | #71 · 5fdca30 | #88 · c65f32e |
+
+**Actualización del 14/12/2026 — CU21:**
+
+El servidor de CU21 se ha integrado en develop mediante el PR #175. El cliente Swing ha sido implementado y verificado en la rama feature/CU21-cliente.
+
+Se han superado 128 ejecuciones automatizadas específicas: 52 del servidor, 68 del cliente y 8 de integración cliente-servidor, sin fallos, errores ni omisiones.
+
+El servicio de estadísticas globales alcanza el 98,21 % de cobertura de líneas y el 80 % de ramas. La vista del cliente alcanza el 100 % de cobertura de líneas y el controlador el 98,39 %.
+
+La cobertura global del cliente alcanza el 94,43 % de líneas y el 83,04 % de ramas.
+
+Se han superado las tres comprobaciones gráficas correspondientes a estadísticas pobladas, vacías y parcialmente pobladas.
+
+La verificación mediante mvn clean verify ha finalizado con BUILD SUCCESS.
+
+El CU21 forma parte del incremento previsto para la release v0.7.0, correspondiente a la Iteración 7.
