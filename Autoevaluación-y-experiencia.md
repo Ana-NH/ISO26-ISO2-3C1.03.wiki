@@ -456,5 +456,156 @@ Mi principal aprendizaje ha sido comprender que la calidad de un producto softwa
 ## Lucía Villoldo Jiménez
 *(Se completará al finalizar el desarrollo del proyecto)*
 
-## Celia Zarcero de la Morena
-*(Se completará al finalizar el desarrollo del proyecto)*
+## Celia Zarcero de la Morena (@celiazarcero)
+
+- **Rol principal en el equipo:** Desarrollo Full-Stack (contratos compartidos, servicios de servidor y cliente Swing MVC), diseño y ejecución de pruebas, aseguramiento de la calidad, gestión de la configuración y elaboración y actualización de la documentación técnica del proyecto.
+
+### Participación en el desarrollo y refactorización del proyecto
+
+Durante el desarrollo del proyecto he participado en la implementación de los casos de uso asignados, adaptando mi trabajo a las diferentes fases del Proceso Unificado de Desarrollo (PUD) y a las decisiones arquitectónicas establecidas por el equipo.
+
+Tras la reunión de seguimiento del 30/11/2026 con la profesora, adapté mis desarrollos a las nuevas directrices de refactorización, basadas en la utilización de servicios reales, contratos compartidos y una separación clara de responsabilidades entre cliente y servidor.
+
+Este proceso me ha permitido comprender la importancia de establecer una arquitectura común desde las primeras etapas del desarrollo y de mantener la coherencia entre las funcionalidades implementadas por las diferentes integrantes del equipo.
+
+### Desarrollo de casos de uso
+
+He sido responsable del desarrollo de cuatro casos de uso, trabajando tanto en la parte del servidor como en la del cliente:
+
+- **CU04:** Desarrollo de la funcionalidad correspondiente al perfil del paciente, trabajando en la implementación del servidor y del cliente Swing mediante el patrón MVC. Incorporación de las pruebas correspondientes, tratamiento de errores y documentación de los resultados obtenidos (PR #147 y #148).
+
+- **CU08:** Implementación de la funcionalidad correspondiente al perfil médico, manteniendo la separación entre la lógica de negocio, los contratos compartidos y la interfaz gráfica. Elaboración de las pruebas y documentación técnica asociadas al caso de uso (PR #120 y #121).
+
+- **CU14:** Desarrollo de la funcionalidad correspondiente al perfil administrativo, incluyendo la implementación del servidor y del cliente, así como la posterior revisión y corrección de los elementos necesarios para mejorar su integración y adecuación a las directrices del proyecto (PR #73 y #89).
+
+- **CU21 — Generar estadísticas globales y reportes de uso:** Diseño e implementación del servicio de estadísticas globales, los contratos compartidos y el adaptador del servidor. Desarrollo del cliente Swing MVC para consultar indicadores de solicitudes, citas, pruebas realizadas y ocupación de agendas, así como agrupaciones por prioridad y tipo de prueba. Incorporación del control de acceso mediante sesión, rol de administrador y permiso funcional, actualización asíncrona de los datos y tratamiento de errores y respuestas obsoletas. También se elaboraron los diagramas de diseño, los catálogos de pruebas y las evidencias gráficas correspondientes (Issues #173 y #176 y PR #175 del servidor).
+
+### Diseño de pruebas y aseguramiento de la calidad
+
+Durante el desarrollo de mis casos de uso he aplicado los conocimientos adquiridos en la asignatura sobre diseño de pruebas y evaluación de la calidad del software, comprobando tanto el funcionamiento esperado como los posibles escenarios de error.
+
+Entre las principales técnicas y herramientas utilizadas destacan:
+
+- Particiones de equivalencia.
+- Análisis de valores límite.
+- Técnicas combinatorias Each-Use y Pairwise.
+- Pruebas unitarias y parametrizadas mediante JUnit.
+- Pruebas de integración entre cliente y servidor.
+- Pruebas de autorización y control de sesiones.
+- Pruebas de regresión.
+- Verificación manual de interfaces gráficas Swing.
+- Informes de ejecución mediante Maven Surefire.
+- Análisis de cobertura mediante JaCoCo.
+
+Entre los resultados más recientes de mi trabajo destacan los obtenidos durante el desarrollo del CU21:
+
+| **Indicador** | **Resultado** |
+|---|---:|
+| Pruebas específicas del servidor superadas | 52/52 |
+| Pruebas específicas del cliente superadas | 68/68 |
+| Pruebas de integración superadas | 8/8 |
+| Total de ejecuciones específicas superadas | 128/128 |
+| Fallos | 0 |
+| Errores | 0 |
+| Comprobaciones gráficas superadas | 3/3 |
+| Cobertura de líneas del servicio de estadísticas globales | 98,21 % |
+| Cobertura de líneas de la vista de estadísticas globales | 100 % |
+| Cobertura de líneas del controlador de estadísticas globales | 98,39 % |
+| Cobertura global de líneas del módulo cliente | 94,43 % |
+| Cobertura global de ramas del módulo cliente | 83,04 % |
+
+La verificación final del desarrollo del CU21 mediante `mvn clean verify` finalizó satisfactoriamente en todos los módulos, superando los controles de cobertura establecidos mediante JaCoCo.
+
+Estos resultados me han permitido comprender que las pruebas no deben limitarse a comprobar el funcionamiento habitual de una funcionalidad, sino que también deben contemplar situaciones excepcionales, errores, restricciones de acceso y posibles problemas de integración.
+
+### Gestión de configuración, integración y documentación
+
+Durante el proyecto he trabajado siguiendo el flujo Git Flow establecido por el equipo, utilizando ramas independientes para los desarrollos y manteniendo la sincronización con `develop`.
+
+Entre las principales actividades realizadas destacan:
+
+- Gestión de Issues y ramas de desarrollo.
+- Elaboración de commits diferenciados según su finalidad.
+- Preparación de Pull Requests para la integración de los casos de uso.
+- Revisión de cambios y resolución de incidencias durante el desarrollo.
+- Actualización del versionado de los módulos Maven.
+- Elaboración de diagramas de diseño mediante PlantUML.
+- Documentación de los casos de prueba y sus resultados.
+- Captura y almacenamiento de evidencias gráficas.
+- Actualización de la documentación técnica de la Wiki.
+
+También he participado en la revisión y actualización de diferentes apartados de la documentación del proyecto, especialmente en las páginas de Requisitos y casos de uso, Arquitectura y diseño del sistema, Informes de pruebas, Planificación, Plan de Gestión de la Calidad y Entrega final y evaluación del cumplimiento.
+
+Estas actividades me han permitido comprender la importancia de mantener la trazabilidad entre los requisitos, el diseño, la implementación, las pruebas y las versiones del software.
+
+### Seguimiento del esfuerzo y planificación
+
+Durante el desarrollo del CU21 he registrado el esfuerzo real dedicado a la implementación, las pruebas y la documentación de ambas partes del caso de uso.
+
+| **Actividad** | **Esfuerzo real** | **Coste real** |
+|---|---:|---:|
+| Desarrollo del servidor CU21 | 2 h | 50,00 € |
+| Desarrollo del cliente CU21 | 3 h | 75,00 € |
+| **Total** | **5 h** | **125,00 €** |
+
+El esfuerzo real ha sido inferior al inicialmente estimado, aunque la implementación y verificación se han realizado después de la fecha prevista en la planificación.
+
+Esta experiencia me ha permitido valorar la importancia de diferenciar entre el esfuerzo efectivo dedicado a una tarea y el tiempo transcurrido hasta su finalización, así como la necesidad de actualizar las estimaciones a medida que avanza el proyecto.
+
+### Uso y revisión de herramientas de inteligencia artificial
+
+Durante el desarrollo del proyecto he utilizado ChatGPT como herramienta de apoyo en diferentes actividades de Ingeniería del Software.
+
+Su utilización se ha centrado principalmente en:
+
+- Resolución de dudas sobre la arquitectura y el funcionamiento del proyecto.
+- Apoyo en la implementación y refactorización de los casos de uso.
+- Identificación y resolución de errores de compilación y ejecución.
+- Diseño de pruebas unitarias y de integración.
+- Elaboración de diagramas de diseño mediante PlantUML.
+- Resolución de dudas sobre Git, GitHub y Maven.
+- Revisión y actualización de la documentación técnica.
+
+He comprobado las propuestas obtenidas mediante su contraste con el código existente, la ejecución de pruebas automatizadas y la revisión de los resultados generados.
+
+Esta experiencia me ha permitido comprender que la inteligencia artificial puede facilitar determinadas tareas y reducir el tiempo de desarrollo, pero requiere una supervisión continua para garantizar que las soluciones sean correctas y coherentes con los requisitos y las decisiones arquitectónicas del equipo.
+
+### Valoración del trabajo en equipo
+
+Considero que mi principal aportación al equipo ha sido el desarrollo de los cuatro casos de uso asignados, incluyendo tanto la implementación del servidor y del cliente como las pruebas y la documentación asociada.
+
+La coordinación con mis compañeras ha sido especialmente importante para mantener la compatibilidad entre los diferentes casos de uso, reutilizar los contratos y servicios existentes y evitar introducir cambios que afectasen negativamente a otras funcionalidades.
+
+La refactorización del proyecto también me ha permitido valorar la importancia de establecer procedimientos comunes de trabajo, mantener una comunicación continua y adaptar los desarrollos individuales a las necesidades del sistema completo.
+
+### Autocrítica y aspectos de mejora
+
+Como valoración personal, considero que he mantenido una participación activa en el desarrollo de mis casos de uso y en las tareas de documentación y verificación. No obstante, he identificado varios aspectos que podría mejorar de cara a futuros proyectos:
+
+- Dedicar más tiempo al análisis y diseño antes de comenzar la implementación.
+- Mejorar mi autonomía en la utilización de Git y en la resolución de problemas de integración.
+- Registrar las horas reales dedicadas a cada tarea de manera más sistemática.
+- Mantener actualizados los diagramas y la documentación de forma simultánea al desarrollo.
+- Organizar mejor los tiempos de implementación, pruebas y documentación para evitar acumular tareas al final de las iteraciones.
+- Reforzar la revisión crítica de las propuestas generadas mediante herramientas de inteligencia artificial.
+- Registrar las evidencias de calidad inmediatamente después de cada ejecución.
+
+Considero que uno de los principales aspectos que debo mejorar es la planificación personal del trabajo, especialmente cuando existen dependencias con funcionalidades desarrolladas por otras integrantes del equipo.
+
+### Aprendizajes clave
+
+Este proyecto me ha permitido aplicar de manera práctica los conocimientos adquiridos durante la asignatura, especialmente:
+
+- Las disciplinas del Proceso Unificado de Desarrollo.
+- El desarrollo iterativo e incremental dirigido por casos de uso.
+- La arquitectura cliente-servidor.
+- El patrón Modelo-Vista-Controlador.
+- La separación de responsabilidades y la utilización de contratos compartidos.
+- La gestión de configuración mediante Git Flow.
+- El versionado semántico y la integración continua.
+- El diseño y ejecución de pruebas de software.
+- La evaluación de la calidad mediante métricas objetivas.
+- La trazabilidad entre requisitos, diseño, implementación y pruebas.
+- La utilización responsable de herramientas de inteligencia artificial.
+
+Mi principal aprendizaje ha sido comprender que desarrollar un producto software implica mucho más que conseguir que el código funcione. Es necesario planificar, diseñar, implementar, probar y documentar cada funcionalidad, teniendo en cuenta su integración con el resto del sistema y la coordinación entre las personas que participan en el proyecto.
