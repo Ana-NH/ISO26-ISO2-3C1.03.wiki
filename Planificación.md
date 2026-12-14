@@ -1648,15 +1648,15 @@ satisfactoriamente:
 | Coste inicial previsto con agente | 465 € |
 | Esfuerzo previsto del servidor con agente | 10,6 h |
 | Esfuerzo previsto del cliente con agente | 8,0 h |
-| Esfuerzo real del servidor | 10,6 h |
-| Esfuerzo real del cliente | 8,0 h |
-| Esfuerzo real total de CU05 | 18,6 h |
-| Coste real del servidor | 265 € |
-| Coste real del cliente | 200 € |
-| Coste real total | 465 € |
-| Desviación respecto a HCA | 0 h (0 %) |
-| Desviación respecto a CCA | 0 € (0 %) |
-| Reducción de esfuerzo respecto a HSA | 5 h (21,19 %) |
+| Esfuerzo real del servidor | 8,5 h |
+| Esfuerzo real del cliente | 6,4 h |
+| Esfuerzo real total de CU05 | 14,9 h |
+| Coste real del servidor | 212,50 € |
+| Coste real del cliente | 160,00 € |
+| Coste real total | 372,50 € |
+| Desviación respecto a HCA | -3,7 h (-19,9 %) |
+| Desviación respecto a CCA | -92,50 € (-19,9 %) |
+| Reducción de esfuerzo respecto a HSA | 8,7 h (36,86 %) |
 
 La distribución del esfuerzo estimado entre servidor
 y cliente corresponde a la organización de las tareas
