@@ -97,29 +97,24 @@ Se utiliza PMD CPD 3.26.0 para medir localmente la duplicación del código Java
 | Fallos | 0 |
 | Errores | 0 |
 | Pruebas omitidas sin justificación | 0 |
-| Cobertura de líneas | 75 % |
-| Cobertura de ramas | 65 % |
-| Objetivo adicional de cobertura de líneas | > 80 % |
+| Cobertura de líneas | ≥ 80 % |
+| Cobertura de ramas | ≥ 80 % |
+| Controles JaCoCo | Bloqueantes |
 | Duplicación de código | Inferior al 3 % |
 
 ### 3.1. Configuración actual de los controles
 
-Actualmente, JaCoCo tiene configurado un umbral
-mínimo de cobertura de líneas del 75 %.
+Actualmente, JaCoCo está configurado con umbrales
+bloqueantes del 80 % para líneas y ramas.
 
 - Elemento: `BUNDLE`.
 - Contador: `LINE`.
 - Valor: `COVEREDRATIO`.
-- Mínimo: `0.75`.
-- `haltOnFailure`: `false`.
+- Mínimo: `0.80`.
+- `haltOnFailure`: `true`.
 
-Esta configuración permite que Maven finalice
-correctamente aunque no se alcance el umbral.
-
-Está pendiente incorporar el control automático
-de cobertura de ramas y regularizar el comportamiento
-de la construcción ante el incumplimiento de los
-criterios de calidad.
+La configuración se aplica a ambos contadores `LINE`
+y `BRANCH` con `minimum=0.80` y `haltOnFailure=true`.
 
 ## 4. Estrategia de pruebas
 
@@ -4391,6 +4386,23 @@ La vista y el controlador cubren 209/214 líneas. Surefire distingue 12 invocaci
 
 Servidor integrado mediante #124 (2287640) y cliente mediante #125 (ea14dcd).
 
+#### Cierre técnico actualizado — 14/12/2026
+
+| Área | Resultado verificable |
+|---|---|
+| Implementación servidor | `GestionHistorialPruebasPacienteService`: 19/19 líneas, 8/8 ramas |
+| Implementación adaptador servidor | `HistorialPruebasPacienteAdaptador`: 33/33 líneas, 8/8 ramas |
+| Implementación cliente | `VistaHistorialPruebasPaciente`: 136/136 líneas, 28/36 ramas; `ControladorHistorialPruebasPaciente`: 73/78 líneas, 22/30 ramas |
+| Pruebas | Catálogos servidor y cliente presentes; integración cliente-servidor presente |
+| Reactor | `mvn "-Djava.awt.headless=true" clean verify` — `BUILD SUCCESS` |
+| PMD CPD | Cliente 1,689 %; servidor 0,270 % sobre código de producción |
+| Evidencias gráficas | Pendientes capturas PNG: Surefire servidor/cliente, JaCoCo servidor/cliente y recorrido Swing |
+
+- [Diseño servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU03-diseno-servidor.puml)
+- [Diseño cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU03-diseno-cliente.puml)
+- [Secuencia servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU03-secuencias-servidor.puml)
+- [Secuencia cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU03-secuencias-cliente.puml)
+
 ### 7.5. CU04 — Comunicar incidencias y completar encuestas
 
 #### Servidor y cliente
@@ -8259,8 +8271,9 @@ Servidor integrado mediante #165 (a9cd393). Sin resultados acreditados del clien
 - **Clases bajo prueba y tests:** `ParametroSistema` (`ParametroSistemaTest`), `RepositorioParametrosSistema` (`RepositorioParametrosSistemaTest`), `GestionParametrosSistemaImpl` (`GestionParametrosSistemaTest`).
 - **Técnicas y trazabilidad:** `docs/pruebas/CU17-casos-prueba.md` (`CP-01` a `CP-13`).
 - **Surefire (CU17):** 25 ejecutadas, 25 superadas, 0 fallos, 0 errores, 0 omitidas (Global módulo `servidor`: 403 ejecutadas, 403 superadas, 0 fallos, 0 errores, 0 omitidas).
-- **JaCoCo (CU17):** líneas 76/77 (98,70 %), ramas 52/54 (96,30 %) (Global módulo `servidor`: líneas 371/428 — 86,68 %, ramas 190/246 — 77,24 %).
-- **Evidencias:** [Insertar capturas de Surefire y JaCoCo del CU17 y global].
+- **JaCoCo (CU17):** `GestionParametrosSistemaImpl` 27/28 líneas y 22/24 ramas; `GestionParametrosSistemaAdaptador` 15/15 líneas; `ParametroSistema` 32/32 líneas y 20/20 ramas; `RepositorioParametrosSistema` 17/17 líneas y 10/10 ramas.
+- **Evidencias:** CSV JaCoCo y CPD reproducibles se conservan en la Wiki; las capturas PNG siguen pendientes.
+- **Test vacío:** eliminado `GestionParametrosSistemaMockTest.java`; no quedan archivos Java de 0 bytes.
 - **Incidencias y limitaciones:** Persistencia en memoria sin BD real (D-006/D-012).
 - **Estado:** Integrado en `develop`, alcance de servidor verificado.
 
@@ -8310,9 +8323,10 @@ El diseño de pruebas se encuentra en `docs/pruebas/CU17-casos-prueba-cliente.md
 
 - **Comando ejecutado:** `mvn clean verify` → **BUILD SUCCESS** (0 fallos, 0 errores, 0 omitidos).
 - **Demostración gráfica:** implementada en `DemoConfiguracionParametrosCu17` (entorno de pruebas, fuera de producción).
-- **Evidencias:** [Insertar capturas de JaCoCo y de la demostración gráfica `DemoConfiguracionParametrosCu17`].
-- **Limitaciones:** comunicación cliente-servidor simulada dentro de la misma JVM (D-004 / D-0013); duplicación de código pendiente de medición automática.
-- **Estado:** Implementado y verificado en rama `feature/CU17-cliente`; pendiente de revisión independiente y fusión en `develop`.
+- **Evidencias:** pendientes capturas de JaCoCo, Surefire, CPD y demostración gráfica `DemoConfiguracionParametrosCu17`.
+- **Limitaciones:** comunicación cliente-servidor simulada dentro de la misma JVM (D-004 / D-0013).
+- **CPD:** cliente 1,689 %; servidor 0,270 % sobre código de producción.
+- **Estado:** implementado y verificado; pendiente de capturas manuales y revisión independiente formal.
 
 **Actualización del estado de integración.** La PR #86 del cliente se integró en develop (714bf21). Las menciones anteriores a la fusión pendiente corresponden al momento de las pruebas.
 
@@ -9749,6 +9763,19 @@ No se ha localizado una prueba CU11 específica de expiración temporal de sesi�
 - [Secuencia servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/9a78501f5a89cdca6371a9c551b25e42749cb0b9/docs/diagramas/CU11-secuencias-servidor.puml) · [Secuencia cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/9a78501f5a89cdca6371a9c551b25e42749cb0b9/docs/diagramas/CU11-secuencias-cliente.puml)
 
 Existe el lanzador `DemoEstadisticasMedicoCu11`, pero no se ha localizado evidencia de ejecución manual, acta MAN-XX ni capturas en `docs/pruebas/evidencias/`. No se declara superada la verificación gráfica. Los informes locales están en `cliente/target/surefire-reports/`, `servidor/target/surefire-reports/` y los respectivos `target/site/jacoco/`; son artefactos generados y no enlaces permanentes de GitHub.
+
+#### Cierre técnico actualizado — 14/12/2026
+
+| Área | Resultado |
+|---|---|
+| Surefire específico | 39/39 invocaciones CU11 superadas |
+| JaCoCo servidor — servicio | 204/208 líneas, 122/138 ramas |
+| JaCoCo servidor — adaptador | 21/21 líneas, 8/10 ramas |
+| JaCoCo cliente — vista | 227/227 líneas, 36/42 ramas |
+| JaCoCo cliente — controlador | 134/139 líneas, 55/60 ramas |
+| PMD CPD | Cliente 1,689 %; servidor 0,270 % sobre código de producción |
+| Reactor | `BUILD SUCCESS` |
+| Evidencia gráfica | Pendiente: demo Swing, Surefire, JaCoCo y CPD |
 
 ### 7.22. CU21 — Generar estadísticas globales y reportes de uso
 
