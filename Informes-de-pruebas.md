@@ -2737,6 +2737,38 @@ Total contabilizado en el job, **2699**. BUILD SUCCESS.
 
 La verificación local descrita en la PR acredita 1603 pruebas de servidor, 95,79 % de líneas y 87,90 % de ramas del módulo. En CU02 son 96 invocaciones con 91,23 % y 86,67 %. El catálogo explica los 95 casos y la doble ejecución de CP-Q06. La fecha y el total de ambos módulos de esta ficha proceden de CI. No se equiparan los datos locales de cobertura a un JaCoCo emitido por Actions.
 
+#### Evidencias gráficas de cobertura JaCoCo
+
+Capturas correspondientes a la verificación local del servidor de CU02 realizada el 07/12/2026.
+
+**Cobertura global del servidor**
+
+Se alcanza una cobertura del 95,79 % de líneas (2070/2161) y del 87,90 % de ramas (937/1066).
+
+<img width="1910" height="391" alt="JaCoCo global del servidor CU02" src="https://github.com/user-attachments/assets/97b2002c-2f0c-412a-9890-3e53fd81eb47" />
+
+**Cobertura del paquete de servicios**
+
+El paquete presenta una cobertura del 96,50 % de líneas y del 93,46 % de ramas.
+
+<img width="1907" height="837" alt="JaCoCo paquete servicio" src="https://github.com/user-attachments/assets/50c67d61-bcf8-4d4e-b3fb-8372fc6ed505" />
+
+**GestionNotificacionesPacienteService**
+
+Cobertura del 100 % de líneas (22/22) y del 100 % de ramas (10/10).
+
+<img width="1691" height="480" alt="JaCoCo GestionNotificacionesPacienteService" src="https://github.com/user-attachments/assets/baf45584-4502-4926-99d6-bbda09a592ad" />
+
+**Notificacion**
+
+Cobertura del 83,87 % de líneas (26/31) y del 80 % de ramas (16/20). Los métodos equals y hashCode no quedan cubiertos en esta ejecución.
+
+<img width="1687" height="467" alt="JaCoCo Notificacion" src="https://github.com/user-attachments/assets/2c08fddf-ce6a-42a4-8d6b-ac4af1fa142a" />
+
+**TipoNotificacion**
+
+Cobertura del 100 % de líneas (4/4). No contiene ramas evaluables.
+
 #### Fuentes de contraste
 
 - [docs/diagramas/CU02-diseno-cliente.puml](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a9cd393/docs/diagramas/CU02-diseno-cliente.puml)
@@ -2760,6 +2792,67 @@ Total contabilizado en el job, **2771**. BUILD SUCCESS.
 #### Alcance de las mediciones
 
 El catálogo del cliente §14.1–14.4 recoge una ejecución previa al incremento de versión con 55 pruebas cliente y 17 de integración en servidor. Con cliente 1.13.0-SNAPSHOT, la cobertura global fue 94,38 % y 81,60 % en cliente y 95,83 % y 87,83 % en servidor. CPD local registró 104/10921 y 0/5987 líneas físicas. La CI posterior con 1.14.0-SNAPSHOT confirma 2771 ejecuciones. No se traslada la cobertura previa a la versión final.
+
+#### Evidencias gráficas de cobertura JaCoCo
+
+Capturas correspondientes a la verificación local del 08/12/2026 durante la implementación e integración del cliente de CU02, antes del incremento de versión a 1.14.0-SNAPSHOT.
+
+##### Cobertura específica del cliente
+
+**ControladorNotificacionesPaciente**
+
+Cobertura del 99,03 % de líneas (102/103) y del 86,36 % de ramas (57/66).
+
+<img width="1902" height="803" alt="Captura de pantalla 2026-12-08 002714" src="https://github.com/user-attachments/assets/994c35fd-4a6a-423c-aa7a-29a57f04cfc6" />
+
+**VistaNotificacionesPaciente**
+
+Cobertura del 100 % de líneas (121/121) y del 93,55 % de ramas (29/31).
+
+<img width="1911" height="830" alt="Captura de pantalla 2026-12-08 002734" src="https://github.com/user-attachments/assets/58777fed-830f-42a5-bed3-def0b150b715" />
+
+**EstadoNotificacionesPaciente**
+
+Cobertura del 100 % de líneas (15/15) e instrucciones. No contiene ramas evaluables.
+
+<img width="1910" height="446" alt="Captura de pantalla 2026-12-08 002752" src="https://github.com/user-attachments/assets/b936e35e-5ed7-47e3-b1f8-d1f091af3a29" />
+
+##### Cobertura del servidor tras la integración del cliente
+
+**Cobertura global del servidor**
+
+Se alcanza una cobertura del 95,83 % de líneas (2092/2183) y del 87,83 % de ramas (938/1068).
+
+<img width="1910" height="422" alt="Captura de pantalla 2026-12-08 002817" src="https://github.com/user-attachments/assets/c1548141-541b-4b1e-a110-751e078f57f2" />
+
+**GestionNotificacionesPacienteService**
+
+Cobertura del 100 % de líneas (32/32) y del 91,67 % de ramas (11/12).
+
+<img width="1900" height="646" alt="Captura de pantalla 2026-12-08 002851" src="https://github.com/user-attachments/assets/795bad93-b528-45d1-a357-6542e4e2f8f3" />
+
+**Notificacion**
+
+Cobertura del 83,87 % de líneas (26/31) y del 80 % de ramas (16/20). Los métodos equals y hashCode no quedan cubiertos en esta ejecución.
+
+<img width="1910" height="475" alt="Captura de pantalla 2026-12-08 002923" src="https://github.com/user-attachments/assets/27ca79bc-845a-4194-bbc9-8d62df4e68b8" />
+
+**TipoNotificacion**
+
+Cobertura del 100 % de líneas (4/4). No contiene ramas evaluables.
+
+<img width="1911" height="251" alt="Captura de pantalla 2026-12-08 002931" src="https://github.com/user-attachments/assets/713d68dc-9e7e-432b-8248-c7b2965a7335" />
+
+**NotificacionesPacienteAdaptador**
+
+Cobertura del 100 % de líneas (12/12) e instrucciones. No contiene ramas evaluables.
+
+<img width="1910" height="397" alt="Captura de pantalla 2026-12-08 002954" src="https://github.com/user-attachments/assets/543667ea-a1b9-4af8-93fe-c31f4d495501" />
+
+
+La cobertura específica total documentada para CU02 alcanza el 98,50 % de líneas y el 88,99 % de ramas en el cliente, y el 93,67 % de líneas y el 84,38 % de ramas en el servidor.
+
+Las mediciones corresponden a la ejecución local de JaCoCo y se mantienen diferenciadas de los resultados de integración continua y de la etapa previa de implementación del servidor.
 
 #### Fuentes de contraste
 
@@ -4427,7 +4520,92 @@ El servidor implementa la consulta y el marcado con control de titularidad. #138
 
 #### Cliente
 
-El cliente presenta los avisos y permite marcarlos. El catálogo §14 registra 55 pruebas unitarias y 17 de integración, 52 pares factibles cubiertos y 262/266 líneas y 97/109 ramas propias. El servidor en este segundo corte obtiene 74/79 y 27/32. La demostración se declara realizada y las capturas quedan pendientes. #140 tiene revisión APPROVED y CI satisfactoria.
+El cliente presenta los avisos y permite marcarlos. El catálogo §14 registra 55 pruebas unitarias y 17 de integración, 52 pares factibles cubiertos y 262/266 líneas y 97/109 ramas propias. El servidor en este segundo corte obtiene 74/79 y 27/32. La demostración gráfica se ha realizado y sus evidencias se incluyen en el apartado siguiente. #140 tiene revisión APPROVED y CI satisfactoria.
+
+##### Evidencias funcionales de la aplicación Swing
+
+La demostración gráfica de CU02 se realizó el 08/12/2026 mediante `DemoNotificacionesPacienteCu02`, verificando la interacción entre el cliente Swing y el servidor dentro de la misma JVM, con dobles de prueba para la autenticación SSO y el almacenamiento de notificaciones.
+
+**1. Acceso al área del paciente**
+
+El usuario autenticado con rol PACIENTE dispone del botón Notificaciones para acceder a CU02.
+
+<img width="627" height="922" alt="Captura de pantalla 2026-12-08 001154" src="https://github.com/user-attachments/assets/bdc904e9-a240-4bab-8bd9-87b2f5075ab4" />
+
+**2. Consulta de todas las notificaciones**
+
+Se muestran los tres tipos de avisos contemplados: recordatorio de cita, preparación previa e informe disponible, diferenciando las notificaciones pendientes de las leídas.
+
+<img width="632" height="922" alt="Captura de pantalla 2026-12-08 001208" src="https://github.com/user-attachments/assets/4b6f1616-eeed-44bf-96ae-ab88cf676a8a" />
+
+**3. Visualización del mensaje completo**
+
+Al seleccionar una notificación, su contenido se muestra en el área de mensaje seleccionado, que permite consultar textos extensos mediante desplazamiento.
+
+<img width="630" height="915" alt="Captura de pantalla 2026-12-08 001244" src="https://github.com/user-attachments/assets/72ecaa02-5777-4090-8aa5-8b4c36c831cf" />
+
+**4. Filtrado de notificaciones pendientes**
+
+Al seleccionar el filtro Pendientes, únicamente se muestran las dos notificaciones que todavía no han sido leídas.
+
+<img width="622" height="922" alt="Captura de pantalla 2026-12-08 001308" src="https://github.com/user-attachments/assets/b3b23a97-2558-4933-b052-b0513eb01a86" />
+
+
+**5. Marcado de una notificación como leída**
+
+La aplicación confirma la operación mediante el mensaje «Notificación marcada como leída». El aviso desaparece del listado de pendientes, permaneciendo únicamente el aviso de preparación previa.
+
+<img width="627" height="927" alt="Captura de pantalla 2026-12-08 001322" src="https://github.com/user-attachments/assets/984e8e4a-5e4a-4179-8ec3-22d46d863186" />
+
+
+**6. Actualización del listado completo**
+
+Al volver al filtro Todas, el recordatorio de cita aparece con estado Leída, conservándose las tres notificaciones originales.
+
+<img width="628" height="921" alt="Captura de pantalla 2026-12-08 001341" src="https://github.com/user-attachments/assets/f7a306d3-226e-4484-9e2e-a66c3bdb519f" />
+
+
+**7. Aislamiento de notificaciones entre pacientes**
+
+Al acceder con el paciente B, únicamente se muestra su aviso exclusivo, sin visualizar las notificaciones del paciente anterior.
+
+<img width="628" height="925" alt="Captura de pantalla 2026-12-08 001426" src="https://github.com/user-attachments/assets/f04cae62-342c-426f-b239-ffbd8b630d1b" />
+
+**8. Paciente sin notificaciones**
+
+La consulta de todas las notificaciones devuelve un listado vacío y muestra el mensaje «No hay notificaciones». El botón de marcado permanece deshabilitado.
+
+<img width="627" height="916" alt="Captura de pantalla 2026-12-08 001455" src="https://github.com/user-attachments/assets/e3e76513-c20d-4cb1-ba48-5ad4f0e79563" />
+
+**9. Consulta de pendientes con listado vacío**
+
+Al seleccionar el filtro Pendientes, se muestra el mensaje «No hay notificaciones pendientes», sin habilitar operaciones de marcado.
+
+<img width="625" height="922" alt="Captura de pantalla 2026-12-08 001520" src="https://github.com/user-attachments/assets/300dad53-dec8-457f-8e40-dc24293bb084" />
+
+**10. Restricción de acceso según el rol**
+
+El usuario autenticado con rol MEDICO no dispone del botón Notificaciones en su área inicial, evidenciando la restricción de acceso desde la interfaz gráfica.
+
+<img width="630" height="925" alt="Captura de pantalla 2026-12-08 001615" src="https://github.com/user-attachments/assets/a78d1db0-81ac-4bec-8931-1bb18778c987" />
+
+**11. Validación de la autenticación**
+
+Ante credenciales incorrectas, la aplicación impide el inicio de sesión y muestra un mensaje de error.
+
+<img width="626" height="923" alt="Captura de pantalla 2026-12-08 001637" src="https://github.com/user-attachments/assets/8cfca5b8-c6a7-43f2-8589-6b1de269684e" />
+
+También se comprueba la validación de los campos obligatorios cuando no se introduce la contraseña.
+
+<img width="621" height="922" alt="Captura de pantalla 2026-12-08 001628" src="https://github.com/user-attachments/assets/a411bcc4-b189-4e23-9adb-9eca91f665d9" />
+
+**12. Gestión de errores durante la consulta**
+
+Ante un fallo de consulta, la aplicación muestra el mensaje «No se pudo consultar el listado. Pulse Actualizar», mantiene deshabilitado el marcado y permite reintentar la operación.
+
+<img width="626" height="925" alt="Captura de pantalla 2026-12-08 001735" src="https://github.com/user-attachments/assets/3b17cffd-b7ff-49f9-93b4-00207844083e" />
+
+**Conclusión de la demostración gráfica.** Las evidencias muestran el funcionamiento de la consulta, el filtrado, el marcado como leído, la separación de avisos entre pacientes y la gestión de estados vacíos y errores. La demostración se limita al entorno de pruebas integrado dentro de la misma JVM y no acredita la generación, programación o entrega real de notificaciones mediante sistemas externos.
 
 ##### Trazabilidad
 
@@ -10270,7 +10448,17 @@ La verificación global en `release/0.5.0` (`9d20e69`) ha confirmado **3523 prue
 
 El análisis local de duplicación mediante PMD CPD 3.26.0 registra un **0,49 % global** (`0,00 %` en `contratos` y `servidor`, y `0,78 %` en `cliente` debido a dos bloques preexistentes), cumpliendo el objetivo inferior al 3 %. Tras publicar la etiqueta `v0.5.0`, se ha ejecutado el retorno a `develop` mediante los dos Pull Requests reglamentarios ([PR #152](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/152) y [PR #153](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/153)), dejando `develop` preparada en `0.6.0-SNAPSHOT` para el inicio de la Iteración 6 y conservando las ramas sin borrar.
 
-Queda pendiente incorporar en el apartado 7 el informe individual de CU02, completar las pruebas mediante SonarQube y actualizar el modelo compartido de Visual Paradigm.
+**CU02 — RF02: Recibir notificaciones y recordatorios del paciente**
+
+Estado: informe individual disponible. Implementación del servidor y del cliente integrada en `develop` mediante las PR #138 y #140.
+
+Informes de pruebas:
+- [CU02 — Servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/CU02-casos-prueba.md).
+- [CU02 — Cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/CU02-casos-prueba-cliente.md).
+
+Resultados documentados: 168 ejecuciones específicas superadas (96 del servidor y 72 correspondientes al cliente y su integración). La regresión global registrada el 08/12/2026 fue de 2771 pruebas superadas, sin fallos, errores ni omisiones.
+
+Estado de las evidencias: completado. Se han incorporado las capturas de cobertura JaCoCo del servidor y del cliente, así como las evidencias funcionales de la aplicación Swing, en el apartado 7.3.
 
 **Actualización del 09/12/2026 — CU18:** servidor
 implementado y verificado mediante la
@@ -10313,71 +10501,4 @@ En el corte del 09/12/2026 quedaban pendientes la fusión del servidor y el desa
 
 **Actualización del 10/12/2026 — CU18 Cliente:** servidor y cliente integrados en develop mediante las PR [#154](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/154) y [#156](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/156), respectivamente. La etapa cliente añadió 118 ejecuciones (105 del cliente y 13 de integración en el servidor), con 4165/4165 pruebas globales superadas y sin fallos, errores ni omisiones.
 
-Each-Use: 73/73 niveles; Pairwise: 240/240 pares factibles. La cobertura específica del MVC cliente alcanza el 92,15 % de líneas y el 83,48 % de ramas. La cobertura ponderada global es del 94,96 % de líneas y 84,98 % de ramas. PMD CPD registra 0,5771 % de duplicación global. [Build con Maven #161](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48430647537) finalizó satisfactoriamente. Las 12/12 verificaciones manuales se registraron como superadas según confirmación humana del 10/12/2026. Véanse los apartados 5.42 y 7.18.
-
-Quedan pendientes la acreditación de la revisión humana independiente formal, la aplicación transversal de los permisos restantes, la coordinación transversal con CU19 (#106), SonarQube, Visual Paradigm y el registro del esfuerzo y coste reales.
-
-**Actualización del 11/12/2026 — CU19:** servidor y cliente implementados, verificados e integrados en develop mediante las PR #158 y #160, correspondientes a la iteración 6 de la fase de Construcción.
-
-Se han superado 562 nuevas invocaciones JUnit asociadas a CU19: 389 correspondientes a la etapa servidor, 168 ejecutadas en el módulo cliente y cinco de integración cliente-servidor.
-
-La regresión final ha obtenido 4729 pruebas superadas, sin fallos, errores ni omisiones.
-
-La cobertura específica de las nuevas clases del servidor alcanza el 99,33 % de líneas y el 98,96 % de ramas. La cobertura específica del nuevo MVC del cliente alcanza el 93,82 % de líneas y el 87,50 % de ramas.
-
-La cobertura global del cliente es del 94,18 % de líneas y del 82,88 % de ramas. La cobertura global del servidor es del 97,38 % de líneas y del 90,79 % de ramas.
-
-La cobertura ponderada conjunta alcanza el 95,18 % de líneas y el 85,81 % de ramas.
-
-Se ha acreditado el 100 % de cobertura Each-Use y Pairwise de las matrices definidas, así como la ejecución satisfactoria de los cinco recorridos manuales.
-
-La duplicación global medida mediante PMD CPD alcanza el 0,690 %, inferior al objetivo del 3 %.
-
-El servidor y el cliente superaron la integración continua mediante los flujos Build con Maven #163 y #165, respectivamente.
-
-La funcionalidad se encuentra incluida en la release oficial [v0.6.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.6.0), publicada el 12/12/2026.
-
-Quedan pendientes la aplicación transversal de la auditoría en #106, la ratificación de D-0014, la comprobación mediante SonarQube, la acreditación de la revisión independiente formal, la actualización del modelo compartido de Visual Paradigm y el registro del esfuerzo y costes reales.
-
-**Integraciones acreditadas a 13/12/2026**
-
-El historial de develop hasta a9cd393 acredita las siguientes fusiones. Cada columna identifica la etapa de desarrollo. Las fusiones no certifican la revisión independiente ni la aceptación manual. El guion indica que no se atribuye una integración en este corte.
-
-| CU | Servidor · PR y fusión | Cliente · PR y fusión |
-|---|---|---|
-| CU00 | #62 · 476cb7a | #75 · 813314f |
-| CU01 | #94 · a63a629 | #96 · 553f1d7 |
-| CU02 | #138 · dc37dd2 | #140 · dfa5df4 |
-| CU03 | #124 · 2287640 | #125 · ea14dcd |
-| CU04 | #147 · b3f323c | #148 · 807110b |
-| CU05 | #142 · 10aa4a3 | #144 · d37c4b8 |
-| CU06 | #70 · 72ef483 | #87 · 94b796b |
-| CU07 | #101 · bab1e09 | #103 · 996627c |
-| CU08 | #120 · 0a2dde0 | #121 · c3d5adc |
-| CU09 | #113 · e01e60e | #115 · 1ac80fd |
-| CU10 | #108 · 3e0871d | #110 · 1b48cfa |
-| CU12 | #65 · d0fb41a | #81 · c353c8f |
-| CU13 | #91 · 7728b53 | #93 · 760bda9 |
-| CU14 | #73 · 4b9f666 | #89 · d80b829 |
-| CU15 | #97 · 9ded76e | #100 · 300a78d |
-| CU16 | #165 · a9cd393 | — |
-| CU17 | #69 · 829ef56 | #86 · 714bf21 |
-| CU18 | #154 · 745cf9a | #156 · 8fe585a |
-| CU19 | #158 · 242b676 | #160 · 0aff4b8 |
-| CU20 | #71 · 5fdca30 | #88 · c65f32e |
-
-**Actualización del 14/12/2026 — CU21:**
-
-El servidor de CU21 se ha integrado en develop mediante el PR #175. El cliente Swing ha sido implementado y verificado en la rama feature/CU21-cliente.
-
-Se han superado 128 ejecuciones automatizadas específicas: 52 del servidor, 68 del cliente y 8 de integración cliente-servidor, sin fallos, errores ni omisiones.
-
-El servicio de estadísticas globales alcanza el 98,21 % de cobertura de líneas y el 80 % de ramas. La vista del cliente alcanza el 100 % de cobertura de líneas y el controlador el 98,39 %.
-
-La cobertura global del cliente alcanza el 94,43 % de líneas y el 83,04 % de ramas.
-
-Se han superado las tres comprobaciones gráficas correspondientes a estadísticas pobladas, vacías y parcialmente pobladas.
-
-La verificación mediante mvn clean verify ha finalizado con BUILD SUCCESS.
-
-El CU21 forma parte del incremento previsto para la release v0.7.0, correspondiente a la Iteración 7.
+Each-Use: 73/73 niveles; Pairwise: 240/240 pares factibles. La cobertura específica del MVC cliente alcanza el 92,15 % de líneas y el 83,48 % de ramas. La cobertura ponderada global es del 94,96 % de líneas y 84,98 % de ramas. PMD CPD registra 0,5771 % de duplicación global. [Build con Maven #161](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48430647537) finalizó satisfactoriamente. Las 12/12 verificaciones manuales se registraron como superadas según co
