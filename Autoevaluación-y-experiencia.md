@@ -156,8 +156,132 @@ Este proyecto me ha permitido aplicar de manera práctica los conocimientos adqu
 
 Mi principal aprendizaje ha sido comprender la diferencia entre programar una aplicación y desarrollar un producto software desde la perspectiva de la Ingeniería del Software. No es suficiente con conseguir que una funcionalidad funcione, sino que es necesario planificarla, diseñarla, probarla, documentarla y garantizar que pueda integrarse y evolucionar junto con el resto del sistema.
 
-## Adriana Rodríguez Delgado
-*(Se completará al finalizar el desarrollo del proyecto)*
+# Adriana Rodríguez Delgado
+
+## Rol principal en el equipo
+
+Desarrollo Full-Stack (contratos compartidos, servicios de servidor y cliente Swing MVC), diseño e implementación de pruebas, aseguramiento de la calidad, integración de funcionalidades y elaboración de documentación técnica y arquitectónica.
+
+## Desarrollo de casos de uso
+
+He sido responsable del desarrollo de cuatro casos de uso, trabajando tanto en el módulo servidor como en el módulo cliente y aplicando las distintas disciplinas del Proceso Unificado de Desarrollo (PUD).
+
+- **CU02 — Recibir notificaciones y recordatorios:** Desarrollo y refactorización del servicio de notificaciones del servidor, separando la lógica de negocio de las dependencias externas. Implementación del cliente Swing MVC mediante VistaNotificacionesPaciente, EstadoNotificacionesPaciente y ControladorNotificacionesPaciente. Incorporación de consultas de notificaciones, filtrado de pendientes, visualización del contenido y marcado como leído. También se implementaron mecanismos de validación, tratamiento de errores, control de sesión y actualización asíncrona de la interfaz.
+
+- **CU15 — Gestionar listas de espera, prioridades y huecos de agenda:** Implementación del contrato GestionListasEspera, el servicio ServicioListasEspera y su correspondiente adaptador en el servidor. Desarrollo del cliente Swing MVC para consultar solicitudes pendientes, modificar prioridades, consultar huecos disponibles y realizar asignaciones. Integración con la autenticación y navegación administrativa, incorporando validaciones, gestión de errores y operaciones asíncronas.
+
+- **CU16 — Generar informes sobre ocupación de agendas, esperas y cancelaciones:** Desarrollo del servicio de informes operativos y sus correspondientes contratos y DTO en el servidor, incorporando el control de acceso mediante el rol administrativo y el permiso funcional CU16_GENERAR_INFORMES. Implementación del cliente Swing MVC mediante VistaInformesOperativos y ControladorInformesOperativos, junto con los modelos de las tres tablas de resultados. Integración con la aplicación común, autenticación, navegación y fachada del servidor.
+
+- **CU20 — Integrar el sistema con otros sistemas hospitalarios:** Implementación del servicio ServicioIntegracionHospitalaria, incorporando los modelos ConfiguracionIntegracion y ResultadoIntegracion, los contratos compartidos, los tipos de sistemas hospitalarios, los estándares de interoperabilidad y los estados de integración. Desarrollo del adaptador y del cliente Swing MVC para registrar, consultar, activar, verificar y deshabilitar integraciones. Integración con la navegación común y control de acceso exclusivo para administradores.
+
+## Diseño de pruebas y aseguramiento de la calidad
+
+A lo largo del desarrollo de mis cuatro casos de uso he aplicado diferentes técnicas de diseño de pruebas estudiadas en la asignatura, tratando de verificar tanto el comportamiento esperado como los posibles escenarios de error.
+
+Entre las principales técnicas y herramientas utilizadas destacan:
+
+- Particiones de equivalencia.
+- Análisis de valores límite.
+- Técnicas combinatorias Each-Use y Pairwise.
+- Pruebas unitarias y parametrizadas mediante JUnit.
+- Pruebas de integración entre cliente y servidor.
+- Pruebas de autorización y control de sesiones.
+- Pruebas de concurrencia y tratamiento de respuestas obsoletas.
+- Pruebas de regresión.
+- Verificación manual de las interfaces gráficas Swing.
+- Informes de ejecución mediante Maven Surefire.
+- Análisis de cobertura mediante JaCoCo.
+- Análisis de duplicación de código mediante PMD CPD.
+
+### Resultados documentados
+
+- **CU02:** 168 ejecuciones específicas superadas, con una cobertura de líneas del cliente del 98,50 % y de ramas del 88,99 %.
+- **CU15:** 70 casos de prueba unitarios del cliente y 6 de integración. Las nuevas clases alcanzaron un 97,94 % de cobertura de líneas y un 89,58 % de ramas.
+- **CU16:** Elaboración del catálogo de pruebas CPC01–CPC58 y realización de pruebas unitarias, de integración, seguridad y coherencia.
+- **CU20:** 38 casos de prueba diseñados, que dieron lugar a 66 nuevas ejecuciones, incluyendo variantes parametrizadas.
+
+## Gestión de configuración, integración y documentación
+
+Durante el desarrollo he trabajado siguiendo el flujo de trabajo establecido por el equipo, utilizando ramas independientes para cada desarrollo y manteniendo los cambios sincronizados con develop.
+
+Entre las principales actividades realizadas destacan:
+
+- Creación y utilización de ramas específicas.
+- Gestión de commits y resolución de incidencias durante la integración.
+- Elaboración de Pull Requests para incorporar los desarrollos a develop.
+- Actualización y sincronización de los módulos Maven.
+- Verificación de compilación y ejecución de pruebas mediante `mvn clean verify`.
+- Revisión de resultados de integración continua y comprobaciones de calidad.
+- Documentación de las funcionalidades implementadas y de sus pruebas.
+- Actualización de evidencias y documentación técnica en la Wiki.
+
+## Revisión y ampliación de la documentación arquitectónica
+
+Durante la preparación de la entrega final participé en la revisión del catálogo de arquitectura y diseño del sistema, completando los diagramas que faltaban de mis casos de uso CU16 y CU20.
+
+Para ambos casos elaboré cinco diagramas PlantUML:
+
+- Diagrama de análisis del servidor.
+- Diagrama de análisis del cliente.
+- Diagrama de diseño del cliente.
+- Diagrama de secuencia del servidor.
+- Diagrama de secuencia del cliente.
+
+En total, se incorporaron diez diagramas PlantUML, contrastando sus elementos, relaciones, operaciones y secuencias con la implementación existente.
+
+Para ello utilicé PlantUML y Codex como herramientas de apoyo, revisando los resultados y comprobando su correspondencia con el código fuente. Los diagramas se integraron mediante Pull Requests independientes y quedaron incorporados a develop.
+
+## Uso y revisión de herramientas de inteligencia artificial
+
+Durante el desarrollo del proyecto he utilizado Codex y ChatGPT como herramientas de apoyo en distintas actividades de Ingeniería del Software.
+
+Su utilización se ha centrado principalmente en:
+
+- Análisis de requisitos y contratos.
+- Apoyo en la implementación y refactorización.
+- Elaboración y revisión de diagramas UML.
+- Diseño de pruebas y revisión de posibles errores.
+- Contraste de los diagramas con el código existente.
+- Preparación y actualización de documentación técnica.
+
+He procurado revisar las propuestas generadas y comprobar su adecuación a los requisitos funcionales y a las decisiones arquitectónicas del equipo.
+
+## Valoración del trabajo en equipo
+
+Considero que mi principal aportación al equipo ha sido el desarrollo completo de cuatro casos de uso, abordando tanto la lógica de negocio del servidor como las interfaces gráficas del cliente, además de las pruebas, la integración y la documentación asociadas.
+
+El desarrollo de estas funcionalidades me ha exigido coordinarme con el trabajo realizado por otras integrantes, especialmente en aquellos aspectos relacionados con los contratos compartidos, la autenticación, la navegación y los servicios comunes.
+
+También he contribuido a completar la documentación arquitectónica pendiente, incorporando los diagramas de CU16 y CU20 mediante PlantUML.
+
+## Autocrítica y aspectos de mejora
+
+Como valoración personal, considero que he mantenido una implicación activa en el desarrollo de mis cuatro casos de uso, tanto en la implementación como en las pruebas, la integración y la documentación.
+
+Sin embargo, también he identificado algunos aspectos que podría mejorar:
+
+- Registrar las horas reales dedicadas a cada tarea de manera más sistemática.
+- Dedicar más tiempo al análisis y diseño antes de comenzar la implementación.
+- Mantener actualizados los diagramas y la documentación de la Wiki durante el desarrollo.
+- Planificar con mayor antelación las tareas de integración y revisión.
+- Documentar las evidencias de pruebas inmediatamente después de cada ejecución.
+- Mejorar la estimación temporal de las tareas para evitar concentrar actividades de documentación y verificación al final.
+
+## Aprendizajes clave
+
+Este proyecto me ha permitido aplicar de manera práctica los conocimientos adquiridos durante la asignatura, especialmente:
+
+- El Proceso Unificado de Desarrollo y sus diferentes disciplinas.
+- El desarrollo iterativo e incremental dirigido por casos de uso.
+- La arquitectura cliente-servidor.
+- El patrón Modelo-Vista-Controlador.
+- La separación de responsabilidades y la inyección de dependencias.
+- La gestión de configuración mediante Git y GitHub.
+- El diseño sistemático de casos de prueba.
+- La evaluación de la calidad del software.
+- La trazabilidad entre requisitos, análisis, diseño, implementación y pruebas.
+- La elaboración y validación de diagramas UML mediante PlantUML.
+- La utilización responsable de herramientas de inteligencia artificial.
 
 ## Cristina Rodríguez Sánchez-Gil (@cristinarodriguez06)
 
