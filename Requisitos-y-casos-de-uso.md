@@ -66,9 +66,9 @@ Los modelos originales de Visual Paradigm y los modelos complementarios de Plant
 
 La documentación de los casos de uso se organiza siguiendo las disciplinas del Proceso Unificado de Desarrollo (PUD), estableciendo relaciones entre los requisitos funcionales, los modelos de análisis, el diseño, la implementación y las pruebas.
 
-### Trazabilidad específica de CU16 y CU20
+### Trazabilidad específica de CU16, CU20 y CU21
 
-Se ha completado la documentación UML complementaria de los casos de uso CU16 y CU20, incorporando modelos de análisis BCE y diagramas de diseño y secuencia para el servidor y el cliente.
+Se ha ampliado la documentación UML complementaria de los casos de uso CU16, CU20 y CU21. Para CU16 y CU20 se han incorporado modelos de análisis BCE y diagramas de diseño y secuencia del servidor y del cliente. Para CU21 se han incorporado los diagramas de diseño del servidor y del cliente, manteniendo la trazabilidad con los contratos compartidos, la implementación y las pruebas realizadas.
 
 <table>
 <thead>
@@ -95,10 +95,35 @@ Se ha completado la documentación UML complementaria de los casos de uso CU16 y
 <td><a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU20-diseno-servidor.puml">Servidor</a> · <a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU20-diseno-cliente.puml">Cliente</a></td>
 <td><a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU20-secuencias-servidor.puml">Servidor</a> · <a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU20-secuencias-cliente.puml">Cliente</a></td>
 </tr>
+<tr>
+<td>RF21</td>
+<td>CU21</td>
+<td>Pendiente de documentación UML específica</td>
+<td><a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU21-diseno-servidor.puml">Servidor</a> · <a href="https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/feature/CU21-cliente/docs/diagramas/CU21-diseno-cliente.puml">Cliente</a></td>
+<td>Pendiente de documentación UML específica</td>
+</tr>
 </tbody>
 </table>
 
 Los modelos se han contrastado con la implementación, los contratos compartidos y los catálogos de pruebas correspondientes. Su incorporación se ha realizado mediante Pull Requests independientes.
+### Trazabilidad de la implementación del CU21
+
+El RF21 permite al administrador consultar estadísticas globales sobre las solicitudes, las citas, las pruebas realizadas y la ocupación de las agendas.
+
+La implementación mantiene la separación entre cliente y servidor mediante los contratos compartidos `GestionEstadisticasGlobales` y `EstadisticasGlobalesDto`, respetando la arquitectura MVC y el control de acceso mediante sesiones y permisos.
+
+| Elemento | Referencia |
+|---|---|
+| Requisito funcional | RF21 |
+| Caso de uso | [CU21 - Issue #28](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/28) |
+| Implementación del servidor | [Issue #173](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/173) |
+| Implementación del cliente | [Issue #176](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/176) |
+| Pruebas del servidor | [Diseño de pruebas CU21](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/CU21-casos-prueba.md) |
+| Pruebas del cliente | [Diseño de pruebas CU21 Cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/feature/CU21-cliente/docs/pruebas/CU21-casos-prueba-cliente.md) |
+| Iteración replanificada | It7 |
+| Release prevista | v0.7.0 |
+
+La implementación del servidor y del cliente ha superado las pruebas específicas y la verificación completa del proyecto mediante Maven. La cobertura general de líneas del cliente alcanza el 94,43 %, superando el objetivo de calidad establecido del 80 %.
 
 ```mermaid
 flowchart TD
