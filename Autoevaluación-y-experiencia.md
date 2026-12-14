@@ -26,8 +26,135 @@ Espacio reservado para la valoración personal y autocrítica constructiva de ca
 - **Aprendizajes clave:**
   - El proyecto me ha enseñado a trabajar con disciplina de Ingeniería del Software real: mantener `main` y `develop` siempre sincronizadas y con versiones coherentes sin borrar ramas de release, separar contratos y servicios reales frente a *mocks* de dependencias externas, apoyarme en métricas objetivas (Surefire, JaCoCo y PMD CPD) y coordinar entregas incrementales en un equipo de seis personas.
 
-## María Ramos Campaya
-*(Se completará al finalizar el desarrollo del proyecto)*
+## María Ramos Campaya (@Maria-2506)
+
+- **Rol principal en el equipo:** Desarrollo Full-Stack (contratos compartidos, servicios de servidor y cliente Swing MVC), participación en la organización inicial del proyecto, refactorización del software, diseño e implementación de pruebas, evaluación de la calidad y elaboración de documentación técnica.
+
+### Participación inicial y refactorización del proyecto
+
+Durante las primeras etapas del proyecto participé en la organización del trabajo mediante la creación de Issues correspondientes a los diferentes casos de uso del sistema, facilitando su identificación, planificación, asignación y seguimiento a través de GitHub.
+
+Antes de la refactorización, realicé la implementación inicial del CU06, incluyendo su contrato, la lógica de solicitud de pruebas diagnósticas y las correspondientes pruebas unitarias (PR #47).
+
+Tras la reunión de seguimiento del 30/11/2026 con la profesora, adapté mi trabajo a las nuevas directrices arquitectónicas acordadas por el equipo, trasladando la lógica de negocio desde los mocks hacia servicios reales y utilizando los mocks exclusivamente para simular las dependencias externas.
+
+Esta refactorización me permitió comprender mejor la separación de responsabilidades, la inyección de dependencias y la importancia de mantener una arquitectura común y coherente durante el desarrollo del software.
+
+### Desarrollo de casos de uso
+
+He sido responsable del desarrollo de tres casos de uso, trabajando tanto en el módulo servidor como en el módulo cliente y aplicando las distintas disciplinas del Proceso Unificado de Desarrollo (PUD).
+
+- **CU06 — Solicitar pruebas diagnósticas justificadas indicando prioridad:** Implementación inicial y posterior refactorización del servicio de solicitudes médicas, separando la lógica de negocio de la persistencia simulada. Desarrollo de la interfaz gráfica mediante Java Swing y el patrón MVC, incorporando la validación de datos, la selección de prioridades, el tratamiento de errores y la integración con la autenticación y navegación comunes del sistema (PR #47, #70 y #87).
+
+- **CU07 — Prescribir pruebas de seguimiento periódico:** Diseño e implementación del servicio real de prescripciones periódicas, permitiendo establecer intervalos diarios, semanales y mensuales y generar automáticamente nuevas solicitudes diagnósticas. Se incorporaron mecanismos para prevenir duplicados, recuperar emisiones fallidas y gestionar la ejecución automática de las prescripciones. También se desarrolló el cliente Swing MVC, integrándolo con los servicios existentes y manteniendo la coherencia con CU06, CU13 y CU15. Este caso de uso supuso un reto adicional por la gestión de fechas, la periodicidad y la concurrencia (PR #101 y #103).
+
+- **CU19 — Auditar actividades y accesos a datos clínicos:** Diseño e implementación de los contratos, modelo, repositorio y servicio de auditoría, incorporando el registro de 22 operaciones correspondientes a distintos casos de uso del sistema. Se implementaron mecanismos de autorización, protección de datos sensibles, gestión de concurrencia e idempotencia. En el cliente se desarrolló una interfaz de consulta del registro de auditoría, accesible exclusivamente para administradores autorizados, con actualización asíncrona de los datos, tratamiento de errores y gestión de respuestas obsoletas. Este caso de uso presentó una especial complejidad por su carácter transversal y su relación con la seguridad del sistema (PR #158 y #160).
+
+### Diseño de pruebas y aseguramiento de la calidad
+
+A lo largo del desarrollo de mis casos de uso he aplicado las técnicas de diseño de pruebas estudiadas en la asignatura, tratando de verificar tanto el funcionamiento esperado como los posibles escenarios de error.
+
+Entre las principales técnicas y herramientas utilizadas destacan:
+
+- Particiones de equivalencia.
+- Análisis de valores límite.
+- Técnicas combinatorias Each-Use y Pairwise.
+- Pruebas unitarias y parametrizadas mediante JUnit.
+- Pruebas de integración entre cliente y servidor.
+- Pruebas de concurrencia, autorización y recuperación ante fallos.
+- Pruebas de regresión.
+- Verificación manual de las interfaces gráficas Swing.
+- Informes de ejecución mediante Maven Surefire.
+- Análisis de cobertura mediante JaCoCo.
+- Análisis de duplicación de código mediante PMD CPD.
+
+Los resultados globales del proyecto registrados al finalizar el desarrollo del cliente de cada uno de mis casos de uso fueron los siguientes:
+
+| **Indicador** | **CU06** | **CU07** | **CU19** |
+| --- | ---: | ---: | ---: |
+| Pruebas globales superadas | 975 | 1.866 | 4.729 |
+| Fallos | 0 | 0 | 0 |
+| Errores | 0 | 0 | 0 |
+| Cobertura global de líneas del cliente | 96,91 % | 95,16 % | 94,18 % |
+| Cobertura global de líneas del servidor | 91,78 % | 95,55 % | 97,38 % |
+| Duplicación global de código (PMD CPD) | No registrada en esta ejecución | 0,40 % | 0,690 % |
+
+Estos resultados corresponden a diferentes momentos del desarrollo del proyecto y reflejan el estado global del sistema en cada una de las ejecuciones, no exclusivamente las pruebas de mis casos de uso.
+
+Como resultados específicos de mis desarrollos, cabe destacar:
+
+- En CU06 se realizaron 36 ejecuciones JUnit específicas del servicio refactorizado.
+- En CU07 se realizaron 106 ejecuciones JUnit específicas del servidor y 117 nuevas ejecuciones correspondientes al desarrollo del cliente y su integración.
+- En CU19 se realizaron 389 invocaciones específicas del servidor y 173 correspondientes al desarrollo del cliente.
+- En el cliente de CU19 se alcanzó el 100 % de cobertura de los niveles y pares factibles definidos en las matrices Each-Use y Pairwise, con 32/32 niveles y 108/108 pares cubiertos. También se superaron los cinco recorridos de demostración gráfica definidos.
+
+Este proceso me ha permitido comprender que una cobertura elevada no garantiza por sí sola la ausencia de defectos, sino que debe estar acompañada de un diseño adecuado de los casos de prueba y de la comprobación de los resultados esperados.
+
+### Gestión de la configuración, integración y documentación
+
+Durante el proyecto he trabajado siguiendo el flujo de trabajo Git Flow establecido por el equipo, utilizando ramas independientes para el desarrollo de cada caso de uso y para la refactorización de funcionalidades existentes.
+
+Mis principales aportaciones en este ámbito han sido:
+
+- Creación de Issues para la organización y seguimiento de los casos de uso.
+- Gestión de ramas `feature` y `bugfix`.
+- Sincronización de los desarrollos con la rama `develop`.
+- Elaboración de siete Pull Requests, posteriormente integrados en el proyecto.
+- Actualización del versionado de los módulos Maven correspondientes a mis desarrollos.
+- Elaboración de diagramas de diseño mediante PlantUML.
+- Documentación de los casos de prueba, matrices combinatorias, resultados y limitaciones.
+- Actualización de las páginas de Planificación e Informes de pruebas de la Wiki durante la refactorización de CU06.
+- Registro de decisiones, dependencias y evidencias técnicas en los Issues y Pull Requests.
+
+### Uso y revisión de herramientas de inteligencia artificial
+
+Durante el desarrollo del proyecto he utilizado asistentes de inteligencia artificial como herramientas de apoyo en las diferentes disciplinas del PUD, especialmente en el análisis de requisitos, diseño de la arquitectura, implementación, diseño de pruebas y elaboración de documentación.
+
+He procurado revisar las propuestas generadas, comprobar su adecuación a los requisitos funcionales y a las decisiones arquitectónicas del equipo, detectar posibles inconsistencias y verificar el funcionamiento mediante pruebas automatizadas.
+
+La experiencia me ha permitido comprender que el uso de inteligencia artificial no consiste únicamente en solicitar la generación de código, sino en proporcionar un contexto adecuado, establecer restricciones, tomar decisiones y supervisar los resultados obtenidos.
+
+La inteligencia artificial facilita determinadas tareas del desarrollo, pero la responsabilidad sobre la calidad, la corrección y la coherencia del producto sigue recayendo sobre el ingeniero del software.
+
+### Valoración del trabajo en equipo
+
+Considero que mi principal aportación al equipo ha sido el desarrollo de mis tres casos de uso, abordando tanto la lógica de negocio del servidor como las interfaces gráficas del cliente, sin descuidar las pruebas y la documentación asociada.
+
+La refactorización del proyecto puso de manifiesto la importancia de establecer criterios comunes de desarrollo y mantener una comunicación continua entre las integrantes del equipo.
+
+Especialmente en CU07 y CU19, debido a sus dependencias con funcionalidades desarrolladas por otras compañeras, fue necesario tener en cuenta el trabajo existente y reutilizar los contratos, servicios y componentes compartidos, evitando introducir inconsistencias en el sistema.
+
+La coordinación entre las seis integrantes del equipo ha sido fundamental para poder desarrollar funcionalidades en paralelo y conseguir su integración dentro de una arquitectura común.
+
+### Autocrítica y aspectos de mejora
+
+Como valoración personal, considero que he mantenido una implicación activa en el desarrollo de los casos de uso asignados y en la verificación de su calidad. Sin embargo, también he identificado algunos aspectos que podría mejorar de cara a futuros proyectos:
+
+- Dedicar más tiempo al análisis y diseño antes de comenzar la implementación, reduciendo la necesidad de refactorizaciones posteriores.
+- Registrar de manera más sistemática las horas reales dedicadas a cada tarea.
+- Mantener actualizados los diagramas y la documentación de la Wiki de forma simultánea al desarrollo.
+- Mejorar la planificación temporal de las tareas, especialmente cuando existen dependencias con otros casos de uso.
+- Reforzar el registro de las revisiones independientes de código.
+- Consolidar las evidencias de pruebas y calidad inmediatamente después de cada ejecución.
+
+La refactorización realizada durante el proyecto me ha ayudado a comprender que una mala separación inicial de responsabilidades puede generar trabajo adicional y que dedicar tiempo a establecer una arquitectura adecuada desde el comienzo facilita la evolución y el mantenimiento del software.
+
+### Aprendizajes clave
+
+Este proyecto me ha permitido aplicar de manera práctica los conocimientos adquiridos durante la asignatura, especialmente:
+
+- El Proceso Unificado de Desarrollo y sus disciplinas.
+- El desarrollo iterativo e incremental dirigido por casos de uso.
+- La arquitectura cliente-servidor y el patrón Modelo-Vista-Controlador.
+- La separación de responsabilidades y la inyección de dependencias.
+- La gestión de la configuración mediante Git Flow.
+- El versionado semántico y la integración continua.
+- El diseño sistemático de casos de prueba.
+- La evaluación objetiva de la calidad del producto software.
+- La trazabilidad entre requisitos, diseño, implementación y pruebas.
+- La utilización responsable de herramientas de inteligencia artificial.
+
+Mi principal aprendizaje ha sido comprender la diferencia entre programar una aplicación y desarrollar un producto software desde la perspectiva de la Ingeniería del Software. No es suficiente con conseguir que una funcionalidad funcione, sino que es necesario planificarla, diseñarla, probarla, documentarla y garantizar que pueda integrarse y evolucionar junto con el resto del sistema.
 
 ## Adriana Rodríguez Delgado
 *(Se completará al finalizar el desarrollo del proyecto)*
