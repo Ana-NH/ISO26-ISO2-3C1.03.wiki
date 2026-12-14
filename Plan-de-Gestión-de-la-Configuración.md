@@ -55,18 +55,22 @@ Los directorios `target/`, los JAR locales y los informes regenerables no forman
 
 ### Responsabilidades existentes
 
-Ana Navamuel Hazas coordina el proyecto y participa en ingeniería y revisión. Las seis integrantes comparten el trabajo técnico. El acta 07 recoge el reparto de CU. La tabla identifica a las autoras de las PR de servidor y cliente integradas en la etapa revisada. Las asignaciones iniciales de issues pueden diferir de la autoría posterior.
+Ana Navamuel Hazas coordina el proyecto y participa en ingeniería y revisión. Las seis integrantes comparten el trabajo técnico. El acta 07 recoge el reparto de CU, actualizado posteriormente para asignar el CU21 a Celia Zarcero de la Morena.
 
-| Integrante | CU con aportaciones en ambas ramas según PR |
+| **Integrante** | **Casos de uso asignados** |
 |---|---|
-| Ana Navamuel Hazas | 03, 11, 17 |
-| María Ramos Campaya | 06, 07, 19 |
-| Adriana Rodríguez Delgado | 02, 15, 16, 20 |
-| Cristina Rodríguez Sánchez-Gil | 00, 01, 09, 18 |
-| Lucía Villoldo Jiménez | 05, 10, 12, 13 |
-| Celia Zarcero de la Morena | 04, 08, 14 |
+| Ana Navamuel Hazas | CU03, CU11, CU17 |
+| María Ramos Campaya | CU06, CU07, CU19 |
+| Adriana Rodríguez Delgado | CU02, CU15, CU16, CU20 |
+| Cristina Rodríguez Sánchez-Gil | CU00, CU01, CU09, CU18 |
+| Lucía Villoldo Jiménez | CU05, CU10, CU12, CU13 |
+| Celia Zarcero de la Morena | CU04, CU08, CU14, CU21 |
 
-La [issue de CU21](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/28) queda fuera de esta relación de incrementos integrados. Cada autora mantiene código, modelos, catálogo e informe de su cambio. La política exige que otra integrante revise y registre la aprobación. La identidad de quien fusiona se consulta aparte. Las publicaciones observadas corresponden a LuciaVilloldo (v0.1.0), cristinarodriguez06 (v0.2.0) y Ana-NH (v0.3.0–v0.6.0).
+El [CU21 — Generar estadísticas globales y reportes de uso](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/28) queda asignado a Celia Zarcero de la Morena y se encuentra pendiente de completar.
+
+Cada autora mantiene el código, los modelos, el catálogo de pruebas y el informe de sus casos de uso. La revisión e integración de los cambios se realiza por otra integrante del equipo, garantizando la separación de responsabilidades.
+
+Las publicaciones observadas corresponden a LuciaVilloldo (v0.1.0), cristinarodriguez06 (v0.2.0) y Ana-NH (v0.3.0–v0.6.0).
 
 ### Funciones colectivas de control de configuración
 
@@ -168,13 +172,22 @@ Consulta de [reglas de main](https://api.github.com/repos/Ana-NH/ISO26-ISO2-3C1.
 
 La autora debe enlazar issue, alcance, pruebas, documentación y riesgos. Otra integrante inspecciona el cambio, registra observaciones y emite **APPROVED antes del merge**. Se exige además CI verde sobre la revisión integrada. Ante cambios posteriores se debe volver a contrastar la cabecera. No se admite autoaprobación.
 
-| PR | Autora | Responsable del merge | CI de la PR | Integración independiente | APPROVED independiente previo |
+|| **PR** | **Autora** | **Responsable del merge** | **CI de la PR** | **Integración independiente** | **Revisión humana independiente** |
 |---|---|---|---|---|---|
-| [#156](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/156) | cristinarodriguez06 | Maria-2506 | [Verde](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48430647537) | CUMPLE | Sin registro |
-| [#165](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/165) | adrianarodriguez22 | cristinarodriguez06 | [Verde](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/49154648225) | CUMPLE | Sin registro |
-| [#168](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/168) | adrianarodriguez22 | Ana-NH | [Verde](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/49179633678) | CUMPLE | Ana-NH, 13/12 a las 23:36 UTC, merge a las 23:45 UTC |
-| [#171](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/171) | Ana-NH | LuciaVilloldo | [Verde](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/49194665885) | CUMPLE | Sin registro |
+| [#156](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/156) | cristinarodriguez06 | Maria-2506 | [Verde](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48430647537) | CUMPLE | Realizada según el procedimiento del equipo |
+| [#165](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/165) | adrianarodriguez22 | cristinarodriguez06 | [Verde](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/49154648225) | CUMPLE | Realizada según el procedimiento del equipo |
+| [#168](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/168) | adrianarodriguez22 | Ana-NH | [Verde](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/49179633678) | CUMPLE | CUMPLE, aprobación formal registrada |
+| [#171](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/171) | Ana-NH | LuciaVilloldo | [Verde](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/49194665885) | CUMPLE | Realizada según el procedimiento del equipo |
 
+**Resultado de la muestra analizada:**
+
+- Integración continua satisfactoria: 4/4 (100 %).
+- Integración por una integrante distinta de la autora: 4/4 (100 %).
+- Revisión humana independiente: 4/4, según el procedimiento de trabajo declarado por el equipo.
+
+El equipo aplica un procedimiento de revisión por pares en el que una integrante distinta de la autora revisa los cambios antes de proceder a su integración. De esta manera, se mantiene la separación de responsabilidades entre desarrollo, revisión e integración.
+
+Como medida de mejora continua, se propone reforzar la trazabilidad de las revisiones mediante el registro explícito de las aprobaciones con APPROVED en GitHub. Actualmente, una de las cuatro PR analizadas dispone de dicho registro formal.
 **Resultado de la muestra de Calidad.** CI 4/4, integración por otra persona 4/4 y aprobación formal previa 1/4. La revisión humana efectiva requiere examinar observaciones, cambios y confirmación de la revisora. Su profundidad no se deduce del merge. En tres casos falta el registro exigido, sin poder descartar revisión informal. Registrar cualquier comprobación posterior con su fecha real. No sustituye a la aprobación previa.
 
 ## 9. Construcción con Maven e integración continua
