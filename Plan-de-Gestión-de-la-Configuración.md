@@ -196,7 +196,7 @@ El padre `es.uclm.esi.iso2:radiodiagnostico` agrega tres módulos con empaquetad
 
 - **Compilación y pruebas.** JUnit Jupiter 6.1.3, Surefire 3.5.6 y JaCoCo 0.8.16. Build Helper 3.6.1 incorpora `servidor/src/mock/java` como fuente de prueba. Surefire del cliente configura modo headless.
 - **Automatización.** El flujo Build con Maven ejecuta checkout v7 y setup-java v6 con Temurin 21 en Ubuntu, seguido de `mvn -B verify` en pushes y PR hacia main y develop. Ver [Actions](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions). Una ejecución satisfactoria solo cubre las comprobaciones activas.
-- **Informes.** Maven Site 3.22.0, Project Info Reports 3.9.0 y Surefire Report 3.5.6 declarados. Revisar por módulo `target/surefire-reports/` y `target/site/jacoco/index.html`. El POM exige LINE ≥ 75 % y BRANCH ≥ 65 % por BUNDLE evaluado. El mínimo docente admite líneas o instrucciones ≥ 75 %. El objetivo interno de líneas > 80 % requiere contraste adicional.
+- **Informes.** Maven Site 3.22.0, Project Info Reports 3.9.0 y Surefire Report 3.5.6 declarados. Revisar por módulo `target/surefire-reports/` y `target/site/jacoco/index.html`. El POM exige LINE ≥ 80 % y BRANCH ≥ 80 % por BUNDLE evaluado.
 - **Análisis.** El README documenta PMD CPD 3.26.0 local. La duplicación objetivo es < 3 %. CPD no sustituye al SonarQube previsto. No consta ejecución automática de estos análisis ni de vulnerabilidades en el workflow.
 
 ```powershell
