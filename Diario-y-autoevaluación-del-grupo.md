@@ -40,7 +40,7 @@ Esta página recoge los apartados de autoevaluación que se piden para la entreg
 
 ## 2. Autoevaluación como grupo
 
-### Nota propuesta: **[COMPLETAR, ponerse de acuerdo el grupo] / 10**
+### Nota propuesta: 8,75
 
 ### Justificación
 
