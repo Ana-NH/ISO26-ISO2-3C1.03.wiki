@@ -1,38 +1,102 @@
 # Requisitos y Casos de Uso
 
-## Matriz de trazabilidad
+## 1. Matriz de trazabilidad
 
-| RF | Descripción | Actor | CdU | Iteración | Release |
-| :--- | :--- | :--- | :---: | :---: | :---: |
-| **RF00** | Iniciar sesión en el sistema | Todos | CU00 | It1 | v0.1.0 |
-| **RF01** | Consultar y gestionar sus citas programadas | Paciente | CU01 | It8 | v0.2.0 |
-| **RF02** | Recibir notificaciones y recordatorios para las citas, informes y preparación previa | Paciente | CU02 | It15 | v0.5.0 |
-| **RF03** | Consultar su historial de pruebas realizadas | Paciente | CU03 | It14 | v0.4.0 |
-| **RF04** | Comunicar incidencias y completar encuestas | Paciente | CU04 | It17 | v0.5.0 |
-| **RF05** | Consultar información sobre pruebas de seguimiento y revisiones | Paciente | CU05 | It16 | v0.5.0 |
-| **RF06** | Solicitar pruebas diagnósticas justificadas indicando prioridad | Médico | CU06 | It4 | v0.1.0 |
-| **RF07** | Prescribir pruebas de seguimiento periódico | Médico | CU07 | It10 | v0.3.0 |
-| **RF08** | Consultar estado de solicitudes y agendas disponibles | Médico | CU08 | It13 | v0.4.0 |
-| **RF09** | Crear y consultar informes e imágenes médicas | Médico | CU09 | It12 | v0.4.0 |
-| **RF10** | Registrar la realización de la prueba e incidencias | Médico | CU10 | It11 | v0.4.0 |
-| **RF11** | Consultar estadísticas de uso de recursos y tiempos de espera para sus solicitudes | Médico | CU11 | It21 | v0.7.0 |
-| **RF12** | Gestionar la modificación, alta y baja de los pacientes | Administrativo | CU12 | It2 | v0.1.0 |
-| **RF13** | Asignar, reprogramar y cancelar citas | Administrativo | CU13 | It7 | v0.2.0 |
-| **RF14** | Gestionar las agendas diarias de los médicos | Administrativo | CU14 | It6 | v0.2.0 |
-| **RF15** | Gestionar listas de espera, prioridades y huecos de agenda | Administrativo | CU15 | It9 | v0.3.0 |
-| **RF16** | Generar informes sobre la ocupación de las agendas, esperas y cancelaciones | Administrativo | CU16 | It20 | v0.7.0 |
-| **RF17** | Configurar parámetros del sistema | Administrador | CU17 | It3 | v0.1.0 |
-| **RF18** | Gestionar roles y permisos de usuarios | Administrador | CU18 | It18 | v0.6.0 |
-| **RF19** | Auditar actividades y accesos a datos clínicos | Administrador | CU19 | It19 | v0.6.0 |
-| **RF20** | Integrar el sistema con otros sistemas hospitalarios | Administrador | CU20 | It5 | v0.1.0 |
-| **RF21** | Generar estadísticas globales y reportes de uso | Administrador | CU21 | It22 | v0.7.0 |
+El sistema de radiodiagnóstico está compuesto por 22 requisitos funcionales, asociados a sus correspondientes casos de uso y distribuidos entre los cuatro perfiles de usuario: paciente, médico, administrativo y administrador.
 
-## Diagramas de casos de uso
+La siguiente matriz relaciona los requisitos funcionales con los casos de uso, sus actores, la planificación inicial, la replanificación realizada durante el desarrollo y la release correspondiente.
 
-### Cliente
-<img width="1411" height="790" alt="image" src="https://github.com/user-attachments/assets/2260c5a2-01d0-4bfd-8226-353baf564872" />
+| RF | Descripción | Actor | CdU | Iteración inicial | Iteración replanificada | Release |
+| :--- | :--- | :--- | :---: | :---: | :---: | :---: |
+| **RF00** | Iniciar sesión en el sistema | Todos | CU00 | It1 | It1 | v0.1.0 |
+| **RF01** | Consultar y gestionar sus citas programadas | Paciente | CU01 | It8 | It2 | v0.2.0 |
+| **RF02** | Recibir notificaciones y recordatorios para las citas, informes y preparación previa | Paciente | CU02 | It15 | It5 | v0.5.0 |
+| **RF03** | Consultar su historial de pruebas realizadas | Paciente | CU03 | It14 | It4 | v0.4.0 |
+| **RF04** | Comunicar incidencias y completar encuestas | Paciente | CU04 | It17 | It5 | v0.5.0 |
+| **RF05** | Consultar información sobre pruebas de seguimiento y revisiones | Paciente | CU05 | It16 | It5 | v0.5.0 |
+| **RF06** | Solicitar pruebas diagnósticas justificadas indicando prioridad | Médico | CU06 | It4 | It1 | v0.1.0 |
+| **RF07** | Prescribir pruebas de seguimiento periódico | Médico | CU07 | It10 | It3 | v0.3.0 |
+| **RF08** | Consultar estado de solicitudes y agendas disponibles | Médico | CU08 | It13 | It4 | v0.4.0 |
+| **RF09** | Crear y consultar informes e imágenes médicas | Médico | CU09 | It12 | It4 | v0.4.0 |
+| **RF10** | Registrar la realización de la prueba e incidencias | Médico | CU10 | It11 | It4 | v0.4.0 |
+| **RF11** | Consultar estadísticas de uso de recursos y tiempos de espera para sus solicitudes | Médico | CU11 | It21 | It7 | v0.7.0 (prevista) |
+| **RF12** | Gestionar la modificación, alta y baja de los pacientes | Administrativo | CU12 | It2 | It1 | v0.1.0 |
+| **RF13** | Asignar, reprogramar y cancelar citas | Administrativo | CU13 | It7 | It2 | v0.2.0 |
+| **RF14** | Gestionar las agendas diarias de los médicos | Administrativo | CU14 | It6 | It1 | v0.1.0 |
+| **RF15** | Gestionar listas de espera, prioridades y huecos de agenda | Administrativo | CU15 | It9 | It3 | v0.3.0 |
+| **RF16** | Generar informes sobre la ocupación de las agendas, esperas y cancelaciones | Administrativo | CU16 | It20 | It7 | v0.7.0 (prevista) |
+| **RF17** | Configurar parámetros del sistema | Administrador | CU17 | It3 | It1 | v0.1.0 |
+| **RF18** | Gestionar roles y permisos de usuarios | Administrador | CU18 | It18 | It6 | v0.6.0 |
+| **RF19** | Auditar actividades y accesos a datos clínicos | Administrador | CU19 | It19 | It6 | v0.6.0 |
+| **RF20** | Integrar el sistema con otros sistemas hospitalarios | Administrador | CU20 | It5 | It1 | v0.1.0 |
+| **RF21** | Generar estadísticas globales y reportes de uso | Administrador | CU21 | It22 | It7 | v0.7.0 (prevista) |
 
-### Servidor
-<img width="962" height="780" alt="image" src="https://github.com/user-attachments/assets/fca6380b-be04-428a-b90d-884d800e22d7" />
+### Consideraciones sobre la planificación
 
+- La iteración inicial corresponde a la planificación original del proyecto.
+- La iteración replanificada corresponde a la reorganización del desarrollo en incrementos funcionales.
+- Las releases publicadas identifican la versión en la que se incorporó cada caso de uso.
+- Las releases previstas no implican que el incremento haya sido publicado o aceptado.
+- CU14 estaba inicialmente asociado a v0.2.0, pero finalmente fue incorporado a v0.1.0.
+- CU00 es transversal a todos los perfiles del sistema.
 
+La evolución de las iteraciones, las estimaciones y las desviaciones puede consultarse en la página [Planificación](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Planificación).
+
+Las versiones publicadas pueden consultarse en el [historial de releases](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases).
+
+## 2. Diagramas de casos de uso
+
+Los diagramas de casos de uso representan las funcionalidades del sistema y su relación con los actores, diferenciando las perspectivas del cliente y del servidor.
+
+### 2.1. Cliente
+
+Representación de las funcionalidades disponibles para los distintos perfiles de usuario a través del cliente de la aplicación.
+
+<img width="1411" height="790" alt="Diagrama de casos de uso del cliente" src="https://github.com/user-attachments/assets/2260c5a2-01d0-4bfd-8226-353baf564872" />
+
+### 2.2. Servidor
+
+Representación de los casos de uso asociados a los servicios y funcionalidades proporcionados por el servidor del sistema de radiodiagnóstico.
+
+<img width="962" height="780" alt="Diagrama de casos de uso del servidor" src="https://github.com/user-attachments/assets/fca6380b-be04-428a-b90d-884d800e22d7" />
+
+Los modelos originales de Visual Paradigm y los modelos complementarios de PlantUML se conservan en el [directorio de diagramas del proyecto](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/tree/develop/docs/diagramas).
+
+## 3. Trazabilidad entre requisitos, análisis, diseño e implementación
+
+La documentación de los casos de uso se organiza siguiendo las disciplinas del Proceso Unificado de Desarrollo (PUD), estableciendo relaciones entre los requisitos funcionales, los modelos de análisis, el diseño, la implementación y las pruebas.
+
+```mermaid
+flowchart TD
+    RF["Requisito funcional"]
+    CU["Caso de uso"]
+    AS["Análisis servidor"]
+    AC["Análisis cliente"]
+    DS["Diseño servidor"]
+    DC["Diseño cliente MVC"]
+    CO["Contratos compartidos"]
+    IS["Implementación servidor"]
+    IC["Implementación cliente"]
+    PS["Pruebas servidor"]
+    PC["Pruebas cliente"]
+    IN["Pruebas de integración"]
+    PR["Pull Request"]
+    RE["Release"]
+
+    RF --> CU
+    CU --> AS
+    CU --> AC
+    AS --> DS
+    AC --> DC
+    DS --> CO
+    DC --> CO
+    DS --> IS
+    DC --> IC
+    CO --> IS
+    CO --> IC
+    IS --> PS
+    IC --> PC
+    PS --> IN
+    PC --> IN
+    IN --> PR
+    PR --> RE
