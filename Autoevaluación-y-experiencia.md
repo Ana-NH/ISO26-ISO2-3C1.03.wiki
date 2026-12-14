@@ -233,6 +233,42 @@ Entre las principales aportaciones documentales destacan:
 - Actualización del Plan de Gestión de la Configuración tomando como referencia IEEE 828, Git Flow y Semantic Versioning.
 - Identificación de desviaciones documentales y técnicas pendientes de resolver antes de la entrega final.
 
+### Revisión y ampliación de la documentación arquitectónica
+
+Durante la preparación de la entrega final del proyecto, he participado activamente en la revisión del catálogo de modelos UML, identificando los diagramas de análisis y diseño pendientes y comunicando a las integrantes del equipo las carencias documentales detectadas.
+
+He completado la documentación de mis cuatro casos de uso (CU00, CU01, CU09 y CU18), diferenciando los modelos de análisis de los modelos de diseño y manteniendo la separación entre cliente y servidor.
+
+Entre las principales actividades realizadas destacan:
+
+- Elaboración de diagramas de clases de análisis mediante el modelo BCE (Boundary, Control y Entity).
+- Elaboración de diagramas de secuencia de análisis.
+- Revisión y ampliación de los diagramas de clases y secuencia de diseño.
+- Documentación de la arquitectura MVC del cliente.
+- Verificación de la correspondencia entre los modelos UML, los requisitos funcionales, los contratos, la implementación y los catálogos de pruebas.
+- Validación de la sintaxis PlantUML y revisión de los resultados del renderizado.
+- Actualización del catálogo de arquitectura y de las páginas relacionadas de la Wiki.
+
+El conjunto documental de mis cuatro casos de uso presenta el siguiente inventario:
+
+| Caso de uso | Diagramas UML |
+|---|---:|
+| CU00 | 14 |
+| CU01 | 21 |
+| CU09 | 26 |
+| CU18 | 28 |
+| **Total** | **89** |
+
+La ampliación documental ha supuesto la incorporación de 13 archivos nuevos y la modificación de 5 archivos existentes, con un total de 1.535 líneas añadidas y 6 eliminadas, sin modificar el código fuente ni el comportamiento funcional del sistema.
+
+Para realizar estas tareas he utilizado PlantUML y Codex como herramientas de apoyo, manteniendo la supervisión humana y contrastando los modelos generados con la documentación y la implementación existentes.
+
+Los modelos elaborados retrospectivamente están identificados expresamente como tales, garantizando la transparencia sobre el momento de su elaboración y evitando presentarlos como evidencias anteriores a la implementación.
+
+Esta actividad me ha permitido reforzar mis conocimientos sobre las disciplinas de análisis y diseño del PUD, así como comprender la importancia de mantener la documentación arquitectónica actualizada durante todo el ciclo de desarrollo, evitando concentrar su elaboración y revisión en los últimos días del proyecto.
+
+La documentación detallada puede consultarse en la página [Arquitectura y diseño del sistema](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Arquitectura-y-diseño-del-sistema).
+
 ### Uso y revisión de herramientas de inteligencia artificial
 
 Durante el desarrollo he utilizado asistentes de inteligencia artificial, especialmente Codex y ChatGPT, como herramientas de apoyo en las diferentes disciplinas del PUD.
