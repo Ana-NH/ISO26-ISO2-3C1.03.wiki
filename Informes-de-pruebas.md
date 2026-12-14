@@ -8163,11 +8163,11 @@ La cobertura específica se ha calculado a partir de las dos clases principales 
 
 **Evidencia JaCoCo — ServicioListasEspera:**
 
-<!-- INSERTAR CAPTURA SERVICIO -->
+<img width="1370" height="467" alt="Captura de pantalla 2026-12-05 115754" src="https://github.com/user-attachments/assets/f719c940-58e8-4fb1-8a8d-783a4c203b90" />
 
 **Evidencia JaCoCo — GestionListasEsperaAdaptador:**
 
-<!-- INSERTAR CAPTURA ADAPTADOR -->
+<img width="1370" height="467" alt="Captura de pantalla 2026-12-05 115754" src="https://github.com/user-attachments/assets/0e2940c2-0774-439c-8eb1-f2f6ea4b8228" />
 
 ##### Cumplimiento de los criterios de calidad del servidor
 
@@ -8537,6 +8537,30 @@ El análisis local de duplicación del cliente también cumple el objetivo estab
 Los resultados corresponden a las verificaciones realizadas en las respectivas ramas de trabajo antes de su integración en develop.
 
 Quedan pendientes la actualización definitiva del modelo compartido de Visual Paradigm, el registro del esfuerzo y coste reales en la planificación, la comprobación oficial mediante SonarQube y la confirmación documental de la revisión humana independiente y de la integración continua.
+
+**Actualización del estado de verificación del CU15**
+
+El servidor y el cliente se encuentran implementados,
+verificados e integrados en develop mediante las PR #97
+y #100, respectivamente.
+
+Se han superado 114 ejecuciones específicas del CU15
+y 1643 pruebas globales, sin fallos, errores ni omisiones.
+
+Se han incorporado las nueve capturas de la demostración
+gráfica, las evidencias JaCoCo de las dos clases principales
+del servidor, la cobertura global del servidor y las
+evidencias de las tres clases principales del cliente.
+
+La integración continua ha sido satisfactoria en ambas
+Pull Requests, mediante las ejecuciones #94 y #96 de
+GitHub Actions.
+
+No consta una aprobación formal de revisión humana
+independiente en las Pull Requests consultadas.
+
+La actualización de Visual Paradigm se ha aplazado
+hasta el final del desarrollo por acuerdo del equipo.
 
 ### 7.16. CU16 — Generar informes operativos
 
@@ -10369,55 +10393,4 @@ Cada defecto deberá vincularse con su rama de corrección y su Pull Request cor
 | 09/12/2026 | Cliente CU01 | A-06: tratamiento de respuestas correspondientes a activaciones anteriores | Preservar las denegaciones relevantes para la misma sesión y descartar respuestas obsoletas | [#149](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/149) | [#154](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/154) | Corregido y verificado |
 | 09/12/2026 | Pruebas CU18 | A-07: limitaciones de testabilidad de las sesiones protegidas | Permitir dependencias controladas de ámbito interno para comprobar expiración y concurrencia | [#149](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/149) | [#154](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/154) | Mejora incorporada y verificada |
 | 10/12/2026 | Servidor CU19 | D-01: identificadores opcionales fuera del formato admitido | Omitir selectivamente los identificadores inválidos en la frontera de auditoría, conservando el resultado de negocio y la validación estricta del modelo | [#157](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/157) | [#158](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/158) | Corregido en `a5fbcc7` y verificado |
-| 10/12/2026 | Servidor CU19 | D-02: necesidad de diferenciar la creación de un informe de su recuperación equivalente | Incorporar el resultado de la decisión sincronizada del repositorio y ajustar la certeza del efecto auditado | [#157](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/157) | [#158](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/158) | Implementado en `a5fbcc7` y verificado; pendiente de ratificación formal |
-| 10/12/2026 | Pruebas servidor CU19 | IM-02: identidad de prueba incorrecta para comprobar un acceso ajeno | Utilizar una identidad realmente ajena al solicitante y al realizador de la prueba | [#157](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/157) | [#158](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/158) | Preparación de la prueba corregida y regresión superada |
-| 11/12/2026 | Pruebas cliente CU19 | IN-03: una llamada directa al contrato podía ocultar un fallo de consulta desde la interfaz de CU18 | Eliminar la llamada directa y esperar la carga de los cuatro roles desde la interfaz real; verificar posteriormente el evento de auditoría | [#159](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/159) | [#160](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/160) | Oráculo corregido; pendiente de confirmar documentalmente el resultado de la regresión |
-
-### 8.1. Seguimiento y cierre de incidencias
-
-Las incidencias registradas permiten mantener la trazabilidad entre los defectos detectados durante el desarrollo, las acciones correctivas aplicadas y las pruebas de regresión realizadas.
-
-Se distingue entre:
-
-- Incidencias corregidas y verificadas mediante pruebas.
-- Incidencias integradas en develop.
-- Mejoras de mantenibilidad pendientes de implementación.
-- Incidencias pendientes de cierre administrativo o ratificación formal.
-- Limitaciones pendientes de comprobación en la versión final.
-
-La corrección de un defecto no implica necesariamente el cierre administrativo de su Issue. Asimismo, la superación de las pruebas de regresión debe quedar respaldada por las correspondientes evidencias de ejecución.
-
-Antes de la entrega definitiva se deberá revisar el estado de las incidencias pendientes, justificar las mejoras no bloqueantes y comprobar que las correcciones se encuentran incorporadas en la línea base final del producto.
-
-El seguimiento complementario de las acciones correctivas, preventivas y perfectivas puede consultarse en la página [Gestión del mantenimiento](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Gestión-del-mantenimiento).
-
-## 9. Seguimiento de la calidad
-
-Los informes se actualizarán tras cada implementación,
-refactorización o corrección relevante de un caso de uso.
-
-Se conservará el histórico de resultados para poder
-comprobar la evolución de la calidad del producto
-durante las distintas iteraciones.
-
-Antes de integrar los cambios se realizará una revisión
-humana del código, las pruebas y las evidencias obtenidas.
-
-**Actualización del 04/12/2026 — CU13:** servidor integrado; cliente verificado en su rama con 1363 pruebas globales superadas, cobertura y duplicación dentro de los objetivos y CI #89 satisfactoria. Pendientes las comprobaciones manuales y la revisión independiente y fusión del cliente.
-
-**Actualización del 06/12/2026 — CU10:** servidor integrado mediante #108; cliente verificado con 2130 pruebas globales, 123 nuevas de la etapa cliente, cobertura y duplicación dentro de los objetivos y CI #106 satisfactoria. MAN-01 a MAN-05 confirmados. PR #110 abierto para revisión; fusión y aceptación independientes pendientes.
-
-**Actualización del 07/12/2026 — CU01:** servidor y cliente integrados mediante las PR #94 y #96. Se han superado 166 ejecuciones nuevas entre ambas etapas y 1529 pruebas globales. El incremento forma parte de v0.2.0. La corrección posterior de advertencias mediante la PR #111 se incluye en v0.4.0.
-
-**Actualización del 07/12/2026 — CU09:** servidor y cliente Swing implementados, verificados e integrados mediante las PR #113 y #115.
-Se han superado 194 ejecuciones nuevas entre ambas etapas: 114 del servidor, 77 del cliente y 3 de integración cliente-servidor.
-
-La verificación definitiva de la etapa cliente obtuvo 2324 pruebas superadas, sin fallos, errores ni omisiones.
-
-La cobertura específica histórica del servidor CU09 alcanza el 92,20 % de líneas y el 82,06 % de ramas. Las fuentes nuevas del cliente CU09 alcanzan el 89,82 % de líneas y el 73,84 % de ramas.
-
-La duplicación global medida mediante PMD CPD es del 0,258 %. La integración continua ha sido satisfactoria.
-
-CU09 forma parte de la release oficial v0.4.0, publicada el 07/12/2026.
-
-**Actualización del 07/12/2026 — CU08:** servidor 
+| 10/12/2026 | Servidor CU19 | D-02: necesidad de diferenciar la creación de un informe de su recuperación equivalente | Incorporar el resultado de la decisi
