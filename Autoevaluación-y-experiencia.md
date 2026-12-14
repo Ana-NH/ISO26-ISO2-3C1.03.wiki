@@ -523,15 +523,15 @@ Este proceso me ha permitido comprender la importancia de establecer una arquite
 
 ### Desarrollo de casos de uso
 
-He sido responsable del desarrollo de cuatro casos de uso, trabajando tanto en la parte del servidor como en la del cliente:
+He sido responsable del desarrollo de cuatro casos de uso, trabajando tanto en la parte del servidor como en la del cliente y aplicando las distintas disciplinas del Proceso Unificado de Desarrollo.
 
-- **CU04:** Desarrollo de la funcionalidad correspondiente al perfil del paciente, trabajando en la implementación del servidor y del cliente Swing mediante el patrón MVC. Incorporación de las pruebas correspondientes, tratamiento de errores y documentación de los resultados obtenidos (PR #147 y #148).
+- **CU04 — Registrar incidencias y encuestas de satisfacción:** Desarrollo del servidor y del cliente Swing MVC para permitir al paciente registrar incidencias y realizar encuestas de satisfacción. Incorporación de validaciones, control de sesión, tratamiento de errores y actualización asíncrona de la interfaz. Elaboración de las pruebas y documentación técnica asociadas.
 
-- **CU08:** Implementación de la funcionalidad correspondiente al perfil médico, manteniendo la separación entre la lógica de negocio, los contratos compartidos y la interfaz gráfica. Elaboración de las pruebas y documentación técnica asociadas al caso de uso (PR #120 y #121).
+- **CU08 — Consultar solicitudes y agendas:** Desarrollo de los servicios del servidor y del cliente Swing MVC para permitir al médico consultar sus solicitudes diagnósticas y los huecos disponibles de su agenda. Incorporación de validaciones de fechas, control de acceso, tratamiento de errores y actualización asíncrona de los resultados.
 
-- **CU14:** Desarrollo de la funcionalidad correspondiente al perfil administrativo, incluyendo la implementación del servidor y del cliente, así como la posterior revisión y corrección de los elementos necesarios para mejorar su integración y adecuación a las directrices del proyecto (PR #73 y #89).
+- **CU14 — Gestionar agendas y disponibilidad de médicos:** Implementación y revisión de los servicios de gestión de agendas, permitiendo consultar la disponibilidad diaria, habilitar nuevos huecos, bloquearlos y desbloquearlos. Desarrollo del cliente Swing MVC, incorporando validaciones de horarios, prevención de solapamientos, tratamiento de errores y actualización de la agenda tras las operaciones realizadas.
 
-- **CU21 — Generar estadísticas globales y reportes de uso:** Diseño e implementación del servicio de estadísticas globales, los contratos compartidos y el adaptador del servidor. Desarrollo del cliente Swing MVC para consultar indicadores de solicitudes, citas, pruebas realizadas y ocupación de agendas, así como agrupaciones por prioridad y tipo de prueba. Incorporación del control de acceso mediante sesión, rol de administrador y permiso funcional, actualización asíncrona de los datos y tratamiento de errores y respuestas obsoletas. También se elaboraron los diagramas de diseño, los catálogos de pruebas y las evidencias gráficas correspondientes (Issues #173 y #176 y PR #175 del servidor).
+- **CU21 — Generar estadísticas globales y reportes de uso:** Diseño e implementación del servicio de estadísticas globales, los contratos compartidos y el adaptador del servidor. Desarrollo del cliente Swing MVC para consultar indicadores de solicitudes, citas, pruebas realizadas, ocupación de agendas y cancelaciones, así como agrupaciones por prioridad y tipo de prueba. Incorporación del control de acceso mediante sesión, rol de administrador y permiso funcional, actualización asíncrona de los datos y tratamiento de errores y respuestas obsoletas. Elaboración de los diagramas UML, catálogos de pruebas y evidencias gráficas correspondientes (Issues #173 y #176, PR #175 y #180).
 
 ### Diseño de pruebas y aseguramiento de la calidad
 
@@ -562,14 +562,39 @@ Entre los resultados más recientes de mi trabajo destacan los obtenidos durante
 | Errores | 0 |
 | Comprobaciones gráficas superadas | 3/3 |
 | Cobertura de líneas del servicio de estadísticas globales | 98,21 % |
+| Cobertura de ramas del servicio de estadísticas globales | 80,00 % |
 | Cobertura de líneas de la vista de estadísticas globales | 100 % |
+| Cobertura de ramas de la vista de estadísticas globales | 75,00 % |
 | Cobertura de líneas del controlador de estadísticas globales | 98,39 % |
+| Cobertura de ramas del controlador de estadísticas globales | 83,33 % |
 | Cobertura global de líneas del módulo cliente | 94,43 % |
 | Cobertura global de ramas del módulo cliente | 83,04 % |
 
 La verificación final del desarrollo del CU21 mediante `mvn clean verify` finalizó satisfactoriamente en todos los módulos, superando los controles de cobertura establecidos mediante JaCoCo.
 
+Además, realicé tres comprobaciones gráficas del CU21 correspondientes a escenarios con datos completos, ausencia total de datos y ausencia parcial de datos, documentando los resultados mediante capturas de pantalla.
+
 Estos resultados me han permitido comprender que las pruebas no deben limitarse a comprobar el funcionamiento habitual de una funcionalidad, sino que también deben contemplar situaciones excepcionales, errores, restricciones de acceso y posibles problemas de integración.
+
+También he aprendido que una cobertura elevada no garantiza por sí sola la ausencia de defectos, sino que debe estar acompañada de un diseño adecuado de los casos de prueba y de la comprobación de los resultados esperados.
+
+### Participación en la parte de Testing
+
+Además del proyecto principal, he participado en el desarrollo de la parte de Testing correspondiente al Problema 1 del Ejercicio Teórico 2, centrado en una calculadora de tarifas de aparcamiento.
+
+Mi trabajo ha consistido en implementar pruebas automatizadas mediante JUnit a partir de los casos de prueba diseñados, aplicando diferentes técnicas de cobertura:
+
+- Cobertura Each-Use.
+- Cobertura Pairwise.
+- Cobertura de condición y decisión modificada (MC/DC).
+- Pruebas de decisiones.
+- Pruebas de la interfaz de consola.
+
+También he trabajado en la configuración de Maven, la resolución de problemas de ejecución, la generación de informes mediante Surefire y JaCoCo y la organización de las evidencias de las pruebas.
+
+Esta actividad me ha permitido aplicar de manera práctica las técnicas de diseño de pruebas estudiadas en la asignatura y comprender mejor la diferencia entre diseñar casos de prueba e implementarlos mediante herramientas de automatización.
+
+El trabajo se encuentra disponible en el [repositorio de Testing del Problema 1](https://github.com/cristinarodriguez06/ISO2-2026-Grupo3C1.03-Testing-P1).
 
 ### Gestión de configuración, integración y documentación
 
@@ -578,18 +603,89 @@ Durante el proyecto he trabajado siguiendo el flujo Git Flow establecido por el 
 Entre las principales actividades realizadas destacan:
 
 - Gestión de Issues y ramas de desarrollo.
-- Elaboración de commits diferenciados según su finalidad.
+- Utilización de ramas `feature`, `bugfix` y `docs`.
+- Elaboración de commits diferenciados según su finalidad (`feat`, `test`, `docs` y `chore`).
 - Preparación de Pull Requests para la integración de los casos de uso.
-- Revisión de cambios y resolución de incidencias durante el desarrollo.
-- Actualización del versionado de los módulos Maven.
-- Elaboración de diagramas de diseño mediante PlantUML.
+- Revisión e integración de cambios realizados por otras compañeras.
+- Resolución de incidencias durante el desarrollo y la sincronización de ramas.
+- Actualización del versionado de los módulos Maven siguiendo Semantic Versioning.
+- Verificación de la compilación y ejecución de pruebas mediante `mvn clean verify`.
+- Elaboración de diagramas de análisis y diseño mediante PlantUML.
 - Documentación de los casos de prueba y sus resultados.
 - Captura y almacenamiento de evidencias gráficas.
 - Actualización de la documentación técnica de la Wiki.
 
-También he participado en la revisión y actualización de diferentes apartados de la documentación del proyecto, especialmente en las páginas de Requisitos y casos de uso, Arquitectura y diseño del sistema, Informes de pruebas, Planificación, Plan de Gestión de la Calidad y Entrega final y evaluación del cumplimiento.
+Estas actividades me han permitido comprender la importancia de mantener la trazabilidad entre los requisitos, el diseño, la implementación, las pruebas y las versiones del software, así como la necesidad de controlar los cambios realizados durante el desarrollo colaborativo.
 
-Estas actividades me han permitido comprender la importancia de mantener la trazabilidad entre los requisitos, el diseño, la implementación, las pruebas y las versiones del software.
+### Revisión y ampliación de la documentación arquitectónica
+
+Durante la preparación de la entrega final del proyecto he revisado y completado la documentación UML de mis cuatro casos de uso: CU04, CU08, CU14 y CU21.
+
+La ampliación documental ha incluido las siguientes actividades:
+
+- Elaboración de diagramas de clases de análisis mediante el modelo BCE (Boundary, Control y Entity).
+- Elaboración de diagramas de secuencia de análisis, incluyendo los flujos principales, alternativos y de error.
+- Elaboración de los diagramas de secuencia de diseño pendientes.
+- Revisión y conservación de los modelos de diseño existentes.
+- Reorganización de la documentación de CU14, separando los diagramas de clases y de secuencia del servidor.
+- Contraste de los modelos UML con los contratos, servicios, controladores e interfaces gráficas existentes.
+- Actualización del catálogo de arquitectura y de la trazabilidad de los casos de uso en la Wiki.
+
+#### Inventario documental
+
+| Tipo de archivo PlantUML | CU04 | CU08 | CU14 | CU21 | Total |
+|---|---:|---:|---:|---:|---:|
+| Análisis del servidor | 1 | 1 | 1 | 1 | 4 |
+| Análisis del cliente | 1 | 1 | 1 | 1 | 4 |
+| Diseño del servidor | 1 | 1 | 1 | 1 | 4 |
+| Diseño del cliente | 1 | 1 | 1 | 1 | 4 |
+| Secuencias del servidor | 1 | 1 | 1 | 1 | 4 |
+| Secuencias del cliente | 1 | 1 | 1 | 1 | 4 |
+| **Total** | **6** | **6** | **6** | **6** | **24** |
+
+Cada archivo PlantUML puede contener varios diagramas, por lo que este inventario representa el número de archivos documentales y no el número total de diagramas individuales.
+
+La ampliación documental ha supuesto:
+
+- 12 archivos PlantUML nuevos.
+- 1 archivo existente modificado.
+- 24 archivos PlantUML en el inventario final de mis cuatro casos de uso.
+- Ninguna modificación del código fuente ni del comportamiento funcional del sistema durante esta ampliación.
+
+Los cambios se han gestionado mediante ramas documentales independientes:
+
+- `docs/CU04-plantuml`.
+- `docs/CU08-plantuml`.
+- `docs/CU14-plantuml`.
+- `docs/CU21-plantuml`.
+
+Para realizar estas tareas he utilizado ChatGPT y PlantUML como herramientas de apoyo, contrastando los modelos con la implementación existente y revisando la coherencia de los elementos representados.
+
+Los nuevos modelos se identifican como ampliaciones documentales retrospectivas realizadas el 14/12/2026, sin modificar las iteraciones de implementación ni las releases originales.
+
+Esta actividad me ha permitido comprender mejor las diferencias entre los modelos de análisis y los modelos de diseño, así como la importancia de mantener la documentación arquitectónica actualizada durante todo el desarrollo, evitando concentrar su elaboración en los últimos días del proyecto.
+
+La documentación puede consultarse en el [directorio de diagramas PlantUML](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/tree/develop/docs/diagramas) y en la página [Arquitectura y diseño del sistema](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Arquitectura-y-diseño-del-sistema).
+
+### Preparación y actualización de la entrega final
+
+Además del desarrollo de mis casos de uso y de la ampliación de la documentación arquitectónica, he participado en la revisión y actualización de la Wiki para la entrega final del 15/12/2026.
+
+En concreto, me he encargado de las siguientes actividades:
+
+- **Matriz de trazabilidad:** actualización del estado de los 22 casos de uso, relacionando los requisitos funcionales con los modelos UML, la implementación, las pruebas y las releases correspondientes.
+
+- **[Entrega final y evaluación del cumplimiento](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Entrega-final-y-evaluación-del-cumplimiento):** actualización del balance del proyecto, los resultados de las pruebas, las métricas de calidad, la matriz de cumplimiento docente y las actividades pendientes.
+
+- **[Manual de instalación y usuario](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Manual-de-instalación-y-usuario):** actualización de las instrucciones de construcción y ejecución para la release v0.7.0, incorporación de la demostración del CU21 y comprobación del estado de la composición ejecutable final mediante la issue #106.
+
+- **[Inicio / Home](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki):** actualización del resumen general del proyecto, los indicadores de calidad, las releases publicadas y los enlaces a la documentación.
+
+También he actualizado las páginas de Requisitos y casos de uso, Arquitectura y diseño del sistema, Planificación, Informes de pruebas y Plan de Gestión de la Calidad para incorporar las evidencias y resultados de mis desarrollos.
+
+Durante esta revisión he procurado diferenciar las funcionalidades implementadas y verificadas de aquellas actividades que todavía se encuentran pendientes, evitando presentar como completada la composición ejecutable definitiva del producto.
+
+Esta actividad me ha permitido comprender la importancia de preparar una entrega coherente, mantener actualizadas las evidencias y facilitar la evaluación del trabajo realizado por todo el equipo.
 
 ### Seguimiento del esfuerzo y planificación
 
@@ -599,11 +695,15 @@ Durante el desarrollo del CU21 he registrado el esfuerzo real dedicado a la impl
 |---|---:|---:|
 | Desarrollo del servidor CU21 | 2 h | 50,00 € |
 | Desarrollo del cliente CU21 | 3 h | 75,00 € |
-| **Total** | **5 h** | **125,00 €** |
+| **Total CU21** | **5 h** | **125,00 €** |
 
 El esfuerzo real ha sido inferior al inicialmente estimado, aunque la implementación y verificación se han realizado después de la fecha prevista en la planificación.
 
+Los datos de la tabla corresponden exclusivamente al CU21 y no representan el esfuerzo acumulado durante todo el proyecto.
+
 Esta experiencia me ha permitido valorar la importancia de diferenciar entre el esfuerzo efectivo dedicado a una tarea y el tiempo transcurrido hasta su finalización, así como la necesidad de actualizar las estimaciones a medida que avanza el proyecto.
+
+Uno de los aspectos que considero necesario mejorar es el registro sistemático de las horas dedicadas a cada actividad desde el comienzo del desarrollo, incluyendo las tareas de implementación, pruebas, integración y documentación.
 
 ### Uso y revisión de herramientas de inteligencia artificial
 
@@ -612,38 +712,53 @@ Durante el desarrollo del proyecto he utilizado ChatGPT como herramienta de apoy
 Su utilización se ha centrado principalmente en:
 
 - Resolución de dudas sobre la arquitectura y el funcionamiento del proyecto.
+- Apoyo en el análisis de requisitos y contratos.
 - Apoyo en la implementación y refactorización de los casos de uso.
 - Identificación y resolución de errores de compilación y ejecución.
 - Diseño de pruebas unitarias y de integración.
-- Elaboración de diagramas de diseño mediante PlantUML.
+- Elaboración y revisión de diagramas de análisis, diseño y secuencia mediante PlantUML.
 - Resolución de dudas sobre Git, GitHub y Maven.
 - Revisión y actualización de la documentación técnica.
+- Organización de las evidencias y resultados de las pruebas.
 
 He comprobado las propuestas obtenidas mediante su contraste con el código existente, la ejecución de pruebas automatizadas y la revisión de los resultados generados.
 
-Esta experiencia me ha permitido comprender que la inteligencia artificial puede facilitar determinadas tareas y reducir el tiempo de desarrollo, pero requiere una supervisión continua para garantizar que las soluciones sean correctas y coherentes con los requisitos y las decisiones arquitectónicas del equipo.
+En determinadas ocasiones ha sido necesario modificar las propuestas de la inteligencia artificial para adaptarlas a la estructura del proyecto, a los contratos existentes o a las decisiones arquitectónicas acordadas por el equipo.
+
+Esta experiencia me ha permitido comprender que la inteligencia artificial puede facilitar determinadas tareas y reducir el tiempo de desarrollo, pero requiere una supervisión continua para garantizar que las soluciones sean correctas y coherentes con los requisitos.
+
+Considero que es importante proporcionar un contexto adecuado a estas herramientas, revisar críticamente sus respuestas y no aceptar automáticamente las soluciones generadas. La responsabilidad sobre la calidad y el funcionamiento del software sigue correspondiendo al ingeniero.
 
 ### Valoración del trabajo en equipo
 
-Considero que mi principal aportación al equipo ha sido el desarrollo de los cuatro casos de uso asignados, incluyendo tanto la implementación del servidor y del cliente como las pruebas y la documentación asociada.
+Considero que mis principales aportaciones al equipo han sido el desarrollo de los cuatro casos de uso asignados, incluyendo tanto la implementación del servidor y del cliente como las pruebas, la integración y la documentación asociada.
+
+Además, he participado en la ampliación de la documentación UML de mis casos de uso y en la actualización de las páginas de la Wiki necesarias para la entrega final del proyecto.
 
 La coordinación con mis compañeras ha sido especialmente importante para mantener la compatibilidad entre los diferentes casos de uso, reutilizar los contratos y servicios existentes y evitar introducir cambios que afectasen negativamente a otras funcionalidades.
 
-La refactorización del proyecto también me ha permitido valorar la importancia de establecer procedimientos comunes de trabajo, mantener una comunicación continua y adaptar los desarrollos individuales a las necesidades del sistema completo.
+Durante el proyecto también he tenido que afrontar dificultades relacionadas con la gestión de ramas, la sincronización de los cambios, la configuración de Maven y la resolución de errores de compilación y ejecución. Estas situaciones me han permitido mejorar progresivamente mi autonomía y comprender mejor el funcionamiento de las herramientas utilizadas.
+
+La refactorización del proyecto me ha ayudado a valorar la importancia de establecer procedimientos comunes de trabajo, mantener una comunicación continua y adaptar los desarrollos individuales a las necesidades del sistema completo.
+
+Considero que la colaboración entre todas las integrantes ha sido fundamental para alcanzar los objetivos del proyecto y completar los desarrollos dentro de una arquitectura común.
 
 ### Autocrítica y aspectos de mejora
 
 Como valoración personal, considero que he mantenido una participación activa en el desarrollo de mis casos de uso y en las tareas de documentación y verificación. No obstante, he identificado varios aspectos que podría mejorar de cara a futuros proyectos:
 
-- Dedicar más tiempo al análisis y diseño antes de comenzar la implementación.
+- Dedicar más tiempo al análisis y diseño antes de comenzar la implementación, evitando tener que elaborar parte de los modelos UML retrospectivamente.
 - Mejorar mi autonomía en la utilización de Git y en la resolución de problemas de integración.
 - Registrar las horas reales dedicadas a cada tarea de manera más sistemática.
 - Mantener actualizados los diagramas y la documentación de forma simultánea al desarrollo.
 - Organizar mejor los tiempos de implementación, pruebas y documentación para evitar acumular tareas al final de las iteraciones.
 - Reforzar la revisión crítica de las propuestas generadas mediante herramientas de inteligencia artificial.
 - Registrar las evidencias de calidad inmediatamente después de cada ejecución.
+- Planificar con mayor antelación las actividades de integración y revisión final del producto.
 
 Considero que uno de los principales aspectos que debo mejorar es la planificación personal del trabajo, especialmente cuando existen dependencias con funcionalidades desarrolladas por otras integrantes del equipo.
+
+La refactorización y las dificultades encontradas durante el desarrollo me han permitido comprobar que establecer una arquitectura adecuada desde el principio y mantener una documentación actualizada facilita considerablemente la integración y el mantenimiento del software.
 
 ### Aprendizajes clave
 
@@ -658,178 +773,11 @@ Este proyecto me ha permitido aplicar de manera práctica los conocimientos adqu
 - El versionado semántico y la integración continua.
 - El diseño y ejecución de pruebas de software.
 - La evaluación de la calidad mediante métricas objetivas.
-- La trazabilidad entre requisitos, diseño, implementación y pruebas.
+- La elaboración de modelos UML mediante PlantUML.
+- La trazabilidad entre requisitos, análisis, diseño, implementación y pruebas.
+- La planificación y el seguimiento del esfuerzo.
 - La utilización responsable de herramientas de inteligencia artificial.
 
 Mi principal aprendizaje ha sido comprender que desarrollar un producto software implica mucho más que conseguir que el código funcione. Es necesario planificar, diseñar, implementar, probar y documentar cada funcionalidad, teniendo en cuenta su integración con el resto del sistema y la coordinación entre las personas que participan en el proyecto.
 
-
-## Lucía Villoldo Jiménez (@LuciaVilloldo)
-
-- **Rol principal en el equipo:** Desarrollo Full-Stack (contratos compartidos, servicios de servidor y cliente Swing MVC), diseño e implementación de pruebas, aseguramiento de la calidad, integración mediante Pull Requests y elaboración de la documentación técnica de mis casos de uso.
-
-### Participación inicial y refactorización del proyecto
-
-Antes de la refactorización implementé la primera versión del servidor del CU12, con la gestión de alta, modificación y baja de pacientes y sus pruebas unitarias (Issue #19).
-
-Tras la reunión de seguimiento del 30/11/2026 con la profesora, adapté mi trabajo a las nuevas directrices arquitectónicas acordadas por el equipo (D-0012). Rehíce el servicio de gestión de pacientes como servicio real, saqué la lógica de negocio de los mocks y adapté el servicio a los contratos compartidos antes de desarrollar el cliente (PR #65).
-
-Esta refactorización me hizo entender que, si la arquitectura no está clara desde el principio, luego hay que rehacer trabajo, y que todas las integrantes tenemos que seguir los mismos criterios para que los módulos encajen.
-
-### Desarrollo de casos de uso
-
-He sido responsable del desarrollo de cuatro casos de uso, trabajando tanto en el módulo servidor como en el módulo cliente y aplicando las distintas disciplinas del Proceso Unificado de Desarrollo (PUD).
-
-- **CU12 — Alta, modificación y baja de pacientes:** Servicio real de gestión de pacientes con validación de los datos obligatorios, rechazo de DNI duplicados, baja lógica y consulta por DNI. Cliente Swing MVC con búsqueda, formulario de alta y modificación, confirmación de la baja e integración en la navegación administrativa común (PR #65 y #81).
-
-- **CU13 — Asignar, reprogramar y cancelar citas:** Gestión administrativa de citas reutilizando `OperacionesCitas` junto con CU01 y CU14, de modo que cada operación actualiza a la vez la cita, la solicitud y el hueco de agenda. Cliente Swing MVC para consultar las solicitudes pendientes y los huecos disponibles, con recarga automática de los listados después de cada operación (PR #91 y #93).
-
-- **CU10 — Registrar la realización de la prueba e incidencias:** Servicio de registro de realización con identificación del médico a partir de su sesión. Comprueba que la cita está asignada al médico, que no ha cambiado desde que la consultó y que ya ha llegado la hora programada, y después marca como realizadas la cita y la solicitud. Cliente Swing MVC con consulta por fecha, confirmación del registro y tratamiento de los resultados inciertos (PR #108 y #110).
-
-- **CU05 — Consultar información sobre pruebas de seguimiento y revisiones periódicas:** Servicio de consulta de las prescripciones de seguimiento del paciente autenticado. Muestra las ocurrencias por páginas y verifica las relaciones entre solicitud, cita y realización. Cliente Swing MVC con navegación entre páginas, salto a una ocurrencia concreta y actualización de los datos (PR #142 y #144).
-
-### Diseño de pruebas y aseguramiento de la calidad
-
-En mis casos de uso he aplicado las técnicas de diseño de pruebas estudiadas en la asignatura, verificando tanto el funcionamiento esperado como los escenarios de error.
-
-Entre las principales técnicas y herramientas utilizadas destacan:
-
-- Particiones de equivalencia.
-- Análisis de valores límite.
-- Técnicas combinatorias Each-Use y Pairwise.
-- Pruebas unitarias y parametrizadas mediante JUnit.
-- Pruebas de integración entre cliente y servidor.
-- Pruebas de concurrencia y tratamiento de respuestas obsoletas.
-- Pruebas de regresión.
-- Demostraciones gráficas de las interfaces Swing.
-- Informes de ejecución mediante Maven Surefire.
-- Análisis de cobertura mediante JaCoCo.
-
-#### Resultados documentados
-
-| **Indicador** | **CU12** | **CU13** | **CU10** |
-|---|---:|---:|---:|
-| Ejecuciones superadas asociadas al caso de uso | 409 | 102 (servidor) | 264 |
-| Cobertura de líneas | 99,30 % (cliente) · 100 % (servidor) | 96,72 % | 97,78 % (servidor) |
-| Cobertura de ramas | 94,79 % (cliente) · 100 % (servidor) | 91,00 % | 94,23 % (servidor) |
-
-En CU05 diseñé casos Each-Use y Pairwise para el servidor y el cliente, y superé las pruebas de concurrencia, integración y demostración gráfica con el servidor real.
-
-Además, hice bloqueantes los umbrales de cobertura de JaCoCo (#61), de modo que la construcción falla si las líneas o las ramas bajan del 80 %. También corregí la ejecución sin entorno gráfico (headless) de las pruebas Swing de CU10, que fallaban en la integración continua.
-
-### Gestión de la configuración, integración y documentación
-
-Durante el proyecto he trabajado con el flujo Git Flow del equipo, usando ramas independientes para el servidor y el cliente de cada caso de uso.
-
-Mis principales aportaciones en este ámbito han sido:
-
-- Gestión de ramas `feature`, `bugfix` y `docs`.
-- Commits diferenciados por finalidad (`feat`, `test`, `docs`, `chore`) y vinculados a su Issue.
-- Elaboración de nueve Pull Requests: ocho de desarrollo y refactorización, y una de ampliación documental.
-- Actualización del versionado de los módulos Maven siguiendo Semantic Versioning.
-- Documentación de los casos de prueba, sus resultados y evidencias.
-- Colaboración en la preparación de las versiones definitivas de la release `v0.1.0`.
-
-### Revisión y ampliación de la documentación arquitectónica
-
-En la preparación de la entrega final completé la documentación UML de mis cuatro casos de uso, desarrollados en distintas iteraciones:
-
-- CU12 — Iteración 1 (v0.1.0).
-- CU13 — Iteración 2 (v0.2.0).
-- CU10 — Iteración 4 (v0.4.0).
-- CU05 — Iteración 5 (v0.5.0).
-
-La ampliación documental ha incluido las siguientes actividades:
-
-- Elaboración de diagramas de clases de análisis mediante el modelo BCE para servidor y cliente.
-- Elaboración de diagramas de secuencia de análisis, con flujos principales, alternativos y de error.
-- Elaboración de diagramas de secuencia de diseño a partir de las clases y métodos reales.
-- Conservación sin cambios de los modelos de diseño existentes.
-- Comprobación de que los nombres de clases y métodos de los diagramas coinciden con el código integrado en `develop`.
-
-#### Inventario documental
-
-| Tipo de diagrama | CU05 | CU10 | CU12 | CU13 | Total |
-|---|---:|---:|---:|---:|---:|
-| Clases de análisis BCE | 2 | 2 | 2 | 2 | 8 |
-| Secuencias de análisis | 3 | 3 | 5 | 4 | 15 |
-| Secuencias de diseño (nuevas) | 4 | 5 | 8 | 6 | 23 |
-| Diseño existente conservado | 12 | 11 | 6 | 9 | 38 |
-| **Total** | **21** | **21** | **21** | **21** | **84** |
-
-De los 84 diagramas, 46 se han elaborado en la ampliación documental y 38 corresponden a modelos de diseño existentes que se han conservado.
-
-La ampliación ha supuesto:
-
-- 16 archivos nuevos.
-- 0 archivos modificados.
-- 2.028 líneas añadidas.
-- 0 líneas eliminadas.
-- Ninguna modificación funcional del sistema.
-
-La contribución se ha integrado en `develop` mediante la [PR #191](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/191).
-
-Para elaborar los modelos he utilizado Claude como herramienta de apoyo y he revisado su correspondencia con la implementación existente. Los nuevos modelos se identifican como ampliaciones documentales retrospectivas realizadas el 14/12/2026, sin alterar las iteraciones de implementación ni las releases originales.
-
-Al revisar los modelos detecté que los adaptadores del servidor de CU12 y CU13 no comprueban la sesión ni el rol administrativo. Ese control solo se hace en el cliente, a diferencia de CU05 y CU10. Lo he dejado anotado en los diagramas como limitación conocida.
-
-La documentación puede consultarse en [Arquitectura y diseño del sistema](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Arquitectura-y-dise%C3%B1o-del-sistema).
-
-### Seguimiento del esfuerzo y planificación
-
-| **Caso de uso** | **Previsto con agente** | **Esfuerzo real** | **Coste real** | **Desviación** |
-|---|---:|---:|---:|---:|
-| CU12 | 40,2 h | 32,2 h | 805,00 € | −19,9 % |
-| CU13 | 41,5 h | 33,2 h | 830,00 € | −20,0 % |
-| CU10 | 26,4 h | 21,1 h | 527,50 € | −20,1 % |
-| CU05 | 18,6 h | 14,9 h | 372,50 € | −19,9 % |
-| **Total** | **126,7 h** | **101,4 h** | **2.535,00 €** | **−20,0 %** |
-
-No fui apuntando las horas durante el desarrollo, así que son una estimación que hice al cierre del proyecto. El esfuerzo real fue menor que el previsto porque el agente redujo el tiempo de codificación. Aun así, el ahorro fue moderado porque tuve que revisar con detalle todo lo que generaba.
-
-### Uso y revisión de herramientas de inteligencia artificial
-
-Durante el desarrollo he utilizado GitHub Copilot para generar la implementación y las pruebas a partir de los contratos y del diseño. Para la ampliación documental final he utilizado Claude.
-
-Su utilización se ha centrado principalmente en:
-
-- Generación de la implementación de servicios, adaptadores y clientes Swing.
-- Generación de pruebas unitarias y de integración.
-- Resolución de errores de compilación y de ejecución.
-- Elaboración de diagramas PlantUML a partir del código.
-
-La IA me ha ahorrado mucho tiempo de programación, pero no podía fiarme de lo que generaba sin revisarlo. A veces añadía funcionalidades que nadie había pedido y otras veces se olvidaba de algunas que sí estaban en el caso de uso. Por eso tenía que comparar siempre lo generado con el requisito y con el diseño: quitar lo que sobraba y pedirle lo que faltaba.
-
-Esta experiencia me ha permitido entender por qué el ingeniero diseña y la IA solo implementa: la responsabilidad de que el resultado sea correcto sigue siendo mía.
-
-### Valoración del trabajo en equipo
-
-Considero que mi principal aportación al equipo ha sido el desarrollo completo de cuatro casos de uso de tres perfiles distintos (paciente, médico y administrativo), con el servidor, el cliente, las pruebas y la documentación.
-
-Lo más difícil ha sido coordinarnos para definir la arquitectura y la planificación. CU13, CU10 y CU05 comparten citas, solicitudes y agendas con casos de uso de otras compañeras (CU01, CU07, CU14 y CU15), así que cualquier cambio de una afectaba a las demás. Las reuniones, las actas y la revisión de los Pull Requests nos han ayudado a ponernos de acuerdo, aunque al principio nos costó.
-
-### Autocrítica y aspectos de mejora
-
-Como valoración personal, considero que he cumplido con el desarrollo de mis casos de uso y con su verificación. Aun así, hay aspectos que mejoraría:
-
-- Cambiar cómo abordamos el inicio del proyecto, definiendo la arquitectura común antes de empezar a implementar.
-- Registrar las horas reales de cada tarea en el momento, en lugar de estimarlas al final.
-- Elaborar los modelos de análisis antes de implementar, como pide el PUD, y no al final.
-- Repartir mejor el trabajo en el tiempo, porque concentré mi actividad entre el 1 y el 8 de diciembre.
-- Comprobar en el servidor, y no solo en el cliente, los permisos de acceso de los casos de uso administrativos.
-
-### Aprendizajes clave
-
-Este proyecto me ha permitido aplicar de manera práctica los conocimientos adquiridos durante la asignatura, especialmente:
-
-- El Proceso Unificado de Desarrollo y sus disciplinas.
-- El desarrollo iterativo e incremental dirigido por casos de uso.
-- La arquitectura cliente-servidor y el patrón Modelo-Vista-Controlador.
-- La separación de contratos, servicios y dependencias externas.
-- La gestión de la configuración mediante Git Flow.
-- El versionado semántico y la integración continua.
-- El diseño sistemático de casos de prueba.
-- La trazabilidad entre requisitos, análisis, diseño, implementación y pruebas.
-- La utilización responsable de herramientas de inteligencia artificial.
-
-Creo que sí he aprendido, sobre todo porque nos hemos equivocado mucho y cada error nos ha servido para mejorar: la refactorización, la regularización de las releases o la falta de seguimiento de las horas. Mi principal aprendizaje ha sido comprender que desarrollar un producto software no consiste solo en que el código funcione. Hay que planificarlo, diseñarlo, probarlo, controlar sus versiones y documentarlo para que otras personas puedan seguirlo y hacerlo evolucionar.
+A lo largo del proyecto he mejorado mis conocimientos técnicos y mi capacidad para trabajar de manera colaborativa, resolver problemas y adaptar mis desarrollos a una arquitectura común. Las dificultades encontradas también me han permitido identificar aspectos que debo mejorar y adquirir una visión más completa de las responsabilidades de un ingeniero del software.
