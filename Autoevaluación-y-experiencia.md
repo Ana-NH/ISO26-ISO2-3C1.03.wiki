@@ -32,8 +32,139 @@ Espacio reservado para la valoración personal y autocrítica constructiva de ca
 ## Adriana Rodríguez Delgado
 *(Se completará al finalizar el desarrollo del proyecto)*
 
-## Cristina Rodríguez Sánchez-Gil
-*(Se completará al finalizar el desarrollo del proyecto)*
+## Cristina Rodríguez Sánchez-Gil (@cristinarodriguez06)
+
+- **Rol principal en el equipo:** Desarrollo Full-Stack (contratos, servicios de servidor y cliente Swing MVC), planificación y estructuración técnica de la refactorización del proyecto, diseño y ejecución de pruebas, aseguramiento de la calidad, revisión e integración de Pull Requests y mantenimiento de la documentación técnica.
+
+### Planificación y refactorización del proyecto
+
+Tras la reunión de seguimiento del 30/11/2026 con la profesora, participé de forma activa en la planificación y estructuración de la refactorización del proyecto, estableciendo un procedimiento de trabajo común para facilitar la transición desde las implementaciones iniciales basadas en mocks hacia una arquitectura con servicios reales, contratos compartidos y una separación clara de responsabilidades entre cliente y servidor.
+
+Esta reorganización permitió mejorar la coordinación entre las integrantes del equipo, reducir las inconsistencias entre módulos y establecer una metodología común para abordar las disciplinas del Proceso Unificado de Desarrollo (PUD): requisitos, análisis, diseño, implementación y testing.
+
+### Desarrollo de casos de uso
+
+He sido responsable del desarrollo de los siguientes cuatro casos de uso, trabajando tanto en la parte del servidor como en la del cliente:
+
+- **CU00 — Autenticación mediante SSO:** Refactorización del servicio de autenticación, separación de la lógica de negocio respecto a los sistemas externos simulados, implementación del cliente Swing y diseño de pruebas unitarias, de integración y de validación de credenciales (PR #62 y #75).
+
+- **CU01 — Consultar y gestionar sus citas programadas:** Implementación y refactorización de los servicios de gestión de citas, desarrollo del cliente mediante el patrón MVC, validación de las operaciones y comprobación de los permisos de acceso. Posteriormente, se realizaron pruebas de regresión para garantizar su compatibilidad con los nuevos mecanismos de seguridad introducidos en CU18 (PR #94 y #96).
+
+- **CU09 — Crear y consultar informes e imágenes médicas:** Desarrollo de los servicios de gestión de informes médicos e imágenes DICOM, implementación del cliente Swing MVC y del visor de imágenes médicas, control de permisos según el perfil profesional y tratamiento de errores. Este caso de uso supuso un reto adicional por la incorporación de bibliotecas externas y la necesidad de gestionar correctamente los formatos de imagen médica (PR #113 y #115).
+
+- **CU18 — Gestionar roles y permisos de usuarios:** Diseño e implementación del sistema de gestión de roles y permisos, control de accesos, protección de las operaciones administrativas, revocación de sesiones y prevención de inconsistencias. Desarrollo completo de la interfaz Swing MVC, incorporando mecanismos de concurrencia, gestión de revisiones y tratamiento de respuestas obsoletas (Issue #149, Issue #155, PR #154 y PR #156).
+
+### Diseño de pruebas y aseguramiento de la calidad
+
+Una de mis principales aportaciones al proyecto ha sido la aplicación sistemática de técnicas de diseño de pruebas y evaluación de la calidad del software.
+
+He utilizado:
+
+- Particiones de equivalencia.
+- Análisis de valores límite.
+- Predicción de errores.
+- Técnicas combinatorias Each-Use y Pairwise.
+- Pruebas unitarias mediante JUnit.
+- Pruebas de integración entre cliente y servidor.
+- Pruebas de regresión.
+- Verificación manual de interfaces Swing.
+- Análisis de cobertura mediante JaCoCo.
+- Análisis de duplicación de código mediante PMD CPD.
+- Informes de ejecución mediante Maven Surefire.
+
+Entre los resultados más destacados de mis casos de uso se encuentran:
+
+| **Indicador** | **CU09** | **CU18** |
+|---|---:|---:|
+| Pruebas globales superadas al finalizar el cliente | 2.324 | 4.165 |
+| Fallos | 0 | 0 |
+| Errores | 0 | 0 |
+| Cobertura global de líneas del cliente | 93,98 % | 94,10 % |
+| Cobertura global de líneas del servidor | 95,38 % | 97,18 % |
+| Duplicación global de código (PMD CPD) | 0,258 % | 0,5771 % |
+
+En CU18 se alcanzó, además, una cobertura del 100 % de las combinaciones factibles contempladas en las matrices Each-Use y Pairwise del cliente, con 73/73 elementos y 240/240 pares cubiertos, respectivamente.
+
+Estos resultados corresponden a las ejecuciones documentadas en las respectivas etapas de desarrollo, no a una única ejecución final del producto completo.
+
+### Gestión de configuración, integración y documentación
+
+He participado activamente en la gestión del repositorio mediante Git Flow, trabajando con ramas independientes para cada caso de uso, sincronización con develop, resolución de conflictos, revisión de cambios y preparación de Pull Requests.
+
+También he participado en la publicación de la release v0.2.0 y en la revisión e integración de desarrollos realizados por otras compañeras.
+
+Una parte importante de mi trabajo ha consistido en mejorar la documentación técnica del proyecto y asegurar su coherencia con el código desarrollado.
+
+Entre las principales aportaciones documentales destacan:
+
+- Elaboración de los informes de pruebas correspondientes a mis cuatro casos de uso.
+- Revisión y organización de la página de Informes de pruebas de la Wiki.
+- Recuperación de evidencias históricas de Surefire y JaCoCo.
+- Revisión de la correspondencia entre commits, ramas, casos de uso y resultados de pruebas.
+- Apoyo en la documentación y recuperación de evidencias de CU08 y CU14, desarrollados por otra integrante del equipo.
+- Actualización del Plan de Gestión de la Calidad conforme a los contenidos docentes de ISO/IEC 25010 e ISO/IEC 25040.
+- Actualización del Plan de Gestión de la Configuración tomando como referencia IEEE 828, Git Flow y Semantic Versioning.
+- Identificación de desviaciones documentales y técnicas pendientes de resolver antes de la entrega final.
+
+### Uso y revisión de herramientas de inteligencia artificial
+
+Durante el desarrollo he utilizado asistentes de inteligencia artificial, especialmente Codex y ChatGPT, como herramientas de apoyo en las diferentes disciplinas del PUD.
+
+Su utilización se ha centrado principalmente en:
+
+- Análisis de requisitos y contratos.
+- Diseño de arquitecturas y diagramas.
+- Generación de propuestas de implementación.
+- Diseño de catálogos y matrices de pruebas.
+- Identificación de errores y posibles inconsistencias.
+- Revisión y auditoría del código.
+- Elaboración y actualización de documentación técnica.
+
+No obstante, he procurado mantener un proceso de supervisión humana, revisando las propuestas generadas, contrastándolas con los requisitos y comprobando su funcionamiento mediante pruebas automatizadas y verificaciones manuales.
+
+La experiencia me ha permitido comprender que la inteligencia artificial facilita y acelera determinadas tareas, pero no sustituye la responsabilidad del ingeniero del software sobre las decisiones adoptadas, la calidad del código y la validez de los resultados.
+
+### Valoración del trabajo en equipo
+
+Considero que una de mis principales aportaciones al equipo ha sido la organización técnica del trabajo tras la refactorización, intentando establecer criterios comunes de desarrollo, testing, integración y documentación.
+
+Además del desarrollo de mis propios casos de uso, he dedicado tiempo a ayudar a otras compañeras, revisar documentación y detectar inconsistencias que podían afectar a la integración o a la entrega final del proyecto.
+
+La coordinación entre las seis integrantes ha sido fundamental para avanzar en paralelo sin perder la coherencia de los contratos, las versiones de los módulos y las funcionalidades compartidas.
+
+### Autocrítica y aspectos de mejora
+
+Como valoración personal, considero que mi implicación en el proyecto ha sido elevada, tanto en el desarrollo de funcionalidades como en el aseguramiento de la calidad y la documentación.
+
+Sin embargo, también he identificado varios aspectos que podría mejorar:
+
+- Registrar las horas reales de trabajo de manera más sistemática desde el inicio de cada tarea.
+- Documentar las evidencias de pruebas inmediatamente después de cada ejecución, evitando tener que recuperarlas posteriormente.
+- Reforzar el registro formal de las revisiones independientes de Pull Requests.
+- Actualizar los diagramas y la documentación al mismo tiempo que se modifica el código.
+- Planificar con mayor antelación las actividades de integración y aceptación final.
+- Equilibrar el tiempo dedicado a perfeccionar los casos de uso con el cumplimiento de los plazos generales del proyecto.
+
+En determinados momentos he dedicado un esfuerzo considerable a ampliar las pruebas y revisar exhaustivamente las implementaciones. Aunque esto ha contribuido a mejorar la calidad del software, también me ha enseñado la importancia de gestionar el tiempo y priorizar las actividades según su impacto en los objetivos del proyecto.
+
+### Aprendizajes clave
+
+Este proyecto me ha permitido adquirir una visión mucho más completa de la Ingeniería del Software, comprendiendo que desarrollar una aplicación no consiste únicamente en implementar código que funcione.
+
+He aprendido a aplicar de manera práctica:
+
+- Las disciplinas del Proceso Unificado de Desarrollo.
+- La arquitectura cliente-servidor.
+- El patrón Modelo-Vista-Controlador.
+- La separación de contratos, servicios y dependencias externas.
+- La gestión de configuración mediante Git Flow.
+- El versionado semántico y las entregas incrementales.
+- El diseño sistemático de pruebas.
+- La evaluación objetiva de la calidad del software.
+- La trazabilidad entre requisitos, diseño, implementación y testing.
+- La utilización responsable de agentes de inteligencia artificial.
+
+Mi principal aprendizaje ha sido comprender que la calidad de un producto software depende tanto de su implementación como de la planificación, la organización del equipo, la documentación, las pruebas y el control de los cambios durante todo su ciclo de vida.)*
 
 ## Lucía Villoldo Jiménez
 *(Se completará al finalizar el desarrollo del proyecto)*
