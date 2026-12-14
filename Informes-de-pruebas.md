@@ -2826,7 +2826,6 @@ Total contabilizado en el job, **3333**. BUILD SUCCESS.
 **Evidencia de Surefire — Servidor:**
 <img width="1250" height="422" alt="image" src="https://github.com/user-attachments/assets/5fb8bf5f-8d52-4fce-99a1-7b2650f5f50c" />
 
-
 #### Cobertura global del cliente — CU04 Servidor
 
 **Evidencia de JaCoCo — Cliente:**
