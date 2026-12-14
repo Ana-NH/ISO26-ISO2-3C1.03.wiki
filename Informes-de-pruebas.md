@@ -374,9 +374,56 @@ Rama bugfix/CU06-refactor-servicio · [#70](https://github.com/Ana-NH/ISO26-ISO2
 
 Total contabilizado en el job, **409**. BUILD SUCCESS.
 
+#### Surefire — Reproducción de la verificación local del servidor
+
+**Commit de referencia:** `444986a`.
+
+**Fecha de reproducción:** 14/12/2026.
+
+**Versión del servidor:** 1.0.0-SNAPSHOT.
+
+**Comando utilizado:**
+
+    mvn -B -pl servidor -am "-Djava.awt.headless=true" clean verify
+
+| Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|---:|
+| Servidor | 272 | 272 | 0 | 0 | 0 |
+
+**Evidencia de Surefire — Servidor:**
+
+<img width="896" height="254" alt="Captura de pantalla 2026-12-14 134352" src="https://github.com/user-attachments/assets/86c5117a-ad35-49ce-8cfd-c4d2cfdac183" />
+
+#### Cobertura global del servidor — Reproducción histórica
+
+**Evidencia de JaCoCo — Servidor:**
+
+<img width="761" height="132" alt="Captura de pantalla 2026-12-14 134404" src="https://github.com/user-attachments/assets/18c05cb4-5170-4eaa-a55a-cdf1f769a469" />
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---|
+| Instrucciones | 955/1398 | 68,31 % | — | — |
+| Líneas | 262/364 | 71,98 % | 75 % | No |
+| Ramas | 115/208 | 55,29 % | 65 % | No |
+| Métodos | 74/106 | 69,81 % | — | — |
+
 #### Alcance de las mediciones
 
-La verificación local del 02/12 de §5 y 7.7 documenta 272 pruebas de servidor, 71 % de líneas y 46 % de ramas. ServicioSolicitudesMedicoTest aporta 36 pruebas y el servicio obtiene 37/41 líneas y 15/18 ramas. Las cuatro imágenes de 7.7 permiten documentar el corte local. La cabecera 4b6edd2 integra develop tras 444986a. La CI de esa cabecera alcanza 409 pruebas. El SHA exacto de las 272 requiere confirmación. Las 52 pruebas posteriores del servidor corresponden al 03/12.
+El 14/12/2026 se ha reproducido la verificación histórica del servidor de CU06 sobre el commit `444986a`, correspondiente a la implementación de las pruebas de la refactorización inicial.
+
+La reproducción se ha realizado en una copia independiente del repositorio, sin modificar el código fuente, los POM ni las ramas compartidas.
+
+Se han reproducido las 272 pruebas superadas, sin fallos, errores ni omisiones, y los contadores de cobertura que aparecen en la evidencia gráfica original del apartado 7.7.
+
+Los valores anteriores de cobertura global del 71 % de líneas y 46 % de ramas no coincidían con los contadores de la evidencia gráfica. Se actualizan las tablas utilizando los resultados acreditados mediante la reproducción histórica.
+
+ServicioSolicitudesMedicoTest aporta 36 pruebas y el servicio obtiene 37/41 líneas (90,24 %) y 15/18 ramas (83,33 %).
+
+La cobertura global inicial del servidor todavía se encuentra por debajo de los objetivos establecidos, aunque la cobertura específica del servicio CU06 supera ambos umbrales.
+
+La cabecera `4b6edd2` incorpora posteriormente los cambios de develop. La ejecución de integración continua correspondiente a dicha cabecera alcanza 409 pruebas superadas.
+
+Las 52 pruebas específicas posteriores del servidor corresponden a la ampliación realizada el 03/12/2026 durante la implementación del cliente.
 
 #### Fuentes de contraste
 
@@ -4409,6 +4456,8 @@ El entorno utiliza repositorios en memoria. Una lectura lenta puede retrasar la 
 | Tipo de actuación | Refactorización / Bugfix |
 | Rama verificada | `bugfix/CU06-refactor-servicio` |
 | Commit de implementación | `6ae3535` |
+| Commit de implementación de pruebas | `444986a` |
+| Fecha de reproducción histórica | 14/12/2026 |
 | Decisiones arquitectónicas | D-004, D-006, D-0011 y D-0012 |
 | Clases bajo prueba | `ServicioSolicitudesMedico`, `SolicitudPrueba`, `Prioridad` |
 | Clase de pruebas JUnit | `ServicioSolicitudesMedicoTest` |
@@ -4496,7 +4545,7 @@ un límite máximo establecido por RF06.
 | ServicioSolicitudesMedico | 91 % (136/149) | 90,24 % (37/41) | 83,33 % (15/18) | 100 % (5/5) |
 | Prioridad | 100 % (26/26) | 100 % (4/4) | No aplica | 100 % (1/1) |
 | SolicitudPrueba | 68 % (80/117) | 94,12 % (32/34) | 50 % (3/6) | 100 % (12/12) |
-| Global módulo servidor | 56 % (1660/2958) | 71 % | 46 % (155/330) | — |
+| Global módulo servidor | 68,31 % (955/1398) | 71,98 % (262/364) | 55,29 % (115/208) | 69,81 % (74/106) |
 
 **Evidencias de JaCoCo:**
 
