@@ -4,14 +4,16 @@ El equipo está formado por seis integrantes que participan en las diferentes di
 
 ## 1. Composición del equipo y responsabilidades
 
-| **Nombre y apellidos** | **Correo institucional** | **Rol y responsabilidades principales** | **Casos de uso asignados** |
+| **Nombre y apellidos** | **Correo institucional** | **Rol principal** | **Casos de uso asignados** |
 |---|---|---|---|
-| Ana Navamuel Hazas | [ana.navamuel1@alu.uclm.es](mailto:ana.navamuel1@alu.uclm.es) | Coordinación del proyecto, gestión de configuración, releases, infraestructura Maven/CI, desarrollo y revisión. | CU03, CU11, CU17 |
-| María Ramos Campaya | [maria.ramos16@alu.uclm.es](mailto:maria.ramos16@alu.uclm.es) | Requisitos, análisis, diseño, desarrollo, testing y revisión. | CU06, CU07, CU19 |
-| Adriana Rodríguez Delgado | [adrianapatricia.rodriguez1@alu.uclm.es](mailto:adrianapatricia.rodriguez1@alu.uclm.es) | Requisitos, análisis, diseño, desarrollo, testing y revisión. | CU02, CU15, CU16, CU20 |
-| Cristina Rodríguez Sánchez-Gil | [cristina.rodriguez60@alu.uclm.es](mailto:cristina.rodriguez60@alu.uclm.es) | Planificación técnica de la refactorización, arquitectura, desarrollo, testing, aseguramiento de la calidad y documentación. | CU00, CU01, CU09, CU18 |
-| Lucía Villoldo Jiménez | [lucia.villoldo1@alu.uclm.es](mailto:lucia.villoldo1@alu.uclm.es) | Requisitos, análisis, diseño, desarrollo, testing y revisión. | CU05, CU10, CU12, CU13 |
-| Celia Zarcero de la Morena | [celia.zarcero1@alu.uclm.es](mailto:celia.zarcero1@alu.uclm.es) | Requisitos, análisis, diseño, desarrollo, testing y revisión. | CU04, CU08, CU14, CU21 |
+| Ana Navamuel Hazas | [ana.navamuel1@alu.uclm.es](mailto:ana.navamuel1@alu.uclm.es) | Coordinadora del proyecto / Ingeniería y Desarrollo | CU03, CU11, CU17 |
+| María Ramos Campaya | [maria.ramos16@alu.uclm.es](mailto:maria.ramos16@alu.uclm.es) | Equipo de Ingeniería y Desarrollo | CU06, CU07, CU19 |
+| Adriana Rodríguez Delgado | [adrianapatricia.rodriguez1@alu.uclm.es](mailto:adrianapatricia.rodriguez1@alu.uclm.es) | Equipo de Ingeniería y Desarrollo | CU02, CU15, CU16, CU20 |
+| Cristina Rodríguez Sánchez-Gil | [cristina.rodriguez60@alu.uclm.es](mailto:cristina.rodriguez60@alu.uclm.es) | Equipo de Ingeniería y Desarrollo | CU00, CU01, CU09, CU18 |
+| Lucía Villoldo Jiménez | [lucia.villoldo1@alu.uclm.es](mailto:lucia.villoldo1@alu.uclm.es) | Equipo de Ingeniería y Desarrollo | CU05, CU10, CU12, CU13 |
+| Celia Zarcero de la Morena | [celia.zarcero1@alu.uclm.es](mailto:celia.zarcero1@alu.uclm.es) | Equipo de Ingeniería y Desarrollo | CU04, CU08, CU14, CU21 |
+
+Todas las integrantes participan en las disciplinas de requisitos, análisis, diseño, implementación y testing, además de colaborar en las actividades de integración, revisión, gestión de configuración, aseguramiento de la calidad y documentación del proyecto.
 
 ## 2. Organización del trabajo mediante RADIT
 
