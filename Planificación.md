@@ -305,18 +305,40 @@ De esta manera, la replanificación permite adaptar el desarrollo a las circunst
 > - **Organización del equipo:** el equipo trabaja en subequipos y cada PR es revisado y fusionado por una integrante distinta de quien lo desarrolló.
 
 
-| **Iteración** | **Fase** | **Casos de uso** | **Inicio previsto (CA)** | **Fin previsto (CA)** | **Inicio real** | **Fin real** | **Horas est. (HCA)** | **Horas reales** | **Coste est. (€)** | **Coste real (€)** | **Versión del módulo** | **Release** | **Estado** |
-| --- | --- | --- | --- | --- | --- | --- | ---: | ---: | ---: | ---: | --- | --- | --- |
-| It0 | Inicio | — | 28/09/26 | 02/10/26 | 28/09/26 | 02/10/26 | 40,0 | 40,0 | 1.000,00 | 1.000,00 | — | — | Completada |
-| It1 | Elaboración | CU00, CU12, CU17, CU06, CU20, CU14 | 01/12/26 | 02/12/26 | 01/12/26 | 04/12/26 (último PR registrado; publicación 07/12/26) | 343,8 *(60,0 pend.)* | 4,5 *(parcial)* | 8.595,00 | 112,50 *(parcial)* | `padre 0.1.0`<br>`contratos 0.1.0`<br>`servidor 1.0.0`<br>`cliente 1.6.0` | [v0.1.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.1.0) | Publicada en `main`; consolidación documental y de esfuerzo pendiente |
-| It2 | Construcción | CU13, CU01 | 02/12/26 | 03/12/26 | 04/12/26 | 05/12/26 (integración; publicación 07/12/26) | 63,9 | Pendiente de consolidar | 1.597,50 | Pendiente de consolidar | `padre 0.2.0`<br>`contratos 0.2.0`<br>`servidor 1.2.0`<br>`cliente 1.8.0` | [v0.2.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.2.0) | Publicada en `main`; consolidación de esfuerzo pendiente |
-| It3 | Construcción | CU15, CU07 | 03/12/26 | 04/12/26 | 04/12/26 | 05/12/26 (publicación 07/12/26) | 63,8 | 4,0 *(parcial)* | 1.595,00 | 100,00 *(parcial)* | `padre 0.3.0`<br>`contratos 0.4.0`<br>`servidor 1.4.0`<br>`cliente 1.10.0` | [v0.3.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.3.0) | Publicada en `main` |
-| It4 | Construcción | CU10, CU09, CU08, CU03 | 04/12/26 | 06/12/26 | 05/12/26 | 07/12/26 (publicación 07/12/26) | 98,1 | Pendiente de consolidar | 2.452,50 | Pendiente de consolidar | `padre 0.4.0`<br>`contratos 0.6.0`<br>`servidor 1.6.0`<br>`cliente 1.12.0` | [v0.4.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.4.0) | Publicada en `main` |
-| It5 | Construcción | CU02, CU05, CU04 | Pendiente de recuperar | Pendiente de recuperar | Pendiente de confirmar | 09/12/26 (publicación) | 72,6 *(por confirmar)* | Pendiente de consolidar | 1.815,00 *(por confirmar)* | Pendiente de consolidar | `padre 0.5.0`<br>`contratos 0.8.0`<br>`servidor 1.8.0`<br>`cliente 1.16.0` | [v0.5.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.5.0) | Publicada en `main` mediante [PR #151](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/151). Retorno a `develop` mediante PRs [#152](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/152) y [#153](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/153) |
-| It6 | Construcción | CU18, CU19 | 09/12/26 | 10/12/26 | 09/12/26 | 11/12/26 (publicación 12/12/26) | 63,8 | Pendiente de consolidar | 1.595,00 | Pendiente de consolidar | `padre 0.6.0`<br>`contratos 0.10.0`<br>`servidor 1.10.0`<br>`cliente 1.18.0` | [v0.6.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.6.0) | Publicada en `main`; cierre documental pendiente |
-| It7 | Construcción | CU16, CU11, CU21 | 10/12/26 | 12/12/26 | 13/12/26 | 14/12/26 (integración; cierre formal pendiente) | 71,2 | 3,5 *(parcial: CU11)* | 1.780,00 | 87,50 *(parcial: CU11)* | `padre 0.6.0-SNAPSHOT`<br>`contratos 0.12.0-SNAPSHOT`<br>`servidor 1.12.0-SNAPSHOT`<br>`cliente 1.20.0-SNAPSHOT` | v0.7.0 *(pendiente de publicación)* | CU16, CU11 y CU21 integrados en cliente y servidor. Cliente CU21 fusionado mediante [PR #180](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/180). Cierre documental y publicación pendientes |
-| It8 | Transición | Integración y entrega final | 12/12/26 | 13/12/26 | Pendiente de confirmar | Pendiente | 80,0 | Pendiente de consolidar | 2.000,00 | Pendiente de consolidar | Pendiente de establecer | v1.0.0 *(pendiente de publicación)* | Actividades de documentación y preparación de la entrega en curso. Composición ejecutable final en seguimiento mediante [issue #106](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/106) |
-| **Total** | **4 fases** | **22 CDU** | **28/09/26** | **13/12/26** | **28/09/26** | **En curso** | **897,2 *(provisional)*** | **81,4 *(parcial, pendiente de conciliación)*** | **22.430,00 *(provisional)*** | **2.035,00 *(parcial, pendiente de conciliación)*** | — | **6/8 publicadas** | **22/22 CU integrados en cliente y servidor; transición y cierre documental pendientes** |
+| Iteración | Fase | Casos de uso | Fin previsto (CA) | Fin real | Horas est. (HCA) | Horas reales registradas | CU con horas registradas | Coste est. (€) | Coste real registrado (€) | Versiones de módulos | Release | Estado |
+| :---: | :--- | :--- | :---: | :---: | ---: | ---: | :---: | ---: | ---: | :--- | :---: | :--- |
+| It0 | Inicio | — | 02/10/26 | 02/10/26 | 40,0 | 40,0 | — | 1.000,00 | 1.000,00 | — | — | Cerrada |
+| It1 | Elaboración | CU00, CU12, CU17, CU06, CU20, CU14 | 02/12/26 | 04/12/26 | 343,8 | 42,7 | 3/6 (CU12, CU20, CU14) | 8.595,00 | 1.067,50 | padre 0.1.0 · contratos 0.1.0 · servidor 1.0.0 · cliente 1.6.0 | [v0.1.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.1.0) (07/12/26) | Cerrada |
+| It2 | Construcción | CU13, CU01 | 03/12/26 | 05/12/26 | 63,9 | 33,2 | 1/2 (CU13) | 1.597,50 | 830,00 | padre 0.2.0 · contratos 0.2.0 · servidor 1.2.0 · cliente 1.8.0 | [v0.2.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.2.0) (07/12/26) | Cerrada |
+| It3 | Construcción | CU15, CU07 | 04/12/26 | 05/12/26 | 63,8 | 4,0 | 1/2 (CU15) | 1.595,00 | 100,00 | padre 0.3.0 · contratos 0.4.0 · servidor 1.4.0 · cliente 1.10.0 | [v0.3.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.3.0) (07/12/26) | Cerrada |
+| It4 | Construcción | CU10, CU09, CU08, CU03 | 06/12/26 | 07/12/26 | 98,1 | 24,1 | 2/4 (CU10, CU08) | 2.452,50 | 602,50 | padre 0.4.0 · contratos 0.6.0 · servidor 1.6.0 · cliente 1.12.0 | [v0.4.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.4.0) (07/12/26) | Cerrada |
+| It5 | Construcción | CU02, CU05, CU04 | 09/12/26 | 09/12/26 | 72,6 | 17,9 | 2/3 (CU05, CU04) | 1.815,00 | 447,50 | padre 0.5.0 · contratos 0.8.0 · servidor 1.8.0 · cliente 1.16.0 | [v0.5.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.5.0) (09/12/26) | Cerrada |
+| It6 | Construcción | CU18, CU19 | 10/12/26 | 12/12/26 | 63,8 | — | 0/2 | 1.595,00 | — | padre 0.6.0 · contratos 0.10.0 · servidor 1.10.0 · cliente 1.18.0 | [v0.6.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.6.0) (12/12/26) | Cerrada |
+| It7 | Construcción | CU16, CU11, CU21 | 12/12/26 | 14/12/26 | 71,2 | 8,5 | 2/3 (CU11, CU21) | 1.780,00 | 212,50 | padre 0.7.0 · contratos 0.13.0 · servidor 1.13.0 · cliente 1.21.0 | [v0.7.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.7.0) (14/12/26) | Cerrada |
+| It8 | Transición | Integración, documentación y entrega final | 13/12/26 | 14/12/26 | 80,0 | — | — | 2.000,00 | — | padre 1.0.0 · contratos 0.14.0 · servidor 1.14.0 · cliente 1.22.0 | [v1.0.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.0) (14/12/26) | Cerrada (sin lanzador único, ver #106) |
+| **Total** | **4 fases** | **22 CU** | **13/12/26** | **14/12/26** | **897,2** | **170,4** | **11/22** | **22.430,00** | **4.260,00** | — | **8/8 publicadas** | **Proyecto cerrado** |
+
+**Cierre del proyecto.** El proyecto finalizó el **14/12/2026** con la publicación de la release [v1.0.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.0), un día después de la fecha prevista con agente (13/12/2026) y dentro del plazo de entrega (15/12/2026). Se publicaron las 8 releases planificadas.
+
+**Coste final.** El coste estimado con agente era de **22.430 €** (897,2 h a 25 €/h, incluidas la Iteración 0 y la Iteración N). El coste real registrado es de **4.260 €** (170,4 h), pero corresponde solo a la Iteración 0 y a los **11 de 22 casos de uso** cuyas responsables registraron sus horas. El resto no se registró durante el desarrollo y no se ha estimado a posteriori, para no presentar como reales unas cifras que no lo son. Por eso el coste real total no se puede comparar directamente con el estimado.
+
+**Desviación observada.** En los casos de uso con horas registradas, el esfuerzo real fue claramente inferior al previsto con agente, con desviaciones que van del −20 % al −88 %. Interpretamos que la planificación inicial **sobrestimó el esfuerzo con agente**: supuso un ahorro de solo un 21–24 % respecto a trabajar sin IA, cuando en la práctica la generación de código y pruebas fue mucho más rápida. El tiempo humano se dedicó sobre todo a revisar lo generado, a refactorizar y a documentar. **Lección aprendida:** registrar las horas al cerrar cada tarea y revisar las estimaciones tras la primera iteración.
+
+### Coste de las herramientas de inteligencia artificial
+
+El enunciado pide considerar, además de los recursos humanos, el coste de las licencias de los modelos y el impacto de sus características.
+
+| Herramienta / modelo | Uso en el proyecto | Integrantes | Licencia | Coste para el proyecto |
+|---|---|---|---|---|
+| GitHub Copilot Chat (VS Code) | Implementación, pruebas, comandos Git/Maven | Todo el equipo | Licencia campus de GitHub Education (UCLM) | 0 € |
+| Codex | Implementación, diagramas PlantUML, documentación | María, Adriana, Cristina | [COMPLETAR: plan] | [COMPLETAR] € |
+| ChatGPT | Dudas, pruebas, diagramas, documentación | Adriana, Cristina, Celia | [COMPLETAR: gratuito / Plus] | [COMPLETAR] € |
+| Claude | Modelos de análisis y secuencias de CU05, CU10, CU12 y CU13 | Lucía | [COMPLETAR: gratuito / Pro] | [COMPLETAR] € |
+| **Total licencias** | | | | **[COMPLETAR] €** |
+
+Todos los modelos se han utilizado en la nube, en las versiones de sus proveedores, sin cuantización local. No se han usado modelos locales (Ollama, LM Studio).
+
+**Impacto de las características de los modelos.** La principal herramienta, Copilot, no tuvo coste gracias al convenio de la UCLM con GitHub, así que el coste del proyecto corresponde casi por completo a recursos humanos. Los modelos especializados en código generaban implementaciones y pruebas completas en pocos minutos. Sin embargo, el ahorro real dependió de cuánto había que revisar: a veces añadían funcionalidades no pedidas u omitían partes del caso de uso. Esta revisión es la razón de que el tiempo humano no se redujera en la misma proporción que el tiempo de codificación. Las reglas de `AGENTS.md` y los contratos de interfaz definidos por el equipo redujeron estas desviaciones en las últimas iteraciones.
 
 ### Observaciones sobre el estado de la planificación (14/12/2026)
 
@@ -412,7 +434,7 @@ Los resultados y las evidencias se encuentran en la página [[Informes de prueba
 | Coste real total de CU12 (25 €/h) | 805,00 € |
 | Desviación respecto al esfuerzo previsto con agente | -8,0 h (-19,9 %) |
 | Integración continua | Superada |
-| Estado | Integrado en develop; pendiente de consolidación de esfuerzo y publicación de v0.1.0 |
+| Estado | Integrado en develop y publicado en v0.1.0 |
 
 **Observaciones:**
 
@@ -1316,8 +1338,6 @@ Se incrementó la versión del servidor a `1.5.0-SNAPSHOT`, contratos a `0.5.0-S
 | Coste real total de CU10 (25 €/h) | 527,50 € |
 | Desviación respecto al esfuerzo previsto con agente | -5,3 h (-20,1 %) |
 | Desviación respecto al coste previsto publicado con agente | -131,50 € (-19,95 %) |
-| Desviación respecto al esfuerzo previsto con agente | 0 h (0 %) |
-| Desviación respecto al coste previsto publicado con agente | +1 € (+0,15 %, por redondeo histórico) |
 
 ##### Observaciones
 
@@ -1662,12 +1682,10 @@ La distribución del esfuerzo estimado entre servidor
 y cliente corresponde a la organización de las tareas
 de CU05.
 
-El esfuerzo real ha sido confirmado por la ingeniera
-responsable y coincide con la estimación prevista
-con asistencia de agentes de IA.
-
-Se ha cumplido la estimación de esfuerzo y coste,
-sin desviaciones respecto a la planificación con agente.
+El esfuerzo real es una estimación de la responsable realizada al cierre
+del proyecto, porque las horas no se registraron durante el desarrollo.
+El esfuerzo fue un 20 % inferior al previsto con agente: Copilot redujo
+el tiempo de codificación, pero hubo que revisar todo lo generado.
 
 ##### Seguimiento temporal
 
