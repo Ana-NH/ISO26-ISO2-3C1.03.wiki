@@ -77,7 +77,7 @@ Los resultados globales del proyecto registrados al finalizar el desarrollo del 
 | Errores | 0 | 0 | 0 |
 | Cobertura global de líneas del cliente | 96,91 % | 95,16 % | 94,18 % |
 | Cobertura global de líneas del servidor | 91,78 % | 95,55 % | 97,38 % |
-| Duplicación global de código (PMD CPD) | No registrada en esta ejecución | 0,40 % | 0,690 % |
+| Duplicación global de código (PMD CPD) | 0,00% | 0,40 % | 0,690 % |
 
 Estos resultados corresponden a diferentes momentos del desarrollo del proyecto y reflejan el estado global del sistema en cada una de las ejecuciones, no exclusivamente las pruebas de mis casos de uso.
 
