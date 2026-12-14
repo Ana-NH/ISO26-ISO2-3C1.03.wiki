@@ -1,4 +1,4 @@
- **Evaluación provisional previa a la entrega del 15/12/2026.** El sistema académico de radiodiagnóstico del SESCAM gestiona el circuito de solicitudes, citas, pruebas, imágenes e informes de cuatro perfiles. El cliente Swing y los servicios comparten contratos Java. Hay 21 CU con servidor y cliente integrados en develop. La última release publicada es [v0.6.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.6.0). La integración de componentes en pruebas no acredita la aceptación del producto completo.
+**Evaluación provisional previa a la entrega del 15/12/2026.** El sistema académico de radiodiagnóstico del SESCAM gestiona el circuito de solicitudes, citas, pruebas, imágenes e informes de cuatro perfiles. El cliente Swing y los servicios comparten contratos Java. Hay 21 CU con servidor y cliente integrados en develop. El CU21 dispone de servidor integrado y cliente implementado y verificado, pendiente de confirmar su integración definitiva. La última release publicada es [v0.6.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.6.0). La integración de componentes en pruebas no acredita la aceptación del producto completo.
 
 **Corte del 14/12/2026.** [Develop a4301d4](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/a4301d450dbaf66deb1c3ad7ae290849b9aa325b) · [main f363534](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/f363534005be3a34609452bcdf16fbdb2ecc359d) · Wiki de referencia `dd6b6bc44ab3d4fbbd2ee1d72e6c1459c41eb7a2`. Se han contrastado los extractos docentes de enunciadoPracticaESPv1.15.3 facilitados al equipo, el historial y los registros de GitHub. No se acredita certificación externa ni despliegue sanitario.
 
@@ -6,7 +6,7 @@
 
 [Equipos y roles](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Equipos-y-roles) identifica a las seis responsables y a Ana Navamuel Hazas como coordinadora. Cada fila remite a la [matriz funcional](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Requisitos-y-casos-de-uso) y al [inventario de diseños](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Arquitectura-y-diseño-del-sistema). En análisis, **RF/CU** indica que existen actor y descripción funcional, sin que se haya localizado un modelo individual de análisis separado. **BCE y secuencias S/C** identifica los modelos de análisis del servidor y del cliente. En diseño, **S** y **C** indican ficheros PlantUML de servidor y cliente. Un guion indica que no se localizó el fichero individual. La ampliación documental de CU00, CU01, CU09 y CU18 se recoge por separado del corte técnico original.
 
-En testing, los enlaces S y C abren los catálogos con casos y resultados. Para CU00–CU20 hay pruebas automatizadas documentadas en ambas partes. Las PR se muestran en orden servidor y cliente. Se comprobó la ascendencia de las 42 fusiones en develop y, para los CU publicados, su presencia en la etiqueta indicada. La publicación no equivale a aceptación final ni acredita todos los recorridos manuales.
+En testing, los enlaces S y C abren los catálogos con casos y resultados. Para CU00–CU21 hay pruebas automatizadas documentadas en ambas partes. Las PR se muestran en orden servidor y cliente cuando están disponibles. Se conserva la comprobación de las 42 fusiones del corte original en develop y, para los CU publicados, su presencia en la etiqueta indicada. El servidor de CU21 se ha integrado posteriormente mediante el PR #175. La publicación no equivale a aceptación final ni acredita todos los recorridos manuales.
 
 | RF | CU | Actor | Responsable | Análisis | Diseño | Servidor | Cliente | Testing | PR | Release | Estado |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -31,7 +31,7 @@ En testing, los enlaces S y C abren los catálogos con casos y resultados. Para 
 | RF18 | CU18 | Administrador | Cristina | BCE y secuencias S/C | S y C | Integrado | Integrado | [S](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a4301d450dbaf66deb1c3ad7ae290849b9aa325b/docs/pruebas/CU18-casos-prueba.md) · [C](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a4301d450dbaf66deb1c3ad7ae290849b9aa325b/docs/pruebas/CU18-casos-prueba-cliente.md) | [#154](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/154) · [#156](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/156) | v0.6.0 | Publicado, informe por CU |
 | RF19 | CU19 | Administrador | María | RF/CU | S y C | Integrado | Integrado | [S](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a4301d450dbaf66deb1c3ad7ae290849b9aa325b/docs/pruebas/CU19-casos-prueba.md) · [C](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a4301d450dbaf66deb1c3ad7ae290849b9aa325b/docs/pruebas/CU19-casos-prueba-cliente.md) | [#158](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/158) · [#160](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/160) | v0.6.0 | Publicado, informe por CU |
 | RF20 | CU20 | Administrador | Adriana | BCE y secuencias S/C | S y C | Integrado | Integrado | [[S](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/CU20-casos-prueba.md)](https://github.com/Ana-NH/ISO26-ISO2-3[C](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/CU20-casos-prueba-cliente.md)1.03/blob/develop/docs/pruebas/CU20-casos-prueba.md) · [C](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/CU20-casos-prueba-cliente.md) | [[#71](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/71)](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/71) · [[#88](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/88)](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/88) | v0.1.0 | Publicado, documentación UML completada |
-| RF21 | CU21 | Administrador | Celia | RF/CU | — | Pendiente | Pendiente | Sin acreditar | [#173](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/173) (issue) | v0.7.0 prevista | Asignado |
+| RF21 | CU21 | Administrador | Celia | RF/CU | S y C | Integrado | Implementado y verificado | [S](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/CU21-casos-prueba.md) · [C](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/feature/CU21-cliente/docs/pruebas/CU21-casos-prueba-cliente.md) · [7.22](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Informes-de-pruebas#722-cu21--generar-estadísticas-globales-y-reportes-de-uso) | [#175](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/175) · [Issue cliente #176](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/176) | v0.7.0 prevista | 128/128 pruebas automatizadas y 3/3 comprobaciones manuales superadas; pendiente de confirmar integración del cliente |
 
 ### Ampliación de la documentación de análisis y diseño (14/12/2026)
 
@@ -59,7 +59,7 @@ La documentación detallada y sus enlaces pueden consultarse en el [catálogo de
 |---|---|---|---|
 | 16 | **Finalizado según el equipo.** Servidor [a9cd393](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/a9cd393) y cliente [22b2d98](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/22b2d98) en develop | CI verde en [#165](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/49154648225) y [#168](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/49179633678). Nueve pruebas de integración Swing en el último job | Catálogos presentes. Informes §§ 5.46 y 7.16 recogen servidor. Falta consolidar cliente y verificación visual. [#164](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/164) y [#166](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/166) siguen abiertas |
 | 11 | **En finalización.** Servidor [debb9f6](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/debb9f6) y cliente [a4301d4](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/a4301d4) ya incorporados | [CI servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/49194665885) y [cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/49247903652) satisfactorias. Cuatro pruebas de integración en el último job | [#169](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/169) y [#170](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/170) cerradas. Falta informe individual y confirmar cierre del CU con el equipo |
-| 21 | **Asignado a Celia Zarcero de la Morena** según el reparto vigente y [#28](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/28). [#173](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/173) abierta para servidor | No se localizaron catálogo ni ejecución de CU21 | Sin rama CU21 visible, PR integrada ni informe identificado en el corte. No se infiere el estado de trabajo local |
+| 21 | **Servidor integrado y cliente implementado y verificado.** Responsable: Celia Zarcero de la Morena. Servidor integrado en [042cf25](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/042cf25) mediante [#175](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/175). Cliente desarrollado en feature/CU21-cliente | 52/52 pruebas del servidor, 68/68 del cliente y 8/8 de integración. Tres escenarios gráficos superados. Maven BUILD SUCCESS | Diagramas de diseño, catálogos de pruebas y evidencias incorporados. Informes §§ 5.48 y 7.22 actualizados. Esfuerzo real: 5 h; coste: 125,00 €. Pendiente de confirmar integración definitiva del cliente y publicación de v0.7.0 |
 
 ## 2. Resultados de pruebas
 
@@ -85,6 +85,24 @@ Los totales incluyen [integración CU11](https://github.com/Ana-NH/ISO26-ISO2-3C
 | [CU16 cliente, § 14](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a4301d450dbaf66deb1c3ad7ae290849b9aa325b/docs/pruebas/CU16-casos-prueba-cliente.md), 13/12, 23:15:09 Madrid, Java 21 local, base a9cd393 con cambios de rama | 4838 pruebas. Líneas cliente 7415/7870 y servidor 3485/3577. Ramas 2586/3117 y 1651/1820. Ponderación de esa ejecución únicamente, 10 900/11 447 líneas (95,22 %) y 4237/4937 ramas (85,82 %) |
 | [CU11 cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a4301d450dbaf66deb1c3ad7ae290849b9aa325b/docs/pruebas/CU11-casos-prueba-cliente.md), resultados registrados en [fc6a0ee](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/fc6a0ee), 14/12, Maven local | El catálogo declara 2981 pruebas del reactor. Confirmar el SHA ejecutado y su desglose antes de compararlo con la CI posterior. No se atribuye esa cifra a develop |
 | [CU18 cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Informes-de-pruebas#542-evidencias-globales-del-10122026--cu18-cliente), 10/12, etapa bf7ffb4 | El [resumen](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a4301d450dbaf66deb1c3ad7ae290849b9aa325b/docs/pruebas/CU18-resumen-testing-cliente.md) acredita 73/73 niveles Each-Use, 240/240 pares factibles, PMD CPD 3.26.0 local 136/23 568 líneas (0,5771 %) y 12/12 verificaciones manuales por confirmación humana |
+| [CU21 servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/CU21-casos-prueba.md), 14/12/2026 | 52/52 pruebas específicas superadas. Servicio: 98,21 % de líneas y 80 % de ramas. Adaptador: 100 % de líneas. Servidor integrado mediante PR #175 |
+| [CU21 cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/feature/CU21-cliente/docs/pruebas/CU21-casos-prueba-cliente.md), 14/12/2026 | 68/68 pruebas del cliente y 8/8 de integración superadas. Cobertura global del cliente: 94,43 % de líneas, 83,04 % de ramas y 95,33 % de instrucciones. Vista: 100 % de líneas. Controlador: 98,39 % de líneas |
+| [CU21, verificación manual y resultados](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Informes-de-pruebas#722-cu21--generar-estadísticas-globales-y-reportes-de-uso), 14/12/2026 | Tres escenarios gráficos superados: estadísticas pobladas, vacías y parcialmente pobladas. Verificación final mediante mvn clean verify con BUILD SUCCESS en los cuatro módulos |
+
+**Actualización de la verificación del CU21 (14/12/2026).**
+
+La implementación del CU21 ha superado 128 ejecuciones automatizadas específicas, distribuidas en 52 pruebas del servidor, 68 del cliente y 8 de integración cliente-servidor, sin fallos, errores ni omisiones.
+
+La verificación final mediante `mvn clean verify` ha finalizado con BUILD SUCCESS y todos los controles JaCoCo superados.
+
+| Módulo | Versión verificada | Resultado |
+|---|---|---|
+| radiodiagnostico | 0.6.0-SNAPSHOT | SUCCESS |
+| contratos | 0.12.0-SNAPSHOT | SUCCESS |
+| cliente | 1.20.0-SNAPSHOT | SUCCESS |
+| servidor | 1.12.0-SNAPSHOT | SUCCESS |
+
+Los resultados específicos del CU21 no se suman directamente al total histórico de pruebas del reactor, puesto que parte de las ejecuciones del servidor ya están incluidas en las verificaciones anteriores.
 
 La duplicación, el análisis SonarQube, las vulnerabilidades, las pruebas manuales y la accesibilidad de la candidata final quedan pendientes de evidencia específica. CPD y SonarQube son mediciones diferentes.
 
@@ -94,7 +112,7 @@ Se contrastaron las [seis releases](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/
 
 | Auditoría | Elementos y método | Resultado | Desviación y estado |
 |---|---|---|---|
-| FCA funcional | RF00–21, PR, catálogos, resultados y [Calidad](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Plan-de-Gestión-de-la-Calidad) | 21 CU con incrementos de ambos lados y pruebas, CI satisfactoria del corte | CU21, cobertura funcional completa, permisos transversales y aceptación manual pendientes. **Parcial** |
+| FCA funcional | RF00–21, PR, catálogos, resultados y [Calidad](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Plan-de-Gestión-de-la-Calidad) | 22 CU con implementación de servidor y cliente documentada. CU21 con 128 pruebas automatizadas y tres comprobaciones gráficas superadas | Pendientes la confirmación de integración definitiva del cliente CU21, la cobertura funcional completa, los permisos transversales y la aceptación del producto. **Parcial** |
 | PCA física | Árboles Git, POM, contratos, etiquetas, diagramas, notas y lanzadores | Versiones de v0.6.0 identificadas, tres módulos en develop y demostraciones de prueba | Sin manifiesto completo que vincule código, Wiki y paquete final. Falta reproducir instalación y arranque. **Parcial** |
 
 Aplicar las listas de [Configuración § 13](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Plan-de-Gestión-de-la-Configuración) sobre la candidata identificada. Esta revisión documental no constituye un acta de aprobación formal.
@@ -116,6 +134,26 @@ Los diagramas se han contrastado con el código fuente, los contratos y los cat�
 
 Los cambios se han integrado en `develop` mediante Pull Requests independientes. Esta ampliación afecta exclusivamente a la documentación y no modifica la implementación funcional, los resultados históricos de pruebas ni las releases publicadas.
 
+### Implementación y documentación del CU21 (14/12/2026)
+
+Se ha implementado el caso de uso CU21, correspondiente al requisito RF21: Generar estadísticas globales y reportes de uso.
+
+La funcionalidad permite al administrador consultar indicadores de solicitudes, citas, pruebas realizadas y ocupación de agendas, así como agrupaciones por prioridad y tipo de prueba.
+
+Se ha mantenido la arquitectura MVC, la separación entre cliente y servidor mediante contratos compartidos y la autorización mediante sesión, rol y permiso funcional.
+
+Se han incorporado los siguientes elementos documentales:
+
+- [Diagrama de diseño del servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU21-diseno-servidor.puml).
+- [Diagrama de diseño del cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/feature/CU21-cliente/docs/diagramas/CU21-diseno-cliente.puml).
+- [Catálogo de pruebas del servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/CU21-casos-prueba.md).
+- [Catálogo de pruebas del cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/feature/CU21-cliente/docs/pruebas/CU21-casos-prueba-cliente.md).
+- [Resultados y evidencias gráficas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Informes-de-pruebas#722-cu21--generar-estadísticas-globales-y-reportes-de-uso).
+
+El esfuerzo real ha sido de 5 horas, distribuidas en 2 horas para el servidor y 3 horas para el cliente, con un coste total de 125,00 €.
+
+La implementación del servidor se encuentra integrada en develop y el cliente ha superado la verificación local. Quedan pendientes la confirmación de su integración definitiva y la publicación de la release v0.7.0.
+
 ## 4. Matriz de cumplimiento docente
 
 CUMPLE se limita al objeto verificado. CUMPLE PARCIALMENTE indica alcance incompleto. PENDIENTE DE VERIFICACIÓN requiere más evidencia. NO CUMPLE identifica una desviación demostrada. NO APLICA exigiría una exclusión justificada.
@@ -124,19 +162,19 @@ CUMPLE se limita al objeto verificado. CUMPLE PARCIALMENTE indica alcance incomp
 |---|---|---|---|---|
 | 1. Planificación PUD | Replanificación y seguimiento parcial | [Planificación](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Planificación) | CUMPLE PARCIALMENTE | Consolidar esfuerzo y cierres |
 | 2. RF y CU | 22 RF con actor y CU | [Requisitos](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Requisitos-y-casos-de-uso) | CUMPLE en identificación | Conciliar el calendario de CU14 |
-| 3. Análisis y diseño | Catálogo de arquitectura actualizado: 20 diseños de servidor, 20 diseños de cliente y modelos de análisis BCE y secuencias de CU00, CU01, CU09, CU16, CU18 y CU20 | [[Catálogo](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Arquitectura-y-dise%C3%B1o-del-sistema)](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Arquitectura-y-diseño-del-sistema) | CUMPLE PARCIALMENTE | Localizar o completar los modelos pendientes de los restantes CU y revisar la documentación global |
+| 3. Análisis y diseño | Catálogo de arquitectura actualizado con los diseños de servidor y cliente del CU21 y los modelos de análisis BCE y secuencias de CU00, CU01, CU09, CU16, CU18 y CU20 | [Catálogo](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Arquitectura-y-diseño-del-sistema) | CUMPLE PARCIALMENTE | Localizar o completar los modelos pendientes de los restantes CU y revisar la documentación global |
 | 4. Arquitectura | Tres módulos, interfaces y MVC | [Código](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/tree/a4301d450dbaf66deb1c3ad7ae290849b9aa325b) | CUMPLE en separación lógica | Acreditar composición de entrega |
-| 5. Implementación | CU11 servidor/cliente integrados por #171/#172; CU21 servidor integrado por #175 | § 1 y § 7.21 de Informes | CUMPLE PARCIALMENTE | Registrar que #171/#172 no tienen revisión APPROVED; completar aceptación y release |
+| 5. Implementación | CU11 servidor/cliente integrados por #171/#172; CU21 servidor integrado por #175 y cliente implementado y verificado | § 1 y §§ 7.21 y 7.22 de Informes | CUMPLE PARCIALMENTE | Confirmar integración definitiva del cliente CU21, acreditar revisión independiente y completar aceptación y release |
 | 6. Gestión de configuración | Inventario, POM, tags y procedimientos documentados. Retorno y aceptación pendientes | [Plan de Configuración](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Plan-de-Gestión-de-la-Configuración) | CUMPLE PARCIALMENTE | Conciliar el retorno y verificar la línea base final |
 | 6a. Integración independiente | En 4/4 PR fusionó una integrante distinta de la autora | Configuración § 8 | CUMPLE en la muestra | Mantener la separación de responsabilidades |
 | 6b. Aprobación formal independiente previa | APPROVED en 1/4 (#168). Sin registro en #156, #165 y #171 | [Configuración § 8](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Plan-de-Gestión-de-la-Configuración) | NO CUMPLE la política en la muestra | Registrar las desviaciones y exigir aprobación previa |
 | 7. Git Flow y versionado | Seis tags y versiones contrastadas | § 3 | CUMPLE PARCIALMENTE | Verificar retorno y candidato |
-| 8. Calidad | Seis características y criterios medibles | [Calidad](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Plan-de-Gestión-de-la-Calidad) | CUMPLE PARCIALMENTE | Medir objetivos de la versión final |
-| 9. Testing | 4931/4931 en la verificación local; CI develop satisfactoria; JaCoCo supera controles; CPD local ponderado 1,4766 % | § 2 y § 7.21 de Informes | CUMPLE PARCIALMENTE | Aportar evidencia manual y matrices Each-Use/Pairwise si son exigidas |
+| 8. Calidad | Seis características y criterios medibles. CU21 con cobertura de líneas del servicio del 98,21 %, vista del 100 % y controlador del 98,39 % | [Calidad](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Plan-de-Gestión-de-la-Calidad) | CUMPLE PARCIALMENTE | Medir los objetivos de la versión final, duplicación y SonarQube |
+| 9. Testing | 4931/4931 en la verificación local anterior; CU21 con 128/128 pruebas específicas y 3/3 comprobaciones manuales superadas; JaCoCo supera los controles configurados | § 2 y §§ 7.21 y 7.22 de Informes | CUMPLE PARCIALMENTE | Consolidar los resultados de la candidata final y las evidencias pendientes |
 | 10. Mantenimiento | Correcciones, refactorización y regresiones | [Registro](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Gestión-del-mantenimiento) | CUMPLE en ejemplos verificados | Conciliar issues abiertas |
 | 11. Uso responsable de IA | D-005, contratos y testimonios | [Metodología](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Metodología-de-desarrollo-y-utilización-de-IA) | CUMPLE PARCIALMENTE | Localizar instrucciones históricas y preservar las nuevas |
 | 12. Trazabilidad | Actas, tareas, PR, etiquetas y Wiki | [Actas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Actas-de-reuniones) y Configuración § 12 | CUMPLE PARCIALMENTE | Vincular tarjetas, PC-01 y revisiones documentales |
-| 13. Integración | Pruebas Swing en una JVM | [#106](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/106) | CUMPLE PARCIALMENTE | Probar el arranque conjunto |
+| 13. Integración | Pruebas Swing en una JVM, incluyendo ocho pruebas de integración cliente-servidor del CU21 superadas | [#106](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/106) y § 7.22 de Informes | CUMPLE PARCIALMENTE | Probar el arranque conjunto y verificar la candidata final |
 | 14. Manual | Procedimientos de demostración por perfil | [Manual](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Manual-de-instalación-y-usuario) | CUMPLE PARCIALMENTE | Validar desde una instalación limpia |
 | 15. Entrega y aceptación | FCA y PCA documentales | § 3 | PENDIENTE DE VERIFICACIÓN | Aprobar candidata y entregables |
 | 16. Autoevaluación | Contenido individual de Ana, María y Cristina | [Autoevaluaciones](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Autoevaluación-y-experiencia) | CUMPLE PARCIALMENTE | Pendientes Adriana, Lucía y Celia |
@@ -149,7 +187,7 @@ CUMPLE se limita al objeto verificado. CUMPLE PARCIALMENTE indica alcance incomp
 
 ### Lista priorizada
 
-- [ ] **Crítico.** Finalizar CU21, confirmar CU11 y resolver el arranque conjunto de #106. Identificar la candidata y sus versiones.
+- [ ] **Crítico.** Confirmar la integración definitiva del cliente CU21, consolidar el cierre de CU11 y resolver el arranque conjunto de #106. Identificar la candidata y sus versiones.
 - [ ] **Crítico.** Probar de extremo a extremo los perfiles y controles de acceso, comprobar instalación y conservar el dictamen FCA/PCA y la aprobación.
 - [ ] **Alta prioridad.** Archivar Surefire, JaCoCo y análisis de calidad, revisar CI y aprobaciones, cerrar regresiones y justificar limitaciones.
 - [ ] **Documental.** Completar informes de It7, actas, horas, autoevaluaciones pendientes, modelos UML restantes y manual de la versión entregada.
