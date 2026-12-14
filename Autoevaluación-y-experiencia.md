@@ -1,5 +1,5 @@
 # Autoevaluación y experiencia en el proyecto
-
+> 📔 **Diario del proyecto, autoevaluación del grupo (con nota propuesta), evaluación de la asignatura y consejos para el próximo curso:** [Diario y autoevaluación del grupo](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Diario-y-autoevaluación-del-grupo)
 Espacio reservado para la valoración personal y autocrítica constructiva de cada miembro del equipo sobre el aprendizaje y desempeño como Ingenieros del Software a lo largo del curso:
 
 ## Ana Navamuel Hazas (`@Ana-NH`)
