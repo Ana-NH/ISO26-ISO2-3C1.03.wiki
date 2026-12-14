@@ -1,27 +1,37 @@
 # Sistema Integral de Gestión de Radiodiagnóstico e Imagen Médica del SESCAM
 
-![Estado](https://img.shields.io/badge/Fase-Inicio_(It._0)-blue)
-![Asignatura](https://img.shields.io/badge/Asignatura-ISO2-green)
-![UCLM](https://img.shields.io/badge/UCLM-ESI-red)
+**Ingeniería del Software II · ESI UCLM · Grupo 3C1.03 · 2026/2027**
 
-Bienvenidos a la Wiki del equipo **3C1.03** para el proyecto de ISO2. 
+El equipo desarrolla una aplicación cliente-servidor siguiendo el Proceso Unificado de Desarrollo (PUD), con asistencia de IA y supervisión humana. La Wiki reúne la planificación, las decisiones, el trabajo por caso de uso y la evidencia de cada incremento.
 
-En este repositorio tiene el desarrollo del sistema pedido en el enunciado y destinado al SESCAM. El proyecto sigue una arquitectura cliente-servidor y está desarrollado haciendo uso del **Proceso Unificado de Desarrollo (PUD)** visto en clase, usando como ayuda herramientas de Inteligencia Artificial para la implementación.
+**Para evaluar la entrega del 15/12/2026**, comenzar por [Entrega final y evaluación del cumplimiento](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Entrega-final-y-evaluación-del-cumplimiento). La evaluación y el manual son provisionales mientras se completa la integración. Última versión publicada al 14/12, [v0.6.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.6.0).
 
----
+## Presentación y organización
 
-## 📖 Guía de Lectura del Proyecto
+- [Inicio](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Inicio) · contexto, perfiles y ejemplo de trazabilidad.
+- [Equipos y roles](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Equipos-y-roles) · coordinación, responsabilidades y reparto de CU.
+- [Actas de reuniones](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Actas-de-reuniones) · acuerdos y compromisos.
+- [Autoevaluación y experiencia](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Autoevaluación-y-experiencia) · reflexiones individuales.
 
-Toda la documentación técnica y de gestión está estructurada en los siguientes apartados:
+## Ingeniería y desarrollo
 
-### ⚙️ 1. Definición y planificación del proyecto
-*   **[Requisitos y casos de uso](Requisitos-y-casos-de-uso):** Conjunto de Requisitos Funcionales, identificación de actores (humanos y sistemas) y Diagramas Generales de Casos de Uso.
-*   **[Planificación](Planificacion):** Estrategia que vamos a seguir para las entregas, asignación de iteraciones por fases (Inicio, Elaboración, Construcción, Transición) y la prioridad de cada una.
+- [Requisitos y casos de uso](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Requisitos-y-casos-de-uso) · actores, RF y diagramas generales.
+- [Arquitectura y diseño del sistema](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Arquitectura-y-diseño-del-sistema) · módulos, contratos, MVC y catálogo de modelos.
+- [Metodología de desarrollo y utilización de IA](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Metodología-de-desarrollo-y-utilización-de-IA) · PUD, RADIT, revisión humana y esfuerzo.
+- [Decisiones](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Decisiones) · alternativas, supuestos y justificaciones técnicas.
+- [Diagramas PlantUML y diseños](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/tree/a4301d450dbaf66deb1c3ad7ae290849b9aa325b/docs/diagramas) · [archivo Visual Paradigm](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a4301d450dbaf66deb1c3ad7ae290849b9aa325b/docs/diagramas/diagramaServidpr.vpp).
 
-### 👥 2. Organización del Equipo
-*   **[Nuestro equipo y los roles](Equipos-y-roles):** Participantes del equipos, roles de cada uno y sus responsabilidades.
-*   **[Actas de reuniones](Actas-de-reuniones):** Registro cronológico de nuestras sesiones de trabajo, decisiones que tomamos, planificación de la semana.
+## Gestión del proyecto
 
-### 🏗️ 3. Arquitectura del sistema y Experiencia
-*   **[Decisiones](Decisiones):** Enlace a nuestro archivo central `DECISIONS.md` con las justificaciones de diseño, suposiciones de arquitectura y uso de modelos de IA.
-*   **[Autoevaluación y experiencia](Autoevaluacion-y-experiencia):** Análisis individual sobre el progreso del proyecto, cosas aprendidas y el uso que hemos hecho de las herramientas mientras trabajabamos.
+- [Planificación](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Planificación) · prioridades, fases y entregas. [Replanificación](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Planificación#13-replanificación-del-proyecto-30112026) · [imputaciones y costes](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Planificación#40-resumen-global-por-iteración). No se ha localizado un Excel de imputaciones accesible en los repositorios ni en los registros de GitHub consultados.
+- [Plan de Gestión de la Configuración](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Plan-de-Gestión-de-la-Configuración) · cambios, PR, versiones y auditorías.
+- [Plan de Gestión de la Calidad](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Plan-de-Gestión-de-la-Calidad) · requisitos, umbrales y verificación.
+- [Gestión del mantenimiento](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Gestión-del-mantenimiento) · defectos, refactorización y regresiones.
+
+## Verificación y entrega
+
+- [Informes de pruebas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Informes-de-pruebas) · histórico por ejecución y CU. [Catálogos y matrices](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/tree/a4301d450dbaf66deb1c3ad7ae290849b9aa325b/docs/pruebas).
+- [Manual de instalación y usuario](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Manual-de-instalación-y-usuario) · provisional, con demostraciones por perfil.
+- [Entrega final y evaluación del cumplimiento](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Entrega-final-y-evaluación-del-cumplimiento) · provisional, con matriz docente y lista de cierre.
+
+**GitHub** · [Repositorio](https://github.com/Ana-NH/ISO26-ISO2-3C1.03) · [Issues](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues) · [Pull Requests](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pulls) · [Actions](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions) · [Projects](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/projects) · [Releases](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases)
