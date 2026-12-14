@@ -1,4 +1,4 @@
-> **Manual provisional · 14/12/2026.** Permite construir el proyecto y explorar demostraciones con datos sintéticos. El [README](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a4301d450dbaf66deb1c3ad7ae290849b9aa325b/README.md) y [#106](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/106) mantienen pendiente el arranque del producto completo. Estos recorridos no requieren sistemas del hospital ni deben utilizar datos reales.
+> **Manual de instalación y usuario · Actualización del 14/12/2026.** La release [v0.7.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.7.0) incorpora la implementación de los 22 casos de uso del sistema. Este manual permite construir el proyecto, ejecutar las pruebas automatizadas y explorar las demostraciones gráficas con datos sintéticos. La composición ejecutable definitiva del producto continúa en seguimiento mediante la [issue #106](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/106), correspondiente a la fase de Transición. Los recorridos no requieren sistemas hospitalarios reales ni deben utilizar datos personales reales.
 
 ## 1. Preparar una copia
 
@@ -13,15 +13,26 @@ mvn -version
 git clone https://github.com/Ana-NH/ISO26-ISO2-3C1.03.git radiodiagnostico-demo
 Set-Location radiodiagnostico-demo
 git tag --list "v*" --sort=-version:refname
-git switch --detach v0.6.0
+git switch --detach v0.7.0
 git rev-parse HEAD
 git show HEAD:pom.xml
 Select-String -Path cliente/pom.xml,servidor/pom.xml,contratos/pom.xml -Pattern '<version>'
 ```
 
-La última [release publicada](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.6.0) corresponde a `f363534`. Debe leerse padre 0.6.0, cliente 1.18.0, servidor 1.10.0 y contratos 0.10.0. El primer número de versión dentro de cada hijo corresponde al padre. El historial está en [Configuración § 6](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Plan-de-Gestión-de-la-Configuración#6-versiones-y-líneas-base).
+La última [release publicada](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.7.0) corresponde al cierre de la fase de Construcción y se ha integrado en main mediante el commit `8f0e075`.
 
-**Elección para las demostraciones.** CU18 está incluido en v0.6.0. CU11 y CU16 requieren el siguiente corte de desarrollo. Para reproducir los tres recorridos, cambiar a esta revisión antes de compilar. No es una release.
+Las versiones publicadas de los módulos son:
+
+| Módulo | Versión |
+|---|---|
+| Proyecto padre | 0.7.0 |
+| Contratos | 0.13.0 |
+| Cliente | 1.21.0 |
+| Servidor | 1.13.0 |
+
+El primer número de versión dentro de cada POM hijo corresponde a la versión del proyecto padre. El historial de versiones puede consultarse en el [Plan de Gestión de la Configuración](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Plan-de-Gestión-de-la-Configuración).
+
+**Elección de la versión para las demostraciones.** La release v0.7.0 incorpora CU18, CU11, CU16 y CU21, por lo que no es necesario cambiar a un corte anterior de desarrollo para acceder a sus demostraciones.
 
 ```powershell
 git switch --detach a4301d450dbaf66deb1c3ad7ae290849b9aa325b
@@ -41,7 +52,26 @@ Ejecutar desde la raíz, donde están los tres módulos. Los objetivos se solapa
 | Verificar sin pantalla | `mvn "-Djava.awt.headless=true" clean verify` | Pruebas automatizadas, sin inspección visual |
 | Generar informes docentes | `mvn clean install site site:stage` | Instalación en el repositorio Maven local, sitio e informes preparados para inspección |
 
-En [CI del 14/12](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/49248602097/job/151512697896) se acreditó `mvn -B verify`. La secuencia de generación y preparación del sitio queda como procedimiento previsto. Revisar BUILD SUCCESS, `cliente/target/surefire-reports`, `servidor/target/surefire-reports` y `target/site/jacoco/index.html` de cada módulo evaluado. El POM declara un destino local para Site. Comprobar el directorio efectivo de staging en la salida de Maven antes de entregar.
+La verificación de la release v0.7.0 mediante `mvn "-Djava.awt.headless=true" clean verify` ha finalizado con BUILD SUCCESS.
+
+| Módulo | Pruebas ejecutadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|
+| Cliente | 1952 | 0 | 0 | 0 |
+| Servidor | 3055 | 0 | 0 | 0 |
+| **Total** | **5007** | **0** | **0** | **0** |
+
+La cobertura de líneas JaCoCo alcanza el 94,43 % en el cliente y el 97,37 % en el servidor. La duplicación global de código medida mediante PMD CPD es del 2,28 %.
+
+Los resultados detallados se encuentran disponibles en la [release v0.7.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.7.0) y en los [Informes de pruebas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Informes-de-pruebas).
+
+Tras ejecutar Maven, comprobar que aparece BUILD SUCCESS y consultar los siguientes directorios:
+
+- `cliente/target/surefire-reports/`
+- `servidor/target/surefire-reports/`
+- `cliente/target/site/jacoco/index.html`
+- `servidor/target/site/jacoco/index.html`
+
+La generación y preparación del sitio Maven permite consultar los informes docentes. Se debe comprobar el directorio efectivo de staging en la salida de Maven.
 
 ## 3. Ejecutar demostraciones Swing
 
@@ -63,9 +93,31 @@ Ejecutar una línea cada vez en la misma consola. Cerrar las ventanas antes de i
 java "-Djava.awt.headless=false" -cp $cp es.uclm.esi.iso2.integracion.cu18.DemoGestionRolesPermisosCu18
 java "-Djava.awt.headless=false" -cp $cp es.uclm.esi.iso2.integracion.cu11.DemoEstadisticasMedicoCu11
 java "-Djava.awt.headless=false" -cp $cp es.uclm.esi.iso2.integracion.cu16.DemoInformesOperativosCu16 poblado
+java "-Djava.awt.headless=false" -cp $cp es.uclm.esi.iso2.integracion.cu21.DemoEstadisticasGlobalesCu21 poblado
 ```
 
 Cada proceso monta sus servicios y datos en memoria. Al reiniciarlo se restaura la semilla. Las opciones del menú dependen del perfil y de las funciones conectadas por el lanzador. No hay un único menú que demuestre todos los CU.
+
+### Ejecución alternativa de la demostración CU21 mediante Maven
+
+Desde la raíz del proyecto, ejecutar:
+
+```powershell
+mvn -pl servidor -am install "-DskipTests"
+mvn -pl servidor exec:java "-Dexec.mainClass=es.uclm.esi.iso2.integracion.cu21.DemoEstadisticasGlobalesCu21" "-Dexec.classpathScope=test" "-Dexec.args=poblado"
+```
+
+La demostración permite comprobar tres escenarios mediante el argumento de ejecución:
+
+| Argumento | Escenario |
+|---|---|
+| `poblado` | Estadísticas con datos completos. |
+| `vacio` | Estadísticas sin datos registrados. |
+| `vacio-parcial` | Estadísticas con datos parciales. |
+
+Para cambiar de escenario, cerrar la ventana y ejecutar nuevamente el comando con el argumento correspondiente.
+
+La demostración utiliza servicios del servidor y datos sintéticos almacenados en memoria. No requiere conexión con sistemas hospitalarios externos.
 
 ## 4. Recorridos por perfil
 
@@ -97,10 +149,81 @@ Usar solo las cuentas ficticias públicas indicadas para cada demo. Introducir e
 1. En una de las dos primeras ventanas CU18, acceder como `a01` con `cu18-demo` y abrir **Gestionar roles y permisos**.
 2. Distinguir cuentas homónimas por identificador. Seleccionar usuario y rol, revisar permisos y usar **Cambiar rol**, **Conceder permiso** o **Retirar permiso** según el recorrido. Intentar cambiar el propio rol debe rechazarse. La cuenta `p04` está deshabilitada.
 3. Para observar el efecto en citas, seguir los pasos MAN-08 y MAN-09 de la guía sin reiniciar entre ambos. Actualizar ante conflictos. Cerrar sesión y cerrar las tres ventanas para salir.
-4. CU17, CU19 y CU20 cubren configuración, auditoría e integraciones en sus entornos respectivos. CU21 queda pendiente de incorporación al producto.
+4. CU17, CU19 y CU20 cubren la configuración del sistema, la auditoría y las integraciones hospitalarias en sus respectivos entornos. CU21 permite consultar las estadísticas globales del sistema mediante su demostración específica.
 
-## 5. Diagnóstico y cierre provisional
+### Administrador · estadísticas globales y reportes de uso
 
-Si falta la clase principal, comprobar la revisión y `servidor/target/test-classes`. Ante NoClassDefFoundError, reconstruir el classpath tras cambiar de versión. Si no hay pantalla disponible, ejecutar solo la verificación sin interfaz. Conservar la salida de Maven y el SHA al notificar incidencias.
+1. Ejecutar la demostración [DemoEstadisticasGlobalesCu21](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/v0.7.0/servidor/src/test/java/es/uclm/esi/iso2/integracion/cu21/DemoEstadisticasGlobalesCu21.java) con el argumento `poblado`.
+2. Iniciar sesión con las credenciales ficticias del administrador:
+   - Identificador: `44332211D`.
+   - Contraseña: `administrador123`.
+3. Seleccionar **Estadísticas globales** en el menú del administrador.
+4. Consultar el resumen de solicitudes, citas, pruebas realizadas, ocupación de agendas y cancelaciones.
+5. Revisar las tablas de solicitudes agrupadas por prioridad y pruebas realizadas agrupadas por tipo.
+6. Pulsar **Actualizar** para volver a consultar las estadísticas.
+7. Utilizar **Volver** para regresar al área del administrador o **Cerrar sesión** para finalizar el acceso.
 
-Al resolver #106, sustituir el montaje de pruebas como vía principal por las instrucciones verificadas de instalación del paquete definitivo, configuración, arranque, parada y conservación de datos. Repetir los recorridos por perfil y enlazar su evidencia en la [evaluación provisional](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Entrega-final-y-evaluación-del-cumplimiento).
+El acceso a esta funcionalidad está restringido al administrador mediante la sesión autenticada y los controles de autorización del servidor.
+
+Para comprobar el comportamiento ante la ausencia total o parcial de información, repetir la demostración utilizando los argumentos `vacio` y `vacio-parcial`.
+
+#### Evidencias de funcionamiento
+
+**Estadísticas con datos completos**
+
+![Estadísticas globales con datos completos](https://raw.githubusercontent.com/Ana-NH/ISO26-ISO2-3C1.03/v0.7.0/docs/pruebas/evidencias/CU21/CU21-estadisticas-pobladas.png)
+
+**Estadísticas sin datos**
+
+![Estadísticas globales sin datos](https://raw.githubusercontent.com/Ana-NH/ISO26-ISO2-3C1.03/v0.7.0/docs/pruebas/evidencias/CU21/CU21-estadisticas-vacias.png)
+
+**Estadísticas con datos parciales**
+
+![Estadísticas globales con datos parciales](https://raw.githubusercontent.com/Ana-NH/ISO26-ISO2-3C1.03/v0.7.0/docs/pruebas/evidencias/CU21/CU21-estadisticas-parciales.png)
+
+Los casos de prueba, resultados y comprobaciones manuales se encuentran documentados en el [catálogo de pruebas del cliente CU21](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/v0.7.0/docs/pruebas/CU21-casos-prueba-cliente.md).
+
+## 5. Diagnóstico y resolución de problemas
+
+| Problema | Posible causa | Solución |
+|---|---|---|
+| Maven no reconoce Java | JAVA_HOME o PATH incorrectos | Comprobar `java -version` y `mvn -version`. Utilizar JDK 21. |
+| Error al resolver dependencias | Dependencias no disponibles localmente o problemas de conexión | Comprobar la conexión y repetir la construcción. |
+| No se encuentra la clase principal | Fuentes de prueba sin compilar o revisión incorrecta | Comprobar la versión seleccionada y reconstruir el proyecto. |
+| NoClassDefFoundError | Classpath incompleto | Regenerar el classpath con las dependencias de prueba. |
+| La interfaz gráfica no se abre | Ausencia de entorno gráfico | Utilizar un escritorio compatible con Swing. |
+| Error de autenticación | Credenciales incorrectas o demo diferente | Comprobar las cuentas ficticias de la demostración correspondiente. |
+| No aparecen todas las funcionalidades | Composición específica de cada demostración | Ejecutar el lanzador correspondiente al caso de uso. |
+
+Al comunicar una incidencia, conservar la salida de Maven, la versión utilizada y el identificador del commit.
+
+## 6. Estado de la composición ejecutable final
+
+A fecha de 14/12/2026, los 22 casos de uso disponen de implementación de servidor y cliente integrada y la release v0.7.0 se encuentra publicada.
+
+Sin embargo, la composición ejecutable definitiva del producto continúa pendiente, tal como se recoge en la [issue #106](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/106) y en el [README de la release](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/v0.7.0/README.md).
+
+| Elemento | Estado |
+|---|---|
+| Construcción del proyecto mediante Maven | Disponible |
+| Implementación de los 22 casos de uso | Integrada |
+| Pruebas automatizadas | 5007 superadas |
+| Demostraciones gráficas Swing | Disponibles |
+| Integración de servicios en una misma JVM | Disponible en los entornos de prueba |
+| Lanzador único del producto completo | Pendiente |
+| Composición común de servicios y repositorios | Pendiente de consolidación |
+| Comunicación entre procesos independientes | No acreditada |
+| Arranque y cierre del programador CU07 en la composición final | Pendiente |
+| Validación de la instalación y aceptación definitiva | Pendiente |
+
+Las demostraciones permiten comprobar las funcionalidades desarrolladas utilizando servicios reales del servidor y dependencias externas simuladas. Los datos se almacenan en memoria y se restablecen al reiniciar cada demostración.
+
+La resolución de la issue #106 deberá incorporar las instrucciones definitivas de instalación, configuración, arranque, parada y conservación de datos, junto con las correspondientes pruebas de integración y aceptación.
+
+## 7. Conclusión
+
+El presente manual permite reproducir la construcción, las verificaciones automatizadas y las demostraciones disponibles en la release v0.7.0.
+
+La implementación funcional se encuentra integrada, mientras que la composición ejecutable definitiva y la aceptación del producto completo corresponden a las actividades pendientes de la fase de Transición.
+
+El estado detallado del cumplimiento puede consultarse en [Entrega final y evaluación del cumplimiento](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Entrega-final-y-evaluación-del-cumplimiento).
