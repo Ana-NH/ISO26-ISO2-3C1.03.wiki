@@ -331,10 +331,10 @@ El enunciado pide considerar, además de los recursos humanos, el coste de las l
 | Herramienta / modelo | Uso en el proyecto | Integrantes | Licencia | Coste para el proyecto |
 |---|---|---|---|---|
 | GitHub Copilot Chat (VS Code) | Implementación, pruebas, comandos Git/Maven | Todo el equipo | Licencia campus de GitHub Education (UCLM) | 0 € |
-| Codex | Implementación, diagramas PlantUML, documentación | María, Adriana, Cristina | [COMPLETAR: plan] | [COMPLETAR] € |
-| ChatGPT | Dudas, pruebas, diagramas, documentación | Adriana, Cristina, Celia | [COMPLETAR: gratuito / Plus] | [COMPLETAR] € |
-| Claude | Modelos de análisis y secuencias de CU05, CU10, CU12 y CU13 | Lucía | [COMPLETAR: gratuito / Pro] | [COMPLETAR] € |
-| **Total licencias** | | | | **[COMPLETAR] €** |
+| Codex | Implementación, diagramas PlantUML, documentación | María, Adriana, Cristina | Plan gratuito | 0 € |
+| ChatGPT | Dudas, pruebas, diagramas, documentación | Adriana, Cristina, Celia | Plan gratuito | 0 € |
+| Claude | Modelos de análisis y secuencias de CU05, CU10, CU12 y CU13 | Lucía | Plan gratuito | 0 € |
+| **Total licencias** | | | | **0 €** |
 
 Todos los modelos se han utilizado en la nube, en las versiones de sus proveedores, sin cuantización local. No se han usado modelos locales (Ollama, LM Studio).
 
