@@ -3430,7 +3430,7 @@ Total local **4165/4165**. La CI confirmó el mismo total. Ambas ejecuciones se 
 
 #### Cobertura global del servidor — 11/12/2026
 
-<!-- INSERTAR CAPTURA JACOCO GLOBAL SERVIDOR -->
+<img width="789" height="183" alt="image" src="https://github.com/user-attachments/assets/c0fc8261-b341-468b-8d85-03af6077f604" />
 
 | Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
 |---|---:|---:|---:|---|
