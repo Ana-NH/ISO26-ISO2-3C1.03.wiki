@@ -313,7 +313,7 @@ De esta manera, la replanificación permite adaptar el desarrollo a las circunst
 | It4 | Construcción | CU10, CU09, CU08, CU03 | 04/12/26 | 06/12/26 | 05/12/26 | 07/12/26 *(pub. 07/12/26)* | 98,1 | Pendiente | 2.452,50 | Pendiente | `servidor 1.6.0` / `cliente 1.12.0` | [v0.4.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.4.0) | Publicada en `main` |
 | **It5** | Construcción | CU02, CU05, CU04 | `09/12/2026` | `padre 0.5.0`<br>`contratos 0.8.0`<br>`cliente 1.16.0`<br>`servidor 1.8.0` | [PR #151](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/151)<br>[Release v0.5.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.5.0) | Cerrada (`develop` en `0.6.0-SNAPSHOT`, PRs [#152](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/152) y [#153](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/153)) |
 | It6 | Construcción | CU18, CU19 | 09/12/26 | 10/12/26 | 09/12/26 | 11/12/26 *(pub. 12/12/26)* | 63,8 | Pendiente de consolidar | 1.595,00 | Pendiente de consolidar | `servidor 1.10.0` / `cliente 1.18.0` | [v0.6.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.6.0) | Publicada en main; cierre documental pendiente |
-| It7 | Construcción | CU16, CU11, CU21 | 10/12/26 | 12/12/26 | 13/12/26 | En curso (`CU11` int. 14/12/26) | 71,2 | 3,5 *(parcial: CU11)* | 1.780,00 | 87,50 *(parcial: CU11)* | `servidor 1.11.0-SNAPSHOT` / `cliente 1.19.1-SNAPSHOT` | v0.7.0 *(pendiente)* | En curso (`CU11` integrado) |
+| It7 | Construcción | CU16, CU11, CU21 | 10/12/26 | 12/12/26 | 13/12/26 | En curso (CU21 verificado el 14/12/26) | 71,2 | 3,5 *(parcial: CU11)* | 1.780,00 | 87,50 *(parcial: CU11)* | `servidor 1.12.0-SNAPSHOT` / `cliente 1.20.0-SNAPSHOT` *(CU21)* | v0.7.0 *(pendiente)* | CU11 integrado; servidor CU21 integrado y cliente verificado |
 | It8 | Transición | — | 12/12/26 | 13/12/26 | — | Pendiente | 80,0 | — | 2.000,00 | — | — | v1.0.0 | Pendiente |
 | **Total** | **4 fases** | **22 CDU** | **28/09/26** | **13/12/26** | **28/09/26** | **En curso** | **897,2** | **81,4 *(parcial)*** | **22.430,00** | **2.035,00 *(parcial)*** | — | **4/8 publicadas** | **En curso** |
 
@@ -2170,7 +2170,7 @@ Quedan pendientes la integración transversal de los restantes casos de uso medi
 - **Inicio previsto con agente:** 10/12/2026.
 - **Fin previsto con agente:** 12/12/2026.
 - **Esfuerzo previsto de la iteración:** 93,7 h sin agente (2.342,50 €) / 71,2 h con agente (1.780,00 €).
-- **Estado:** En curso. El caso de uso **CU11** se encuentra implementado, verificado e integrado en `develop` (`14/12/2026`). Quedan pendientes de consolidar las fichas de CU16 y CU21 y publicar la release `v0.7.0` en `main`.
+- **Estado:** En curso. El CU11 se encuentra implementado, verificado e integrado en develop desde el 14/12/2026. El servidor del CU21 se ha integrado mediante el PR #175 y el cliente se ha implementado y verificado satisfactoriamente el 14/12/2026. Quedan pendientes de consolidar el seguimiento de CU16, el cierre de la integración del cliente CU21, los esfuerzos y costes reales y la publicación de la release v0.7.0 en main.
 
 #### Seguimiento de CU11 — Consultar estadísticas de servicio por médico
 
@@ -2254,3 +2254,184 @@ Se ha implementado el caso de uso **CU11** para permitir al médico consultar in
 En el servidor (`ServicioEstadisticasMedico` y `GestionEstadisticasMedicoAdaptador`) se aplican los controles de autorización y privacidad por identificador de médico conforme a D-0012 y D-0013. En el cliente (`VistaEstadisticasMedico` y `ControladorEstadisticasMedico`) se ha implementado la interfaz Swing MVC con ejecución asíncrona fuera del EDT (`SwingWorker`), bloqueo de consultas simultáneas y descarte seguro de resultados tardíos o de sesiones obsoletas.
 
 La verificación completa del reactor (`mvn clean verify`) superó **4.877 pruebas** (39 específicas de CU11) sin fallos ni omisiones, cumpliendo todos los umbrales de cobertura JaCoCo. El esfuerzo real invertido ha sido de **3,5 horas** (87,50 €), logrando una reducción del 86,74 % respecto a la estimación con agente, aunque la integración definitiva se produjo el **14/12/2026** (+2 días respecto al fin previsto de la iteración 7 el 12/12/2026). Los resultados detallados y evidencias se recogen en el apartado 7.11 de [[Informes de pruebas]].
+
+#### Seguimiento de CU21 — Generar estadísticas globales y reportes de uso
+
+##### Datos generales
+
+| Campo | Resultado |
+|---|---|
+| Requisito funcional | RF21 |
+| Actor principal | Administrador |
+| Fase / iteración | Construcción / 7 |
+| Release objetivo | v0.7.0 |
+| Responsable del desarrollo | Celia Zarcero de la Morena (`celiazarcero`) |
+| Rama del servidor | `feature/CU21-servidor` |
+| Rama del cliente | `feature/CU21-cliente` |
+| Versión final del servidor | 1.12.0-SNAPSHOT |
+| Versión final del cliente | 1.20.0-SNAPSHOT |
+| Versión de contratos | 0.12.0-SNAPSHOT |
+| Versión del padre | 0.6.0-SNAPSHOT |
+| Decisiones arquitectónicas | D-0012, D-0013 y D-0014 |
+| Issue original | [#28](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/28) |
+| Issue del servidor | [#173](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/173) |
+| Pull Request del servidor | [#175](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/175) |
+| Issue del cliente | [#176](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/176) |
+| Inicio previsto con agente | 10/12/2026 |
+| Fin previsto con agente | 12/12/2026 |
+| Inicio real del servidor | 14/12/2026 |
+| Fin de implementación y verificación del servidor | 14/12/2026 |
+| Integración del servidor en develop | 14/12/2026 |
+| Commit de fusión del servidor | `042cf25` |
+| Inicio real del cliente | 14/12/2026 |
+| Fin de implementación y verificación del cliente | 14/12/2026 |
+| Integración del cliente en develop | Pendiente de confirmar |
+| Estado | Servidor integrado y cliente implementado y verificado; pendiente de cierre de integración y publicación de v0.7.0 |
+
+##### Seguimiento de actividades
+
+| Actividad | Servidor | Cliente |
+|---|---|---|
+| Identificación de requisitos y análisis | Completados | Completados |
+| Diseño arquitectónico y contratos | Completado | Completado |
+| Implementación | Completada | Completada |
+| Diseño e implementación de pruebas | Completados | Completados |
+| Pruebas de integración cliente-servidor | Superadas | Superadas |
+| Verificación y regresión | Superadas | Superadas |
+| Diagramas PlantUML | Elaborados | Elaborados |
+| Documentación de pruebas | Completada | Completada |
+| Informes de pruebas y evidencias en la Wiki | Actualizados | Actualizados |
+| Actualización de Visual Paradigm | Pendiente | Pendiente |
+| Análisis de duplicación | Pendiente de medir | Pendiente de medir |
+| Verificación mediante SonarQube | Pendiente | Pendiente |
+| Versionado Maven | Completado | Completado |
+| Verificación gráfica | No aplica de forma independiente | 3/3 escenarios superados |
+| Integración continua | Pendiente de acreditar | Pendiente de confirmar |
+| Revisión humana independiente formal | Pendiente de acreditar | Pendiente de confirmar |
+| Integración en develop | Completada | Pendiente de confirmar |
+| Publicación en v0.7.0 | Pendiente | Pendiente |
+
+##### Resultados de calidad
+
+| Indicador | Resultado | Cumplimiento |
+|---|---|---|
+| Pruebas del servicio de estadísticas globales | 33/33 | Sí |
+| Pruebas del adaptador del servidor | 6/6 | Sí |
+| Pruebas de seguridad y autorización | 13/13 | Sí |
+| Total de pruebas específicas del servidor | 52/52 | Sí |
+| Pruebas de la vista del cliente | 24/24 | Sí |
+| Pruebas del controlador del cliente | 22/22 | Sí |
+| Pruebas de navegación | 12/12 | Sí |
+| Pruebas de composición del cliente | 10/10 | Sí |
+| Total de pruebas específicas del módulo cliente | 68/68 | Sí |
+| Pruebas de integración cliente-servidor | 8/8 | Sí |
+| Total de nuevas pruebas de la etapa cliente | 76/76 | Sí |
+| **Total de ejecuciones automatizadas específicas de CU21** | **128/128** | **Sí** |
+| Fallos, errores y pruebas omitidas | 0 | Sí |
+| Cobertura de líneas del servicio del servidor | 98,21 % | Sí |
+| Cobertura de ramas del servicio del servidor | 80,00 % | Sí |
+| Cobertura de líneas del adaptador del servidor | 100 % | Sí |
+| Cobertura de líneas de VistaEstadisticasGlobales | 100 % | Sí |
+| Cobertura de ramas de VistaEstadisticasGlobales | 75,00 % | Sí |
+| Cobertura de líneas de ControladorEstadisticasGlobales | 98,39 % | Sí |
+| Cobertura de ramas de ControladorEstadisticasGlobales | 83,33 % | Sí |
+| Cobertura global de líneas del servidor al finalizar su implementación | 97,35 % | Sí |
+| Cobertura global de ramas del servidor al finalizar su implementación | 90,50 % | Sí |
+| Cobertura global de líneas del cliente | 94,43 % | Sí |
+| Cobertura global de ramas del cliente | 83,04 % | Sí |
+| Pruebas manuales del cliente | 3/3 | Sí |
+| Verificación local mediante Maven | BUILD SUCCESS | Sí |
+| Controles JaCoCo configurados en Maven | Superados | Sí |
+| Duplicación de código | Pendiente de medir | Pendiente |
+| SonarQube | Pendiente de comprobación | Pendiente |
+
+Las coberturas indicadas corresponden a las verificaciones instrumentadas realizadas durante las respectivas etapas de desarrollo. Se han superado los objetivos de cobertura de líneas y los umbrales de ramas configurados en Maven.
+
+##### Versionado e integración
+
+Durante la implementación del servidor se incrementó la versión del módulo contratos de `0.11.0-SNAPSHOT` a `0.12.0-SNAPSHOT` y la del servidor de `1.11.0-SNAPSHOT` a `1.12.0-SNAPSHOT`.
+
+También se incrementó la versión del cliente de `1.19.1-SNAPSHOT` a `1.19.2-SNAPSHOT` para incorporar la adaptación al nuevo permiso funcional.
+
+Posteriormente, durante la implementación del cliente CU21, se incrementó su versión de `1.19.2-SNAPSHOT` a `1.20.0-SNAPSHOT`, actualizando la dependencia con alcance test presente en el POM del servidor.
+
+La versión del POM padre se mantuvo en `0.6.0-SNAPSHOT`.
+
+La verificación final se realizó mediante:
+
+    mvn clean verify
+
+La ejecución del 14/12/2026 finalizó con BUILD SUCCESS en los cuatro módulos del proyecto y con todos los controles de cobertura JaCoCo superados.
+
+El servidor se integró en develop mediante el PR #175.
+
+Los commits correspondientes a la implementación del cliente son:
+
+- `c02ff4c`: implementación del cliente de estadísticas globales.
+- `aebac32`: pruebas del cliente, integración y demostración.
+- `c7cfecd`: documentación de diseño, pruebas y evidencias.
+- `0592aa9`: incremento de versión del cliente a 1.20.0-SNAPSHOT.
+
+##### Seguimiento del esfuerzo y coste
+
+| Campo | Resultado |
+|---|---|
+| Esfuerzo inicial previsto de CU21 sin agente | 33,9 h |
+| Coste inicial publicado sin agente | 848,00 € |
+| Esfuerzo inicial previsto de CU21 con agente | 26,4 h |
+| Coste inicial publicado con agente | 659,00 € |
+| Esfuerzo real del servidor | Pendiente de consolidar |
+| Esfuerzo real del cliente | Pendiente de consolidar |
+| Esfuerzo real total de CU21 | Pendiente de consolidar |
+| Coste real total de CU21 (25 €/h) | Pendiente de calcular |
+| Desviación respecto al esfuerzo previsto con agente | Pendiente de calcular |
+| Desviación respecto al coste previsto con agente | Pendiente de calcular |
+| Desviación temporal de implementación respecto al fin previsto | +2 días |
+
+La comparación económica se realizará respecto a la estimación inicial individual del CU21, conservada en el apartado 1.2.
+
+##### Seguimiento temporal
+
+La fecha prevista de finalización con agente de la iteración 7, según la replanificación del 30/11/2026, era el 12/12/2026.
+
+La implementación y verificación del servidor y del cliente del CU21 se realizaron el 14/12/2026.
+
+Por tanto, se registra una desviación de dos días respecto a la fecha prevista de finalización de la implementación. La desviación definitiva de integración se consolidará una vez confirmada la fusión del cliente en develop.
+
+Se mantienen las fechas previstas originales para permitir el análisis de las desviaciones.
+
+##### Observaciones
+
+Se ha implementado el caso de uso CU21 para permitir al administrador consultar estadísticas globales sobre las solicitudes, citas, pruebas realizadas y ocupación de agendas, así como la distribución de solicitudes por prioridad y pruebas realizadas por tipo.
+
+En el servidor se han implementado `ServicioEstadisticasGlobales` y `GestionEstadisticasGlobalesAdaptador`, utilizando los repositorios y servicios reales del sistema.
+
+Se han incorporado controles de acceso mediante sesión autenticada, rol de administrador y permiso funcional específico.
+
+El cliente se ha desarrollado mediante Java 21, Swing, arquitectura MVC e inyección de dependencias, siguiendo las decisiones arquitectónicas D-0012 y D-0013.
+
+Se han implementado `VistaEstadisticasGlobales` y `ControladorEstadisticasGlobales`, utilizando el contrato compartido `GestionEstadisticasGlobales` y el DTO `EstadisticasGlobalesDto`.
+
+La funcionalidad se encuentra integrada en la autenticación y navegación comunes de CU00, dentro del área de administración.
+
+Las consultas se ejecutan de manera asíncrona mediante SwingWorker, evitando el bloqueo del EDT y descartando las respuestas obsoletas cuando se cambia de sesión o se abandona la pantalla.
+
+Las pruebas de integración utilizan los componentes reales del cliente y del servidor en una misma JVM, con repositorios en memoria y simulación del proveedor externo de autenticación.
+
+Se han superado 128 ejecuciones automatizadas específicas del CU21 y tres comprobaciones manuales con datos ficticios: estadísticas pobladas, vacías y parcialmente pobladas.
+
+Se ha utilizado ChatGPT como herramienta de asistencia durante el análisis, diseño, implementación, pruebas y documentación, bajo supervisión humana.
+
+La documentación de diseño y pruebas se encuentra en:
+
+- `docs/diagramas/CU21-diseno-servidor.puml`.
+- `docs/diagramas/CU21-diseno-cliente.puml`.
+- `docs/pruebas/CU21-casos-prueba.md`.
+- `docs/pruebas/CU21-casos-prueba-cliente.md`.
+- `docs/pruebas/evidencias/CU21/`.
+
+Los resultados detallados y las evidencias se recogen en el apartado 7.22 de [[Informes de pruebas]].
+
+La funcionalidad permite consultar y actualizar estadísticas agregadas, sin incorporar filtros temporales ni exportación de informes a archivos.
+
+Quedan pendientes la consolidación del esfuerzo y coste reales, la acreditación de la revisión independiente, la medición de duplicación, la comprobación mediante SonarQube, la actualización de Visual Paradigm y la publicación de la release v0.7.0.
