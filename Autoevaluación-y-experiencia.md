@@ -1,5 +1,7 @@
 # Autoevaluación y experiencia en el proyecto
+
 > 📔 **Diario del proyecto, autoevaluación del grupo (con nota propuesta), evaluación de la asignatura y consejos para el próximo curso:** [Diario y autoevaluación del grupo](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Diario-y-autoevaluación-del-grupo)
+
 Espacio reservado para la valoración personal y autocrítica constructiva de cada miembro del equipo sobre el aprendizaje y desempeño como Ingenieros del Software a lo largo del curso:
 
 ## Ana Navamuel Hazas (`@Ana-NH`)
@@ -25,6 +27,8 @@ Espacio reservado para la valoración personal y autocrítica constructiva de ca
 - **Esfuerzo acumulado estimado (hasta el cierre de la Iteración 5):** ~44 horas de trabajo efectivo (entre infraestructura Maven/CI, implementación inicial CU00–CU04, desarrollo post-refactorización de CU17 y CU03, gestión de releases, revisiones de PRs, actas y documentación en la Wiki).
 - **Aprendizajes clave:**
   - El proyecto me ha enseñado a trabajar con disciplina de Ingeniería del Software real: mantener `main` y `develop` siempre sincronizadas y con versiones coherentes sin borrar ramas de release, separar contratos y servicios reales frente a *mocks* de dependencias externas, apoyarme en métricas objetivas (Surefire, JaCoCo y PMD CPD) y coordinar entregas incrementales en un equipo de seis personas.
+
+- **Nota individual propuesta:** considero que merezco una nota de **8 sobre 10**. He coordinado el equipo, configurado la estructura Maven multimódulo y la integración continua, redactado las actas 01 a 10, preparado y cerrado las releases `v0.1.0` a `v0.5.0` siguiendo Git Flow y desarrollado CU17 y CU03 tras la refactorización, además de la implementación inicial de CU00–CU04. Como aspectos que restan, varios commits quedaron atribuidos a "GitHub Copilot" por una configuración incorrecta de Git y no registré las horas al cierre de cada tarea.
 
 ## María Ramos Campaya (@Maria-2506)
 
@@ -210,13 +214,19 @@ Este proyecto me ha permitido aplicar de manera práctica los conocimientos adqu
 
 Mi principal aprendizaje ha sido comprender la diferencia entre programar una aplicación y desarrollar un producto software desde la perspectiva de la Ingeniería del Software. No es suficiente con conseguir que una funcionalidad funcione, sino que es necesario planificarla, diseñarla, probarla, documentarla y garantizar que pueda integrarse y evolucionar junto con el resto del sistema.
 
-# Adriana Rodríguez Delgado
+### Nota individual propuesta
 
-## Rol principal en el equipo
+Considero que merezco una nota de **8 sobre 10**.
+
+He desarrollado completos tres casos de uso (CU06, CU07 y CU19), con servidor, cliente, pruebas y documentación, integrados mediante Pull Request y publicados en sus releases. CU07 y CU19 han tenido una complejidad especial por la periodicidad, la concurrencia y la seguridad. Además, he completado 47 diagramas UML de mis casos de uso (PR #185 y #192). Como aspectos que restan, parte de los modelos se elaboraron al final y no registré las horas de forma sistemática.
+
+## Adriana Rodríguez Delgado (@adrianarodriguez22)
+
+### Rol principal en el equipo
 
 Desarrollo Full-Stack (contratos compartidos, servicios de servidor y cliente Swing MVC), diseño e implementación de pruebas, aseguramiento de la calidad, integración de funcionalidades y elaboración de documentación técnica y arquitectónica.
 
-## Desarrollo de casos de uso
+### Desarrollo de casos de uso
 
 He sido responsable del desarrollo de cuatro casos de uso, trabajando tanto en el módulo servidor como en el módulo cliente y aplicando las distintas disciplinas del Proceso Unificado de Desarrollo (PUD).
 
@@ -228,7 +238,7 @@ He sido responsable del desarrollo de cuatro casos de uso, trabajando tanto en e
 
 - **CU20 — Integrar el sistema con otros sistemas hospitalarios:** Implementación del servicio ServicioIntegracionHospitalaria, incorporando los modelos ConfiguracionIntegracion y ResultadoIntegracion, los contratos compartidos, los tipos de sistemas hospitalarios, los estándares de interoperabilidad y los estados de integración. Desarrollo del adaptador y del cliente Swing MVC para registrar, consultar, activar, verificar y deshabilitar integraciones. Integración con la navegación común y control de acceso exclusivo para administradores.
 
-## Diseño de pruebas y aseguramiento de la calidad
+### Diseño de pruebas y aseguramiento de la calidad
 
 A lo largo del desarrollo de mis cuatro casos de uso he aplicado diferentes técnicas de diseño de pruebas estudiadas en la asignatura, tratando de verificar tanto el comportamiento esperado como los posibles escenarios de error.
 
@@ -247,14 +257,14 @@ Entre las principales técnicas y herramientas utilizadas destacan:
 - Análisis de cobertura mediante JaCoCo.
 - Análisis de duplicación de código mediante PMD CPD.
 
-### Resultados documentados
+#### Resultados documentados
 
 - **CU02:** 168 ejecuciones específicas superadas, con una cobertura de líneas del cliente del 98,50 % y de ramas del 88,99 %.
 - **CU15:** 70 casos de prueba unitarios del cliente y 6 de integración. Las nuevas clases alcanzaron un 97,94 % de cobertura de líneas y un 89,58 % de ramas.
 - **CU16:** Elaboración del catálogo de pruebas CPC01–CPC58 y realización de pruebas unitarias, de integración, seguridad y coherencia.
 - **CU20:** 38 casos de prueba diseñados, que dieron lugar a 66 nuevas ejecuciones, incluyendo variantes parametrizadas.
 
-## Gestión de configuración, integración y documentación
+### Gestión de configuración, integración y documentación
 
 Durante el desarrollo he trabajado siguiendo el flujo de trabajo establecido por el equipo, utilizando ramas independientes para cada desarrollo y manteniendo los cambios sincronizados con develop.
 
@@ -269,7 +279,7 @@ Entre las principales actividades realizadas destacan:
 - Documentación de las funcionalidades implementadas y de sus pruebas.
 - Actualización de evidencias y documentación técnica en la Wiki.
 
-## Revisión y ampliación de la documentación arquitectónica
+### Revisión y ampliación de la documentación arquitectónica
 
 Durante la preparación de la entrega final participé en la revisión del catálogo de arquitectura y diseño del sistema, completando los diagramas que faltaban de mis casos de uso CU16 y CU20.
 
@@ -285,7 +295,7 @@ En total, se incorporaron diez diagramas PlantUML, contrastando sus elementos, r
 
 Para ello utilicé PlantUML y Codex como herramientas de apoyo, revisando los resultados y comprobando su correspondencia con el código fuente. Los diagramas se integraron mediante Pull Requests independientes y quedaron incorporados a develop.
 
-## Uso y revisión de herramientas de inteligencia artificial
+### Uso y revisión de herramientas de inteligencia artificial
 
 Durante el desarrollo del proyecto he utilizado Codex y ChatGPT como herramientas de apoyo en distintas actividades de Ingeniería del Software.
 
@@ -300,7 +310,7 @@ Su utilización se ha centrado principalmente en:
 
 He procurado revisar las propuestas generadas y comprobar su adecuación a los requisitos funcionales y a las decisiones arquitectónicas del equipo.
 
-## Valoración del trabajo en equipo
+### Valoración del trabajo en equipo
 
 Considero que mi principal aportación al equipo ha sido el desarrollo completo de cuatro casos de uso, abordando tanto la lógica de negocio del servidor como las interfaces gráficas del cliente, además de las pruebas, la integración y la documentación asociadas.
 
@@ -308,7 +318,7 @@ El desarrollo de estas funcionalidades me ha exigido coordinarme con el trabajo 
 
 También he contribuido a completar la documentación arquitectónica pendiente, incorporando los diagramas de CU16 y CU20 mediante PlantUML.
 
-## Autocrítica y aspectos de mejora
+### Autocrítica y aspectos de mejora
 
 Como valoración personal, considero que he mantenido una implicación activa en el desarrollo de mis cuatro casos de uso, tanto en la implementación como en las pruebas, la integración y la documentación.
 
@@ -321,7 +331,7 @@ Sin embargo, también he identificado algunos aspectos que podría mejorar:
 - Documentar las evidencias de pruebas inmediatamente después de cada ejecución.
 - Mejorar la estimación temporal de las tareas para evitar concentrar actividades de documentación y verificación al final.
 
-## Aprendizajes clave
+### Aprendizajes clave
 
 Este proyecto me ha permitido aplicar de manera práctica los conocimientos adquiridos durante la asignatura, especialmente:
 
@@ -336,6 +346,12 @@ Este proyecto me ha permitido aplicar de manera práctica los conocimientos adqu
 - La trazabilidad entre requisitos, análisis, diseño, implementación y pruebas.
 - La elaboración y validación de diagramas UML mediante PlantUML.
 - La utilización responsable de herramientas de inteligencia artificial.
+
+### Nota individual propuesta
+
+Considero que merezco una nota de **8 sobre 10**.
+
+He desarrollado completos cuatro casos de uso (CU02, CU15, CU16 y CU20), con servidor, cliente, pruebas y documentación, integrados mediante Pull Request, y he completado los diagramas PlantUML pendientes de CU16 y CU20. Como aspectos que restan, no registré las horas de forma sistemática y concentré la documentación y la verificación al final.
 
 ## Cristina Rodríguez Sánchez-Gil (@cristinarodriguez06)
 
@@ -505,9 +521,13 @@ He aprendido a aplicar de manera práctica:
 - La trazabilidad entre requisitos, diseño, implementación y testing.
 - La utilización responsable de agentes de inteligencia artificial.
 
-Mi principal aprendizaje ha sido comprender que la calidad de un producto software depende tanto de su implementación como de la planificación, la organización del equipo, la documentación, las pruebas y el control de los cambios durante todo su ciclo de vida.)*
+Mi principal aprendizaje ha sido comprender que la calidad de un producto software depende tanto de su implementación como de la planificación, la organización del equipo, la documentación, las pruebas y el control de los cambios durante todo su ciclo de vida.
 
+### Nota individual propuesta
 
+Considero que merezco una nota de **8 sobre 10**.
+
+He desarrollado completos cuatro casos de uso (CU00, CU01, CU09 y CU18), incluido el sistema de roles y permisos y el visor DICOM, he liderado la planificación técnica de la refactorización tras el 30/11 y he revisado e integrado trabajo de otras compañeras, además de completar 89 diagramas UML y actualizar los planes de Calidad y de Configuración. Como aspectos que restan, no registré las horas desde el inicio y dediqué en ocasiones más tiempo del necesario a perfeccionar casos de uso.
 
 ## Celia Zarcero de la Morena (@celiazarcero)
 
@@ -782,6 +802,12 @@ Mi principal aprendizaje ha sido comprender que desarrollar un producto software
 
 A lo largo del proyecto he mejorado mis conocimientos técnicos y mi capacidad para trabajar de manera colaborativa, resolver problemas y adaptar mis desarrollos a una arquitectura común. Las dificultades encontradas también me han permitido identificar aspectos que debo mejorar y adquirir una visión más completa de las responsabilidades de un ingeniero del software.
 
+### Nota individual propuesta
+
+Considero que merezco una nota de **8 sobre 10**.
+
+He desarrollado completos cuatro casos de uso (CU04, CU08, CU14 y CU21), con servidor, cliente, pruebas y documentación, he implementado las pruebas JUnit del Problema 1 de testing y he actualizado las páginas de la wiki para la entrega final. Como aspectos que restan, debo mejorar mi autonomía con Git, la planificación personal del trabajo y el registro de las horas.
+
 ## Lucía Villoldo Jiménez (@LuciaVilloldo)
 
 - **Rol principal en el equipo:** Desarrollo Full-Stack (contratos compartidos, servicios de servidor y cliente Swing MVC), diseño e implementación de pruebas, aseguramiento de la calidad, integración mediante Pull Requests y elaboración de la documentación técnica de mis casos de uso.
@@ -954,6 +980,6 @@ Creo que sí he aprendido, sobre todo porque nos hemos equivocado mucho y cada e
 
 ### Nota individual propuesta
 
-Considero que merezco una nota de **[COMPLETAR] sobre 10**.
+Considero que merezco una nota de **8 sobre 10**.
 
 He desarrollado completos cuatro casos de uso de tres perfiles distintos, con servidor, cliente, pruebas con coberturas superiores al 90 % y documentación, y todos se han integrado mediante Pull Request y publicado en sus releases. Además, completé los modelos de análisis y secuencias que faltaban (PR #191) y preparé la rama `main` y la release `v1.0.0` del Problema 1 de testing. Como aspectos que restan, no registré las horas durante el desarrollo, elaboré los modelos de análisis al final y concentré mi actividad en pocos días.
