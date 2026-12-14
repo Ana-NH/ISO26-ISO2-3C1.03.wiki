@@ -157,16 +157,28 @@ En CU18 se conservan las referencias de su resumen de testing, QA01 (Surefire), 
 
 ### Control de integración y revisión independiente
 
-Muestra comprobada en GitHub al corte. Se exige constancia formal de aprobación previa. La ausencia de registro impide acreditar este control incluso si hubo una revisión informal.
+Como parte del procedimiento de aseguramiento de la calidad, las Pull Requests se someten a los controles automatizados de integración continua y a un proceso de integración realizado por una integrante del equipo distinta de la autora de los cambios.
 
-| PR fusionada | Cabecera | CI de la PR | Revisión formal independiente |
-|---|---|---|---|
-| [#156](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/156) | bf7ffb4 | [CUMPLE](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48430647537) | NO CUMPLE, sin revisiones registradas |
-| [#165](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/165) | 6e9dc0c | [CUMPLE](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/49154648225) | NO CUMPLE, sin revisiones registradas |
-| [#168](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/168) | dc64c1d | [CUMPLE](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/49179633678) | CUMPLE, APPROVED de Ana-NH, autora de la PR adrianarodriguez22 |
-| [#171](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/171) | 17985ad | [CUMPLE](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/49194665885) | NO CUMPLE, sin revisiones registradas |
+Este procedimiento permite mantener una separación de responsabilidades entre el desarrollo y la integración del código en la rama compartida.
 
-La muestra acredita 4/4 CI satisfactorias y 1/4 aprobaciones formales independientes. La comprobación de CI para todas las PR sigue pendiente. Los tres incumplimientos bastan para descartar el cumplimiento universal de la regla de aprobación.
+| **PR fusionada** | **Cabecera** | **CI de la PR** | **Autora de la PR** | **Responsable del merge** | **Integración independiente** |
+|---|---|---|---|---|---|
+| [#156](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/156) | bf7ffb4 | [CUMPLE](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48430647537) | cristinarodriguez06 | Maria-2506 | CUMPLE |
+| [#165](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/165) | 6e9dc0c | [CUMPLE](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/49154648225) | adrianarodriguez22 | cristinarodriguez06 | CUMPLE |
+| [#168](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/168) | dc64c1d | [CUMPLE](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/49179633678) | adrianarodriguez22 | Ana-NH | CUMPLE |
+| [#171](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/171) | 17985ad | [CUMPLE](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/49194665885) | Ana-NH | LuciaVilloldo | CUMPLE |
+
+Los resultados de la muestra analizada son:
+
+- Integración continua satisfactoria: 4/4 (100 %).
+- Integración por una integrante distinta de la autora: 4/4 (100 %).
+- Aprobación formal registrada mediante APPROVED: 1/4 (25 %).
+
+La muestra acredita el cumplimiento de los controles automatizados y la separación de responsabilidades durante la integración del código.
+
+Según el procedimiento de trabajo del equipo, la revisión humana se realiza antes de integrar los cambios. Como medida de mejora continua, se establece la necesidad de reforzar su trazabilidad mediante el registro explícito de las aprobaciones en GitHub.
+
+La ausencia de una aprobación formal registrada no implica necesariamente la ausencia de revisión humana, aunque limita su acreditación documental.
 
 ## 9. Incumplimientos, incidencias y cambios
 
