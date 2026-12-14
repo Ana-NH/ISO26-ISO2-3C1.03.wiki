@@ -3625,6 +3625,85 @@ PMD CPD 3.26.0 / PMD 7.7.0 se ejecutó localmente con `-DminimumTokens=100 -Dinc
 
 El resultado ponderado queda por debajo del objetivo del 3 %. CPD es una medición local; no se ha localizado una ejecución CPD asociada a GitHub Actions. No se infiere que el porcentaje global corresponda exclusivamente a CU11.
 
+### Evidencias estructuradas de CU03, CU11 y CU17
+
+Las evidencias actuales están organizadas en tres carpetas permanentes dentro de `docs/pruebas/evidencias/`.
+
+Cada carpeta contiene informes reproducibles de Surefire, JaCoCo y, cuando procede, PMD CPD. Las capturas PNG manuales podrán incorporarse posteriormente sin modificar la estructura actual.
+
+#### CU03 — Consultar el historial de pruebas realizadas
+
+- [Surefire — servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU03/surefire-servidor.html)
+- [Surefire — cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU03/surefire-cliente.html)
+- [JaCoCo — servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU03/jacoco-servidor.csv)
+- [JaCoCo — cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU03/jacoco-cliente.csv)
+- [Fichero de resumen](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU03/README.md)
+
+Surefire acredita 29 ejecuciones específicas: 0 fallos, 0 errores y 0 omitidas.
+
+Las clases principales alcanzan:
+
+- `GestionHistorialPruebasPacienteService`: 19/19 líneas y 8/8 ramas.
+- `HistorialPruebasPacienteAdaptador`: 33/33 líneas y 8/8 ramas.
+- `VistaHistorialPruebasPaciente`: 136/136 líneas y 28/36 ramas.
+- `ControladorHistorialPruebasPaciente`: 73/78 líneas y 22/30 ramas.
+
+Capturas manuales pendientes: historial Swing, detalle Swing, Surefire servidor/cliente y JaCoCo servidor/cliente.
+
+#### CU11 — Estadísticas de uso y tiempos de espera
+
+- [Surefire — servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU11/surefire-servidor.html)
+- [Surefire — cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU11/surefire-cliente.html)
+- [JaCoCo — servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU11/jacoco-servidor.csv)
+- [JaCoCo — cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU11/jacoco-cliente.csv)
+- [CPD — servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU11/cpd-servidor.html)
+- [CPD — cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU11/cpd-cliente.html)
+- [Fichero de resumen](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU11/README.md)
+
+Surefire acredita 39 ejecuciones específicas: 39 superadas, 0 fallos, 0 errores y 0 omitidas.
+
+Las clases principales alcanzan:
+
+- `ServicioEstadisticasMedico`: 204/208 líneas y 122/138 ramas.
+- `GestionEstadisticasMedicoAdaptador`: 21/21 líneas y 8/10 ramas.
+- `VistaEstadisticasMedico`: 227/227 líneas y 36/42 ramas.
+- `ControladorEstadisticasMedico`: 134/139 líneas y 55/60 ramas.
+
+PMD CPD registra 1,689 % en cliente y 0,270 % en servidor.
+
+Capturas manuales pendientes: demostración Swing, revocación de sesión, resumen Surefire y resumen JaCoCo/CPD.
+
+#### CU17 — Configurar parámetros del sistema
+
+- [Surefire — servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU17/surefire-servidor.html)
+- [Surefire — cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU17/surefire-cliente.html)
+- [JaCoCo — servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU17/jacoco-servidor.csv)
+- [JaCoCo — cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU17/jacoco-cliente.csv)
+- [CPD — servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU17/cpd-servidor.html)
+- [CPD — cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU17/cpd-cliente.html)
+- [Fichero de resumen](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU17/README.md)
+
+Surefire acredita 47 ejecuciones específicas listadas: 0 fallos, 0 errores y 0 omitidas.
+
+Las clases principales alcanzan:
+
+- `GestionParametrosSistemaImpl`: 27/28 líneas y 22/24 ramas.
+- `GestionParametrosSistemaAdaptador`: 15/15 líneas y 0/0 ramas.
+- `ParametroSistema`: 32/32 líneas y 20/20 ramas.
+- `RepositorioParametrosSistema`: 17/17 líneas y 10/10 ramas.
+- `VistaConfiguracionParametros`: 164/164 líneas y 22/24 ramas.
+- `ControladorConfiguracionParametros`: 93/96 líneas y 37/48 ramas.
+
+El fichero vacío `GestionParametrosSistemaMockTest.java` fue eliminado.
+
+PMD CPD registra 1,689 % en cliente y 0,270 % en servidor.
+
+Capturas manuales pendientes: configuración Swing, resumen Surefire, resumen JaCoCo y resumen CPD.
+
+#### Criterio documental
+
+Mientras no se incorporen las capturas PNG manuales, el estado se declara mediante los enlaces a Surefire, JaCoCo y CPD. Las demostraciones Swing quedan identificadas como pendientes de confirmación visual y no se presentan como ejecutadas.
+
 ### 5.48. Evidencias globales del 14/12/2026 — CU21 Cliente
 
 **Rama:** `feature/CU21-cliente`.
