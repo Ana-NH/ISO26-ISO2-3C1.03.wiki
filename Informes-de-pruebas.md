@@ -3682,106 +3682,194 @@ Tras reforzar CP-16 se cuentan en CI 17 invocaciones del servicio, 2 de integrac
 - [docs/diagramas/CU16-diseno-servidor.puml](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a9cd393/docs/diagramas/CU16-diseno-servidor.puml)
 - [docs/pruebas/CU16-casos-prueba.md](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a9cd393/docs/pruebas/CU16-casos-prueba.md)
 
-### 5.47. Evidencias globales del 14/12/2026 — Release v0.7.0 (Iteración 7 — Cierre de Construcción)
+### 5.47. Verificación global de develop — 14/12/2026, CU11 y CU21
 
-- **Fase:** Construcción (cierre de fase).
-- **Iteración:** 7.
-- **Casos de uso incorporados:** CU16, CU11 y CU21.
-- **Rama de release:** `release/0.7.0`.
-- **Issue de release:** `[COMPLETAR: #N_ISSUE_070]`.
-- **Pull Request a main:** [#190](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/190).
-- **Commit de integración en main:** `8f0e075`.
-- **Pull Requests de retorno a develop:** `release/0.7.0` → `develop` (`[COMPLETAR: #PR_RETORNO_070]`) y [#194](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/194) (`chore/version-1.0.0-SNAPSHOT` → `develop`, commit `8c166ce`).
-- **Etiqueta / Release:** [v0.7.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.7.0).
-- **Fecha de integración y publicación:** 14/12/2026.
-- **Comando:** `mvn "-Djava.awt.headless=true" clean verify`.
-- **Resultado:** BUILD SUCCESS.
+El servidor de CU21 se integró mediante [PR #175](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/175), antes de la ejecución de integración continua del commit `042cf25`. El corte anterior de la Wiki (`a4301d4`) no incluía esa integración. La diferencia entre los totales de ambos cortes no se atribuye íntegramente a CU21 sin comparar cada clase de prueba.
 
-#### Versiones definitivas publicadas (`main`)
+La última ejecución de `develop` consultada es [Actions #189, job 151670522248](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/49294590144/job/151670522248), sobre `9a78501`, con resultado `success`. El job con desglose Surefire disponible es [Actions #182, job 151627005835](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/49282016010/job/151627005835), sobre `042cf25`, también satisfactorio.
 
-| Módulo | Versión de release (`v0.7.0`) | Siguiente versión en `develop` (`chore/version-1.0.0-SNAPSHOT`) |
-|---|---|---|
-| Padre (`radiodiagnostico`) | 0.7.0 | 1.0.0-SNAPSHOT |
-| Contratos | 0.13.0 | 0.14.0-SNAPSHOT |
-| Cliente | 1.21.0 | 1.22.0-SNAPSHOT |
-| Servidor | 1.13.0 | 1.14.0-SNAPSHOT |
+Se repitió localmente `mvn "-Djava.awt.headless=true" clean verify` con Java 21.0.12.1 y Maven 3.9.16 sobre el código de `develop` disponible en `2b4a944`. Resultado: `BUILD SUCCESS`. Los commits posteriores hasta `9a78501` incorporan documentación, no cambios de código de producción.
 
-#### Surefire — Cliente y servidor
-
-| Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
+| Módulo | Versión del POM | Ejecutadas | Fallos | Errores | Omitidas |
 |---|---:|---:|---:|---:|---:|
-| Cliente | 1952 | 1952 | 0 | 0 | 0 |
-| Servidor | 3055 | 3055 | 0 | 0 | 0 |
-| **Total** | **5007** | **5007** | **0** | **0** | **0** |
+| contratos | 0.12.0-SNAPSHOT | Sin suite Surefire propia | — | — | — |
+| cliente | 1.19.2-SNAPSHOT | 1884 | 0 | 0 | 0 |
+| servidor | 1.12.0-SNAPSHOT | 3047 | 0 | 0 | 0 |
+| **Total** | Padre 0.6.0-SNAPSHOT | **4931** | **0** | **0** | **0** |
 
-#### Cobertura JaCoCo
+La ejecución local generó los informes Surefire y JaCoCo en `cliente/target/` y `servidor/target/`. Contratos no genera un CSV JaCoCo independiente. Las comprobaciones `jacoco:check` de cliente y servidor finalizaron correctamente.
 
-| Ámbito | Líneas cubiertas | Ramas cubiertas |
-|---|---:|---:|
-| Cliente | 8131/8611 (94,43 %) | 2762/3326 (83,04 %) |
-| Servidor | 3820/3923 (97,37 %) | 1800/1989 (90,50 %) |
-| **Reactor** | **11951/12534 (95,35 %)** | **4562/5315 (85,83 %)** |
-
-Ambos módulos superan los mínimos establecidos (75 % de líneas y 65 % de ramas) y el objetivo adicional de cobertura de líneas superior al 80 %.
-
-#### Análisis de duplicación de código
-
-Medición local mediante Maven PMD Plugin 3.26.0 (`mvn org.apache.maven.plugins:maven-pmd-plugin:3.26.0:cpd`).
-
-| Módulo | Bloques | Líneas duplicadas / físicas | Duplicación | Objetivo | Cumplimiento |
-|---|---:|---:|---:|---|---|
-| Contratos | 0 | 0/1596 | 0,00 % | < 3 % | Sí |
-| Cliente | 21 | 575/17167 | 3,35 % | < 3 % | Supera umbral en módulo (compensado globalmente) |
-| Servidor | 1 | 88/10366 | 0,85 % | < 3 % | Sí |
-| **Reactor (Global)** | **22** | **663/29129** | **2,28 %** | **< 3 %** | **Sí** |
-
----
-
-### 5.48. Evidencias globales del 14/12/2026 — Release v1.0.0 (Iteración 8 — Fase de Transición y entrega final)
-
-- **Fase:** Transición (entrega final del proyecto).
-- **Iteración:** 8.
-- **Alcance:** Producto final integrado (`CU00` – `CU21`), estabilización extremo a extremo, verificación global de pruebas/calidad, generación de informes Maven (`mvn clean install site site:stage`) y cierre documental completo.
-- **Rama de release:** `release/1.0.0` (commit de preparación `82d8036`).
-- **Issue de release:** `[COMPLETAR: #N_ISSUE_100]`.
-- **Pull Request a main:** `[COMPLETAR: #PR_100]`.
-- **Commit de integración en main:** `2b8645a`.
-- **Pull Requests de retorno a develop:** `release/1.0.0` → `develop` (`[COMPLETAR: #PR_RETORNO_100]`) y `chore/version-1.1.0-SNAPSHOT` → `develop` (`[COMPLETAR: #PR_CHORE_110]`).
-- **Etiqueta / Release:** [v1.0.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.0).
-- **Fecha de integración y publicación:** 14/12/2026.
-- **Comandos verificados:** `mvn "-Djava.awt.headless=true" clean verify`, `mvn org.apache.maven.plugins:maven-pmd-plugin:3.26.0:cpd` y `mvn clean install site site:stage`.
-- **Resultado:** BUILD SUCCESS.
-
-#### Versiones definitivas publicadas (`main`) y retorno (`develop`)
-
-| Módulo | Versión definitiva (`v1.0.0` en `main`) | Siguiente versión en `develop` (`chore/version-1.1.0-SNAPSHOT`) |
-|---|---|---|
-| Padre (`radiodiagnostico`) | 1.0.0 | 1.1.0-SNAPSHOT |
-| Contratos | 0.14.0 | 0.15.0-SNAPSHOT |
-| Cliente | 1.22.0 | 1.23.0-SNAPSHOT |
-| Servidor | 1.14.0 | 1.15.0-SNAPSHOT |
-
-#### Surefire — Cliente y servidor
-
-| Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
-|---|---:|---:|---:|---:|---:|
-| Cliente | 1952 | 1952 | 0 | 0 | 0 |
-| Servidor | 3055 | 3055 | 0 | 0 | 0 |
-| **Total** | **5007** | **5007** | **0** | **0** | **0** |
-
-#### Cobertura JaCoCo y Duplicación PMD CPD
-
-| Módulo | Líneas JaCoCo | Ramas JaCoCo | Líneas duplicadas PMD CPD | Duplicación |
+| Ámbito JaCoCo | Instrucciones | Líneas | Ramas | Métodos |
 |---|---:|---:|---:|---:|
-| Contratos | — | — | 0/1596 | 0,00 % |
-| Cliente | 8131/8611 (94,43 %) | 2762/3326 (83,04 %) | 575/17167 | 3,35 % |
-| Servidor | 3820/3923 (97,37 %) | 1800/1989 (90,50 %) | 88/10366 | 0,85 % |
-| **Global Reactor** | **11951/12534 (95,35 %)** | **4562/5315 (85,83 %)** | **663/29129** | **2,28 %** |
+| Cliente — módulo | 95,28 % (37034/38869) | 94,36 % (7867/8337) | 83,04 % (2697/3248) | 96,38 % (1653/1715) |
+| Servidor — módulo | 97,52 % (18696/19172) | 97,43 % (3823/3924) | 90,50 % (1800/1989) | 98,39 % (1039/1056) |
+| **Ponderado cliente + servidor** | **96,02 % (55730/58041)** | **95,34 % (11690/12261)** | **85,87 % (4497/5237)** | **97,15 % (2692/2771)** |
 
-#### Observaciones de cierre
+La ponderación incluye únicamente cliente y servidor, que disponen de informes JaCoCo.
 
-- Se ha completado el retorno a `develop` en dos pasos (`release/1.0.0` → `develop` y `chore/version-1.1.0-SNAPSHOT` → `develop`), quedando `main` congelada en `1.0.0` y `develop` preparada en `1.1.0-SNAPSHOT` (véanse D-0015 y D-0016).
-- Los informes conjuntos del reactor han sido generados satisfactoriamente mediante `mvn clean install site site:stage`.
+PMD CPD 3.26.0 / PMD 7.7.0 se ejecutó localmente con `-DminimumTokens=100 -DincludeTests=false`. Se cuentan líneas físicas duplicadas únicas por fichero y líneas físicas analizadas; las pruebas se excluyen.
+
+| Módulo | Bloques CPD | Líneas duplicadas / físicas analizadas | Duplicación |
+|---|---:|---:|---:|
+| contratos | 0 | 0/1596 | 0,0000 % |
+| cliente | 12 | 330/16346 | 2,0188 % |
+| servidor | 1 | 88/10366 | 0,8489 % |
+| **Ponderado** | **13** | **418/28308** | **1,4766 %** |
+
+El resultado ponderado queda por debajo del objetivo del 3 %. CPD es una medición local; no se ha localizado una ejecución CPD asociada a GitHub Actions. No se infiere que el porcentaje global corresponda exclusivamente a CU11.
+
+### Evidencias estructuradas de CU03, CU11 y CU17
+
+Las evidencias actuales están organizadas en tres carpetas permanentes dentro de `docs/pruebas/evidencias/`.
+
+Cada carpeta contiene informes reproducibles de Surefire, JaCoCo y, cuando procede, PMD CPD. Las capturas PNG manuales podrán incorporarse posteriormente sin modificar la estructura actual.
+
+#### CU03 — Consultar el historial de pruebas realizadas
+
+- [Surefire — servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU03/surefire-servidor.html)
+- [Surefire — cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU03/surefire-cliente.html)
+- [JaCoCo — servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU03/jacoco-servidor.csv)
+- [JaCoCo — cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU03/jacoco-cliente.csv)
+- [Fichero de resumen](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU03/README.md)
+
+Surefire acredita 29 ejecuciones específicas: 0 fallos, 0 errores y 0 omitidas.
+
+Las clases principales alcanzan:
+
+- `GestionHistorialPruebasPacienteService`: 19/19 líneas y 8/8 ramas.
+- `HistorialPruebasPacienteAdaptador`: 33/33 líneas y 8/8 ramas.
+- `VistaHistorialPruebasPaciente`: 136/136 líneas y 28/36 ramas.
+- `ControladorHistorialPruebasPaciente`: 73/78 líneas y 22/30 ramas.
+
+Capturas manuales pendientes: historial Swing, detalle Swing, Surefire servidor/cliente y JaCoCo servidor/cliente.
+
+#### CU11 — Estadísticas de uso y tiempos de espera
+
+- [Surefire — servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU11/surefire-servidor.html)
+- [Surefire — cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU11/surefire-cliente.html)
+- [JaCoCo — servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU11/jacoco-servidor.csv)
+- [JaCoCo — cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU11/jacoco-cliente.csv)
+- [CPD — servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU11/cpd-servidor.html)
+- [CPD — cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU11/cpd-cliente.html)
+- [Fichero de resumen](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU11/README.md)
+
+Surefire acredita 39 ejecuciones específicas: 39 superadas, 0 fallos, 0 errores y 0 omitidas.
+
+Las clases principales alcanzan:
+
+- `ServicioEstadisticasMedico`: 204/208 líneas y 122/138 ramas.
+- `GestionEstadisticasMedicoAdaptador`: 21/21 líneas y 8/10 ramas.
+- `VistaEstadisticasMedico`: 227/227 líneas y 36/42 ramas.
+- `ControladorEstadisticasMedico`: 134/139 líneas y 55/60 ramas.
+
+PMD CPD registra 1,689 % en cliente y 0,270 % en servidor.
+
+Capturas manuales pendientes: demostración Swing, revocación de sesión, resumen Surefire y resumen JaCoCo/CPD.
+
+#### CU17 — Configurar parámetros del sistema
+
+- [Surefire — servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU17/surefire-servidor.html)
+- [Surefire — cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU17/surefire-cliente.html)
+- [JaCoCo — servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU17/jacoco-servidor.csv)
+- [JaCoCo — cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU17/jacoco-cliente.csv)
+- [CPD — servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU17/cpd-servidor.html)
+- [CPD — cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU17/cpd-cliente.html)
+- [Fichero de resumen](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU17/README.md)
+
+Surefire acredita 47 ejecuciones específicas listadas: 0 fallos, 0 errores y 0 omitidas.
+
+Las clases principales alcanzan:
+
+- `GestionParametrosSistemaImpl`: 27/28 líneas y 22/24 ramas.
+- `GestionParametrosSistemaAdaptador`: 15/15 líneas y 0/0 ramas.
+- `ParametroSistema`: 32/32 líneas y 20/20 ramas.
+- `RepositorioParametrosSistema`: 17/17 líneas y 10/10 ramas.
+- `VistaConfiguracionParametros`: 164/164 líneas y 22/24 ramas.
+- `ControladorConfiguracionParametros`: 93/96 líneas y 37/48 ramas.
+
+El fichero vacío `GestionParametrosSistemaMockTest.java` fue eliminado.
+
+PMD CPD registra 1,689 % en cliente y 0,270 % en servidor.
+
+Capturas manuales pendientes: configuración Swing, resumen Surefire, resumen JaCoCo y resumen CPD.
+
+#### Criterio documental
+
+Mientras no se incorporen las capturas PNG manuales, el estado se declara mediante los enlaces a Surefire, JaCoCo y CPD. Las demostraciones Swing quedan identificadas como pendientes de confirmación visual y no se presentan como ejecutadas.
+
+### 5.48. Evidencias globales del 14/12/2026 — CU21 Cliente
+
+**Rama:** `feature/CU21-cliente`.
+
+**Fase:** Construcción.
+
+**Iteración:** 7.
+
+**Release objetivo:** v0.7.0.
+
+**Versión del cliente durante la verificación:** 1.19.2-SNAPSHOT.
+
+**Versión del cliente entregada:** 1.20.0-SNAPSHOT.
+
+**Versión del servidor:** 1.12.0-SNAPSHOT.
+
+**Comando:** `mvn clean verify`.
+
+**Resultado:** BUILD SUCCESS.
+
+#### Resumen de las nuevas pruebas
+
+| Tipo de prueba | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|---:|
+| Vista del cliente | 24 | 24 | 0 | 0 | 0 |
+| Controlador del cliente | 22 | 22 | 0 | 0 | 0 |
+| Navegación | 12 | 12 | 0 | 0 | 0 |
+| Composición del cliente | 10 | 10 | 0 | 0 | 0 |
+| Integración cliente-servidor | 8 | 8 | 0 | 0 | 0 |
+| **Total** | **76** | **76** | **0** | **0** | **0** |
+
+Las ocho pruebas de integración cliente-servidor se ejecutan dentro del módulo servidor.
+
+#### Cobertura global del cliente
+
+| Indicador | Cobertura | Objetivo | Cumplimiento |
+|---|---:|---:|---:|
+| Instrucciones | 95,33 % | — | — |
+| Líneas | 94,43 % | 75 % | Sí |
+| Ramas | 83,04 % | 65 % | Sí |
+| Líneas (objetivo adicional) | 94,43 % | > 80 % | Sí |
+
+#### Cobertura específica del cliente
+
+| Clase | Cobertura de líneas |
+|---|---:|
+| VistaEstadisticasGlobales | 100 % |
+| ControladorEstadisticasGlobales | 98,39 % |
+| NavegadorAplicacion | 96,28 % |
+| AplicacionCliente | 83,76 % |
+
+Las clases específicas del CU21 superan el objetivo adicional del 80 % de cobertura de líneas. Las clases compartidas de navegación y composición también superan dicho objetivo.
+
+#### Resultado de Maven
+
+| Módulo | Versión durante la verificación | Resultado |
+|---|---|---|
+| radiodiagnostico | 0.6.0-SNAPSHOT | SUCCESS |
+| contratos | 0.12.0-SNAPSHOT | SUCCESS |
+| cliente | 1.19.2-SNAPSHOT | SUCCESS |
+| servidor | 1.12.0-SNAPSHOT | SUCCESS |
+
+**Resultado final:** BUILD SUCCESS.
+
+#### Observaciones
+
+Las pruebas verifican la presentación de estadísticas globales, el control de acceso, la gestión de errores, la actualización de datos, la navegación y la vinculación de la fachada a la sesión autenticada.
+
+Las pruebas de integración utilizan los servicios reales del servidor y simulan el proveedor externo de autenticación SSO.
+
+La verificación gráfica se ha realizado mediante tres escenarios: datos poblados, ausencia total de datos y ausencia parcial de datos.
+
+La duplicación específica de esta nueva versión deberá contrastarse mediante la herramienta de medición correspondiente.
 
 ## 6. Resumen de cobertura por caso de uso
 
@@ -8382,24 +8470,6 @@ Se han realizado las siguientes comprobaciones manuales:
 
 El lanzador de demostración se encuentra en el código de pruebas y queda fuera de los artefactos de producción.
 
-##### Evidencias gráficas de cobertura (JaCoCo)
-
-Las siguientes capturas complementan los resultados de cobertura
-documentados anteriormente y muestran el análisis de las clases
-principales del cliente del CU15.
-
-**Evidencia de cobertura — EstadoGestionListasEspera:**
-
-[INSERTAR CAPTURA]
-
-**Evidencia de cobertura — VistaGestionListasEspera:**
-
-[INSERTAR CAPTURA]
-
-**Evidencia de cobertura — ControladorGestionListasEspera:**
-
-[INSERTAR CAPTURA]
-
 ##### Defectos e incidencias
 
 Durante la verificación se detectó una incidencia local relacionada con la generación de los archivos de ejecución de JaCoCo con extensión `.exe` en lugar de `.exec`.
@@ -8448,7 +8518,14 @@ El análisis local de duplicación del cliente también cumple el objetivo estab
 
 Los resultados corresponden a las verificaciones realizadas en las respectivas ramas de trabajo antes de su integración en develop.
 
-Quedan pendientes la actualización definitiva del modelo compartido de Visual Paradigm, el registro del esfuerzo y coste reales en la planificación, la comprobación oficial mediante SonarQube y la confirmación documental de la revisión humana independiente y de la integración continua.
+La integración continua del servidor y del cliente está acreditada
+mediante GitHub Actions #94 y #96, respectivamente.
+
+Quedan pendientes de acreditación la revisión humana independiente
+y la comprobación oficial mediante SonarQube.
+
+La actualización de Visual Paradigm se ha aplazado por acuerdo
+del equipo hasta el final del desarrollo.
 
 **Actualización del estado de verificación del CU15**
 
@@ -8480,6 +8557,31 @@ hasta el final del desarrollo por acuerdo del equipo.
 
 El servicio y el adaptador consultan repositorios compartidos y protegen la operación con rol administrativo y permiso CU16_GENERAR_INFORMES. El catálogo documenta CP-01 a CP-16 y regresión CU18. En CI se observan 35 invocaciones propias tras el refuerzo. El JaCoCo acumulado del catálogo registra 39/39 líneas y 8/12 ramas de servicio, y 16/16 líneas del adaptador sin ramas contabilizadas. La PR señala límites para esperas sin extremos temporales y fechas históricas de asignación o cancelación.
 
+##### Evidencias gráficas de cobertura (JaCoCo)
+
+Las siguientes evidencias corresponden a la verificación
+del servidor realizada el 13/12/2026.
+
+**Evidencia JaCoCo — Cobertura global del servidor:**
+
+<img width="1913" height="390" alt="Captura de pantalla 2026-12-13 202015" src="https://github.com/user-attachments/assets/c249829f-fc3f-495e-89fc-d9361d8265ea" />
+
+**Evidencia JaCoCo — ServicioInformesOperativos:**
+
+<img width="1912" height="647" alt="Captura de pantalla 2026-12-13 202135" src="https://github.com/user-attachments/assets/688e9c49-caa3-41be-a07a-ee1847d202bc" />
+
+**Evidencia JaCoCo — GestionInformesOperativosAdaptador:**
+
+<img width="1912" height="360" alt="Captura de pantalla 2026-12-13 202219" src="https://github.com/user-attachments/assets/11812619-769c-486b-8d6a-f8f720093031" />
+
+
+| Ámbito | Cobertura de líneas | Cobertura de ramas |
+|---|---:|---:|
+| Servidor global | 97,40 % | 90,71 % |
+| ServicioInformesOperativos | 100 % | 66,67 % |
+| GestionInformesOperativosAdaptador | 100 % | No aplica |
+| Total específico CU16 servidor | 100 % | 66,67 % |
+
 ##### Trazabilidad
 
 [#165](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/165)
@@ -8487,9 +8589,159 @@ El servicio y el adaptador consultan repositorios compartidos y protegen la oper
 - [docs/diagramas/CU16-diseno-servidor.puml](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a9cd393/docs/diagramas/CU16-diseno-servidor.puml)
 - [docs/pruebas/CU16-casos-prueba.md](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/a9cd393/docs/pruebas/CU16-casos-prueba.md)
 
-#### Estado de integración
+#### Cliente
 
-Servidor integrado mediante #165 (a9cd393). Sin resultados acreditados del cliente.
+##### Datos generales
+
+| Campo | Valor |
+|---|---|
+| Caso de uso | CU16 — Generar informes operativos |
+| Requisito funcional | RF16 |
+| Actor | Administrativo |
+| Fecha de verificación | 13/12/2026 |
+| Rama | feature/CU16-cliente |
+| Arquitectura | Java Swing, MVC |
+| Entorno | Java 21, Maven y JUnit Jupiter 6.1.3 |
+| Resultado | BUILD SUCCESS |
+
+##### Alcance de las pruebas
+
+Se ha implementado y verificado el cliente Swing del CU16,
+integrado con los mecanismos comunes de autenticación,
+navegación y comunicación con el servidor.
+
+La interfaz presenta tres bloques de información:
+
+- Ocupación de agendas por médico.
+- Disponibilidad de fechas para medir esperas por prioridad.
+- Cancelaciones agrupadas por tipo de prueba.
+
+Se han comprobado la presentación de los informes, los
+estados vacíos, la actualización de datos, la autorización,
+la recuperación ante errores técnicos y el cierre de sesión.
+
+Las consultas se ejecutan fuera del EDT mediante SwingWorker.
+Las actualizaciones de la interfaz se realizan en el EDT y
+se descartan las respuestas que pertenecen a sesiones,
+fachadas o activaciones anteriores.
+
+##### Diseño de casos de prueba
+
+El catálogo del cliente comprende los casos CPC01–CPC58,
+aplicando técnicas Each-Use, Pairwise, valores límite,
+particiones de equivalencia, transiciones de estado,
+regresión, concurrencia e inyección de fallos.
+
+| Ámbito | Casos diseñados | Ejecuciones superadas |
+|---|---:|---:|
+| Vinculación, vista y modelos (CPC01–CPC22) | 22 | 22 |
+| Controlador (CPC23–CPC45) | 23 | 28 |
+| Navegación común (CPC46–CPC52) | 7 | 10 |
+| Integración cliente-servidor (CPC53–CPC58) | 6 | 9 |
+| Total | 58 | 69 |
+
+Las ejecuciones adicionales corresponden a las variantes
+parametrizadas de los casos de prueba.
+
+##### Resultados de ejecución (Surefire)
+
+La verificación limpia del reactor finalizó el 13/12/2026
+a las 23:15:09 mediante el comando:
+
+`mvn -B -o -pl servidor -am clean verify`
+
+| Ámbito | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
+|---|---:|---:|---:|---:|---:|
+| Cliente | 1861 | 1861 | 0 | 0 | 0 |
+| Servidor | 2977 | 2977 | 0 | 0 | 0 |
+| Total del reactor | 4838 | 4838 | 0 | 0 | 0 |
+
+Las nueve ejecuciones de integración Swing del CU16 están
+incluidas en las pruebas del módulo servidor.
+
+##### Resultados de cobertura (JaCoCo)
+
+| Ámbito | Líneas cubiertas | Ramas cubiertas |
+|---|---:|---:|
+| Cliente global | 7415/7870 (94,22 %) | 2586/3117 (82,96 %) |
+| Servidor global | 3485/3577 (97,43 %) | 1651/1820 (90,71 %) |
+| ServicioInformesOperativos | 39/39 (100 %) | 8/12 (66,67 %) |
+| GestionInformesOperativosAdaptador | 16/16 (100 %) | No aplica |
+
+Los resultados corresponden a la verificación conjunta
+del 13/12/2026 y proceden de los informes XML de JaCoCo.
+
+En la verificación específica de la etapa del controlador,
+ControladorInformesOperativos y sus clases internas
+alcanzaron 66/73 líneas (90,41 %) y 26/30 ramas (86,67 %).
+
+Se superaron los controles de cobertura JaCoCo configurados.
+
+No se dispone de capturas gráficas de cobertura del cliente,
+pero los resultados numéricos están registrados en el
+catálogo de pruebas del repositorio.
+
+##### Trazabilidad
+
+- [Catálogo de pruebas del cliente CU16](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/CU16-casos-prueba-cliente.md)
+
+##### Limitaciones de la verificación
+
+Las pruebas de integración utilizan el cliente Swing,
+el adaptador y el servicio real del servidor dentro
+de una misma JVM, con repositorios en memoria y un
+proveedor SSO de pruebas.
+
+No se acredita la comunicación mediante una red real
+ni la integración con un proveedor SSO externo.
+
+El bloque de esperas presenta la disponibilidad de fechas
+necesarias para su medición, sin calcular duraciones
+cuando no existen los extremos temporales requeridos.
+
+##### Evidencias gráficas de la demostración funcional
+
+La demostración gráfica se realizó el 13/12/2026.
+Las siguientes capturas documentan la presentación de
+informes operativos y distintos escenarios funcionales,
+de error y de control de acceso.
+
+**Evidencia 1 — Acceso al área administrativa:**
+
+<img width="711" height="606" alt="Captura de pantalla 2026-12-13 232754" src="https://github.com/user-attachments/assets/c09b14b6-1018-4c22-a951-bf39ecf09826" />
+
+**Evidencia 2 — Consulta satisfactoria de informes operativos:**
+
+<img width="701" height="596" alt="Captura de pantalla 2026-12-13 232806" src="https://github.com/user-attachments/assets/a47bb675-a201-4c5c-8a91-1d2eae3c87d2" />
+
+**Evidencia 3 — Visualización completa de los tres bloques del informe:**
+
+<img width="1916" height="1015" alt="Captura de pantalla 2026-12-13 232906" src="https://github.com/user-attachments/assets/5649c9ce-de48-4d8c-8fc0-64fb22239cb7" />
+
+**Evidencia 4 — Informe completamente vacío:**
+
+<img width="698" height="595" alt="Captura de pantalla 2026-12-13 233300" src="https://github.com/user-attachments/assets/2d8e4699-3f3b-46fb-80ec-95f5c5d36762" />
+
+**Evidencia 5 — Informe parcialmente vacío:**
+
+<img width="702" height="596" alt="Captura de pantalla 2026-12-13 233422" src="https://github.com/user-attachments/assets/a2806b92-8209-4705-90f8-e9886a7751bc" />
+
+**Evidencia 6 — Gestión de un error técnico durante la consulta:**
+
+<img width="702" height="597" alt="Captura de pantalla 2026-12-13 233507" src="https://github.com/user-attachments/assets/27d48b17-1306-4b11-b70b-eb2d4e0da7f1" />
+
+**Evidencia 7 — Recuperación de la consulta tras el error técnico:**
+
+<img width="702" height="581" alt="Captura de pantalla 2026-12-13 233629" src="https://github.com/user-attachments/assets/cc3825ae-5d35-4bc9-85f3-87b8d5d32b53" />
+
+**Evidencia 8 — Acceso denegado y bloqueo de la actualización:**
+
+<img width="703" height="592" alt="Captura de pantalla 2026-12-13 233705" src="https://github.com/user-attachments/assets/e000c6e4-c940-47ca-82fe-014653b6aafc" />
+
+
+Las evidencias muestran la presentación de resultados,
+los avisos de ausencia de datos, la gestión de errores
+técnicos y la denegación de acceso a los informes.
 
 ### 7.17. CU17 — Configurar parámetros del sistema
 
