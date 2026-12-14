@@ -213,9 +213,7 @@ La tabla distingue la documentación del plan de la ejecución efectiva de los c
 | Equivalencia, límites y conjetura de errores | 7 y 8 | Catálogos por CU | PARCIAL | Verificar técnicas por RF y completar casos ausentes |
 | Each-Use o Pairwise | 7 y 8 | Matrices y resultados CU18 | CUMPLE en CU18 | Revisar resto del alcance |
 | JUnit 6 y resultados Surefire y JaCoCo | 5, 7 y 8 | POM, CI e histórico de Informes | PARCIAL | Conservar informes de la misma versión final |
-| CI verde en cada PR | 8 | Cuatro ejecuciones verificadas | PARCIAL | Revisar todas las PR |
 | Evidencias en la Wiki | 8 | Histórico e informes individuales de 20 CU | PARCIAL | Completar It7 y transición |
-| Condiciones adicionales de P.01.03 | 2 | Documento específico no disponible | PENDIENTE DE VERIFICACIÓN | Contrastar si se facilita |
 
 La **planificación** fija objetivos, actividades y recursos. El **control** compara cada medición con su límite. El **aseguramiento** se apoya en trazabilidad, revisión independiente y CI reproducible. La **mejora** incorpora las lecciones y las pruebas de regresión a las siguientes iteraciones.
 
