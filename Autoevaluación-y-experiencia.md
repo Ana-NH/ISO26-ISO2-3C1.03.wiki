@@ -281,19 +281,20 @@ Entre las principales actividades realizadas destacan:
 
 ### Revisión y ampliación de la documentación arquitectónica
 
-Durante la preparación de la entrega final participé en la revisión del catálogo de arquitectura y diseño del sistema, completando los diagramas que faltaban de mis casos de uso CU16 y CU20.
+Durante la preparación de la entrega final participé en la revisión y ampliación del catálogo de arquitectura y diseño del sistema, completando la documentación UML de mis cuatro casos de uso: CU02, CU15, CU16 y CU20.
 
-Para ambos casos elaboré cinco diagramas PlantUML:
+- **CU16 y CU20:** Incorporación de diez archivos PlantUML correspondientes al análisis del cliente y del servidor, diseño del cliente y secuencias del cliente y del servidor.
+- **CU02 y CU15:** Incorporación de cuatro diagramas de clases de análisis BCE, doce secuencias de análisis, dos mockups del cliente y una secuencia de diseño adicional de CU15. También se realizaron correcciones documentales en los diagramas de diseño del servidor.
 
-- Diagrama de análisis del servidor.
-- Diagrama de análisis del cliente.
-- Diagrama de diseño del cliente.
-- Diagrama de secuencia del servidor.
-- Diagrama de secuencia del cliente.
+Para la elaboración de estos modelos utilicé PlantUML y Codex como herramientas de apoyo, contrastando los diagramas con los requisitos funcionales, los contratos y la implementación existente.
 
-En total, se incorporaron diez diagramas PlantUML, contrastando sus elementos, relaciones, operaciones y secuencias con la implementación existente.
+Se validó la sintaxis de los diagramas y su renderizado, comprobando la separación entre análisis y diseño, la coherencia con el código y la conservación de los modelos anteriores.
 
-Para ello utilicé PlantUML y Codex como herramientas de apoyo, revisando los resultados y comprobando su correspondencia con el código fuente. Los diagramas se integraron mediante Pull Requests independientes y quedaron incorporados a develop.
+Las ampliaciones documentales se integraron mediante Pull Requests independientes en develop, sin modificar el código Java ni las pruebas existentes. En CU02 y CU15 se realizó además una revisión independiente por parte de María.
+
+Finalmente, actualicé el catálogo de modelos de la página «Arquitectura y diseño del sistema» de la Wiki, incorporando los enlaces a los archivos correspondientes.
+
+Esta actividad me ha permitido reforzar mis conocimientos sobre las disciplinas de análisis y diseño del PUD y comprender la importancia de mantener la trazabilidad y la coherencia entre la documentación arquitectónica y la implementación real del sistema.
 
 ### Uso y revisión de herramientas de inteligencia artificial
 
