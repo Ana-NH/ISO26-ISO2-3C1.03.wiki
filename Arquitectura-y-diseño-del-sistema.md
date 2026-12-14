@@ -205,8 +205,8 @@ Un archivo PlantUML puede contener varios bloques UML, por lo que el número de 
 | Casos de uso con implementación de cliente integrada | 22/22 |
 | Casos de uso con archivo individual de diseño del servidor | 22/22 |
 | Casos de uso con archivo individual de diseño del cliente | 22/22 |
-| Casos de uso con archivo individual de análisis del servidor | 11/22 |
-| Casos de uso con archivo individual de análisis del cliente | 11/22 |
+| Casos de uso con archivo individual de análisis del servidor | 22/22 |
+| Casos de uso con archivo individual de análisis del cliente | 22/22 |
 | Archivos PlantUML disponibles | 86 |
 | Proyecto Visual Paradigm | Disponible en el repositorio |
 | Integración continua | Correcta |
