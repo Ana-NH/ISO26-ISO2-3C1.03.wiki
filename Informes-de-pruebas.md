@@ -178,6 +178,7 @@ de los módulos en cada ejecución relevante. Las menciones a trabajo pendiente 
 | 04/12/2026 | Servidor | 1.1.0-SNAPSHOT | feature/CU13-cliente (bf9ec75) | 897 | 0 | 0 | 0 | 94,72 % | 88,66 % |
 | 04/12/2026 | Cliente | 1.8.0-SNAPSHOT | feature/CU01-cliente (6cc7778) | 525 | 0 | 0 | 0 | 93,59 % | 82,16 % |
 | 04/12/2026 | Servidor | 1.2.0-SNAPSHOT | feature/CU01-cliente (6cc7778) | 1004 | 0 | 0 | 0 | 95,08 % | 89,03 % |
+| 05/12/2026 | Cliente | 1.9.0-SNAPSHOT | feature/CU07-servidor (9835331) | 595 | 0 | 0 | 0 | 94,97 % | 83,45 % |
 | 05/12/2026 | Servidor | 1.4.0-SNAPSHOT | feature/CU07-servidor (9835331) | 1154 | 0 | 0 | 0 | 95,55 % | 89,10 % |
 | 05/12/2026 | Cliente | 1.10.0-SNAPSHOT | feature/CU07-cliente (db4ddef) | 705 | 0 | 0 | 0 | 95,16 % | 84,00 % |
 | 05/12/2026 | Servidor | 1.4.0-SNAPSHOT | feature/CU07-cliente (db4ddef) | 1161 | 0 | 0 | 0 | 95,55 % | 89,10 % |
@@ -1691,6 +1692,16 @@ Los resultados locales corresponden a la rama del servidor. Se conservan como hi
 
 **Commit del servidor:** `9835331`.
 
+**Versión del cliente:** 1.9.0-SNAPSHOT.
+
+**Versión del servidor:** 1.4.0-SNAPSHOT.
+
+**Versión de contratos:** 0.4.0-SNAPSHOT.
+
+**Comando:** `mvn clean verify -B`.
+
+**Resultado:** BUILD SUCCESS.
+
 #### Surefire — Etapa del servidor
 
 | Módulo | Ejecutadas | Superadas | Fallos | Errores | Omitidas |
@@ -1699,9 +1710,73 @@ Los resultados locales corresponden a la rama del servidor. Se conservan como hi
 | Servidor | 1154 | 1154 | 0 | 0 | 0 |
 | **Total** | **1749** | **1749** | **0** | **0** | **0** |
 
+**Evidencia de Surefire — Cliente:**
+
+<img width="902" height="251" alt="Captura de pantalla 2026-12-14 140231" src="https://github.com/user-attachments/assets/955e3119-9121-4cd9-8159-f0b9ed04cdd6" />
+
+**Evidencia de Surefire — Servidor:**
+
+<img width="908" height="255" alt="Captura de pantalla 2026-12-14 140249" src="https://github.com/user-attachments/assets/d54e71e0-12dc-4fb8-ad22-0dfaa1160f59" />
+
+#### Resumen de ejecución
+
 - Pruebas previas del cliente y servidor: 1643.
 - Nuevas ejecuciones asociadas al servidor CU07: 106.
 - Total de pruebas ejecutadas y superadas: 1749.
+- Fallos, errores y omitidas: 0.
+- Tasa de éxito: 100 %.
+
+#### Cobertura global del cliente — 05/12/2026
+
+**Evidencia de JaCoCo — Cliente:**
+
+<img width="836" height="154" alt="Captura de pantalla 2026-12-14 140259" src="https://github.com/user-attachments/assets/a9d6d64d-d4cd-4d62-8d5b-0d7e1a4d10ac" />
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---|
+| Líneas | 3094/3258 | 94,97 % | 75 % | Sí |
+| Ramas | 948/1136 | 83,45 % | 65 % | Sí |
+
+#### Cobertura global del servidor — 05/12/2026
+
+**Evidencia de JaCoCo — Servidor:**
+
+<img width="799" height="184" alt="Captura de pantalla 2026-12-14 140304" src="https://github.com/user-attachments/assets/c9ec338f-5d96-4453-a674-01e5d33abc98" />>
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---|
+| Líneas | 1354/1417 | 95,55 % | 75 % | Sí |
+| Ramas | 572/642 | 89,10 % | 65 % | Sí |
+
+Ambos módulos superan los mínimos establecidos del 75 %
+de cobertura de líneas y del 65 % de cobertura de ramas,
+así como el objetivo adicional de cobertura de líneas
+superior al 80 %.
+
+#### Reproducción de las evidencias históricas
+
+Las capturas de Surefire y JaCoCo se han obtenido el
+14/12/2026 mediante la reproducción de la ejecución
+histórica del commit `9835331`, correspondiente a la
+etapa de implementación del servidor CU07.
+
+La verificación se ha realizado en una copia independiente
+del repositorio mediante el comando:
+
+    mvn -B "-Djava.awt.headless=true" clean verify
+
+No se ha modificado el código fuente, los POM ni las ramas
+del proyecto compartido.
+
+Se han reproducido las 1749 pruebas superadas, distribuidas
+en 595 del cliente y 1154 del servidor, sin fallos, errores
+ni omisiones.
+
+Los resultados de cobertura del servidor coinciden con los
+registrados en el documento de pruebas original.
+
+Estas evidencias corresponden exclusivamente a la etapa
+del servidor, anterior a la implementación del cliente CU07.
 
 ### 5.20. Evidencias globales del 05/12/2026 — CU07 Cliente
 
