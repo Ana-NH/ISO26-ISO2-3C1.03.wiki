@@ -31,6 +31,14 @@ La siguiente matriz relaciona los requisitos funcionales con los casos de uso, s
 | **RF20** | Integrar el sistema con otros sistemas hospitalarios | Administrador | CU20 | It5 | It1 | v0.1.0 |
 | **RF21** | Generar estadísticas globales y reportes de uso | Administrador | CU21 | It22 | It7 | v0.7.0 (prevista) |
 
+### Trazabilidad completa asignada
+
+| Caso | RF | Diseño servidor | Diseño cliente | Secuencia servidor | Secuencia cliente | Estado |
+|---|---|---|---|---|---|---|
+| CU03 | RF03 | [Diseño servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU03-diseno-servidor.puml) | [Diseño cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU03-diseno-cliente.puml) | [Secuencia servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU03-secuencias-servidor.puml) | [Secuencia cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU03-secuencias-cliente.puml) | Implementado; faltan capturas manuales |
+| CU11 | RF11 | [Diseño servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU11-diseno-servidor.puml) | [Diseño cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU11-diseno-cliente.puml) | [Secuencia servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU11-secuencias-servidor.puml) | [Secuencia cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU11-secuencias-cliente.puml) | Implementado y probado; faltan capturas finales |
+| CU17 | RF17 | [Diseño servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU17-diseno-servidor.puml) | [Diseño cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU17-diseno-cliente.puml) | [Secuencia servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU17-secuencias-servidor.puml) | [Secuencia cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU17-secuencias-cliente.puml) | Implementado; test vacío eliminado; faltan capturas finales |
+
 ### Consideraciones sobre la planificación
 
 - La iteración inicial corresponde a la planificación original del proyecto.
