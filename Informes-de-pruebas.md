@@ -8045,7 +8045,7 @@ No se considera cerrado el caso de uso hasta completar las comprobaciones pendie
 | Commit de referencia | `f98a25b` |
 | Issue | [#22](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/22) |
 | Pull Request | [#97](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/97) |
-| Integración continua | No acreditada |
+| Integración continua | Superada — GitHub Actions #94 |
 | Estado | Implementado, verificado e integrado en develop |
 
 ##### Objetivo
@@ -8182,7 +8182,7 @@ La cobertura específica se ha calculado a partir de las dos clases principales 
 | Objetivo adicional de cobertura de líneas | > 80 % | 100 % | Sí |
 | Duplicación específica del servidor | < 3 % | No medida | Pendiente |
 | Verificación global | BUILD SUCCESS | BUILD SUCCESS | Sí |
-| Integración continua | Correcta | No acreditada | Pendiente de comprobación |
+| Integración continua | Correcta | SUCCESS | Sí |
 
 ##### Observaciones del servidor
 
@@ -8227,7 +8227,7 @@ La cobertura específica se ha calculado a partir de las dos clases principales 
 | Commit final de versionado | `e7b449b` |
 | Issue | [#98](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/98) |
 | Pull Request | [#100](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/100) |
-| Integración continua | No acreditada |
+| Integración continua | Superada — GitHub Actions #96 |
 | Estado | Implementado, verificado e integrado en develop |
 
 ##### Objetivo
@@ -8355,6 +8355,24 @@ Cobertura por componente:
 
 <img width="1377" height="393" alt="Captura de pantalla 2026-12-05 141729" src="https://github.com/user-attachments/assets/91895d87-8412-4837-b779-309f2ff28b45" />
 
+##### Integración continua y revisión humana
+
+Se ha comprobado el resultado de la integración continua
+correspondiente a las Pull Requests del servidor y del
+cliente del CU15.
+
+| Módulo | Pull Request | GitHub Actions | Resultado |
+|---|---|---|---|
+| Servidor | [#97](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/97) | Build con Maven #94 | SUCCESS |
+| Cliente | [#100](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/100) | Build con Maven #96 | SUCCESS |
+
+Ambas Pull Requests fueron integradas en develop el
+05/12/2026 tras superar la integración continua.
+
+No constan aprobaciones formales de revisión humana
+independiente registradas en las Pull Requests consultadas,
+por lo que este criterio permanece pendiente de acreditación.
+
 ##### Análisis de duplicación de código
 
 Se ha realizado un análisis local mediante Maven PMD Plugin 3.26.0 y CPD, con un umbral de 100 tokens.
@@ -8387,7 +8405,7 @@ Los resultados cumplen el objetivo de duplicación inferior al 3 % según la mé
 | Verificación gráfica | 100 % | 11/11 | Sí |
 | Verificación global | BUILD SUCCESS | BUILD SUCCESS | Sí |
 | Revisión humana independiente | Realizada | No acreditada | Pendiente de confirmación |
-| Integración continua | Correcta | No acreditada | Pendiente de comprobación |
+| Integración continua | Correcta | SUCCESS | Sí |
 
 ##### Verificación gráfica
 
@@ -8451,6 +8469,24 @@ Se han realizado las siguientes comprobaciones manuales:
 <img width="862" height="923" alt="Captura de pantalla 2026-12-05 141130" src="https://github.com/user-attachments/assets/9516eb0b-dcce-4c91-928a-e8ef2c1aa8a7" />
 
 El lanzador de demostración se encuentra en el código de pruebas y queda fuera de los artefactos de producción.
+
+##### Evidencias gráficas de cobertura (JaCoCo)
+
+Las siguientes capturas complementan los resultados de cobertura
+documentados anteriormente y muestran el análisis de las clases
+principales del cliente del CU15.
+
+**Evidencia de cobertura — EstadoGestionListasEspera:**
+
+[INSERTAR CAPTURA]
+
+**Evidencia de cobertura — VistaGestionListasEspera:**
+
+[INSERTAR CAPTURA]
+
+**Evidencia de cobertura — ControladorGestionListasEspera:**
+
+[INSERTAR CAPTURA]
 
 ##### Defectos e incidencias
 
@@ -9974,6 +10010,57 @@ esta ejecución histórica.
 La actualización de Visual Paradigm se aplazó hasta
 el final del desarrollo por acuerdo del equipo.
 
+#### Evidencias gráficas de la demostración funcional del CU20
+
+La demostración gráfica del cliente Swing del CU20 se realizó el 03/12/2026 mediante el lanzador `DemoGestionIntegracionesCu20`, utilizando datos ficticios y dobles de prueba para simular la conexión con los sistemas hospitalarios externos.
+
+**1. Acceso al área de administrador**
+
+Se muestra el área inicial del usuario con rol ADMINISTRADOR, desde la que se permite acceder a la funcionalidad de gestión de integraciones hospitalarias.
+
+<img width="633" height="956" alt="Captura de pantalla 2026-12-03 232852" src="https://github.com/user-attachments/assets/894949d8-f3af-4a5b-98de-c9bb26614011" />
+
+**2. Consulta inicial sin integraciones registradas**
+
+Se comprueba la representación del listado vacío, el mensaje informativo correspondiente y la deshabilitación de las acciones que requieren seleccionar una integración.
+
+<img width="625" height="956" alt="Captura de pantalla 2026-12-03 232924" src="https://github.com/user-attachments/assets/8ea883c9-3eeb-46ea-afb7-be51c02920d3" />
+
+**3. Registro de una integración hospitalaria**
+
+Se registra correctamente una integración de tipo HCE con estándar de interoperabilidad FHIR. La integración aparece en el listado con estado PENDIENTE y se muestra el mensaje de confirmación del registro.
+
+<img width="621" height="958" alt="Captura de pantalla 2026-12-03 233014" src="https://github.com/user-attachments/assets/ca2165f8-f532-4af9-83a1-e091a80546a0" />
+
+**4. Verificación y activación de la integración**
+
+Se selecciona la integración registrada y se ejecuta la operación de activación y verificación. El sistema simula una conexión satisfactoria, actualiza el estado a ACTIVA y muestra el mensaje de confirmación.
+
+<img width="620" height="956" alt="Captura de pantalla 2026-12-03 233056" src="https://github.com/user-attachments/assets/0d25feed-15f6-4ea8-87b9-38ea2149704e" />
+
+**5. Deshabilitación de la integración**
+
+Se ejecuta la operación de deshabilitación sobre la integración seleccionada. El sistema actualiza su estado a DESHABILITADA y refresca el listado.
+
+<img width="612" height="947" alt="Captura de pantalla 2026-12-03 233122" src="https://github.com/user-attachments/assets/1633f3e2-3c18-4593-ba24-6b771322405a" />
+
+**6. Consulta y actualización del listado de integraciones**
+
+Se comprueba que la consulta posterior mantiene la integración registrada con su estado actualizado y muestra el mensaje informativo correspondiente.
+
+<img width="610" height="932" alt="Captura de pantalla 2026-12-03 233154" src="https://github.com/user-attachments/assets/46adcb96-07b5-4fc2-a3db-0af0a3c337c7" />
+
+**7. Validación de campos obligatorios**
+
+Se intenta registrar una integración sin completar los campos obligatorios. El cliente rechaza la operación y muestra un mensaje de validación, manteniendo el listado existente.
+
+<img width="607" height="940" alt="Captura de pantalla 2026-12-03 233212" src="https://github.com/user-attachments/assets/2c6ddc71-69cb-4596-9af0-dca24aff3062" />
+
+
+Las evidencias gráficas muestran el funcionamiento del flujo principal del CU20, la actualización de los estados, la consulta de integraciones y la validación de entradas incorrectas.
+
+La demostración se realiza en un entorno controlado de pruebas, sin establecer conexiones reales con sistemas hospitalarios externos.
+
 ### 7.21. CU11 — Consultar estadísticas de uso de recursos y tiempos de espera para sus solicitudes
 
 #### Datos generales
@@ -10333,24 +10420,4 @@ La duplicación global medida mediante PMD CPD es del 0,258 %. La integración c
 
 CU09 forma parte de la release oficial v0.4.0, publicada el 07/12/2026.
 
-**Actualización del 07/12/2026 — CU08:** servidor y cliente
-implementados, verificados e integrados en develop mediante
-las PR #120 y #121, fusionadas el 06/12/2026 por Ana-NH.
-
-Se han superado 287 pruebas específicas y 2611 pruebas globales,
-sin fallos, errores ni omisiones. Ambos módulos superan los
-objetivos de cobertura establecidos. Los ocho recorridos de
-demostración gráfica han sido superados y documentados mediante
-diez capturas de pantalla.
-
-El análisis CPD del servidor no ha detectado duplicaciones.
-En el cliente se ha identificado una duplicación preexistente
-ajena al CU08, con una duplicación estimada del 0,45 %,
-documentada en el informe de pruebas.
-
-**Actualización del 07/12/2026 — CU15:** servidor y cliente
-implementados, verificados e integrados en develop mediante
-las PR #97 y #100, respectivamente.
-
-Se han diseñado 110 casos de prueba automatizados y se han
-superado 114 ejecuciones específicas
+**Actualización del 07/12/2026 — CU08:** servidor 
