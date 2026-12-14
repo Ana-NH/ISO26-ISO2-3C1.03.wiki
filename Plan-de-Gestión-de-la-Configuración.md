@@ -1,30 +1,51 @@
 **Resumen ejecutivo**
 
-El equipo gestiona el código y la Wiki en dos repositorios Git independientes. El proyecto dispone de los 22 casos de uso integrados en cliente y servidor. Se han contrastado las seis primeras releases, sus etiquetas anotadas y los cuatro POM de cada versión. La integración de la release v0.7.0 en main se ha realizado mediante la PR #190 y se está preparando la release v1.0.0 correspondiente a la transición y entrega final.
+El equipo gestiona el código y la Wiki en dos repositorios Git independientes. El proyecto dispone de los 22 casos de uso integrados en cliente y servidor.
 
-Los controles automáticos de calidad incluyen JaCoCo con umbrales mínimos del 80 % de cobertura de líneas y ramas, Surefire para la ejecución de pruebas y PMD CPD para la detección de duplicaciones.
+Se han contrastado las seis primeras releases, sus etiquetas anotadas y los cuatro POM de cada versión. La integración de la release v0.7.0 en main se ha realizado mediante la PR #190, completando la fase de construcción.
+
+Los resultados recogidos en el Plan de Gestión de la Calidad para v0.7.0 son:
+
+- 5.007 pruebas superadas.
+- 0 fallos, errores y pruebas omitidas.
+- Cobertura de líneas del cliente: 94,43 %.
+- Cobertura de ramas del cliente: 83,04 %.
+- Cobertura de líneas del servidor: 97,37 %.
+- Cobertura de ramas del servidor: 90,50 %.
+- Duplicación global mediante PMD CPD: 2,28 %.
+- Cumplimiento de los umbrales obligatorios de cobertura del 80 %.
+- Cumplimiento del objetivo de duplicación inferior al 3 %.
+
+La versión v1.0.0 corresponde a la transición y entrega final académica del producto.
 
 En las cuatro PR examinadas inicialmente por el Plan de Calidad se confirman CI satisfactoria y fusión por otra integrante. Una de ellas registra aprobación independiente formal previa. El equipo mantiene la revisión humana como parte de su procedimiento de trabajo.
 
 ## 1. Objetivo y alcance
 
-Este plan identifica qué se cambia, quién lo decide y cómo reconstruir y verificar cada incremento del Sistema Integral de Gestión de Radiodiagnóstico e Imagen Médica del SESCAM. Abarca software, pruebas, documentación, dependencias y entregas del grupo 3C1.03 de ISO II, UCLM 2026/2027.
+Este plan identifica qué se cambia, quién lo decide y cómo reconstruir y verificar cada incremento del Sistema Integral de Gestión de Radiodiagnóstico e Imagen Médica del SESCAM.
+
+Abarca software, pruebas, documentación, dependencias y entregas del grupo 3C1.03 de ISO II, UCLM 2026/2027.
 
 La relación con SSO, HCE, admisión y RIS/PACS se limita a contratos y simuladores académicos. No se acredita un despliegue asistencial ni dependencia de otro proyecto productivo.
 
 **Corte documental del 14/12/2026.**
 
 - [Repositorio del proyecto](https://github.com/Ana-NH/ISO26-ISO2-3C1.03).
-- [Rama develop — 645cc83](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/645cc83e6b18271f0d249073e2ebea8ca4bc8c0e).
-- [Rama main — 8f0e075](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/8f0e075e1e5f8059480743100215470f82541706).
+- [Referencia histórica de develop — 645cc83](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/645cc83e6b18271f0d249073e2ebea8ca4bc8c0e).
+- [Referencia de integración de v0.7.0 — 8f0e075](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/8f0e075e1e5f8059480743100215470f82541706).
 - [Integración de release/0.7.0 — PR #190](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/190).
+- [Releases del proyecto](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases).
 - [Wiki del proyecto](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki).
 
-Las verificaciones de este plan son documentales y de historial. Los resultados de compilación y pruebas proceden de las evidencias registradas en GitHub Actions y en los informes de pruebas. No se han repetido los builds como parte de esta actualización documental.
+Las verificaciones de este plan son documentales y de historial. Los resultados de compilación y pruebas proceden de las evidencias registradas en GitHub Actions, las notas de publicación y los informes de pruebas.
+
+No se han repetido los builds como parte de esta actualización documental.
 
 ## 2. Referencias y conceptos
 
-Se aplican los extractos facilitados de *T.2.01.v.1.15(2).pdf*, pp. 7–13, 21–25 y 35–36, y los criterios conocidos de la entrega del 15/12/2026. IEEE 828 orienta la organización del plan. No se acredita una evaluación formal contra la norma.
+Se aplican los extractos facilitados de *T.2.01.v.1.15(2).pdf*, pp. 7–13, 21–25 y 35–36, y los criterios conocidos de la entrega del 15/12/2026.
+
+IEEE 828 orienta la organización del plan. No se acredita una evaluación formal contra la norma.
 
 ### Documentación relacionada
 
@@ -39,6 +60,7 @@ Se aplican los extractos facilitados de *T.2.01.v.1.15(2).pdf*, pp. 7–13, 21�
 - [Plan de Gestión de la Calidad](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Plan-de-Gestión-de-la-Calidad).
 - [Informes de pruebas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Informes-de-pruebas).
 - [Arquitectura y diseño del sistema](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Arquitectura-y-diseño-del-sistema).
+- [Entrega final y evaluación del cumplimiento](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Entrega-final-y-evaluación-del-cumplimiento).
 - [README](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/README.md).
 
 | Concepto | Aplicación al proyecto |
@@ -77,9 +99,11 @@ Los responsables indican funciones operativas, sin conferir permisos administrat
 | EC15 | Planificación, actas, organización y ambos planes | W páginas del apartado 2 | Equipo y coordinación | SHA W por cambio | Historial, revisión y acuerdo | Versionados independientemente |
 | EC16 | Peticiones, PR, revisiones y reglas | G Issues, Pull Requests y Rulesets | Autora, revisora y coordinación | Número, SHA, estado y fecha | Conciliar registros al cierre | Disponibles con límites de acceso |
 | EC17 | Documentación de uso | P README y W Manual de instalación y de usuario | Equipo | SHA y alcance | Reproducir recorridos | Documentación disponible. Validación integral pendiente |
-| EC18 | Entrega | G [releases](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases), [tags](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/tags) y notas | Responsable de publicación | Tag, SHA y fecha | Verificar inventario y origen | Seis publicaciones históricas, v0.7.0 integrada en main y v1.0.0 en preparación |
+| EC18 | Entrega | G [releases](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases), [tags](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/tags) y notas | Responsable de publicación | Tag, SHA y fecha | Verificar inventario y origen | Releases históricas, cierre de construcción v0.7.0 y transición v1.0.0 |
 
-Los directorios `target/`, los JAR locales y los informes regenerables no forman parte del inventario versionado por el mero hecho de producirse. Para conservarlos como entregables se propone adjuntarlos con versión, procedencia y suma de comprobación.
+Los directorios `target/`, los JAR locales y los informes regenerables no forman parte del inventario versionado por el mero hecho de producirse.
+
+Para conservarlos como entregables se propone adjuntarlos con versión, procedencia y suma de comprobación.
 
 ## 4. Organización, autoridad y control colectivo
 
@@ -102,7 +126,9 @@ El [CU21 — Generar estadísticas globales y reportes de uso](https://github.co
 
 Con su incorporación se completa la integración funcional de los 22 casos de uso previstos.
 
-Cada autora mantiene el código, los modelos, el catálogo de pruebas y el informe de sus casos de uso. La revisión e integración de los cambios se realiza siguiendo el procedimiento de revisión por pares establecido por el equipo.
+Cada autora mantiene el código, los modelos, el catálogo de pruebas y el informe de sus casos de uso.
+
+La revisión e integración de los cambios se realiza siguiendo el procedimiento de revisión por pares establecido por el equipo.
 
 Las publicaciones históricas corresponden a LuciaVilloldo (v0.1.0), cristinarodriguez06 (v0.2.0) y Ana-NH (v0.3.0–v0.6.0).
 
@@ -126,7 +152,9 @@ No se acredita un consejo constituido ni una autoridad de configuración nombrad
 
 Se propone que el equipo reunido acepte, aplace o rechace cambios de línea base. Coordinación convoca las reuniones y supervisa el registro.
 
-Para cada entrega se designaría una responsable de publicación y una verificadora independiente de la línea base. El acta debería identificar a ambas y recoger el resultado.
+Para cada entrega se designaría una responsable de publicación y una verificadora independiente de la línea base.
+
+El acta debería identificar a ambas y recoger el resultado.
 
 ## 5. Gestión de cambios
 
@@ -166,7 +194,11 @@ Para cada entrega se designaría una responsable de publicación y una verificad
 | Consolidación UML | Completar y actualizar análisis, diseños y secuencias | Varias tareas documentales | — | Adecuación documental | EC10 y EC15 | Mejora de trazabilidad y coherencia | Incorporaciones realizadas y revisión final | [PR #174](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/174), [PR #185](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/185), [PR #186](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/186) |
 | Cierre de construcción | Incorporación de CU16, CU11 y CU21 | Issues correspondientes | — | Planificación It7 | EC01–05, EC10–13 y EC18 | Completa los 22 CU | Integrado | [PR #190](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/190) |
 
-D-0011 documenta el adelanto de CU00–CU04 y el retorno al PUD. D-0013 fija la arquitectura compartida. Las tareas de implementación no se contabilizan automáticamente como cambios de requisitos.
+D-0011 documenta el adelanto de CU00–CU04 y el retorno al PUD.
+
+D-0013 fija la arquitectura compartida.
+
+Las tareas de implementación no se contabilizan automáticamente como cambios de requisitos.
 
 ## 6. Versiones y líneas base
 
@@ -185,31 +217,34 @@ Los CU representan el incremento de la iteración, no el inventario acumulado. L
 | Ref. 4 | Construcción | 4 | [0.4.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.4.0) | v0.4.0 | [ca9cc44](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/ca9cc44) | 07/12/26 | 0.4.0 | 1.12.0 | 1.6.0 | 0.6.0 | 10, 09, 08, 03 | [#134](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/134) fusionada | Publicada |
 | Ref. 5 | Construcción | 5 | [0.5.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.5.0) | v0.5.0 | [fb72308](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/fb72308) | 09/12/26 | 0.5.0 | 1.16.0 | 1.8.0 | 0.8.0 | 02, 05, 04 | [#151](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/151) y acta 10 | Publicada |
 | Ref. 6 | Construcción | 6 | [0.6.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.6.0) | v0.6.0 | [f363534](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/f363534) | 12/12/26 | 0.6.0 | 1.18.0 | 1.10.0 | 0.10.0 | 18, 19 | [#163](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/163) fusionada | Publicada |
-| Ref. 7 | Construcción | 7 | 0.7.0 | v0.7.0 previsto | [8f0e075](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/8f0e075) | Integración 14/12/26 | 0.7.0 | 1.21.0 | 1.13.0 | 0.13.0 | 16, 11, 21 | [#190](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/190) fusionada | Integrada en main. Publicación del tag pendiente de confirmar |
-| Ref. 8 | Transición | 8 | 1.0.0 | v1.0.0 previsto | Según publicación final | Según publicación | 1.0.0 previsto | Según POM final | Según POM final | Según POM final | Producto completo: 22 CU | PR de transición y evidencias finales | En preparación |
+| Ref. 7 | Construcción | 7 | [0.7.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.7.0) | v0.7.0 | [8f0e075](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/8f0e075), referencia de integración | 14/12/26 | 0.7.0 | 1.21.0 | 1.13.0 | 0.13.0 | 16, 11, 21 | [#190](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/190) fusionada | Publicada según información del equipo |
+| Ref. 8 | Transición | 8 | 1.0.0 | v1.0.0 | Según publicación final | Según publicación | 1.0.0 | Según POM final | Según POM final | Según POM final | Producto completo: 22 CU | PR de transición y evidencias finales | Versión de entrega final |
 
 En las seis primeras etiquetas, la referencia al padre en los hijos coincide con la versión raíz, la propiedad de contratos con su módulo y la dependencia de pruebas del servidor con el cliente.
 
 Para v0.7.0 se han coordinado las versiones de los cuatro POM durante la resolución de conflictos de la PR #190.
 
-Una línea base formal requiere alcance, versiones, resultado de revisión y acuerdo de aceptación. No se localizó un manifiesto que vincule un SHA de Wiki a cada tag. No se asigna retrospectivamente el commit documental más próximo por fecha.
+Una línea base formal requiere alcance, versiones, resultado de revisión y acuerdo de aceptación.
+
+No se localizó un manifiesto que vincule un SHA de Wiki a cada tag. No se asigna retrospectivamente el commit documental más próximo por fecha.
 
 ### Reproducción desde un clon independiente
 
-Ejemplo de reproducción de la versión v0.6.0:
+Ejemplo de reproducción de la versión v0.7.0:
 
 ```powershell
-git rev-parse "v0.6.0^{commit}"
-git show v0.6.0:pom.xml
-git show v0.6.0:cliente/pom.xml
-git show v0.6.0:servidor/pom.xml
-git show v0.6.0:contratos/pom.xml
-git switch --detach v0.6.0
+git fetch --all --tags
+git rev-parse "v0.7.0^{commit}"
+git show v0.7.0:pom.xml
+git show v0.7.0:cliente/pom.xml
+git show v0.7.0:servidor/pom.xml
+git show v0.7.0:contratos/pom.xml
+git switch --detach v0.7.0
 mvn -version
 mvn clean verify -B
 ```
 
-El mismo procedimiento se aplica a v0.7.0 y v1.0.0 una vez publicadas sus etiquetas.
+El mismo procedimiento se aplica a v1.0.0 y al resto de las versiones publicadas.
 
 Se deben comparar los commits con la tabla, revisar los POM, dependencias, notas, requisitos e informes del mismo alcance y registrar las versiones del entorno y los resultados.
 
@@ -222,7 +257,7 @@ Se deben comparar los commits con la tabla, revisar los POM, dependencias, notas
 | feature/ | Aislar el trabajo funcional y volver por PR, por ejemplo `feature/CU11-cliente` [#172](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/172). |
 | bugfix/ | Corregir errores o refactorizar sobre develop. Ejemplo `bugfix/61-controles-calidad-jacoco` #104. |
 | docs/ | Incorporar documentación, diagramas, evidencias y mejoras de trazabilidad mediante PR. Ejemplo [#174](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/174). |
-| release/ | Preparar desde el commit elegido, estabilizar POM, probar y abrir PR a main. Incluye la preparación de las versiones 0.1.0–0.7.0 y la transición a 1.0.0. |
+| release/ | Preparar desde el commit elegido, estabilizar POM, probar y abrir PR a main. Incluye las versiones 0.1.0–0.7.0 y la transición a 1.0.0. |
 | hotfix/ | Procedimiento previsto para urgencias desde la versión publicada. Corregir, probar, revisar, publicar una nueva versión y propagar a develop. Sin ejemplo observado en la muestra histórica del proyecto principal. |
 
 ### Flujo de integración
@@ -267,7 +302,9 @@ En esta última se mantuvieron las versiones correspondientes al nuevo increment
 
 Los tres módulos mantienen la referencia al padre 0.7.0.
 
-La resolución conserva los controles de calidad y las dependencias del incremento. La comprobación de la integración corresponde a las ejecuciones de GitHub Actions.
+La resolución conserva los controles de calidad y las dependencias del incremento.
+
+La comprobación de la integración corresponde a las ejecuciones de GitHub Actions.
 
 ### Política y configuración efectiva
 
@@ -285,13 +322,19 @@ Consulta histórica de:
 | CI | Build satisfactorio antes de fusionar | Sin regla de checks requeridos visible en la consulta realizada |
 | Excepciones | Documentar cualquier excepción | Sin acceso autorizado al detalle de protección clásica y actores con bypass |
 
-La política del equipo establece revisión independiente y CI satisfactoria. Se recomienda reforzar su aplicación mediante controles obligatorios de GitHub.
+La política del equipo establece revisión independiente y CI satisfactoria.
+
+Se recomienda reforzar su aplicación mediante controles obligatorios de GitHub.
 
 ## 8. Gobernanza de PR y revisión independiente
 
-La autora debe enlazar issue, alcance, pruebas, documentación y riesgos. Otra integrante inspecciona el cambio, registra observaciones y emite APPROVED antes del merge.
+La autora debe enlazar issue, alcance, pruebas, documentación y riesgos.
 
-Se exige además CI verde sobre la revisión integrada. Ante cambios posteriores se debe volver a contrastar la cabecera. No se admite autoaprobación.
+Otra integrante inspecciona el cambio, registra observaciones y emite APPROVED antes del merge.
+
+Se exige además CI verde sobre la revisión integrada. Ante cambios posteriores se debe volver a contrastar la cabecera.
+
+No se admite autoaprobación.
 
 ### Muestra de PR analizadas
 
@@ -315,7 +358,9 @@ El equipo aplica un procedimiento de revisión por pares en el que una integrant
 
 Como medida de mejora continua, se propone reforzar la trazabilidad de las revisiones mediante el registro explícito de las aprobaciones con APPROVED en GitHub.
 
-La profundidad de una revisión humana no puede deducirse únicamente del merge. En tres casos de la muestra falta el registro formal exigido, sin poder descartar revisión informal.
+La profundidad de una revisión humana no puede deducirse únicamente del merge.
+
+En tres casos de la muestra falta el registro formal exigido, sin poder descartar revisión informal.
 
 Las comprobaciones posteriores deben registrarse con su fecha real y no sustituyen a una aprobación previa.
 
@@ -336,9 +381,13 @@ La responsabilidad final de la implementación y de su integración corresponde 
 
 El padre `es.uclm.esi.iso2:radiodiagnostico` agrega tres módulos con empaquetado raíz pom, Java 21 y UTF-8.
 
-Cliente Swing MVC y servidor consumen interfaces y DTO de contratos. El servidor contiene servicios, dominio, persistencia y adaptadores. Solo depende del cliente en ámbito test.
+Cliente Swing MVC y servidor consumen interfaces y DTO de contratos.
 
-El cliente usa dcm4che-imageio y el servidor dcm4che-core, ambos 5.34.3. La resolución requiere acceso a las dependencias, incluido el repositorio de dcm4che.
+El servidor contiene servicios, dominio, persistencia y adaptadores. Solo depende del cliente en ámbito test.
+
+El cliente usa dcm4che-imageio y el servidor dcm4che-core, ambos 5.34.3.
+
+La resolución requiere acceso a las dependencias, incluido el repositorio de dcm4che.
 
 ### Herramientas y versiones
 
@@ -391,7 +440,27 @@ Una ejecución satisfactoria solo cubre las comprobaciones activas para el commi
 
 JaCoCo aplica las reglas LINE y BRANCH por BUNDLE evaluado, con `haltOnFailure` activado.
 
-PMD CPD genera el informe de duplicaciones automáticamente durante la fase verify. El objetivo de duplicación inferior al 3 % debe comprobarse mediante sus resultados, puesto que la ejecución del objetivo `cpd` no constituye por sí misma una regla porcentual bloqueante.
+PMD CPD genera el informe de duplicaciones automáticamente durante la fase verify.
+
+El objetivo de duplicación inferior al 3 % debe comprobarse mediante sus resultados, puesto que la ejecución del objetivo `cpd` no constituye por sí misma una regla porcentual bloqueante.
+
+### Resultados de calidad de v0.7.0
+
+| Indicador | Resultado | Umbral | Estado |
+|---|---:|---:|---|
+| Pruebas superadas | 5.007 | Todas las ejecutadas | CUMPLE |
+| Fallos | 0 | 0 | CUMPLE |
+| Errores | 0 | 0 | CUMPLE |
+| Pruebas omitidas | 0 | 0 | CUMPLE |
+| Cobertura de líneas del cliente | 94,43 % | ≥ 80 % | CUMPLE |
+| Cobertura de ramas del cliente | 83,04 % | ≥ 80 % | CUMPLE |
+| Cobertura de líneas del servidor | 97,37 % | ≥ 80 % | CUMPLE |
+| Cobertura de ramas del servidor | 90,50 % | ≥ 80 % | CUMPLE |
+| Duplicación global mediante PMD CPD | 2,28 % | < 3 % | CUMPLE |
+
+Fuente: resultados recogidos en el Plan de Gestión de la Calidad y las notas de publicación de v0.7.0.
+
+Estos resultados corresponden al alcance declarado de v0.7.0 y no se atribuyen automáticamente a v1.0.0.
 
 ### Construcción y comprobación local
 
@@ -441,7 +510,9 @@ Los JAR locales no acreditan por sí mismos un ejecutable autónomo.
 
 El README y el Manual de instalación y de usuario documentan el procedimiento de construcción y demostración del sistema.
 
-El proyecto utiliza simulaciones académicas y datos en memoria. La integración de los 22 CU no equivale automáticamente a una aceptación extremo a extremo del producto completo.
+El proyecto utiliza simulaciones académicas y datos en memoria.
+
+La integración de los 22 CU no equivale automáticamente a una aceptación extremo a extremo del producto completo.
 
 La [issue #106](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/106) recoge aspectos relacionados con la composición y el arranque integrado.
 
@@ -455,7 +526,7 @@ Antes de decidir el incremento se deben comparar firmas, datos, errores y compat
 
 | Cambio | Regla para API estable | Aplicación |
 |---|---|---|
-| MAJOR | Incompatibilidad pública, reiniciar MINOR y PATCH a cero | v1.0.0 identifica la primera entrega estable prevista del producto |
+| MAJOR | Incompatibilidad pública, reiniciar MINOR y PATCH a cero | v1.0.0 identifica la primera entrega estable académica del producto |
 | MINOR | Funcionalidad compatible, reiniciar PATCH a cero | Incorporación progresiva de los casos de uso en las iteraciones |
 | PATCH | Corrección compatible sin nueva funcionalidad | Correcciones, ajustes y estabilización de módulos |
 
@@ -501,8 +572,8 @@ Las cifras siguientes corresponden a resultados históricos declarados en notas 
 | v0.4.0 | 2640 pruebas. Incluye la corrección #61. Verificación manual del visor CU09 parcial. | #134 sin revisión formal registrada. [#136](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/136) y [#137](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/137) devuelven el trabajo y preparan 0.5.0-SNAPSHOT. |
 | v0.5.0 | [#150](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/150) cerrada. Acta 10 registra 3523/3523 y CPD 0,49 %. | El acta declara aprobación independiente de #151. GitHub devuelve cero revisiones formales. Retorno [#152](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/152) y [#153](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/153) a 0.6.0-SNAPSHOT. |
 | v0.6.0 | [#161](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/161). Las notas históricas indican 2928 pruebas de servidor y contienen campos provisionales. | [#162](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/162) integró fe9c216 con SNAPSHOT. #163 incorporó versiones definitivas, [CI verde](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48874167953). Ambas sin revisión formal registrada. |
-| v0.7.0 | Cierre funcional de los 22 CU. Incorporación de CU16, CU11 y CU21. Controles de cobertura del 80 % de líneas y ramas y PMD CPD. | [#190](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/190) fusionada en main. Publicación, evidencias finales y retorno según expediente de release. |
-| v1.0.0 | Entrega final del producto, documentación, pruebas, modelos UML, manual y evaluación del cumplimiento. | Preparación de la transición. Registrar PR, tag, resultados y aceptación definitiva. |
+| v0.7.0 | Cierre funcional de los 22 CU. Incorporación de CU16, CU11 y CU21. 5.007 pruebas superadas, cobertura superior al 80 % y duplicación global del 2,28 %. | [#190](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/190) fusionada en main. Publicación según información del equipo. Verificar retorno y correspondencia del tag. |
+| v1.0.0 | Entrega final del producto, documentación, pruebas, modelos UML, manual y evaluación del cumplimiento. | Versión de transición. Conservar PR, tag, resultados y aceptación definitiva. |
 
 El acta 09 explica la publicación retrospectiva de las primeras cuatro versiones el 07/12 y el retorno único desde release/0.4.0.
 
@@ -520,8 +591,8 @@ La integración de v0.7.0 en main incorpora la resolución de conflictos de vers
 | It4 | v0.4.0 | CU10, CU09, CU08, CU03 | Publicada |
 | It5 | v0.5.0 | CU02, CU05, CU04 | Publicada |
 | It6 | v0.6.0 | CU18, CU19 | Publicada |
-| It7 | v0.7.0 | CU16, CU11, CU21 | Integrada en main |
-| It8 | v1.0.0 | Transición y entrega del producto completo | En preparación |
+| It7 | v0.7.0 | CU16, CU11, CU21 | Publicada según información del equipo. Cierre de construcción |
+| It8 | v1.0.0 | Transición y entrega del producto completo | Versión de entrega final |
 
 ### Contenido de la entrega final
 
@@ -545,9 +616,22 @@ La entrega académica comprende:
 - Autoevaluaciones individuales.
 - Evaluación final del cumplimiento.
 
-Las seis primeras releases no contienen archivos adjuntos propios según la comprobación histórica. El código se puede recuperar mediante los tags y los archivos fuente generados por GitHub.
+Las seis primeras releases no contienen archivos adjuntos propios según la comprobación histórica.
+
+El código se puede recuperar mediante los tags y los archivos fuente generados por GitHub.
 
 La publicación de código fuente no acredita por sí misma la existencia de un instalador autónomo ni una aceptación hospitalaria.
+
+### Enlaces a las entregas
+
+- [Release v0.1.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.1.0).
+- [Release v0.2.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.2.0).
+- [Release v0.3.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.3.0).
+- [Release v0.4.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.4.0).
+- [Release v0.5.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.5.0).
+- [Release v0.6.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.6.0).
+- [Release v0.7.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.7.0).
+- [Historial completo de releases y entrega final](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases).
 
 ## 12. Registro y estado de configuración
 
@@ -555,7 +639,9 @@ El historial y [las PR](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pulls) ident
 
 Las issues conservan solicitudes y tareas. El tablero Kanban aparece en las actas 01, 03 y 10.
 
-Los hitos utilizados proceden de Planificación y Releases. El estado actual del tablero y de los milestones debe contrastarse durante el cierre.
+Los hitos utilizados proceden de Planificación y Releases.
+
+El estado actual del tablero y de los milestones debe contrastarse durante el cierre.
 
 ### Trazabilidad de una selección de cambios de cliente
 
@@ -591,12 +677,17 @@ En la auditoría histórica se verificó la ascendencia de cada fusión respecto
 | Modelos de diseño cliente y servidor | Disponibles para los 22 CU |
 | Modelos de análisis, secuencias y mockups | Revisión y consolidación final |
 | Controles automáticos de calidad | Configurados |
-| Documentación del proyecto | Disponible y en actualización de cierre |
+| Pruebas superadas en v0.7.0 | 5.007 |
+| Cobertura de líneas y ramas | Superior al 80 % en ambos módulos |
+| Duplicación global | 2,28 % en v0.7.0 |
+| Documentación del proyecto | Disponible y actualizada para el cierre |
 | Iteración 7 | Integración funcional completada |
 | Iteración 8 | Transición y entrega final |
 | Aceptación formal del producto completo | Pendiente de acreditación definitiva |
 
-Las issues #74, #114 y #155 figuraban abiertas en la auditoría histórica pese a las PR relacionadas. Se deben verificar sus criterios de cierre antes de cambiar su estado.
+Las issues #74, #114 y #155 figuraban abiertas en la auditoría histórica pese a las PR relacionadas.
+
+Se deben verificar sus criterios de cierre antes de cambiar su estado.
 
 Los apartados 5, 6, 8, 11 y 12 constituyen un informe distribuido de estado.
 
@@ -627,13 +718,21 @@ Registrar versión, responsable, fecha, evidencia, discrepancia, acción y decis
 | Implementación de RF | 22 CU integrados en servidor y cliente | CUMPLE |
 | Trazabilidad RF–CU | Matriz y documentación por caso de uso | CUMPLE PARCIALMENTE hasta conciliación final |
 | Pruebas unitarias y de integración | Evidencias disponibles en repositorio y Wiki | ACREDITADO DOCUMENTALMENTE |
-| Regresión | Ejecuciones históricas satisfactorias | Verificar candidata final |
-| Controles de cobertura | JaCoCo 80 % de líneas y ramas | Configurado |
+| Regresión | 5.007 pruebas superadas en v0.7.0 | CUMPLE en el alcance declarado |
+| Cobertura de líneas del cliente | 94,43 % | CUMPLE |
+| Cobertura de ramas del cliente | 83,04 % | CUMPLE |
+| Cobertura de líneas del servidor | 97,37 % | CUMPLE |
+| Cobertura de ramas del servidor | 90,50 % | CUMPLE |
+| Duplicación de código | 2,28 % | CUMPLE en v0.7.0 |
 | Pruebas manuales | Evidencias por CU | Revisar recorrido integrado |
 | Seguridad y permisos | Controles y pruebas específicas | Verificar alcance final |
-| Aceptación formal | Requiere registro de cierre | Pendiente |
+| Aceptación formal | Requiere registro de cierre | Pendiente de acreditación |
 
-**FCA parcialmente acreditada.** La integración de los 22 casos de uso y sus evidencias permiten acreditar el avance funcional. La aceptación formal requiere evaluar la candidata final como producto integrado.
+**FCA parcialmente acreditada.**
+
+La integración de los 22 casos de uso, los resultados automatizados y sus evidencias permiten acreditar el avance funcional y el cumplimiento de los objetivos cuantitativos de v0.7.0.
+
+La aceptación formal requiere evaluar la versión final como producto integrado.
 
 ### PCA · lista de aceptación
 
@@ -651,13 +750,18 @@ Registrar versión, responsable, fecha, evidencia, discrepancia, acción y decis
 | Configuración Maven | Cuatro POM coordinados | CUMPLE para las referencias comprobadas |
 | Versiones históricas | Seis tags y 24 POM contrastados | CUMPLE para la muestra |
 | Integración de v0.7.0 | PR #190 fusionada | CUMPLE para integración |
-| Documentación | Wiki y documentación técnica disponibles | Revisión final |
+| Documentación | Wiki y documentación técnica disponibles | Actualizada para el cierre |
 | Modelos UML | Repositorio y catálogo de diagramas | Conciliación final |
 | Automatización | Workflow Maven versionado | CUMPLE |
+| Controles de calidad | JaCoCo 80/80 y PMD CPD | CUMPLE en configuración |
 | Reproducción de la entrega | Procedimiento documentado | Verificación final |
 | Manifiesto de entrega | Asociación completa de tag, SHA P y SHA W | Pendiente de acreditación |
 
-**PCA parcialmente acreditada.** Se han contrastado los elementos de configuración históricos y la integración del incremento 7. La auditoría formal final requiere completar el inventario, comprobar la candidata y registrar su aceptación.
+**PCA parcialmente acreditada.**
+
+Se han contrastado los elementos de configuración históricos y la integración del incremento 7.
+
+La auditoría formal final requiere completar el inventario, comprobar la versión de entrega y registrar su aceptación.
 
 No se ha localizado un informe firmado de FCA o PCA formal concluida.
 
@@ -665,7 +769,9 @@ No se ha localizado un informe firmado de FCA o PCA formal concluida.
 
 Se conserva la distinción entre las 22 iteraciones funcionales iniciales y la replanificación recogida en Planificación.
 
-Las fechas, estimaciones e imputaciones se consultan en dicha página. No se asignan horas nuevas a controles sin estimación aprobada.
+Las fechas, estimaciones e imputaciones se consultan en dicha página.
+
+No se asignan horas nuevas a controles sin estimación aprobada.
 
 | Fase o iteración | Actividad | Responsable | Recursos | Producto de trabajo | Momento | Estado |
 |---|---|---|---|---|---|---|
@@ -677,11 +783,15 @@ Las fechas, estimaciones e imputaciones se consultan en dicha página. No se asi
 | Cada CU | Aislar cambios y actualizar modelos, código y catálogo | Autora y revisora | VS Code, Git, PlantUML, Visual Paradigm | Rama e incremento | Durante desarrollo | 22 CU integrados |
 | Integración | Revisar, probar y registrar aprobación | Otra integrante | Maven, JUnit, Surefire, JaCoCo, PMD CPD y CI | PR, SHA e informe | Antes del merge | Controles aplicados con desviaciones de registro formal |
 | Cada release | Ejecutar FCA y PCA, aprobar, publicar, comunicar y reintegrar | Equipo y responsable designada | Tags, releases y actas | Expediente de versión | Cierre | Evidencia parcial |
-| Transición · It8 | Probar producto conjunto, instrucciones y entrega | Equipo y verificación independiente | Candidata y listas del apartado 13 | v1.0.0 y aceptación | Entrega final | En preparación |
+| Transición · It8 | Probar producto conjunto, instrucciones y entrega | Equipo y verificación independiente | Candidata y listas del apartado 13 | v1.0.0 y aceptación | Entrega final | Documentación de cierre y evaluación final |
 
-D-001 recoge Visual Studio Code y GitHub Copilot Chat. D-005 establece la intervención humana en RADIT.
+D-001 recoge Visual Studio Code y GitHub Copilot Chat.
 
-La integrante responsable debe inspeccionar las aportaciones de IA y sus pruebas. No se presume que toda contribución haya sido revisada por existir un merge.
+D-005 establece la intervención humana en RADIT.
+
+La integrante responsable debe inspeccionar las aportaciones de IA y sus pruebas.
+
+No se presume que toda contribución haya sido revisada por existir un merge.
 
 ## 15. Limitaciones y mantenimiento
 
@@ -701,7 +811,9 @@ Se propone revisarlo:
 
 Registrar la propuesta en issue, revisar impacto, acordar cambios en reunión y guardar acta y decisión cuando proceda.
 
-Contrastar la última Wiki antes de editar. Registrar fecha, autora, motivo, SHA anterior y nuevo y actualizar los enlaces de entrega.
+Contrastar la última Wiki antes de editar.
+
+Registrar fecha, autora, motivo, SHA anterior y nuevo y actualizar los enlaces de entrega.
 
 Conservar las versiones históricas.
 
@@ -717,6 +829,8 @@ Conservar las versiones históricas.
 | Automatización del informe PMD CPD | Realizada |
 | Incorporación de nuevos diagramas UML | Realizada mediante PR documentales |
 | Resolución de conflictos de versiones v0.7.0 | Realizada mediante PR #190 |
+| Objetivo de cobertura | Alcanzado en v0.7.0 |
+| Objetivo de duplicación | Alcanzado en v0.7.0 |
 | Actualización de los planes de calidad y configuración | Realizada en la revisión documental |
 
 ### Conciliaciones y verificaciones finales
@@ -735,7 +849,7 @@ Conservar las versiones históricas.
 
 7. Verificar la composición integrada recogida en #106.
 
-8. Registrar los tags, SHA, notas y resultados definitivos de v0.7.0 y v1.0.0.
+8. Contrastar el tag y SHA de v0.7.0 con su publicación y registrar los tags, SHA, notas y resultados definitivos de v1.0.0.
 
 9. Registrar el manifiesto y las comprobaciones FCA y PCA correspondientes a la entrega final.
 
@@ -781,14 +895,14 @@ Describir un procedimiento no acredita que se haya ejecutado.
 | RP4 · Estado disponible | 11–12 | Git, informes, issues y notas | CUMPLE PARCIALMENTE | Conciliar estados y tablero |
 | RP5 · Auditorías | 13 | Contraste documental FCA y PCA | CUMPLE PARCIALMENTE | Registrar auditorías formales |
 | RP6 · Control y aprobación de entregas | 6, 11 | PR a main y releases | CUMPLE PARCIALMENTE | Acreditar autorización y contenido final |
-| Producto 1 · Plan | 1–16 | Página e historial de Wiki | CUMPLE | Mantener actualizado |
+| Producto 1 · Plan | 1–17 | Página e historial de Wiki | CUMPLE | Mantener actualizado |
 | Producto 2 · Procedimientos | 5–11 | Política existente y actas | CUMPLE | Ratificar ampliaciones propuestas |
 | Producto 3 · Registro de configuración | 3, 12 | Historial distribuido Git y GitHub | CUMPLE | Mantener vínculos |
 | Producto 4 · Líneas base | 6 | Acta 08 y referencias históricas | CUMPLE PARCIALMENTE | Registrar aceptación completa |
 | Producto 5 · Peticiones de cambio | 5 | PC-01, issues y decisiones | CUMPLE PARCIALMENTE | Enlazar registros incompletos |
 | Producto 6 · Informe de estado | 6, 11–12 | Versiones, PR, 22 CU y desviaciones | CUMPLE PARCIALMENTE | Completar expediente de transición |
 | Producto 7 · Informe de evaluación | 13 | Resultados documentales y listas | CUMPLE PARCIALMENTE | Emitir dictamen formal |
-| Producto 8 · Informe de entrega | 11 | Notas de releases y documentación | CUMPLE PARCIALMENTE | Completar entrega final |
+| Producto 8 · Informe de entrega | 11 | Notas de releases y documentación | CUMPLE PARCIALMENTE | Completar expediente de entrega final |
 | Git Flow y retorno | 7, 11 | Ramas, PR de retorno y release/0.7.0 | CUMPLE PARCIALMENTE | Verificar retorno final |
 | Uso de hotfix en la muestra | 7 | Sin rama o incidente urgente identificado en la muestra | NO APLICA | Reevaluar si se produce |
 | SemVer y API | 6, 10 | Versionado de producto y módulos | CUMPLE PARCIALMENTE | Comparar API entre revisiones |
@@ -800,17 +914,35 @@ Describir un procedimiento no acredita que se haya ejecutado.
 | Build automatizado y pruebas | 8–9 | Workflow y ejecuciones satisfactorias | CUMPLE | Mantener el control |
 | Cobertura automática de líneas | 9 | Umbral bloqueante del 80 % | CUMPLE EN CONFIGURACIÓN | Conservar resultados finales |
 | Cobertura automática de ramas | 9 | Umbral bloqueante del 80 % | CUMPLE EN CONFIGURACIÓN | Conservar resultados finales |
-| Análisis de duplicaciones | 9 | PMD CPD 3.26.0 en verify | CUMPLE EN AUTOMATIZACIÓN DEL INFORME | Contrastar objetivo inferior al 3 % |
+| Análisis de duplicaciones | 9 | PMD CPD 3.26.0 en verify; 2,28 % en v0.7.0 | CUMPLE EN v0.7.0 | Contrastar resultados de v1.0.0 |
 | Ejecutable, documentación y almacenamiento | 9, 11 | JAR de módulos y manual | CUMPLE PARCIALMENTE | Comprobar arranque integral |
-| FCA | 13 | Trazas por CU y resultados de Calidad | CUMPLE PARCIALMENTE | Validar candidata final |
+| FCA | 13 | Trazas por CU y resultados de Calidad | CUMPLE PARCIALMENTE | Validar versión final |
 | PCA | 6, 13 | 24 POM históricos contrastados e integración v0.7.0 | CUMPLE PARCIALMENTE | Verificar documentación e integridad final |
 | Entrega · Implementación funcional | 12 | 22/22 CU en cliente y servidor | CUMPLE | Mantener regresión |
 | Entrega · RF, RNF y cambios | 5, 12 | Matriz, Calidad y PC-01 | CUMPLE PARCIALMENTE | Completar cadena de decisión |
 | Entrega · Equivalencia, límites, errores y combinaciones | 3, 13 | Catálogos y matrices de pruebas | CUMPLE PARCIALMENTE | Conciliar todos los CU |
-| Entrega · JUnit 6, Surefire, JaCoCo y mínimo docente | 9, 13 | POM, controles 80/80 y resultados históricos | CUMPLE PARCIALMENTE | Adjuntar mediciones finales |
+| Entrega · JUnit 6, Surefire, JaCoCo y mínimo docente | 9, 13 | POM, controles 80/80 y 5.007 pruebas superadas | CUMPLE EN v0.7.0 | Conservar mediciones de v1.0.0 |
 | Entrega · CI verde en cada PR y evidencias | 8, 12 | Muestra satisfactoria | CUMPLE PARCIALMENTE | Contrastar historial completo |
 | Entrega · Modelos de análisis y diseño | 3, 12 | PlantUML, Visual Paradigm y catálogo UML | CUMPLE PARCIALMENTE | Conciliar documentación final |
-| Entrega · Aceptación final | 11, 13 | Preparación de v1.0.0 | PENDIENTE DE VERIFICACIÓN | Evaluar versión integrada y registrar aceptación |
+| Entrega · Aceptación final | 11, 13 | Versión v1.0.0 y documentación de transición | PENDIENTE DE VERIFICACIÓN | Evaluar versión integrada y registrar aceptación |
+
+### Resumen del cumplimiento
+
+| Área | Resultado |
+|---|---|
+| Identificación de elementos de configuración | EC01–EC18 identificados |
+| Control de versiones | Git, tags y releases |
+| Gestión de cambios | Issues, PR, actas y decisiones |
+| Estrategia de ramas | Git Flow |
+| Construcción automatizada | Maven multimódulo |
+| Integración continua | GitHub Actions |
+| Implementación funcional | 22/22 CU en cliente y servidor |
+| Regresión automatizada | 5.007 pruebas superadas en v0.7.0 |
+| Cobertura | Objetivos alcanzados en v0.7.0 |
+| Duplicación | Objetivo alcanzado en v0.7.0 |
+| Documentación | Repositorio y Wiki actualizados para el cierre |
+| Auditorías de configuración | Acreditación documental parcial |
+| Aceptación final | Requiere evidencia de la versión integrada |
 
 ## 17. Conclusiones
 
@@ -826,7 +958,17 @@ La documentación de requisitos, análisis, diseño, implementación, pruebas y 
 
 Como resultado del cierre de construcción, la versión v0.7.0 incorpora los últimos casos de uso y constituye la referencia previa a la transición.
 
-La versión v1.0.0 corresponde a la entrega final académica del producto, cuyo expediente debe recoger el código, los modelos, las pruebas, los informes, la documentación y las limitaciones conocidas.
+Los resultados recogidos en el Plan de Calidad acreditan, para el alcance declarado de v0.7.0:
+
+- 22 casos de uso integrados en cliente y servidor.
+- 5.007 pruebas automatizadas superadas.
+- Ausencia de fallos, errores y omisiones.
+- Cobertura de líneas y ramas superior al 80 %.
+- Duplicación global del 2,28 %, inferior al límite interno del 3 %.
+
+La versión v1.0.0 corresponde a la entrega final académica del producto, cuyo expediente recoge el código, los modelos, las pruebas, los informes, la documentación y las limitaciones conocidas.
+
+Los resultados de v0.7.0 deben mantenerse diferenciados de las mediciones específicas de v1.0.0.
 
 Las principales oportunidades de mejora se centran en formalizar las aprobaciones independientes, reforzar las reglas automáticas de protección, consolidar la trazabilidad documental y registrar las auditorías de aceptación final.
 
