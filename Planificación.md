@@ -313,9 +313,9 @@ De esta manera, la replanificación permite adaptar el desarrollo a las circunst
 | It4 | Construcción | CU10, CU09, CU08, CU03 | 04/12/26 | 06/12/26 | 05/12/26 | 07/12/26 *(pub. 07/12/26)* | 98,1 | Pendiente | 2.452,50 | Pendiente | `servidor 1.6.0` / `cliente 1.12.0` | [v0.4.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.4.0) | Publicada en `main` |
 | **It5** | Construcción | CU02, CU05, CU04 | `09/12/2026` | `padre 0.5.0`<br>`contratos 0.8.0`<br>`cliente 1.16.0`<br>`servidor 1.8.0` | [PR #151](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/151)<br>[Release v0.5.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.5.0) | Cerrada (`develop` en `0.6.0-SNAPSHOT`, PRs [#152](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/152) y [#153](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/153)) |
 | It6 | Construcción | CU18, CU19 | 09/12/26 | 10/12/26 | 09/12/26 | 11/12/26 *(pub. 12/12/26)* | 63,8 | Pendiente de consolidar | 1.595,00 | Pendiente de consolidar | `servidor 1.10.0` / `cliente 1.18.0` | [v0.6.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.6.0) | Publicada en main; cierre documental pendiente |
-| It7 | Construcción | CU16, CU11, CU21 | 10/12/26 | 12/12/26 | — | Pendiente | 71,2 | — | 1.780,00 | — | — | v0.7.0 | Pendiente |
+| It7 | Construcción | CU16, CU11, CU21 | 10/12/26 | 12/12/26 | 13/12/26 | En curso (`CU11` int. 14/12/26) | 71,2 | 3,5 *(parcial: CU11)* | 1.780,00 | 87,50 *(parcial: CU11)* | `servidor 1.11.0-SNAPSHOT` / `cliente 1.19.1-SNAPSHOT` | v0.7.0 *(pendiente)* | En curso (`CU11` integrado) |
 | It8 | Transición | — | 12/12/26 | 13/12/26 | — | Pendiente | 80,0 | — | 2.000,00 | — | — | v1.0.0 | Pendiente |
-| **Total** | **4 fases** | **22 CDU** | **28/09/26** | **13/12/26** | **28/09/26** | **En curso** | **897,2** | **77,9 *(parcial)*** | **22.430,00** | **1.947,50 *(parcial)*** | — | **0/8 publicadas** | **En curso** |
+| **Total** | **4 fases** | **22 CDU** | **28/09/26** | **13/12/26** | **28/09/26** | **En curso** | **897,2** | **81,4 *(parcial)*** | **22.430,00** | **2.035,00 *(parcial)*** | — | **4/8 publicadas** | **En curso** |
 
 ---
 
@@ -2160,3 +2160,97 @@ Los resultados detallados y las evidencias se recogen en [[Informes de pruebas]]
 El registro permanece en memoria y la integración se realiza dentro de una misma JVM. La cobertura de las operaciones auditadas se limita al montaje instrumentado.
 
 Quedan pendientes la integración transversal de los restantes casos de uso mediante #106, la ratificación de D-0014, la comprobación mediante SonarQube, la actualización del modelo compartido de Visual Paradigm y la consolidación del esfuerzo y costes reales.
+
+---
+
+### 4.7. Iteración 7 — Construcción
+
+- **Casos de uso:** CU16, CU11 y CU21.
+- **Release objetivo:** v0.7.0.
+- **Inicio previsto con agente:** 10/12/2026.
+- **Fin previsto con agente:** 12/12/2026.
+- **Esfuerzo previsto de la iteración:** 93,7 h sin agente (2.342,50 €) / 71,2 h con agente (1.780,00 €).
+- **Estado:** En curso. El caso de uso **CU11** se encuentra implementado, verificado e integrado en `develop` (`14/12/2026`). Quedan pendientes de consolidar las fichas de CU16 y CU21 y publicar la release `v0.7.0` en `main`.
+
+#### Seguimiento de CU11 — Consultar estadísticas de servicio por médico
+
+##### Datos generales
+
+| Campo | Resultado |
+|---|---|
+| Requisito funcional | RF11 (`RF11.1`–`RF11.5`) |
+| Actor principal | Médico (y Responsable en servidor) |
+| Fase / iteración | Construcción / 7 |
+| Release objetivo | v0.7.0 |
+| Responsable | Ana Navamuel Hazas (`Ana-NH`) |
+| Rama del cliente | `feature/CU11-cliente` |
+| Versión final del servidor | `1.11.0-SNAPSHOT` |
+| Versión final del cliente | `1.19.1-SNAPSHOT` |
+| Versión de contratos | `0.11.0-SNAPSHOT` |
+| Versión del padre | `0.6.0-SNAPSHOT` |
+| Decisiones arquitectónicas | D-0012 y D-0013 |
+| Pull Request | [#170](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/170) |
+| Commit de referencia | `a178a43` / `fc6a0ee` |
+| Inicio previsto con agente | 10/12/2026 |
+| Fin previsto con agente | 12/12/2026 |
+| Fecha de finalización e integración | 14/12/2026 |
+| Estado | Servidor y cliente implementados, verificados e integrados en `develop`; pendiente publicación de `v0.7.0` |
+
+##### Seguimiento de actividades
+
+| Actividad | Servidor | Cliente |
+|---|---|---|
+| Identificación de requisitos y análisis | Completados | Completados |
+| Diseño arquitectónico y contratos | Completado (`contratos 0.11.0-SNAPSHOT`) | Completado |
+| Implementación (`ServicioEstadisticasMedico` / MVC Swing) | Completada | Completada |
+| Diseño e implementación de pruebas | Completados (`CU11-casos-prueba.md`) | Completados (`CU11-casos-prueba-cliente.md`) |
+| Pruebas de integración cliente-servidor | Superadas (`EstadisticasMedicoClienteIntegracionTest`) | Superadas |
+| Verificación y regresión (`mvn clean verify`) | Superadas | Superadas |
+| Cobertura JaCoCo | Superada (`jacoco:check`) | Superada (`jacoco:check`) |
+| Documentación de pruebas en Wiki | Actualizada (`Informes de pruebas` §5, §6, §7.11) | Actualizada (`Informes de pruebas` §5, §6, §7.11) |
+| Versionado Maven | `1.11.0-SNAPSHOT` | `1.19.1-SNAPSHOT` |
+| Integración en `develop` | Completada | Completada (PR #170) |
+| Actualización de Visual Paradigm | Pendiente | Pendiente |
+
+##### Resultados de calidad
+
+| Indicador | Resultado | Cumplimiento |
+|---|---:|---|
+| Pruebas unitarias de vista y controlador cliente | 19/19 (`VistaEstadisticasMedicoTest`: 4, `ControladorEstadisticasMedicoTest`: 15) | Sí |
+| Pruebas de navegación y composición cliente | 4/4 (`NavegacionEstadisticasMedicoTest`) | Sí |
+| Pruebas unitarias del servicio y adaptador servidor | 12/12 (`ServicioEstadisticasMedicoTest`: 6, `GestionEstadisticasMedicoAdaptadorTest`: 6) | Sí |
+| Pruebas de integración cliente-servidor | 4/4 (`EstadisticasMedicoClienteIntegracionTest`) | Sí |
+| **Total de pruebas específicas de CU11** | **39/39** | **Sí** |
+| Pruebas globales del módulo cliente | 1.884/1.884 | Sí |
+| Pruebas globales del módulo servidor | 2.993/2.993 | Sí |
+| **Total de pruebas globales del reactor** | **4.877/4.877** | **Sí** |
+| Fallos, errores y pruebas omitidas | 0 | Sí |
+| Cobertura específica de líneas / ramas cliente (`VistaEstadisticasMedico`) | 100,00 % (`227/227`) / 85,71 % (`36/42`) | Sí |
+| Cobertura específica de líneas / ramas cliente (`ControladorEstadisticasMedico`) | 96,40 % (`134/139`) / 91,67 % (`55/60`) | Sí |
+| Cobertura específica de líneas / ramas servidor (`ServicioEstadisticasMedico`) | 98,08 % (`204/208`) / 88,41 % (`122/138`) | Sí |
+| Cobertura específica de líneas / ramas servidor (`GestionEstadisticasMedicoAdaptador`) | 100,00 % (`21/21`) / 80,00 % (`8/10`) | Sí |
+| Cobertura global de líneas / ramas del módulo cliente | 94,34 % (`7.832/8.302`) / 83,06 % (`2.697/3.247`) | Sí |
+| Cobertura global de líneas / ramas del módulo servidor | 97,40 % (`3.709/3.808`) / 90,50 % (`1.781/1.968`) | Sí |
+| Verificación local mediante `mvn clean verify` | BUILD SUCCESS | Sí |
+
+##### Seguimiento del esfuerzo y coste
+
+| Campo | Resultado |
+|---|---|
+| Esfuerzo inicial previsto de CU11 sin agente | 33,9 h |
+| Coste inicial publicado sin agente (25 €/h) | 848,00 € |
+| Esfuerzo inicial previsto de CU11 con agente | 26,4 h |
+| Coste inicial publicado con agente (25 €/h) | 659,00 € |
+| Esfuerzo real total de CU11 con agente | 3,5 h (3 h 30 min) |
+| Coste real total de CU11 (25 €/h) | 87,50 € |
+| Desviación respecto al esfuerzo previsto con agente | -22,9 h (-86,74 %) |
+| Desviación respecto al coste previsto con agente | -571,50 € (-86,72 %) |
+| Desviación temporal respecto al fin previsto de It7 | +2 días (14/12/2026 frente a 12/12/2026) |
+
+##### Observaciones
+
+Se ha implementado el caso de uso **CU11** para permitir al médico consultar indicadores globales de sus solicitudes, tiempos medios de espera y entrega de informe, uso de recursos y adherencia al seguimiento periódico, aplicando filtros opcionales por rango de fechas, modalidad y prioridad.
+
+En el servidor (`ServicioEstadisticasMedico` y `GestionEstadisticasMedicoAdaptador`) se aplican los controles de autorización y privacidad por identificador de médico conforme a D-0012 y D-0013. En el cliente (`VistaEstadisticasMedico` y `ControladorEstadisticasMedico`) se ha implementado la interfaz Swing MVC con ejecución asíncrona fuera del EDT (`SwingWorker`), bloqueo de consultas simultáneas y descarte seguro de resultados tardíos o de sesiones obsoletas.
+
+La verificación completa del reactor (`mvn clean verify`) superó **4.877 pruebas** (39 específicas de CU11) sin fallos ni omisiones, cumpliendo todos los umbrales de cobertura JaCoCo. El esfuerzo real invertido ha sido de **3,5 horas** (87,50 €), logrando una reducción del 86,74 % respecto a la estimación con agente, aunque la integración definitiva se produjo el **14/12/2026** (+2 días respecto al fin previsto de la iteración 7 el 12/12/2026). Los resultados detallados y evidencias se recogen en el apartado 7.11 de [[Informes de pruebas]].
