@@ -507,8 +507,7 @@ He aprendido a aplicar de manera práctica:
 
 Mi principal aprendizaje ha sido comprender que la calidad de un producto software depende tanto de su implementación como de la planificación, la organización del equipo, la documentación, las pruebas y el control de los cambios durante todo su ciclo de vida.)*
 
-## Lucía Villoldo Jiménez
-*(Se completará al finalizar el desarrollo del proyecto)*
+
 
 ## Celia Zarcero de la Morena (@celiazarcero)
 
