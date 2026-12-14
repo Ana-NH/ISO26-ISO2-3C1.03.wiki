@@ -1,5 +1,12 @@
 # 🏥 Sistema Integral de Gestión de Radiodiagnóstico e Imagen Médica del SESCAM
 
+![UCLM](https://img.shields.io/badge/Universidad-UCLM-A6192E)
+![ESI](https://img.shields.io/badge/Escuela-ESI-blue)
+![ISO II](https://img.shields.io/badge/Asignatura-ISO%20II-purple)
+![Grupo](https://img.shields.io/badge/Grupo-3C1.03-green)
+![Curso](https://img.shields.io/badge/Curso-2026%2F2027-blue)
+![Release](https://img.shields.io/badge/Release-v0.7.0-brightgreen)
+
 **Ingeniería del Software II · ESI UCLM · Grupo 3C1.03 · 2026/2027**
 
 El equipo desarrolla una aplicación cliente-servidor siguiendo el Proceso Unificado de Desarrollo (PUD), con asistencia de IA y supervisión humana. La Wiki reúne la planificación, las decisiones, el trabajo por caso de uso y las evidencias de cada incremento.
