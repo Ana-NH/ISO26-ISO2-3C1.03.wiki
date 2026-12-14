@@ -2820,6 +2820,35 @@ Rama bugfix/CU04-refactor-servicio · [#147](https://github.com/Ana-NH/ISO26-ISO
 
 Total contabilizado en el job, **3333**. BUILD SUCCESS.
 
+**Evidencia de Surefire — Cliente:**
+<img width="1347" height="422" alt="image" src="https://github.com/user-attachments/assets/8daaf4f1-ccdc-45fb-95a3-afd85dbac373" />
+
+**Evidencia de Surefire — Servidor:**
+<img width="1250" height="422" alt="image" src="https://github.com/user-attachments/assets/5fb8bf5f-8d52-4fce-99a1-7b2650f5f50c" />
+
+
+#### Cobertura global del cliente — CU04 Servidor
+
+**Evidencia de JaCoCo — Cliente:**
+
+<img width="1245" height="327" alt="image" src="https://github.com/user-attachments/assets/954e19a5-9fea-4f26-ba6d-e878da944ff5" />
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---|
+| Líneas | 5835/6175 | 94,49 % | 75 % | Sí |
+| Ramas | 1995/2427 | 82,20 % | 65 % | Sí |
+
+#### Cobertura global del servidor — CU04 Servidor
+
+**Evidencia de JaCoCo — Servidor:**
+
+<img width="1072" height="257" alt="image" src="https://github.com/user-attachments/assets/2d71ecb8-3063-48b5-9011-c7fa7df7768f" />
+
+| Indicador | Elementos cubiertos | Cobertura | Objetivo | Cumplimiento |
+|---|---:|---:|---:|---|
+| Líneas | 2376/2444 | 97,22 % | 75 % | Sí |
+| Ramas | 1081/1190 | 90,84 % | 65 % | Sí |
+
 #### Alcance de las mediciones
 
 La tabla inicial del 08/12 y #147 documentan la verificación previa a la etapa cliente. El cliente obtuvo 94,51 % de líneas y 82,20 % de ramas. El servidor obtuvo 97,22 % y 90,84 %. Las 208 pruebas propias del servidor cubren el 100 % de líneas y el 98,61 % de ramas. El cierre posterior d456ad6, con 1485 y 2038 pruebas, se conserva aparte. Sus imágenes no acreditan esta etapa.
