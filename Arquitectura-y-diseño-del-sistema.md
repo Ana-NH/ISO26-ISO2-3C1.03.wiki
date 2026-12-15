@@ -22,6 +22,17 @@ La frontera cliente-servidor es lógica. Las demostraciones integran objetos Jav
 
 El grafo de producción entre módulos es acíclico. El servidor incorpora el cliente para pruebas y el cliente de producción no importa el módulo servidor.
 
+**Módulo `aplicacion` (desde [v1.0.1](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.1)).** Es un cuarto módulo de composición que depende de `contratos`, `servidor` y `cliente`. Ninguno de ellos depende de él, así que el grafo sigue siendo acíclico. Contiene:
+
+| Clase | Responsabilidad |
+|---|---|
+| `Lanzador` | Punto de entrada (`main`) del JAR `radiodiagnostico-1.0.1.jar` |
+| `Entorno` | Crea una sola vez los repositorios en memoria, los simuladores de sistemas externos y los servicios reales de los 22 casos de uso, compartiendo los datos entre ellos |
+| `Datos` | Carga los datos sintéticos de demostración |
+| `SesionEscritorio` | Vincula la sesión autenticada con los servicios del cliente |
+
+El cliente recibe los servicios a través de la fábrica `AplicacionCliente.completa(...)` y solo conoce los contratos, así que se mantiene la separación cliente-servidor de D-0013. Cliente y servidor se ejecutan en la misma JVM, sin comunicación entre procesos (decisión D-0015).
+
 Las versiones independientes obligan a revisar ambos consumidores cuando cambia una firma.
 
 Véanse las decisiones [D-002, D-004 y D-0013](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/DECISIONS.md) y el [histórico de versiones del Plan de Gestión de la Configuración](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Plan-de-Gesti%C3%B3n-de-la-Configuraci%C3%B3n).
