@@ -210,19 +210,19 @@ Sin embargo, la composición ejecutable definitiva del producto continúa pendie
 | Pruebas automatizadas | 5007 superadas |
 | Demostraciones gráficas Swing | Disponibles |
 | Integración de servicios en una misma JVM | Disponible en los entornos de prueba |
-| Lanzador único del producto completo | Pendiente |
-| Composición común de servicios y repositorios | Pendiente de consolidación |
+| Lanzador único del producto completo | No acreditado |
+| Composición común de servicios y repositorios | Integrada en demostraciones individuales; lanzador único no acreditado |
 | Comunicación entre procesos independientes | No acreditada |
-| Arranque y cierre del programador CU07 en la composición final | Pendiente |
-| Validación de la instalación y aceptación definitiva | Pendiente |
+| Arranque y cierre del programador CU07 en la composición final | No acreditado mediante un lanzador único |
+| Validación de la instalación y aceptación definitiva | Pendiente de acreditación manual |
 
 Las demostraciones permiten comprobar las funcionalidades desarrolladas utilizando servicios reales del servidor y dependencias externas simuladas. Los datos se almacenan en memoria y se restablecen al reiniciar cada demostración.
 
-La resolución de la issue #106 deberá incorporar las instrucciones definitivas de instalación, configuración, arranque, parada y conservación de datos, junto con las correspondientes pruebas de integración y aceptación.
+La [issue #106](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/106) apareció cerrada como completada el 14/12/2026, pero conserva seis tareas descritas sin marcar y no contiene comentarios que acrediten su resolución. El cierre administrativo no demuestra la existencia de un lanzador único. No se ha localizado en el código de producción un ejecutable principal acreditado. Por ello, la composición y las instrucciones siguen requiriendo acreditación manual.
 
 ## 7. Conclusión
 
-El presente manual permite reproducir la construcción, las verificaciones automatizadas y las demostraciones disponibles en la release v0.7.0.
+El presente manual permite reproducir la construcción, las verificaciones automatizadas y las demostraciones disponibles en la release v1.0.0.
 
 La implementación funcional se encuentra integrada, mientras que la composición ejecutable definitiva y la aceptación del producto completo corresponden a las actividades pendientes de la fase de Transición.
 
