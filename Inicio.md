@@ -14,6 +14,8 @@ El ejemplo de **RF18 · Gestión de roles y permisos** permite recorrer los dist
 4. Comparar las PR [#154](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/154) y [#156](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/156) con el [informe de CU18](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Informes-de-pruebas#718-cu18--gestionar-roles-y-permisos-de-usuarios) y la [release v0.6.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.6.0). La tarea, la fusión, la aprobación y la publicación tienen registros distintos.
 5. Reproducir la demostración desde el [manual provisional](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Manual-de-instalación-y-usuario) y revisar las limitaciones en [Entrega y evaluación](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Entrega-final-y-evaluación-del-cumplimiento).
 
+Para consultar la documentación independiente de las prácticas de Testing, revisar [Parte Testing](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Parte-Testing).
+
 ## Cómo interpretar las fuentes
 
 La planificación recoge estimaciones e imputaciones parciales. Los informes identifican el alcance de las mediciones. Las etiquetas permiten recuperar el código publicado. La Wiki tiene un historial independiente. Las [autoevaluaciones](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Autoevaluación-y-experiencia) recogen el aprendizaje y la autocrítica de cada integrante y no sustituyen los resultados de pruebas.
