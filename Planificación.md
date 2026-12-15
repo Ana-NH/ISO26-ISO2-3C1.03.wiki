@@ -147,6 +147,13 @@ El calendario inicial se conserva como referencia.
 
 La fecha de finalización prevista con agente es el 13 de diciembre de 2026, reservando el día 14 para las comprobaciones en la clase de laboratorio y la entrega definitiva.
 
+### 2.3 Cierre real de las iteraciones 7 y 8
+
+| Iteración | Release | Fecha real | Padre | Contratos | Servidor | Cliente | Estado |
+|---|---|---|---:|---:|---:|---:|---|
+| It7 | [v0.7.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.7.0) | 14/12/2026 | 0.7.0 | 0.13.0 | 1.13.0 | 1.21.0 | Cerrada; CU16, CU11 y CU21 integrados |
+| It8 | [v1.0.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.0) | 14/12/2026 | 1.0.0 | 0.14.0 | 1.14.0 | 1.22.0 | Publicada; la aceptación completa de Transición y el lanzador único siguen pendientes |
+
 
 ## 3. Incorporación de los requisitos de calidad
 
@@ -315,7 +322,7 @@ De esta manera, la replanificación permite adaptar el desarrollo a las circunst
 | It5 | Construcción | CU02, CU05, CU04 | 09/12/26 | 09/12/26 | 72,6 | 17,9 | 2/3 (CU05, CU04) | 1.815,00 | 447,50 | padre 0.5.0 · contratos 0.8.0 · servidor 1.8.0 · cliente 1.16.0 | [v0.5.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.5.0) (09/12/26) | Cerrada |
 | It6 | Construcción | CU18, CU19 | 10/12/26 | 12/12/26 | 63,8 | — | 0/2 | 1.595,00 | — | padre 0.6.0 · contratos 0.10.0 · servidor 1.10.0 · cliente 1.18.0 | [v0.6.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.6.0) (12/12/26) | Cerrada |
 | It7 | Construcción | CU16, CU11, CU21 | 12/12/26 | 14/12/26 | 71,2 | 8,5 | 2/3 (CU11, CU21) | 1.780,00 | 212,50 | padre 0.7.0 · contratos 0.13.0 · servidor 1.13.0 · cliente 1.21.0 | [v0.7.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.7.0) (14/12/26) | Cerrada |
-| It8 | Transición | Integración, documentación y entrega final | 13/12/26 | 14/12/26 | 80,0 | — | — | 2.000,00 | — | padre 1.0.0 · contratos 0.14.0 · servidor 1.14.0 · cliente 1.22.0 | [v1.0.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.0) (14/12/26) | Cerrada (sin lanzador único, ver #106) |
+| It8 | Transición | Integración, documentación y entrega final | 13/12/26 | 14/12/26 | 80,0 | — | — | 2.000,00 | — | padre 1.0.0 · contratos 0.14.0 · servidor 1.14.0 · cliente 1.22.0 | [v1.0.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.0) (14/12/26) | Publicada; aceptación completa pendiente (sin lanzador único acreditado, ver #106) |
 | **Total** | **4 fases** | **22 CU** | **13/12/26** | **14/12/26** | **897,2** | **170,4** | **11/22** | **22.430,00** | **4.260,00** | — | **8/8 publicadas** | **Proyecto cerrado** |
 
 **Cierre del proyecto.** El proyecto finalizó el **14/12/2026** con la publicación de la release [v1.0.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.0), un día después de la fecha prevista con agente (13/12/2026) y dentro del plazo de entrega (15/12/2026). Se publicaron las 8 releases planificadas.
@@ -347,7 +354,7 @@ Todos los modelos se han utilizado en la nube, en las versiones de sus proveedor
 - Los 22 casos de uso disponen de implementación de cliente y servidor integrada en `develop`.
 - La integración del cliente de CU21 se ha completado mediante el PR #180.
 - La última ejecución de integración continua tomada como referencia ha finalizado correctamente: [GitHub Actions](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/49315856261), commit `b4879a1`.
-- La publicación de v0.7.0 y v1.0.0, la consolidación de las imputaciones de esfuerzo y el cierre de las actividades de transición permanecen pendientes.
+- v0.7.0 y v1.0.0 se encuentran publicados en GitHub. La consolidación de las imputaciones de esfuerzo y la acreditación de algunos objetivos de aceptación y Transición permanecen pendientes.
 - Las horas reales y los costes reales indicados son parciales y no representan todavía el esfuerzo definitivo del proyecto.
 - El coste se calcula utilizando una tarifa de referencia de 25 €/hora.
 - La estimación de It5 se ha obtenido provisionalmente por diferencia respecto al total estimado de la planificación y deberá contrastarse con el registro original.
@@ -2218,7 +2225,7 @@ Quedan pendientes la integración transversal de los restantes casos de uso medi
 - **Inicio previsto con agente:** 10/12/2026.
 - **Fin previsto con agente:** 12/12/2026.
 - **Esfuerzo previsto de la iteración:** 93,7 h sin agente (2.342,50 €) / 71,2 h con agente (1.780,00 €).
-- **Estado:** En curso. El CU11 se encuentra implementado, verificado e integrado en develop desde el 14/12/2026. El servidor del CU21 se ha integrado mediante el PR #175 y el cliente se ha implementado y verificado satisfactoriamente el 14/12/2026. Quedan pendientes de consolidar el seguimiento de CU16, el cierre de la integración del cliente CU21, los esfuerzos y costes reales y la publicación de la release v0.7.0 en main.
+- **Estado histórico del corte de la iteración:** En curso antes de su publicación. El CU11 se encuentra implementado, verificado e integrado en develop desde el 14/12/2026. El servidor del CU21 se ha integrado mediante el PR #175 y el cliente se ha implementado y verificado satisfactoriamente el 14/12/2026. Posteriormente se publicó v0.7.0 en main el 14/12/2026; siguen pendientes consolidar la revisión independiente, los esfuerzos y costes reales y la aceptación completa de Transición.
 
 #### Seguimiento de CU11 — Consultar estadísticas de servicio por médico
 
@@ -2242,7 +2249,7 @@ Quedan pendientes la integración transversal de los restantes casos de uso medi
 | Inicio previsto con agente | 10/12/2026 |
 | Fin previsto con agente | 12/12/2026 |
 | Fecha de finalización e integración | 14/12/2026 |
-| Estado | Servidor y cliente implementados, verificados e integrados en `develop`; pendiente publicación de `v0.7.0` |
+| Estado histórico | Servidor y cliente implementados, verificados e integrados en `develop`; publicada posteriormente `v0.7.0` el 14/12/2026 |
 
 ##### Seguimiento de actividades
 
@@ -2333,8 +2340,8 @@ La verificación completa del reactor (`mvn clean verify`) superó **4.877 prueb
 | Commit de fusión del servidor | `042cf25` |
 | Inicio real del cliente | 14/12/2026 |
 | Fin de implementación y verificación del cliente | 14/12/2026 |
-| Integración del cliente en develop | Pendiente de confirmar |
-| Estado | Servidor integrado y cliente implementado y verificado; pendiente de cierre de integración y publicación de v0.7.0 |
+| Integración del cliente en develop | Completada el 14/12/2026 mediante el [PR #180](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/180) |
+| Estado histórico | Servidor integrado y cliente implementado y verificado; integración completada y `v0.7.0` publicada posteriormente el 14/12/2026 |
 
 ##### Seguimiento de actividades
 
@@ -2482,4 +2489,4 @@ Los resultados detallados y las evidencias se recogen en el apartado 7.22 de [[I
 
 La funcionalidad permite consultar y actualizar estadísticas agregadas, sin incorporar filtros temporales ni exportación de informes a archivos.
 
-Quedan pendientes la consolidación del esfuerzo y coste reales, la acreditación de la revisión independiente, la medición de duplicación, la comprobación mediante SonarQube, la actualización de Visual Paradigm y la publicación de la release v0.7.0.
+Quedan pendientes la consolidación del esfuerzo y coste reales, la acreditación de la revisión independiente, la medición de duplicación, la comprobación mediante SonarQube y la actualización de Visual Paradigm. La release v0.7.0 se publicó posteriormente el 14/12/2026.
