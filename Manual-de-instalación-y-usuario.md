@@ -1,4 +1,4 @@
-> **Manual de instalación y usuario · Actualización del 14/12/2026.** La release final [v1.0.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.0) incorpora la implementación de los 22 casos de uso del sistema. Este manual permite construir el proyecto, ejecutar las pruebas automatizadas y explorar las demostraciones gráficas con datos sintéticos. **La v1.0.0 no incluye un lanzador único del producto completo:** cada funcionalidad se ejecuta mediante su demostración, como se explica en el apartado 6 y en la [issue #106](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/106). Los recorridos no requieren sistemas hospitalarios reales ni deben utilizar datos personales reales.
+> **Manual de instalación y usuario · Actualización del 15/12/2026.** La release final [v1.0.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.0) incorpora la implementación de los 22 casos de uso del sistema. Este manual permite construir el proyecto, ejecutar las pruebas automatizadas y explorar las demostraciones gráficas con datos sintéticos. **La v1.0.0 no incluye un lanzador único del producto completo:** cada funcionalidad se ejecuta mediante su demostración, como se explica en el apartado 6 y en la [issue #106](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/106). Los recorridos no requieren sistemas hospitalarios reales ni deben utilizar datos personales reales.
 
 ## 1. Preparar una copia
 
@@ -13,31 +13,22 @@ mvn -version
 git clone https://github.com/Ana-NH/ISO26-ISO2-3C1.03.git radiodiagnostico-demo
 Set-Location radiodiagnostico-demo
 git tag --list "v*" --sort=-version:refname
-git switch --detach v0.7.0
+git switch --detach v1.0.0
 git rev-parse HEAD
 git show HEAD:pom.xml
 Select-String -Path cliente/pom.xml,servidor/pom.xml,contratos/pom.xml -Pattern '<version>'
 ```
 
-La última [release publicada](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.7.0) corresponde al cierre de la fase de Construcción y se ha integrado en main mediante el commit `8f0e075`.
+La versión final publicada es [v1.0.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.0). La release incorpora los 22 casos de uso integrados.
 
-Las versiones publicadas de los módulos son:
-
-| Módulo | Versión |
-|---|---|
-| Proyecto padre | 0.7.0 |
-| Contratos | 0.13.0 |
-| Cliente | 1.21.0 |
-| Servidor | 1.13.0 |
+| Módulo | Versión en v1.0.0 |
+|---|---:|
+| Proyecto padre | 1.0.0 |
+| Contratos | 0.14.0 |
+| Cliente | 1.22.0 |
+| Servidor | 1.14.0 |
 
 El primer número de versión dentro de cada POM hijo corresponde a la versión del proyecto padre. El historial de versiones puede consultarse en el [Plan de Gestión de la Configuración](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Plan-de-Gestión-de-la-Configuración).
-
-**Elección de la versión para las demostraciones.** La release v0.7.0 incorpora CU18, CU11, CU16 y CU21, por lo que no es necesario cambiar a un corte anterior de desarrollo para acceder a sus demostraciones.
-
-```powershell
-git switch --detach a4301d450dbaf66deb1c3ad7ae290849b9aa325b
-git status -sb
-```
 
 ## 2. Construcción y resultados
 
@@ -52,7 +43,7 @@ Ejecutar desde la raíz, donde están los tres módulos. Los objetivos se solapa
 | Verificar sin pantalla | `mvn "-Djava.awt.headless=true" clean verify` | Pruebas automatizadas, sin inspección visual |
 | Generar informes docentes | `mvn clean install site site:stage` | Instalación en el repositorio Maven local, sitio e informes preparados para inspección |
 
-La verificación de la release v0.7.0 mediante `mvn "-Djava.awt.headless=true" clean verify` ha finalizado con BUILD SUCCESS.
+Las notas de las releases v0.7.0 y v1.0.0 publican estos resultados globales. Esta documentación no afirma que se haya repetido una ejecución independiente sobre cada tag.
 
 | Módulo | Pruebas ejecutadas | Fallos | Errores | Omitidas |
 |---|---:|---:|---:|---:|
@@ -91,7 +82,9 @@ Ejecutar una línea cada vez en la misma consola. Cerrar las ventanas antes de i
 
 ```powershell
 java "-Djava.awt.headless=false" -cp $cp es.uclm.esi.iso2.integracion.cu18.DemoGestionRolesPermisosCu18
+java "-Djava.awt.headless=false" -cp $cp es.uclm.esi.iso2.integracion.cu03.DemoHistorialPruebasCu03
 java "-Djava.awt.headless=false" -cp $cp es.uclm.esi.iso2.integracion.cu11.DemoEstadisticasMedicoCu11
+java "-Djava.awt.headless=false" -cp $cp es.uclm.esi.iso2.integracion.cu17.DemoConfiguracionParametrosCu17
 java "-Djava.awt.headless=false" -cp $cp es.uclm.esi.iso2.integracion.cu16.DemoInformesOperativosCu16 poblado
 java "-Djava.awt.headless=false" -cp $cp es.uclm.esi.iso2.integracion.cu21.DemoEstadisticasGlobalesCu21 poblado
 ```

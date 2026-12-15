@@ -10,15 +10,15 @@ Esta sección recoge la segunda parte de las prácticas de Ingeniería del Softw
 
 Los tres repositorios son públicos.
 
-## Estado verificable el 14/12/2026
+## Estado verificado el 15/12/2026
 
-| Problema | Público | Wiki propia | Rama `hotfix` | JUnit / Surefire | JaCoCo ≥80 % | Informe en Wiki | Estado |
-|---|---|---|---|---|---|---|---|
-| P1 Aparcamiento | Sí | No acreditada | No localizada | JUnit presente en el POM; Surefire no configurado explícitamente | No acreditado | Pendiente | Incompleto |
-| P2 Becas | Sí | Sí | No localizada | JUnit presente en el POM; Surefire no configurado explícitamente | Pendiente | Página activa; cobertura pendiente | Incompleto |
-| P3 Invernaderos | Sí | No acreditada | `hotfix/testing-p3` localizada | JUnit y Surefire configurados | JaCoCo configurado sin umbral bloqueante 80 % | Pendiente | Incompleto |
+| Problema | Repositorio y Wiki pública | Rama `hotfix` | JUnit / Surefire / JaCoCo | Informe de resultados y cobertura en la Wiki | Estado |
+|---|---|---|---|---|---|
+| P1 · Aparcamiento | [Repositorio](https://github.com/cristinarodriguez06/ISO2-2026-Grupo3C1.03-Testing-P1) · [Wiki](https://github.com/cristinarodriguez06/ISO2-2026-Grupo3C1.03-Testing-P1/wiki) | `hotfix/testing-problema1` | Configurados; cobertura superior al 80 % | Publicado: 152 pruebas, 97,30 % líneas y 100 % ramas | Acreditado |
+| P2 · Becas | [Repositorio](https://github.com/cristinarodriguez06/ISO2-2026-Grupo3C1.03-Testing-P2) · [Wiki](https://github.com/cristinarodriguez06/ISO2-2026-Grupo3C1.03-Testing-P2/wiki) | `hotfix/pruebas-junit` | Configurados; umbrales JaCoCo del 80 % | **Pendiente**: falta publicar resultados finales en su Wiki | Incompleto |
+| P3 · Riego de invernaderos | [Repositorio](https://github.com/cristinarodriguez06/ISO2-2026-Grupo3C1.03-Testing-P3) · [Wiki](https://github.com/cristinarodriguez06/ISO2-2026-Grupo3C1.03-Testing-P3/wiki) | `hotfix/testing-problema3` | Configurados; cobertura superior al 80 % | Publicado: 376 pruebas, 98,73 % líneas y 100 % ramas | Acreditado |
 
-La comprobación pública no acredita que los tres repositorios tengan añadida a `CarmenOrmeno` como colaboradora ni que el informe final esté publicado. Por ser repositorios públicos, esta colaboración no sería necesaria si se mantienen públicos.
+Los tres repositorios son públicos, por lo que su contenido es accesible al profesorado. La publicación del informe final de P2 continúa pendiente.
 
 ## Requisitos que debe cumplir el cierre
 

@@ -11,7 +11,7 @@ La siguiente matriz relaciona los requisitos funcionales con los casos de uso, s
 | RF00 | Iniciar sesión en el sistema | Todos | CU00 | It1 | It1 | v0.1.0 | Integrada | Análisis y diseño S/C |
 | RF01 | Consultar y gestionar sus citas programadas | Paciente | CU01 | It8 | It2 | v0.2.0 | Integrada | Análisis y diseño S/C |
 | RF02 | Recibir notificaciones y recordatorios para las citas, informes y preparación previa | Paciente | CU02 | It15 | It5 | v0.5.0 | Integrada | Diseño S/C |
-| RF03 | Consultar su historial de pruebas realizadas | Paciente | CU03 | It14 | It4 | v0.4.0 | Integrada | Análisis BCE, diseño y secuencias S/C |
+| RF03 | Consultar su historial de pruebas realizadas | Paciente | CU03 | It14 | It4 | v0.4.0 | Integrada | Diseño y secuencias S/C; análisis BCE pendiente |
 | RF04 | Comunicar incidencias y completar encuestas | Paciente | CU04 | It17 | It5 | v0.5.0 | Integrada | Análisis, diseño y secuencias S/C |
 | RF05 | Consultar información sobre pruebas de seguimiento y revisiones | Paciente | CU05 | It16 | It5 | v0.5.0 | Integrada | Análisis, diseño y secuencias S/C |
 | RF06 | Solicitar pruebas diagnósticas justificadas indicando prioridad | Médico | CU06 | It4 | It1 | v0.1.0 | Integrada | Análisis, diseño y secuencias S/C |
@@ -19,13 +19,13 @@ La siguiente matriz relaciona los requisitos funcionales con los casos de uso, s
 | RF08 | Consultar estado de solicitudes y agendas disponibles | Médico | CU08 | It13 | It4 | v0.4.0 | Integrada | Análisis, diseño y secuencias S/C |
 | RF09 | Crear y consultar informes e imágenes médicas | Médico | CU09 | It12 | It4 | v0.4.0 | Integrada | Análisis y diseño S/C |
 | RF10 | Registrar la realización de la prueba e incidencias | Médico | CU10 | It11 | It4 | v0.4.0 | Integrada | Análisis, diseño y secuencias S/C |
-| RF11 | Consultar estadísticas de uso de recursos y tiempos de espera para sus solicitudes | Médico | CU11 | It21 | It7 | v0.7.0 | Integrada | Análisis BCE, diseño y secuencias S/C |
+| RF11 | Consultar estadísticas de uso de recursos y tiempos de espera para sus solicitudes | Médico | CU11 | It21 | It7 | v0.7.0 | Integrada | Diseño y secuencias S/C; análisis BCE pendiente |
 | RF12 | Gestionar la modificación, alta y baja de los pacientes | Administrativo | CU12 | It2 | It1 | v0.1.0 | Integrada | Análisis, diseño y secuencias S/C |
 | RF13 | Asignar, reprogramar y cancelar citas | Administrativo | CU13 | It7 | It2 | v0.2.0 | Integrada | Análisis, diseño y secuencias S/C |
 | RF14 | Gestionar las agendas diarias de los médicos | Administrativo | CU14 | It6 | It1 | v0.1.0 | Integrada | Análisis, diseño y secuencias S/C |
 | RF15 | Gestionar listas de espera, prioridades y huecos de agenda | Administrativo | CU15 | It9 | It3 | v0.3.0 | Integrada | Diseño S/C |
 | RF16 | Generar informes sobre la ocupación de las agendas, esperas y cancelaciones | Administrativo | CU16 | It20 | It7 | v0.7.0 | Integrada | Análisis, diseño y secuencias S/C |
-| RF17 | Configurar parámetros del sistema | Administrador | CU17 | It3 | It1 | v0.1.0 | Integrada | Análisis BCE, diseño y secuencias S/C |
+| RF17 | Configurar parámetros del sistema | Administrador | CU17 | It3 | It1 | v0.1.0 | Integrada | Diseño y secuencias S/C; análisis BCE pendiente |
 | RF18 | Gestionar roles y permisos de usuarios | Administrador | CU18 | It18 | It6 | v0.6.0 | Integrada | Análisis y diseño S/C |
 | RF19 | Auditar actividades y accesos a datos clínicos | Administrador | CU19 | It19 | It6 | v0.6.0 | Integrada | Análisis y diseño S/C |
 | RF20 | Integrar el sistema con otros sistemas hospitalarios | Administrador | CU20 | It5 | It1 | v0.1.0 | Integrada | Análisis, diseño y secuencias S/C |
@@ -33,7 +33,7 @@ La siguiente matriz relaciona los requisitos funcionales con los casos de uso, s
 
 **Leyenda:** S/C hace referencia al servidor y al cliente. La columna de documentación UML identifica los archivos PlantUML individuales localizados en el repositorio. La ausencia de una categoría no implica necesariamente que no existan diagramas de ese tipo dentro de otros archivos o en Visual Paradigm.
 
-**Cierre de las ampliaciones del 15/12/2026:** se han incorporado retrospectivamente los análisis BCE de cliente y servidor de CU03, CU11 y CU17. Con ellos, los 22 casos disponen de análisis individual S/C. Esta ampliación documental no cambia las releases en las que se implementaron los casos de uso.
+**Ampliación documental pendiente (15/12/2026):** los análisis BCE retrospectivos de CU03, CU11 y CU17 están preparados para revisión, pero sus archivos todavía no están en `develop`. Hasta que se incorporen, el repositorio acredita análisis individual S/C para 19/22 casos. Esta ampliación no cambia las releases en las que se implementaron los casos de uso.
 
 ### Estado final de los requisitos funcionales
 
@@ -44,7 +44,7 @@ Con la publicación de la release v1.0.0 el 14/12/2026, se acredita la integraci
 | Requisitos funcionales identificados | 22/22 |
 | Casos de uso implementados e integrados | 22/22 |
 | Casos de uso con diseño del servidor y del cliente | 22/22 |
-| Casos de uso con archivos específicos de análisis S/C | 22/22 |
+| Casos de uso con archivos específicos de análisis S/C | 19/22 |
 | Casos de uso con archivos específicos de secuencias S/C | 22/22 |
 | Casos de uso con catálogos de pruebas S/C | 22/22 |
 | Releases publicadas | 8 |
@@ -52,7 +52,7 @@ Con la publicación de la release v1.0.0 el 14/12/2026, se acredita la integraci
 | Pruebas automatizadas superadas | 5.007 |
 | Fallos, errores y omisiones | 0 |
 
-La verificación final del proyecto mediante Maven ha finalizado correctamente, con 1.952 pruebas del cliente y 3.055 pruebas del servidor. La cobertura de líneas alcanza el 94,43 % en el cliente y el 97,37 % en el servidor, superando el objetivo establecido del 80 %.
+Las notas de las releases v0.7.0 y v1.0.0 publican los resultados globales de Surefire, JaCoCo y PMD CPD. Esta documentación no afirma que se haya repetido una ejecución independiente sobre cada tag.
 
 La implementación funcional se encuentra integrada, aunque la aceptación definitiva debe considerar las limitaciones técnicas y las actividades correspondientes a la fase de Transición.
 
@@ -68,9 +68,9 @@ La implementación funcional se encuentra integrada, aunque la aceptación defin
 
 | Caso | RF | Diseño servidor | Diseño cliente | Secuencia servidor | Secuencia cliente | Estado |
 |---|---|---|---|---|---|---|
-| CU03 | RF03 | [Diseño servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU03-diseno-servidor.puml) | [Diseño cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU03-diseno-cliente.puml) | [Secuencia servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU03-secuencias-servidor.puml) | [Secuencia cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU03-secuencias-cliente.puml) | Implementado; faltan capturas manuales |
-| CU11 | RF11 | [Diseño servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU11-diseno-servidor.puml) | [Diseño cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU11-diseno-cliente.puml) | [Secuencia servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU11-secuencias-servidor.puml) | [Secuencia cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU11-secuencias-cliente.puml) | Implementado y probado; faltan capturas finales |
-| CU17 | RF17 | [Diseño servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU17-diseno-servidor.puml) | [Diseño cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU17-diseno-cliente.puml) | [Secuencia servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU17-secuencias-servidor.puml) | [Secuencia cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU17-secuencias-cliente.puml) | Implementado; test vacío eliminado; faltan capturas finales |
+| CU03 | RF03 | [Diseño servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU03-diseno-servidor.puml) | [Diseño cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU03-diseno-cliente.puml) | [Secuencia servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU03-secuencias-servidor.puml) | [Secuencia cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU03-secuencias-cliente.puml) | Implementado; capturas JaCoCo específicas y Surefire globales incorporadas |
+| CU11 | RF11 | [Diseño servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU11-diseno-servidor.puml) | [Diseño cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU11-diseno-cliente.puml) | [Secuencia servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU11-secuencias-servidor.puml) | [Secuencia cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU11-secuencias-cliente.puml) | Implementado y probado; capturas de JaCoCo específica y Surefire de CU11 pendientes |
+| CU17 | RF17 | [Diseño servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU17-diseno-servidor.puml) | [Diseño cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU17-diseno-cliente.puml) | [Secuencia servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU17-secuencias-servidor.puml) | [Secuencia cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU17-secuencias-cliente.puml) | Implementado; test vacío eliminado; capturas JaCoCo específicas y Surefire globales incorporadas |
 
 ### Consideraciones sobre la planificación
 

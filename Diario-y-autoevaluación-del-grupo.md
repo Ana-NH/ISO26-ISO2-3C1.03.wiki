@@ -49,7 +49,7 @@ Esta página recoge los apartados de autoevaluación que se piden para la entreg
 - **Pruebas:** casi 5.000 pruebas automatizadas sin fallos, con cobertura de más del 94 % de líneas en cliente y más del 97 % en servidor. Los umbrales de JaCoCo son bloqueantes, la duplicación de código (PMD CPD) es inferior al 2 % y se han aplicado técnicas de diseño de pruebas (equivalencia, valores límite, Each-Use y Pairwise).
 - **Gestión de la configuración:** Git Flow con ramas `feature/`, `bugfix/`, `release/` y `docs/`, todo integrado mediante Pull Requests, ocho releases con Semantic Versioning y CI en cada cambio.
 - **Arquitectura:** separación en módulos `contratos`, `servidor` y `cliente`, programación orientada a interfaces y MVC en el cliente, con las decisiones documentadas en `DECISIONS.md`.
-- **Trazabilidad y documentación:** actas, Issues, PR, releases y wiki enlazados entre sí, como muestra la traza de RF18.
+- **Trazabilidad y documentación:** actas, Issues, PR, releases y Wiki enlazados entre sí, como muestra la traza de RF03.
 
 **Lo que resta nota, y lo reconocemos:**
 - **Empezamos mal:** la lógica en los *mocks* nos obligó a refactorizar y a replanificar a mitad de proyecto.
@@ -59,23 +59,25 @@ Esta página recoge los apartados de autoevaluación que se piden para la entreg
 - **Faltan aprobaciones formales** (*Approve*) en parte de los Pull Requests, aunque siempre fusionó una persona distinta de la autora.
 - **La autorización del servidor no es homogénea:** algunos casos de uso (por ejemplo, CU12 y CU13) solo comprueban el rol en el cliente.
 
-### Traza de un requisito: RF18 · Gestionar roles y permisos de usuarios
+### Traza de un requisito: RF03 · Consultar el historial de pruebas realizadas
 
 | Paso | Evidencia |
 |---|---|
-| Requisito | RF18, actor Administrador, en [Requisitos y casos de uso](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Requisitos-y-casos-de-uso) → CU18 |
-| Planificación | Iteración 6 de la replanificación del 30/11, release prevista `v0.6.0` ([Planificación](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Planificación)) |
-| Responsable | Cristina Rodríguez ([Equipos y roles](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Equipos-y-roles)) |
-| Tarea | [Issue #25](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/25) en el tablero Kanban |
-| Análisis y diseño | Modelos BCE, clases y secuencias de servidor y cliente en `docs/diagramas/CU18-*` |
-| Contrato | Interfaz `GestionRolesPermisos` en el módulo `contratos` |
-| Implementación | [PR #154](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/154) (servidor) y [PR #156](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/156) (cliente) |
-| Pruebas | Catálogo CU18 con matrices Each-Use (73/73) y Pairwise (240/240), informe en [Informes de pruebas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Informes-de-pruebas) |
-| Release | [v0.6.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.6.0), incluida en la versión final `v1.0.0` |
+| Requisito | RF03 → CU03, definido en [Requisitos y casos de uso](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Requisitos-y-casos-de-uso) |
+| Planificación | Iteración 4 replanificada; release v0.4.0 |
+| Análisis | Modelos BCE de cliente y servidor, añadidos retrospectivamente en `docs/diagramas/CU03-analisis-*.puml` |
+| Diseño y secuencias | Modelos de cliente y servidor en `docs/diagramas/CU03-*` |
+| Contrato e implementación | `HistorialPruebasPaciente`; implementación del servidor en PR #124 y cliente en PR #125 |
+| Pruebas | Catálogos de CU03, pruebas específicas y evidencias; los totales globales de Surefire se informan aparte |
+| Release | [v0.4.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.4.0) |
 
-La traza muestra que el requisito se puede seguir desde su definición hasta su publicación pasando por todas las disciplinas del PUD. Es el principal motivo de la nota que proponemos.
+La traza permite seguir el requisito hasta su implementación, pruebas y release. Los análisis se documentan retrospectivamente y no se presentan como anteriores a la implementación. Los archivos de análisis indicados aún están pendientes de incorporarse a `develop`.
 
-## 3. Evaluación de la asignatura
+## 3. Autoevaluación personal
+
+Las valoraciones individuales de las seis integrantes se recogen en [Autoevaluación y experiencia](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Autoevaluaci%C3%B3n-y-experiencia). Cada integrante debe revisar y confirmar personalmente su texto y la nota propuesta.
+
+## 4. Evaluación de la asignatura
 
 **Lo que nos ha gustado:**
 - Hacer un proyecto grande y realista en equipo, en lugar de ejercicios sueltos. Es la primera vez que trabajamos en algo parecido a un proyecto profesional.
@@ -88,7 +90,7 @@ La traza muestra que el requisito se puede seguir desde su definición hasta su 
 - Una revisión de seguimiento más temprana, por ejemplo a mediados de noviembre. Los errores de base se habrían corregido antes y la refactorización habría costado menos.
 - Más indicaciones sobre cómo documentar el uso de la IA y cómo registrar las horas desde el principio.
 
-## 4. Consejos para los alumnos del año que viene
+## 5. Consejos para los alumnos del año que viene
 
 1. **Leed el enunciado varias veces**, al principio y a mitad del proyecto. Cosas que parecen secundarias (las releases, las ramas `bugfix`, las horas) luego cuentan mucho.
 2. **No metáis lógica de negocio en los *mocks*.** Los mocks solo simulan sistemas externos; la lógica va en servicios reales desde el primer día.

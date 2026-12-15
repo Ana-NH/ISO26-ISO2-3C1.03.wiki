@@ -7,8 +7,8 @@ La documentación conjunta conserva los cinco bloques exigidos en dos páginas e
 1. [Diario del proyecto](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Diario-y-autoevaluación-del-grupo#1-diario-del-proyecto).
 2. [Autoevaluación como grupo](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Diario-y-autoevaluación-del-grupo#2-autoevaluación-como-grupo).
 3. Autoevaluación personal de cada integrante: los bloques individuales de esta página.
-4. [Evaluación de la asignatura](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Diario-y-autoevaluación-del-grupo#3-evaluación-de-la-asignatura).
-5. [Consejos para el próximo curso](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Diario-y-autoevaluación-del-grupo#4-consejos-para-los-alumnos-del-año-que-viene).
+4. [Evaluación de la asignatura](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Diario-y-autoevaluación-del-grupo#4-evaluación-de-la-asignatura).
+5. [Consejos para el próximo curso](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Diario-y-autoevaluación-del-grupo#5-consejos-para-los-alumnos-del-año-que-viene).
 
 Espacio reservado para la valoración personal y autocrítica constructiva de cada miembro del equipo sobre el aprendizaje y desempeño como Ingenieros del Software a lo largo del curso:
 
@@ -22,6 +22,7 @@ Espacio reservado para la valoración personal y autocrítica constructiva de ca
 - **Desarrollo tras la refactorización (diciembre 2026):**
   - **CU17 (Configurar parámetros del sistema):** Refactorización del servicio real en el servidor (`bugfix/CU17-refactor-servicio`, `PR #69`) e implementación completa del cliente Swing MVC, adaptador y pruebas (`feature/CU17-cliente`, `PR #86`).
   - **CU03 (Consultar historial de pruebas realizadas):** Implementación del servicio real y adaptador en el servidor (`feature/CU03-servidor`, `PR #124`) y del cliente Swing MVC de historial de pruebas (`feature/CU03-cliente`, `PR #125`).
+  - **CU11 — Consultar estadísticas de uso de recursos y tiempos de espera:** participación en el servicio/adaptador del servidor (PR #171) y el cliente Swing MVC (PR #172). Se registran 39 ejecuciones específicas; no deben confundirse con las métricas globales del módulo.
 - **Gestión de releases, integración y documentación:**
   - Preparación, verificación y cierre de las *releases* siguiendo estrictamente el flujo Git Flow: integración de **`v0.1.0`** (`PR #128`), preparación y cierre de **`v0.3.0`** y **`v0.4.0`** (con retorno a `develop` mediante `PR #136` y `PR #137`), y cierre completo de **`v0.5.0`** (`Issue #150`, `PR #151` a `main`, etiqueta anotada y retorno a `develop` en `0.6.0-SNAPSHOT` mediante `PR #152` y `PR #153`), verificando la regresión global (`3.523` pruebas en verde), JaCoCo y PMD CPD (`0,49 %` de duplicación global).
   - Revisión e integración de Pull Requests del equipo en `develop` (`PR #57`, `#59`, `#62`, `#75`, `#77`, `#108`, `#111`, `#113`, `#115`, `#120`, `#121`) y redacción continuada de las **Actas de reuniones** (Actas 01 a 10) y actualizaciones de la Wiki (`Planificación`, `Informes de pruebas` y `Calidad`).

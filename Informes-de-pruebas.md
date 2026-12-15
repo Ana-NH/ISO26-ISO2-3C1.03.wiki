@@ -209,9 +209,22 @@ de los módulos en cada ejecución relevante. Las menciones a trabajo pendiente 
 | 14/12/2026 | Cliente | 1.19.2-SNAPSHOT | develop (2b4a944) | 1884 | 0 | 0 | 0 | 94,36 % | 83,04 % |
 | 14/12/2026 | Servidor | 1.12.0-SNAPSHOT | develop (2b4a944) | 3047 | 0 | 0 | 0 | 97,43 % | 90,50 % |
 
+### Cierre global publicado en las releases v0.7.0 y v1.0.0
+
+Las notas de ambas releases publican las siguientes métricas globales del reactor. Son cifras de módulo o globales y no deben atribuirse a un caso de uso individual. Su publicación no acredita una ejecución nueva e independiente sobre cada tag.
+
+| Indicador | Cliente | Servidor | Global |
+|---|---:|---:|---:|
+| Surefire: pruebas superadas | 1.952 | 3.055 | 5.007 |
+| Fallos / errores / omitidas | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| JaCoCo: líneas | 94,43 % (8.131/8.611) | 97,37 % (3.820/3.923) | — |
+| JaCoCo: ramas | 83,04 % (2.762/3.326) | 90,50 % (1.800/1.989) | — |
+| PMD CPD | 3,35 % | 0,85 % | 2,28 % (663/29.129 líneas) |
+
+Fuentes: [release v0.7.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.7.0) y [release v1.0.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.0).
+
 Los resultados de cada ejecución corresponden al estado del código existente en la rama indicada en el momento de realizar las pruebas.
 Las diferencias en el número de pruebas y en los porcentajes de cobertura entre ramas pueden deberse al desarrollo paralelo de los casos de uso.
-Los resultados globales definitivos se obtendrán tras integrar los cambios correspondientes en develop.
 
 ### 5.1. Evidencias globales del 01/12/2026 — CU00 Servidor
 
@@ -3722,7 +3735,7 @@ El resultado ponderado queda por debajo del objetivo del 3 %. CPD es una medici�
 
 Las evidencias actuales están organizadas en tres carpetas permanentes dentro de `docs/pruebas/evidencias/`.
 
-Cada carpeta contiene informes reproducibles de Surefire, JaCoCo y, cuando procede, PMD CPD. Las capturas PNG manuales podrán incorporarse posteriormente sin modificar la estructura actual.
+Cada carpeta contiene informes de Surefire, JaCoCo y, cuando procede, PMD CPD. Las capturas PNG disponibles se identifican con su alcance; los totales globales de módulo no se atribuyen a un caso de uso individual.
 
 #### CU03 — Consultar el historial de pruebas realizadas
 
@@ -3741,7 +3754,7 @@ Las clases principales alcanzan:
 - `VistaHistorialPruebasPaciente`: 136/136 líneas y 28/36 ramas.
 - `ControladorHistorialPruebasPaciente`: 73/78 líneas y 22/30 ramas.
 
-Capturas manuales pendientes: historial Swing, detalle Swing, Surefire servidor/cliente y JaCoCo servidor/cliente.
+Las capturas JaCoCo específicas corresponden a `GestionHistorialPruebasPacienteService`, `HistorialPruebasPacienteAdaptador`, `ControladorHistorialPruebasPaciente` y `VistaHistorialPruebasPaciente`. Las capturas Surefire muestran los totales globales de cliente y servidor, no las 29 ejecuciones específicas de CU03. Las capturas históricas QA01–QA03 se conservan sin duplicarlas. Véanse el [inventario de evidencias](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU03/README.md) y sus [capturas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/tree/develop/docs/pruebas/evidencias/CU03).
 
 #### CU11 — Estadísticas de uso y tiempos de espera
 
@@ -3753,7 +3766,7 @@ Capturas manuales pendientes: historial Swing, detalle Swing, Surefire servidor/
 - [CPD — cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU11/cpd-cliente.html)
 - [Fichero de resumen](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU11/README.md)
 
-Surefire acredita 39 ejecuciones específicas: 39 superadas, 0 fallos, 0 errores y 0 omitidas.
+Surefire acredita 39 ejecuciones específicas: 39 superadas, 0 fallos, 0 errores y 0 omitidas. Este resultado es distinto de los totales globales de módulo publicados en el apartado anterior.
 
 Las clases principales alcanzan:
 
@@ -3762,9 +3775,9 @@ Las clases principales alcanzan:
 - `VistaEstadisticasMedico`: 227/227 líneas y 36/42 ramas.
 - `ControladorEstadisticasMedico`: 134/139 líneas y 55/60 ramas.
 
-PMD CPD registra 1,689 % en cliente y 0,270 % en servidor.
+Los informes CPD enlazados corresponden a mediciones de módulo y no a una medición exclusiva de CU11.
 
-Capturas manuales pendientes: demostración Swing, revocación de sesión, resumen Surefire y resumen JaCoCo/CPD.
+Las capturas actuales bajo `docs/pruebas/evidencias/CU11/` muestran clases de `EstadisticasGlobales` y `ListasEspera`; no acreditan cobertura de las estadísticas individuales por médico. Las 39 ejecuciones específicas de CU11 son un resultado distinto de los totales globales. Las capturas JaCoCo de las clases de CU11 y las capturas Surefire correspondientes siguen pendientes de incorporación. No atribuir el total del módulo ni las capturas de otros componentes a CU11. Véase el [inventario de evidencias](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU11/README.md).
 
 #### CU17 — Configurar parámetros del sistema
 
@@ -3789,9 +3802,9 @@ Las clases principales alcanzan:
 
 El fichero vacío `GestionParametrosSistemaMockTest.java` fue eliminado.
 
-PMD CPD registra 1,689 % en cliente y 0,270 % en servidor.
+Los informes PMD CPD enlazados corresponden a mediciones de módulo, no a una medición exclusiva de CU17.
 
-Capturas manuales pendientes: configuración Swing, resumen Surefire, resumen JaCoCo y resumen CPD.
+Las capturas JaCoCo disponibles son específicas de las clases de CU17; las capturas Surefire son resúmenes globales de los módulos cliente y servidor, no pruebas exclusivas de CU17. Los informes CPD enlazados también son de módulo. Véase el [inventario de evidencias](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU17/README.md) y las [capturas disponibles](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/tree/develop/docs/pruebas/evidencias/CU17).
 
 #### Criterio documental
 
@@ -4653,12 +4666,19 @@ Servidor integrado mediante #124 (2287640) y cliente mediante #125 (ea14dcd).
 | Pruebas | Catálogos servidor y cliente presentes; integración cliente-servidor presente |
 | Reactor | `mvn "-Djava.awt.headless=true" clean verify` — `BUILD SUCCESS` |
 | PMD CPD | Cliente 1,689 %; servidor 0,270 % sobre código de producción |
-| Evidencias gráficas | Pendientes capturas PNG: Surefire servidor/cliente, JaCoCo servidor/cliente y recorrido Swing |
+| Evidencias gráficas | Capturas JaCoCo específicas y Surefire global incorporadas el 15/12/2026; la inspección visual de la demo sigue sin acreditarse |
 
 - [Diseño servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU03-diseno-servidor.puml)
 - [Diseño cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU03-diseno-cliente.puml)
 - [Secuencia servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU03-secuencias-servidor.puml)
 - [Secuencia cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/diagramas/CU03-secuencias-cliente.puml)
+
+#### Actualización de evidencias — 15/12/2026
+
+Se incorporaron cuatro capturas JaCoCo específicas de las clases de CU03 y dos capturas Surefire con los totales globales de los módulos cliente y servidor. Estas capturas no representan exclusivamente las 29 ejecuciones de CU03. QA01–QA03 son evidencias históricas y se conservan sin duplicarlas. La existencia de capturas de cobertura y pruebas no acredita por sí sola la inspección visual de la demo.
+
+- [Inventario y alcance de las capturas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU03/README.md)
+- [Capturas CU03](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/tree/develop/docs/pruebas/evidencias/CU03/capturas)
 
 ### 7.5. CU04 — Comunicar incidencias y completar encuestas
 
@@ -8935,6 +8955,14 @@ El diseño de pruebas se encuentra en `docs/pruebas/CU17-casos-prueba-cliente.md
 
 **Actualización del estado de integración.** La PR #86 del cliente se integró en develop (714bf21). Las menciones anteriores a la fusión pendiente corresponden al momento de las pruebas.
 
+#### Actualización de evidencias — 15/12/2026
+
+Se incorporaron cuatro capturas JaCoCo específicas de CU17 y dos capturas Surefire que muestran los totales globales de los módulos cliente y servidor, no pruebas exclusivas del caso. Los informes CPD de cliente y servidor están disponibles como HTML, pero son mediciones de módulo y no capturas específicas de CU17. El archivo vacío `GestionParametrosSistemaMockTest.java` no existe en `develop`.
+
+- [Inventario y alcance de las capturas](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU17/README.md)
+- [Capturas CU17](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/tree/develop/docs/pruebas/evidencias/CU17/capturas)
+- [CPD cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU17/cpd-cliente.html) · [CPD servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU17/cpd-servidor.html)
+
 ### 7.18. CU18 — Gestionar roles y permisos de usuarios
 
 #### Datos generales
@@ -10386,7 +10414,7 @@ La demostración se realiza en un entorno controlado de pruebas, sin establecer 
 | POM padre / contratos / cliente / servidor | `0.6.0-SNAPSHOT` / `0.12.0-SNAPSHOT` / `1.19.2-SNAPSHOT` / `1.12.0-SNAPSHOT` |
 | Verificación | `mvn "-Djava.awt.headless=true" clean verify` — `BUILD SUCCESS` |
 | Actor | Médico |
-| Release | `v0.7.0` prevista; la última release publicada consultada es `v0.6.0` |
+| Release | [v0.7.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.7.0) publicada para CU11; incluida posteriormente en la release final [v1.0.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.0) |
 
 #### Objetivo, alcance y diseño de pruebas
 
@@ -10437,7 +10465,11 @@ No se ha localizado una prueba CU11 específica de expiración temporal de sesi�
 - [Diseño servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/9a78501f5a89cdca6371a9c551b25e42749cb0b9/docs/diagramas/CU11-diseno-servidor.puml) · [Diseño cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/9a78501f5a89cdca6371a9c551b25e42749cb0b9/docs/diagramas/CU11-diseno-cliente.puml)
 - [Secuencia servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/9a78501f5a89cdca6371a9c551b25e42749cb0b9/docs/diagramas/CU11-secuencias-servidor.puml) · [Secuencia cliente](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/9a78501f5a89cdca6371a9c551b25e42749cb0b9/docs/diagramas/CU11-secuencias-cliente.puml)
 
-Existe el lanzador `DemoEstadisticasMedicoCu11`, pero no se ha localizado evidencia de ejecución manual, acta MAN-XX ni capturas en `docs/pruebas/evidencias/`. No se declara superada la verificación gráfica. Los informes locales están en `cliente/target/surefire-reports/`, `servidor/target/surefire-reports/` y los respectivos `target/site/jacoco/`; son artefactos generados y no enlaces permanentes de GitHub.
+Existe el lanzador `DemoEstadisticasMedicoCu11`, pero no se ha localizado evidencia de ejecución manual ni acta MAN-XX. No se declara superada la verificación gráfica.
+
+Las capturas actuales bajo `docs/pruebas/evidencias/CU11/` muestran clases de `EstadisticasGlobales` y `ListasEspera`; no acreditan cobertura de las estadísticas individuales por médico. Las 39 ejecuciones específicas de CU11 son un resultado distinto de los totales globales. Las capturas JaCoCo de las clases de CU11 y las capturas Surefire correspondientes siguen pendientes de incorporación. No atribuir el total del módulo ni las capturas de otros componentes a CU11. Véanse el [inventario](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU11/README.md) y las [capturas disponibles](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/tree/develop/docs/pruebas/evidencias/CU11/capturas).
+
+Los informes locales de Maven están en `cliente/target/surefire-reports/`, `servidor/target/surefire-reports/` y los respectivos `target/site/jacoco/`; son artefactos generados y no enlaces permanentes de GitHub.
 
 #### Cierre técnico actualizado — 14/12/2026
 
@@ -10448,9 +10480,9 @@ Existe el lanzador `DemoEstadisticasMedicoCu11`, pero no se ha localizado eviden
 | JaCoCo servidor — adaptador | 21/21 líneas, 8/10 ramas |
 | JaCoCo cliente — vista | 227/227 líneas, 36/42 ramas |
 | JaCoCo cliente — controlador | 134/139 líneas, 55/60 ramas |
-| PMD CPD | Cliente 1,689 %; servidor 0,270 % sobre código de producción |
+| PMD CPD | Medición de módulo: cliente 1,689 %; servidor 0,270 % sobre código de producción; no es una métrica exclusiva de CU11 |
 | Reactor | `BUILD SUCCESS` |
-| Evidencia gráfica | Pendiente: demo Swing, Surefire, JaCoCo y CPD |
+| Evidencia gráfica | Pendientes las capturas JaCoCo de las clases específicas de CU11 y las capturas Surefire de sus pruebas |
 
 ### 7.22. CU21 — Generar estadísticas globales y reportes de uso
 
