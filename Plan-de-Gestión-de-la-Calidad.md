@@ -36,6 +36,18 @@ Esta revisión documental utiliza ejecuciones registradas y resultados publicado
 
 Los resultados cuantitativos de v0.7.0 no se atribuyen automáticamente a v1.0.0, cuya evaluación debe realizarse sobre su revisión correspondiente.
 
+**Resultados de la versión entregada (v1.0.1, 15/12/2026)**, según el [informe de transición](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/v1.0.1/docs/Informe-1.0.1.md):
+
+| Módulo | Pruebas | Fallos y errores | Cobertura de líneas | Cobertura de ramas | Duplicación (PMD CPD) |
+|---|---:|---:|---:|---:|---:|
+| contratos | 0 | 0 | — | — | 0,00 % |
+| cliente | 1.953 | 0 | 93,70 % | 82,92 % | 2,94 % |
+| servidor | 3.055 | 0 | 97,43 % | 90,50 % | 0,84 % |
+| aplicacion | 8 | 0 | 92,13 % | 95,83 % | 0,00 % |
+| **Global** | **5.016** | **0** | **94,81 %** | **85,80 %** | **2,01 %** |
+
+Todos los módulos superan el umbral bloqueante de JaCoCo (80 % de líneas y ramas) y la duplicación global es inferior al objetivo del 3 %. La duplicación bajó del 2,47 % de la v1.0.0 al 2,01 % gracias a la refactorización de tablas y componentes Swing compartidos. Además, la aplicación se ejecutó manualmente con el JAR y las cuatro cuentas de demostración, comprobando la **usabilidad** y la **portabilidad** (ISO/IEC 25010) del producto distribuido.
+
 No se acredita certificación ISO, cumplimiento integral del RGPD ni aptitud para explotación clínica.
 
 Referencias:
@@ -194,7 +206,7 @@ La columna It del apartado 8 sigue este último criterio.
 | Construcción · It5 | CU02, 05 y 04. Revisar recordatorios, seguimiento e incidencias | v0.5.0 publicada, acta 10 |
 | Construcción · It6 | CU18 y 19. Contrastar permisos y eventos de auditoría | v0.6.0 publicada |
 | Construcción · It7 | CU16, 11 y 21. Conciliar tiempos, filtros, totales y restricciones por perfil | v0.7.0 publicada. 22/22 CU integrados |
-| Transición · It8 | Arranque conjunto, regresión, aceptación manual y evaluación de objetivos globales | v1.0.0 como versión de entrega final. Evaluación integrada por acreditar |
+| Transición · It8 | Arranque conjunto, regresión, aceptación manual y evaluación de objetivos globales | v1.0.0 como entrega final y [v1.0.1](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.1) con el lanzador ejecutable. Evaluación integrada acreditada en el informe de transición |
 
 ### PDCA en cada iteración
 
