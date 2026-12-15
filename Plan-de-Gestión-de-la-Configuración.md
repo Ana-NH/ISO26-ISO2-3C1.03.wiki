@@ -16,7 +16,7 @@ Los resultados recogidos en el Plan de Gestión de la Calidad para v0.7.0 son:
 - Cumplimiento de los umbrales obligatorios de cobertura del 80 %.
 - Cumplimiento del objetivo de duplicación inferior al 3 %.
 
-La versión v1.0.0 corresponde a la transición y entrega final académica del producto.
+La versión v1.0.0 corresponde a la transición y entrega final académica del producto. El hotfix [v1.0.1](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.1) (15/12/2026) añade el lanzador ejecutable de la aplicación completa sin modificar el comportamiento de los casos de uso.
 
 En las cuatro PR examinadas inicialmente por el Plan de Calidad se confirman CI satisfactoria y fusión por otra integrante. Una de ellas registra aprobación independiente formal previa. El equipo mantiene la revisión humana como parte de su procedimiento de trabajo.
 
@@ -218,7 +218,8 @@ Los CU representan el incremento de la iteración, no el inventario acumulado. L
 | Ref. 5 | Construcción | 5 | [0.5.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.5.0) | v0.5.0 | [fb72308](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/fb72308) | 09/12/26 | 0.5.0 | 1.16.0 | 1.8.0 | 0.8.0 | 02, 05, 04 | [#151](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/151) y acta 10 | Publicada |
 | Ref. 6 | Construcción | 6 | [0.6.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.6.0) | v0.6.0 | [f363534](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/f363534) | 12/12/26 | 0.6.0 | 1.18.0 | 1.10.0 | 0.10.0 | 18, 19 | [#163](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/163) fusionada | Publicada |
 | Ref. 7 | Construcción | 7 | [0.7.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.7.0) | v0.7.0 | [8f0e075](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/8f0e075), referencia de integración | 14/12/26 | 0.7.0 | 1.21.0 | 1.13.0 | 0.13.0 | 16, 11, 21 | [#190](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/190) fusionada | Publicada según información del equipo |
-| Ref. 8 | Transición | 8 | 1.0.0 | v1.0.0 | Según publicación final | Según publicación | 1.0.0 | Según POM final | Según POM final | Según POM final | Producto completo: 22 CU | PR de transición y evidencias finales | Versión de entrega final |
+| Ref. 8 | Transición | 8 | [1.0.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.0) | v1.0.0 | [2b8645a](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/2b8645a) | 14/12/26 | 1.0.0 | 1.22.0 | 1.14.0 | 0.14.0 | Producto completo: 22 CU | [#196](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/196) y [#197](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/197) | Publicada |
+| Ref. 9 | Transición (hotfix) | — | [1.0.1](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.1) | v1.0.1 | [eb4d16d](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/commit/eb4d16d) | 15/12/26 | 1.0.1 | 1.22.1 | 1.14.1 | 0.14.0 | Lanzador ejecutable; módulo `aplicacion` 1.22.1 | [#202](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/202) y [#203](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/203) | Publicada |
 
 En las seis primeras etiquetas, la referencia al padre en los hijos coincide con la versión raíz, la propiedad de contratos con su módulo y la dependencia de pruebas del servidor con el cliente.
 
@@ -574,6 +575,7 @@ Las cifras siguientes corresponden a resultados históricos declarados en notas 
 | v0.6.0 | [#161](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/161). Las notas históricas indican 2928 pruebas de servidor y contienen campos provisionales. | [#162](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/162) integró fe9c216 con SNAPSHOT. #163 incorporó versiones definitivas, [CI verde](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/48874167953). Ambas sin revisión formal registrada. |
 | v0.7.0 | Cierre funcional de los 22 CU. Incorporación de CU16, CU11 y CU21. 5.007 pruebas superadas, cobertura superior al 80 % y duplicación global del 2,28 %. | [#190](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/190) fusionada en main. Publicación según información del equipo. Verificar retorno y correspondencia del tag. |
 | v1.0.0 | Entrega final del producto, documentación, pruebas, modelos UML, manual y evaluación del cumplimiento. | Versión de transición. Conservar PR, tag, resultados y aceptación definitiva. |
+| v1.0.1 | Hotfix: módulo `aplicacion`, lanzador y JAR ejecutable `radiodiagnostico-1.0.1.jar` (#106). | PATCH sobre v1.0.0. Rama `hotfix/1.0.1-lanzador` desde `main`, PR #202 a `main` y PR #203 a `develop`. |
 
 El acta 09 explica la publicación retrospectiva de las primeras cuatro versiones el 07/12 y el retorno único desde release/0.4.0.
 
@@ -593,6 +595,7 @@ La integración de v0.7.0 en main incorpora la resolución de conflictos de vers
 | It6 | v0.6.0 | CU18, CU19 | Publicada |
 | It7 | v0.7.0 | CU16, CU11, CU21 | Publicada según información del equipo. Cierre de construcción |
 | It8 | v1.0.0 | Transición y entrega del producto completo | Versión de entrega final |
+| Hotfix | v1.0.1 | Lanzador ejecutable del producto completo | Corrección de la versión de entrega |
 
 ### Contenido de la entrega final
 
@@ -924,7 +927,7 @@ Describir un procedimiento no acredita que se haya ejecutado.
 | Entrega · JUnit 6, Surefire, JaCoCo y mínimo docente | 9, 13 | POM, controles 80/80 y 5.007 pruebas superadas | CUMPLE EN v0.7.0 | Conservar mediciones de v1.0.0 |
 | Entrega · CI verde en cada PR y evidencias | 8, 12 | Muestra satisfactoria | CUMPLE PARCIALMENTE | Contrastar historial completo |
 | Entrega · Modelos de análisis y diseño | 3, 12 | PlantUML, Visual Paradigm y catálogo UML | CUMPLE PARCIALMENTE | Conciliar documentación final |
-| Entrega · Aceptación final | 11, 13 | Versión v1.0.0 y documentación de transición | PENDIENTE DE VERIFICACIÓN | Evaluar versión integrada y registrar aceptación |
+| Entrega · Aceptación final | 11, 13 | Versiones v1.0.0 y v1.0.1, JAR ejecutable y [matriz de aceptación](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/v1.0.1/docs/pruebas/Transicion-1.0.1.md) | CUMPLE | Aceptación manual del JAR con las cuentas de demostración el 15/12/2026 |
 
 ### Resumen del cumplimiento
 
@@ -973,3 +976,15 @@ Los resultados de v0.7.0 deben mantenerse diferenciados de las mediciones espec�
 Las principales oportunidades de mejora se centran en formalizar las aprobaciones independientes, reforzar las reglas automáticas de protección, consolidar la trazabilidad documental y registrar las auditorías de aceptación final.
 
 La gestión de la configuración constituye así un elemento transversal del proyecto que facilita el mantenimiento, la evolución y la reproducibilidad del sistema.
+
+## Hotfix v1.0.1 (15/12/2026)
+
+La v1.0.0 se publicó sin un lanzador único del producto completo ([issue #106](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/106)). Como la corrección afectaba a una versión ya publicada en `main`, se aplicó el flujo de **hotfix** de Git Flow:
+
+1. Rama `hotfix/1.0.1-lanzador` creada desde `main` (v1.0.0).
+2. Cambios: nueva fábrica `AplicacionCliente.completa(...)` en el cliente, nuevo módulo Maven `aplicacion` con `Lanzador`, `Entorno`, `Datos` y `SesionEscritorio`, y empaquetado con maven-shade en `radiodiagnostico-1.0.1.jar` (decisión D-0015).
+3. Versiones (PATCH, Semantic Versioning): padre 1.0.1, servidor 1.14.1, cliente 1.22.1, aplicacion 1.22.1; contratos se mantiene en 0.14.0 porque no cambia.
+4. Integración en `main` mediante el [PR #202](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/202) con la integración continua en verde, y etiqueta y release [v1.0.1](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.1) con el JAR adjunto.
+5. Retorno a `develop` mediante el [PR #203](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/203), conservando las versiones `-SNAPSHOT` de `develop` e incorporando el módulo `aplicacion`.
+
+La línea base de configuración entregada queda identificada por la etiqueta `v1.0.1` (commit `eb4d16d` en `main`).
