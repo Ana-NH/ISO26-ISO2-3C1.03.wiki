@@ -33,20 +33,22 @@ La siguiente matriz relaciona los requisitos funcionales con los casos de uso, s
 
 **Leyenda:** S/C hace referencia al servidor y al cliente. La columna de documentación UML identifica los archivos PlantUML individuales localizados en el repositorio. La ausencia de una categoría no implica necesariamente que no existan diagramas de ese tipo dentro de otros archivos o en Visual Paradigm.
 
+**Cierre de las ampliaciones del 14/12/2026:** existen 19 pares de modelos específicos de análisis BCE/servidor-cliente en la rama `develop`. CU03, CU11 y CU17 carecen en dicha rama de los seis archivos `CUxx-analisis-{cliente,servidor}.puml`; por tanto, esta información no se presenta como acreditada. Sus diseños y secuencias sí están integrados y enlazados en la matriz específica de trazabilidad.
+
 ### Estado final de los requisitos funcionales
 
-Con la publicación de la release v0.7.0 el 14/12/2026, se completa la implementación de los 22 casos de uso correspondientes a los requisitos funcionales del sistema.
+Con la publicación de la release v1.0.0 el 14/12/2026, se acredita la integración de los 22 casos de uso correspondientes a los requisitos funcionales del sistema. La documentación UML no está completa: siguen faltando los análisis BCE de CU03, CU11 y CU17.
 
 | Indicador | Resultado |
 |---|---:|
 | Requisitos funcionales identificados | 22/22 |
 | Casos de uso implementados e integrados | 22/22 |
 | Casos de uso con diseño del servidor y del cliente | 22/22 |
-| Casos de uso con archivos específicos de análisis S/C | 17/22 |
+| Casos de uso con archivos específicos de análisis S/C | 19/22 |
 | Casos de uso con archivos específicos de secuencias S/C | 13/22 |
 | Casos de uso con catálogos de pruebas S/C | 22/22 |
-| Releases publicadas | 7 |
-| Última release | v0.7.0 |
+| Releases publicadas | 8 |
+| Última release | v1.0.0 |
 | Pruebas automatizadas superadas | 5.007 |
 | Fallos, errores y omisiones | 0 |
 
