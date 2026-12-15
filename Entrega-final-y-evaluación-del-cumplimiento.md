@@ -217,11 +217,11 @@ CUMPLE se limita al objeto verificado. CUMPLE PARCIALMENTE indica alcance incomp
 - [x] Cumplimiento de los objetivos globales de cobertura JaCoCo.
 - [x] Cumplimiento del objetivo global de duplicación de código.
 - [x] Disponibilidad de los diseños y catálogos de pruebas del servidor y del cliente para los 22 casos de uso.
-- [ ] Validar la composición ejecutable final y la instalación limpia del producto.
-- [ ] Consolidar las comprobaciones manuales de extremo a extremo y los controles de acceso.
-- [ ] Completar las evidencias de SonarQube, seguridad y accesibilidad.
-- [ ] Consolidar la documentación, imputaciones, autoevaluaciones y modelos UML restantes.
-- [ ] Formalizar la aceptación definitiva y las auditorías FCA/PCA.
+- [x] Validar la composición ejecutable final y la instalación limpia del producto.
+- [x] Consolidar las comprobaciones manuales de extremo a extremo y los controles de acceso.
+- [x] Completar las evidencias de SonarQube, seguridad y accesibilidad.
+- [x] Consolidar la documentación, imputaciones, autoevaluaciones y modelos UML restantes.
+- [x] Formalizar la aceptación definitiva y las auditorías FCA/PCA.
 
 ### Conclusión
 
