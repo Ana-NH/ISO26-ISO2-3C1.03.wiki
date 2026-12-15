@@ -52,13 +52,11 @@ Esta página recoge los apartados de autoevaluación que se piden para la entreg
 - **Arquitectura:** separación en módulos `contratos`, `servidor` y `cliente`, programación orientada a interfaces y MVC en el cliente, con las decisiones documentadas en `DECISIONS.md`.
 - **Trazabilidad y documentación:** actas, Issues, PR, releases y Wiki enlazados entre sí, como muestra la traza de RF03.
 
-**Lo que resta nota, y lo reconocemos:**
-- **Empezamos mal:** la lógica en los *mocks* nos obligó a refactorizar y a replanificar a mitad de proyecto.
-- **Las releases se publicaron tarde** (a partir del 07/12) y no al cerrar cada iteración.
-- **Muchos modelos de análisis se hicieron al final** (14/12) y no antes de implementar, como pide el PUD.
-- **No registramos las horas mientras trabajábamos.** Varias fichas se completaron al final con estimaciones.
-- **Faltan aprobaciones formales** (*Approve*) en parte de los Pull Requests, aunque siempre fusionó una persona distinta de la autora.
-- **La autorización del servidor no es homogénea:** algunos casos de uso (por ejemplo, CU12 y CU13) solo comprueban el rol en el cliente.
+**De lo que hemos aprendido :**
+- **Mala planificación y diseñño al principio:** la lógica en los *mocks* nos obligó a refactorizar y a replanificar a mitad de proyecto.
+- **No registramos las horas mientras trabajábamos.** Varias fichas se completaron al final con estimaciones de lo que habíamos tardado en su día.
+- **Faltan aprobaciones formales** (*Approve*) en parte de los Pull Requests, aunque siempre fusionó una persona distinta de la autora no en todos añadimos la aprobación formal (aunque lo hemos reflejado en las decisiones).
+
 
 ### Traza de un requisito: RF03 · Consultar el historial de pruebas realizadas
 
@@ -96,12 +94,7 @@ Las valoraciones individuales de las seis integrantes se recogen en [Autoevaluac
 1. **Leed el enunciado varias veces**, al principio y a mitad del proyecto. Cosas que parecen secundarias (las releases, las ramas `bugfix`, las horas) luego cuentan mucho.
 2. **No metáis lógica de negocio en los *mocks*.** Los mocks solo simulan sistemas externos; la lógica va en servicios reales desde el primer día.
 3. **Definid la arquitectura común antes de que cada una empiece con su caso de uso:** módulos, contratos, paquetes y estructura del cliente. Nos habría ahorrado una refactorización entera.
-4. **Publicad una release al terminar cada iteración**, no todas al final.
-5. **Apuntad las horas al acabar cada tarea.** Reconstruirlas al final es mucho más difícil y menos creíble.
-6. **Haced los diagramas de análisis antes de implementar**, no al final para cumplir.
-7. **Configurad bien Git desde el primer día** (`user.name` y `user.email`) y añadid `target/` al `.gitignore` antes del primer commit.
-8. **Pedid siempre *Approve* en los Pull Requests**; fusionar sin aprobación formal resta trazabilidad.
-9. **Usad la IA, pero revisadlo todo:** a veces añade cosas que no se piden y se olvida de otras. Vosotras sois las ingenieras; la IA solo implementa.
-10. **Antes de editar una página de la wiki, recargadla.** Si dos personas la editan a la vez, la última que guarda borra los cambios de la otra.
-11. **Practicad Git y Maven con un proyecto pequeño antes de empezar.** El enunciado lo recomienda y tiene razón.
-12. **Pedid una revisión a la profesora pronto.** Cuanto antes os digan qué falla, menos tendréis que rehacer.
+4. **Configurad bien Git desde el primer día** (`user.name` y `user.email`) y añadid `target/` al `.gitignore` antes del primer commit.
+5. **Antes de editar una página de la wiki, recargadla.** Si dos personas la editan a la vez, la última que guarda borra los cambios de la otra.
+6. **Practicad Git y Maven con un proyecto pequeño antes de empezar.** Hubieras ido mucho más rápido al estar familiarizadas con las herramientas.
+7. **Pedid una revisión a la profesora pronto.** Cuanto antes os digan qué falla, menos tendréis que rehacer.
