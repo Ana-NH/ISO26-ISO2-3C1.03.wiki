@@ -227,4 +227,4 @@ CUMPLE se limita al objeto verificado. CUMPLE PARCIALMENTE indica alcance incomp
 
 El proyecto alcanza el cierre de la fase de Construcción con los 22 casos de uso implementados e integrados y la release v0.7.0 publicada. Los resultados de las pruebas automatizadas, la cobertura y la duplicación global de código reflejan el cumplimiento de los principales objetivos técnicos establecidos.
 
-La documentación del proyecto recoge la trazabilidad entre requisitos, análisis, diseño, implementación y pruebas. Las actividades pendientes se centran en la consolidación documental, la validación del producto completo y la aceptación correspondiente a la fase de Transición.
+La documentación del proyecto recoge la trazabilidad entre requisitos, análisis, diseño, implementación y pruebas.
