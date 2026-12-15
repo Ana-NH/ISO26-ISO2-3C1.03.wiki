@@ -152,7 +152,8 @@ La fecha de finalización prevista con agente es el 13 de diciembre de 2026, res
 | Iteración | Release | Fecha real | Padre | Contratos | Servidor | Cliente | Estado |
 |---|---|---|---:|---:|---:|---:|---|
 | It7 | [v0.7.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.7.0) | 14/12/2026 | 0.7.0 | 0.13.0 | 1.13.0 | 1.21.0 | Cerrada; CU16, CU11 y CU21 integrados |
-| It8 | [v1.0.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.0) | 14/12/2026 | 1.0.0 | 0.14.0 | 1.14.0 | 1.22.0 | Publicada; la aceptación completa de Transición y el lanzador único siguen pendientes |
+| It8 | [v1.0.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.0) | 14/12/2026 | 1.0.0 | 0.14.0 | 1.14.0 | 1.22.0 | Publicada; entrega final de Transición |
+| Hotfix | [v1.0.1](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.1) | 15/12/2026 | 1.0.1 | 0.14.0 | 1.14.1 | 1.22.1 | Publicada; lanzador ejecutable de la aplicación completa (módulo `aplicacion` 1.22.1, #106) |
 
 
 ## 3. Incorporación de los requisitos de calidad
@@ -323,9 +324,10 @@ De esta manera, la replanificación permite adaptar el desarrollo a las circunst
 | It6 | Construcción | CU18, CU19 | 10/12/26 | 12/12/26 | 63,8 | — | 0/2 | 1.595,00 | — | padre 0.6.0 · contratos 0.10.0 · servidor 1.10.0 · cliente 1.18.0 | [v0.6.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.6.0) (12/12/26) | Cerrada |
 | It7 | Construcción | CU16, CU11, CU21 | 12/12/26 | 14/12/26 | 71,2 | 8,5 | 2/3 (CU11, CU21) | 1.780,00 | 212,50 | padre 0.7.0 · contratos 0.13.0 · servidor 1.13.0 · cliente 1.21.0 | [v0.7.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.7.0) (14/12/26) | Cerrada |
 | It8 | Transición | Integración, documentación y entrega final | 13/12/26 | 14/12/26 | 80,0 | — | — | 2.000,00 | — | padre 1.0.0 · contratos 0.14.0 · servidor 1.14.0 · cliente 1.22.0 | [v1.0.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.0) (14/12/26) | Publicada; aceptación completa pendiente (sin lanzador único acreditado, ver #106) |
-| **Total** | **4 fases** | **22 CU** | **13/12/26** | **14/12/26** | **897,2** | **170,4** | **11/22** | **22.430,00** | **4.260,00** | — | **8/8 publicadas** | **Proyecto cerrado** |
+| Hotfix | Transición | Lanzador ejecutable (#106) | — | 15/12/26 | — | — | — | — | — | padre 1.0.1 · contratos 0.14.0 · servidor 1.14.1 · cliente 1.22.1 · aplicacion 1.22.1 | [v1.0.1](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.1) (15/12/26) | Cerrada |
+| **Total** | **4 fases** | **22 CU** | **13/12/26** | **15/12/26** | **897,2** | **170,4** | **11/22** | **22.430,00** | **4.260,00** | — | **8/8 previstas + hotfix v1.0.1** | **Proyecto cerrado** |
 
-**Cierre del proyecto.** El proyecto finalizó el **14/12/2026** con la publicación de la release [v1.0.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.0), un día después de la fecha prevista con agente (13/12/2026) y dentro del plazo de entrega (15/12/2026). Se publicaron las 8 releases planificadas.
+**Cierre del proyecto.** Las 8 releases planificadas se publicaron hasta el **14/12/2026**, con la release [v1.0.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.0), un día después de la fecha prevista con agente (13/12/2026). Al revisar la entrega se comprobó que la v1.0.0 no tenía un lanzador único (#106), así que el **15/12/2026** se publicó el hotfix [v1.0.1](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.1) con el módulo `aplicacion` y un JAR ejecutable de la aplicación completa. El proyecto finalizó el 15/12/2026, dentro del plazo de entrega. El esfuerzo del hotfix no se registró en horas y no figura en el coste real.
 
 **Coste final.** El coste estimado con agente era de **22.430 €** (897,2 h a 25 €/h, incluidas la Iteración 0 y la Iteración N). El coste real registrado es de **4.260 €** (170,4 h), pero corresponde solo a la Iteración 0 y a los **11 de 22 casos de uso** cuyas responsables registraron sus horas. El resto no se registró durante el desarrollo y no se ha estimado a posteriori, para no presentar como reales unas cifras que no lo son. Por eso el coste real total no se puede comparar directamente con el estimado.
 
