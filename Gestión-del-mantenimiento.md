@@ -50,8 +50,8 @@ Mantener cada prueba junto al módulo y su identificador de catálogo. Tras modi
 
 | Ejecución | Alcance y resultados observados |
 |---|---|
-| [CU18, 10/12](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Informes-de-pruebas#542-evidencias-globales-del-10122026--cu18-cliente), checkout temporal 3c8b34a | 1633 de cliente y 2532 de servidor, 4165 superadas. La cabecera bf7ffb4 es otra referencia |
-| [CU16, 13/12](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Informes-de-pruebas#546-evidencias-globales-del-13122026--cu16-servidor), checkout temporal 768fab0 | 1801 de cliente y 2963 de servidor, 4764 superadas |
+| [CU18, 10/12](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Histórico-de-resultados-de-pruebas#542-evidencias-globales-del-10122026--cu18-cliente), checkout temporal 3c8b34a | 1633 de cliente y 2532 de servidor, 4165 superadas. La cabecera bf7ffb4 es otra referencia |
+| [CU16, 13/12](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Histórico-de-resultados-de-pruebas#546-evidencias-globales-del-13122026--cu16-servidor), checkout temporal 768fab0 | 1801 de cliente y 2963 de servidor, 4764 superadas |
 | [Develop, 14/12](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/actions/runs/49248602097/job/151512697896), a4301d4 | 1884 de cliente y 2993 de servidor, 4877 superadas. Incluye una ejecución de Cu18Cu01SwingIntegracionTest, nueve de integración Swing de CU16 y cuatro de CU11 |
 
 Cada fila corresponde a una regresión completa en su contexto. Las cantidades no se suman entre versiones. La evolución del número de pruebas no mide por sí sola el número de defectos corregidos.
