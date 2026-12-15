@@ -37,6 +37,7 @@ Esta página recoge los apartados de autoevaluación que se piden para la entreg
 - **09/12 · Acta 10.** Primera release con el procedimiento completo: rama `release/0.5.0`, versiones sin `-SNAPSHOT`, PR a `main` con aprobación, etiqueta anotada `v0.5.0` y retorno a `develop` en `0.6.0-SNAPSHOT`.
 - **12/12.** Release `v0.6.0` (roles y auditoría).
 - **14/12.** Completamos los modelos de análisis y de secuencias que faltaban en varios casos de uso, publicamos `v0.7.0` (estadísticas e informes) y la versión final **`v1.0.0`**.
+- **15/12 · Hotfix v1.0.1.** Al revisar la entrega comparándola con otros grupos, vimos que la `v1.0.0` no se podía ejecutar como aplicación completa: solo había demos sueltas por caso de uso (#106). Abrimos la rama `hotfix/1.0.1-lanzador` desde `main` y creamos el módulo `aplicacion`, que reúne los 22 casos de uso en un JAR ejecutable con cuatro cuentas de demostración (D-0015). Lo integramos en `main` con el PR #202, publicamos la release **`v1.0.1`** y lo llevamos a `develop` con el PR #203. **Lección:** probar a ejecutar el producto como lo haría un usuario antes de declarar la release final.
 
 ## 2. Autoevaluación como grupo
 
