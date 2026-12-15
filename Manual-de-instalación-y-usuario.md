@@ -1,4 +1,4 @@
-> **Manual de instalación y usuario · Actualización del 15/12/2026.** La release final [v1.0.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.0) incorpora la implementación de los 22 casos de uso del sistema. Este manual permite construir el proyecto, ejecutar las pruebas automatizadas y explorar las demostraciones gráficas con datos sintéticos. **La v1.0.0 no incluye un lanzador único del producto completo:** cada funcionalidad se ejecuta mediante su demostración, como se explica en el apartado 6 y en la [issue #106](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/106). Los recorridos no requieren sistemas hospitalarios reales ni deben utilizar datos personales reales.
+> **Manual de instalación y usuario · Actualización del 15/12/2026.** La release [v1.0.1](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.1) incorpora un **lanzador ejecutable** de la aplicación completa con los 22 casos de uso. Descarga `radiodiagnostico-1.0.1.jar` de la release y, con Java 21 y un escritorio gráfico, ejecuta `java -jar radiodiagnostico-1.0.1.jar`. Las cuentas de demostración y los recorridos de prueba están en el [README](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/v1.0.1/README.md#ejecutar-la-aplicación-de-escritorio) y en la [matriz de aceptación](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/v1.0.1/docs/pruebas/Transicion-1.0.1.md). Las demostraciones individuales del apartado 6 se conservan. Los recorridos no requieren sistemas hospitalarios reales ni deben utilizar datos personales reales.
 
 ## 1. Preparar una copia
 
@@ -203,15 +203,15 @@ Sin embargo, la composición ejecutable definitiva del producto continúa pendie
 | Pruebas automatizadas | 5007 superadas |
 | Demostraciones gráficas Swing | Disponibles |
 | Integración de servicios en una misma JVM | Disponible en los entornos de prueba |
-| Lanzador único del producto completo | No acreditado |
-| Composición común de servicios y repositorios | Integrada en demostraciones individuales; lanzador único no acreditado |
+| Lanzador único del producto completo | Disponible desde [v1.0.1](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.1): `java -jar radiodiagnostico-1.0.1.jar` |
+| Composición común de servicios y repositorios | Integrada en el módulo `aplicacion` (`Entorno`), con datos compartidos por los 22 casos de uso |
 | Comunicación entre procesos independientes | No acreditada |
-| Arranque y cierre del programador CU07 en la composición final | No acreditado mediante un lanzador único |
-| Validación de la instalación y aceptación definitiva | Pendiente de acreditación manual |
+| Arranque y cierre del programador CU07 en la composición final | Integrado en el lanzador; al cerrar la ventana termina la aplicación |
+| Validación de la instalación y aceptación definitiva | Pruebas automatizadas del módulo `aplicacion` (EntornoTest, NavegacionTest y SimuladoresTest) y [matriz de aceptación manual](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/v1.0.1/docs/pruebas/Transicion-1.0.1.md) |
 
 Las demostraciones permiten comprobar las funcionalidades desarrolladas utilizando servicios reales del servidor y dependencias externas simuladas. Los datos se almacenan en memoria y se restablecen al reiniciar cada demostración.
 
-La [issue #106](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/106) apareció cerrada como completada el 14/12/2026, pero conserva seis tareas descritas sin marcar y no contiene comentarios que acrediten su resolución. El cierre administrativo no demuestra la existencia de un lanzador único. No se ha localizado en el código de producción un ejecutable principal acreditado. Por ello, la composición y las instrucciones siguen requiriendo acreditación manual.
+La [issue #106](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/106) se resolvió en la release **v1.0.1** mediante el [PR #202](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/202): el nuevo módulo `aplicacion` compone en una misma JVM los servicios reales del servidor, los simuladores de los sistemas externos y el cliente Swing, y se distribuye como JAR ejecutable (decisión D-0015). Sigue sin acreditarse la comunicación entre procesos independientes, porque cliente y servidor se ejecutan en el mismo programa.
 
 ## 7. Conclusión
 
