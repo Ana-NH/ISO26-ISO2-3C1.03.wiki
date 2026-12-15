@@ -71,7 +71,7 @@ Esta página recoge los apartados de autoevaluación que se piden para la entreg
 | Pruebas | Catálogos de CU03, pruebas específicas y evidencias; los totales globales de Surefire se informan aparte |
 | Release | [v0.4.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.4.0) |
 
-La traza permite seguir el requisito hasta su implementación, pruebas y release. Los análisis se documentan retrospectivamente y no se presentan como anteriores a la implementación. Los archivos de análisis indicados aún están pendientes de incorporarse a `develop`.
+La traza permite seguir el requisito hasta su implementación, pruebas y release. Los análisis se documentan retrospectivamente y no se presentan como anteriores a la implementación. Tras comprobar `develop` el 15/12/2026, los archivos `CU03-analisis-cliente.puml` y `CU03-analisis-servidor.puml` están publicados y la ampliación no modifica la release original.
 
 ## 3. Autoevaluación personal
 

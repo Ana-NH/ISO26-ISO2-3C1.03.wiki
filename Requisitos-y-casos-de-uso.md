@@ -11,7 +11,7 @@ La siguiente matriz relaciona los requisitos funcionales con los casos de uso, s
 | RF00 | Iniciar sesión en el sistema | Todos | CU00 | It1 | It1 | v0.1.0 | Integrada | Análisis y diseño S/C |
 | RF01 | Consultar y gestionar sus citas programadas | Paciente | CU01 | It8 | It2 | v0.2.0 | Integrada | Análisis y diseño S/C |
 | RF02 | Recibir notificaciones y recordatorios para las citas, informes y preparación previa | Paciente | CU02 | It15 | It5 | v0.5.0 | Integrada | Diseño S/C |
-| RF03 | Consultar su historial de pruebas realizadas | Paciente | CU03 | It14 | It4 | v0.4.0 | Integrada | Diseño y secuencias S/C; análisis BCE pendiente |
+| RF03 | Consultar su historial de pruebas realizadas | Paciente | CU03 | It14 | It4 | v0.4.0 | Integrada | Análisis BCE, diseño y secuencias S/C |
 | RF04 | Comunicar incidencias y completar encuestas | Paciente | CU04 | It17 | It5 | v0.5.0 | Integrada | Análisis, diseño y secuencias S/C |
 | RF05 | Consultar información sobre pruebas de seguimiento y revisiones | Paciente | CU05 | It16 | It5 | v0.5.0 | Integrada | Análisis, diseño y secuencias S/C |
 | RF06 | Solicitar pruebas diagnósticas justificadas indicando prioridad | Médico | CU06 | It4 | It1 | v0.1.0 | Integrada | Análisis, diseño y secuencias S/C |
@@ -19,13 +19,13 @@ La siguiente matriz relaciona los requisitos funcionales con los casos de uso, s
 | RF08 | Consultar estado de solicitudes y agendas disponibles | Médico | CU08 | It13 | It4 | v0.4.0 | Integrada | Análisis, diseño y secuencias S/C |
 | RF09 | Crear y consultar informes e imágenes médicas | Médico | CU09 | It12 | It4 | v0.4.0 | Integrada | Análisis y diseño S/C |
 | RF10 | Registrar la realización de la prueba e incidencias | Médico | CU10 | It11 | It4 | v0.4.0 | Integrada | Análisis, diseño y secuencias S/C |
-| RF11 | Consultar estadísticas de uso de recursos y tiempos de espera para sus solicitudes | Médico | CU11 | It21 | It7 | v0.7.0 | Integrada | Diseño y secuencias S/C; análisis BCE pendiente |
+| RF11 | Consultar estadísticas de uso de recursos y tiempos de espera para sus solicitudes | Médico | CU11 | It21 | It7 | v0.7.0 | Integrada | Análisis BCE, diseño y secuencias S/C |
 | RF12 | Gestionar la modificación, alta y baja de los pacientes | Administrativo | CU12 | It2 | It1 | v0.1.0 | Integrada | Análisis, diseño y secuencias S/C |
 | RF13 | Asignar, reprogramar y cancelar citas | Administrativo | CU13 | It7 | It2 | v0.2.0 | Integrada | Análisis, diseño y secuencias S/C |
 | RF14 | Gestionar las agendas diarias de los médicos | Administrativo | CU14 | It6 | It1 | v0.1.0 | Integrada | Análisis, diseño y secuencias S/C |
 | RF15 | Gestionar listas de espera, prioridades y huecos de agenda | Administrativo | CU15 | It9 | It3 | v0.3.0 | Integrada | Diseño S/C |
 | RF16 | Generar informes sobre la ocupación de las agendas, esperas y cancelaciones | Administrativo | CU16 | It20 | It7 | v0.7.0 | Integrada | Análisis, diseño y secuencias S/C |
-| RF17 | Configurar parámetros del sistema | Administrador | CU17 | It3 | It1 | v0.1.0 | Integrada | Diseño y secuencias S/C; análisis BCE pendiente |
+| RF17 | Configurar parámetros del sistema | Administrador | CU17 | It3 | It1 | v0.1.0 | Integrada | Análisis BCE, diseño y secuencias S/C |
 | RF18 | Gestionar roles y permisos de usuarios | Administrador | CU18 | It18 | It6 | v0.6.0 | Integrada | Análisis y diseño S/C |
 | RF19 | Auditar actividades y accesos a datos clínicos | Administrador | CU19 | It19 | It6 | v0.6.0 | Integrada | Análisis y diseño S/C |
 | RF20 | Integrar el sistema con otros sistemas hospitalarios | Administrador | CU20 | It5 | It1 | v0.1.0 | Integrada | Análisis, diseño y secuencias S/C |
@@ -33,18 +33,18 @@ La siguiente matriz relaciona los requisitos funcionales con los casos de uso, s
 
 **Leyenda:** S/C hace referencia al servidor y al cliente. La columna de documentación UML identifica los archivos PlantUML individuales localizados en el repositorio. La ausencia de una categoría no implica necesariamente que no existan diagramas de ese tipo dentro de otros archivos o en Visual Paradigm.
 
-**Ampliación documental pendiente (15/12/2026):** los análisis BCE retrospectivos de CU03, CU11 y CU17 están preparados para revisión, pero sus archivos todavía no están en `develop`. Hasta que se incorporen, el repositorio acredita análisis individual S/C para 19/22 casos. Esta ampliación no cambia las releases en las que se implementaron los casos de uso.
+**Ampliación documental publicada (15/12/2026):** los seis análisis BCE retrospectivos de CU03, CU11 y CU17 están incorporados a `develop`. Distinguen la integración funcional, acreditada 22/22, de la evidencia UML: ambos resultados pueden verificarse por separado. La ampliación no sustituye los modelos originales de diseño/secuencia ni cambia las releases en las que se implementaron los casos de uso.
 
 ### Estado final de los requisitos funcionales
 
-Con la publicación de la release v1.0.0 el 14/12/2026, se acredita la integración de los 22 casos de uso correspondientes a los requisitos funcionales del sistema. La documentación UML no está completa: siguen faltando los análisis BCE de CU03, CU11 y CU17.
+Con la publicación de la release v1.0.0 el 14/12/2026, se acredita la integración de los 22 casos de uso correspondientes a los requisitos funcionales del sistema. Tras comprobar `develop` el 15/12/2026, los modelos BCE individuales S/C también están completos para los 22 casos; esta ampliación documental no modifica ni sustituye los modelos originales.
 
 | Indicador | Resultado |
 |---|---:|
 | Requisitos funcionales identificados | 22/22 |
 | Casos de uso implementados e integrados | 22/22 |
 | Casos de uso con diseño del servidor y del cliente | 22/22 |
-| Casos de uso con archivos específicos de análisis S/C | 19/22 |
+| Casos de uso con archivos específicos de análisis S/C | 22/22 |
 | Casos de uso con archivos específicos de secuencias S/C | 22/22 |
 | Casos de uso con catálogos de pruebas S/C | 22/22 |
 | Releases publicadas | 8 |

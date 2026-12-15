@@ -3779,6 +3779,21 @@ Los informes CPD enlazados corresponden a mediciones de módulo y no a una medic
 
 Las capturas actuales bajo `docs/pruebas/evidencias/CU11/` muestran clases de `EstadisticasGlobales` y `ListasEspera`; no acreditan cobertura de las estadísticas individuales por médico. Las 39 ejecuciones específicas de CU11 son un resultado distinto de los totales globales. Las capturas JaCoCo de las clases de CU11 y las capturas Surefire correspondientes siguen pendientes de incorporación. No atribuir el total del módulo ni las capturas de otros componentes a CU11. Véase el [inventario de evidencias](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU11/README.md).
 
+##### Casos propuestos pendientes de vincular
+
+Las siguientes entradas forman una tabla de diseño propuesta. No se presentan como casos JUnit ejecutados ni como resultados Surefire hasta que exista una vinculación explícita de cada identificador con una clase y una invocación comprobable.
+
+| Identificador | Tipo | Diseño propuesto | Estado |
+|---|---|---|---|
+| CP-EE-01 | Equivalencia | Consulta válida para el médico autenticado con filtros vacíos. | Diseño propuesto pendiente de vincular a JUnit/Surefire |
+| CP-EE-02 | Equivalencia | Consulta válida con fechas, modalidad y prioridad. | Diseño propuesto pendiente de vincular a JUnit/Surefire |
+| CP-EE-03 | Equivalencia | Consulta de otro médico rechazada por el adaptador. | Diseño propuesto pendiente de vincular a JUnit/Surefire |
+| CP-EE-04 | Equivalencia | Sesión inexistente o con rol distinto de médico rechazada. | Diseño propuesto pendiente de vincular a JUnit/Surefire |
+| CP-EE-05 | Equivalencia | Identidad profesional no resoluble o identificador de filtro ajeno rechazado. | Diseño propuesto pendiente de vincular a JUnit/Surefire |
+| CP-ERR-01 | Error | Fecha desde posterior a fecha hasta o formato inválido. | Diseño propuesto pendiente de vincular a JUnit/Surefire |
+| CP-ERR-02 | Error | Respuesta nula, cancelación o fallo del servicio/worker. | Diseño propuesto pendiente de vincular a JUnit/Surefire |
+| CP-ERR-03 | Error | Cambio o revocación de sesión durante una consulta asíncrona. | Diseño propuesto pendiente de vincular a JUnit/Surefire |
+
 #### CU17 — Configurar parámetros del sistema
 
 - [Surefire — servidor](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/docs/pruebas/evidencias/CU17/surefire-servidor.html)
