@@ -5,7 +5,7 @@
 ![ISO II](https://img.shields.io/badge/Asignatura-ISO%20II-purple)
 ![Grupo](https://img.shields.io/badge/Grupo-3C1.03-green)
 ![Curso](https://img.shields.io/badge/Curso-2026%2F2027-blue)
-![Release](https://img.shields.io/badge/Release-v1.0.0-brightgreen)
+![Release](https://img.shields.io/badge/Release-v1.0.1-brightgreen)
 
 **Ingeniería del Software II · ESI UCLM · Grupo 3C1.03 · 2026/2027**
 
@@ -17,7 +17,7 @@ El equipo desarrolla una aplicación cliente-servidor siguiendo el Proceso Unifi
 
 **Última actualización: 14/12/2026.**
 
-El proyecto ha completado la implementación e integración funcional de los 22 casos de uso y ha publicado la [release v1.0.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.0) como entrega final de la fase de Transición, aunque quedan objetivos de aceptación pendientes de acreditación.
+El proyecto ha completado la implementación e integración funcional de los 22 casos de uso y ha publicado la [release v1.0.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.0) como entrega final de la fase de Transición. La [release v1.0.1](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.1) añade el **lanzador ejecutable**: la aplicación completa se ejecuta con `java -jar radiodiagnostico-1.0.1.jar` (ver el [Manual](Manual-de-instalación-y-usuario)).
 
 | Indicador | Resultado |
 |---|---:|
@@ -25,7 +25,7 @@ El proyecto ha completado la implementación e integración funcional de los 22 
 | Implementaciones del servidor integradas | 22/22 |
 | Implementaciones del cliente integradas | 22/22 |
 | Releases publicadas | 8 |
-| Última release | v1.0.0 |
+| Última release | v1.0.1 |
 | Pruebas automatizadas superadas | 5007 |
 | Fallos, errores y omisiones | 0 |
 | Cobertura de líneas del cliente | 94,43 % |
@@ -37,7 +37,7 @@ El proyecto ha completado la implementación e integración funcional de los 22 
 Los resultados de la release reflejan el cumplimiento de los objetivos globales de cobertura y duplicación de código. La documentación recoge la trazabilidad entre requisitos, análisis, diseño, implementación y pruebas.
 
 La composición ejecutable definitiva y la aceptación del producto completo continúan en seguimiento dentro de la fase de Transición, mediante la [issue #106](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/106).
-La publicación de `v1.0.0` acredita la integración funcional y la existencia de una release final; no acredita por sí sola el lanzamiento conjunto ni otros objetivos de aceptación de Transición que permanezcan pendientes.
+La release `v1.0.0` acreditó la integración funcional de los 22 casos de uso y la `v1.0.1` completó el lanzamiento conjunto mediante el módulo `aplicacion`. Queda fuera del alcance la comunicación entre procesos independientes.
 
 ---
 
@@ -88,6 +88,7 @@ La publicación de `v1.0.0` acredita la integración funcional y la existencia d
 | It6 | Construcción | [v0.6.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.6.0) | ✅ Publicada |
 | It7 | Construcción | [v0.7.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.7.0) | ✅ Publicada |
 | It8 | Transición | [v1.0.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.0) | ✅ Publicada |
+| Hotfix | Transición | [v1.0.1](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.1) | ✅ Publicada (lanzador ejecutable) |
 
 ---
 
