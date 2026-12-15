@@ -2,6 +2,14 @@
 
 > 📔 **Diario del proyecto, autoevaluación del grupo (con nota propuesta), evaluación de la asignatura y consejos para el próximo curso:** [Diario y autoevaluación del grupo](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Diario-y-autoevaluación-del-grupo)
 
+La documentación conjunta conserva los cinco bloques exigidos en dos páginas enlazadas:
+
+1. [Diario del proyecto](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Diario-y-autoevaluación-del-grupo#1-diario-del-proyecto).
+2. [Autoevaluación como grupo](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Diario-y-autoevaluación-del-grupo#2-autoevaluación-como-grupo).
+3. Autoevaluación personal de cada integrante: los bloques individuales de esta página.
+4. [Evaluación de la asignatura](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Diario-y-autoevaluación-del-grupo#3-evaluación-de-la-asignatura).
+5. [Consejos para el próximo curso](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Diario-y-autoevaluación-del-grupo#4-consejos-para-los-alumnos-del-año-que-viene).
+
 Espacio reservado para la valoración personal y autocrítica constructiva de cada miembro del equipo sobre el aprendizaje y desempeño como Ingenieros del Software a lo largo del curso:
 
 ## Ana Navamuel Hazas (`@Ana-NH`)
