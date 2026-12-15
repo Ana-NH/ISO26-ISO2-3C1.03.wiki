@@ -86,7 +86,7 @@ La composición ejecutable definitiva y la aceptación del producto completo con
 | It5 | Construcción | [v0.5.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.5.0) | ✅ Publicada |
 | It6 | Construcción | [v0.6.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.6.0) | ✅ Publicada |
 | It7 | Construcción | [v0.7.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.7.0) | ✅ Publicada |
-| It8 | Transición | v1.0.0 | ⏳ En seguimiento |
+| It8 | Transición | [v1.0.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.0) | ✅ Publicada |
 
 ---
 
