@@ -4,14 +4,14 @@ El equipo está formado por seis integrantes que participan en las diferentes di
 
 ## 1. Composición del equipo y responsabilidades
 
-| **Nombre y apellidos** | **Correo institucional** | **Rol principal** | **Casos de uso asignados** |
-|---|---|---|---|
-| Ana Navamuel Hazas | [ana.navamuel1@alu.uclm.es](mailto:ana.navamuel1@alu.uclm.es) | Coordinadora del proyecto / Ingeniería y Desarrollo | CU03, CU11, CU17 |
-| María Ramos Campaya | [maria.ramos16@alu.uclm.es](mailto:maria.ramos16@alu.uclm.es) | Equipo de Ingeniería y Desarrollo | CU06, CU07, CU19 |
-| Adriana Rodríguez Delgado | [adrianapatricia.rodriguez1@alu.uclm.es](mailto:adrianapatricia.rodriguez1@alu.uclm.es) | Equipo de Ingeniería y Desarrollo | CU02, CU15, CU16, CU20 |
-| Cristina Rodríguez Sánchez-Gil | [cristina.rodriguez60@alu.uclm.es](mailto:cristina.rodriguez60@alu.uclm.es) | Equipo de Ingeniería y Desarrollo | CU00, CU01, CU09, CU18 |
-| Lucía Villoldo Jiménez | [lucia.villoldo1@alu.uclm.es](mailto:lucia.villoldo1@alu.uclm.es) | Equipo de Ingeniería y Desarrollo | CU05, CU10, CU12, CU13 |
-| Celia Zarcero de la Morena | [celia.zarcero1@alu.uclm.es](mailto:celia.zarcero1@alu.uclm.es) | Equipo de Ingeniería y Desarrollo | CU04, CU08, CU14, CU21 |
+| **Nombre y apellidos** | **Usuario de GitHub** | **Correo institucional** | **Rol principal** | **Casos de uso asignados** |
+|---|---|---|---|---|
+| Ana Navamuel Hazas | [@Ana-NH](https://github.com/Ana-NH) | [ana.navamuel1@alu.uclm.es](mailto:ana.navamuel1@alu.uclm.es) | Coordinadora del proyecto / Ingeniería y Desarrollo | CU03, CU11, CU17 |
+| María Ramos Campaya | [@Maria-2506](https://github.com/Maria-2506) | [maria.ramos16@alu.uclm.es](mailto:maria.ramos16@alu.uclm.es) | Equipo de Ingeniería y Desarrollo | CU06, CU07, CU19 |
+| Adriana Rodríguez Delgado | [@adrianarodriguez22](https://github.com/adrianarodriguez22) | [adrianapatricia.rodriguez1@alu.uclm.es](mailto:adrianapatricia.rodriguez1@alu.uclm.es) | Equipo de Ingeniería y Desarrollo | CU02, CU15, CU16, CU20 |
+| Cristina Rodríguez Sánchez-Gil | [@cristinarodriguez06](https://github.com/cristinarodriguez06) | [cristina.rodriguez60@alu.uclm.es](mailto:cristina.rodriguez60@alu.uclm.es) | Equipo de Ingeniería y Desarrollo | CU00, CU01, CU09, CU18 |
+| Lucía Villoldo Jiménez | [@LuciaVilloldo](https://github.com/LuciaVilloldo) | [lucia.villoldo1@alu.uclm.es](mailto:lucia.villoldo1@alu.uclm.es) | Equipo de Ingeniería y Desarrollo | CU05, CU10, CU12, CU13 |
+| Celia Zarcero de la Morena | [@celiazarcero](https://github.com/celiazarcero) | [celia.zarcero1@alu.uclm.es](mailto:celia.zarcero1@alu.uclm.es) | Equipo de Ingeniería y Desarrollo | CU04, CU08, CU14, CU21 |
 
 Todas las integrantes participan en las disciplinas de requisitos, análisis, diseño, implementación y testing, además de colaborar en las actividades de integración, revisión, gestión de configuración, aseguramiento de la calidad y documentación del proyecto.
 
