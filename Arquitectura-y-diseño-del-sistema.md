@@ -143,7 +143,7 @@ El [visor Swing](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/client
 
 9. El [PR #187](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/187) actualiza el README general del proyecto para la entrega final.
 
-El [README](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/README.md) y la [issue #106](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/106) mantienen abiertas las actividades relacionadas con la composición definitiva, la comunicación entre procesos y el ciclo de vida de tareas de CU07.
+El [README](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/blob/develop/README.md) registra la composición disponible y la [issue #106](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/106) aparece cerrada administrativamente como completada el 14/12/2026. No obstante, conserva seis tareas sin marcar y no acredita por sí sola un lanzador único ni la comunicación entre procesos.
 
 Antes de un uso real también habría que verificar persistencia duradera, cifrado, interoperabilidad y seguridad clínica.
 
@@ -315,10 +315,10 @@ La arquitectura se ha desarrollado de manera incremental mediante iteraciones y 
 | It4 | CU10, CU09, CU08, CU03 | [v0.4.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.4.0) | 0.6.0 | 1.6.0 | 1.12.0 | Publicada |
 | It5 | CU02, CU05, CU04 | [v0.5.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.5.0) | 0.8.0 | 1.8.0 | 1.16.0 | Publicada |
 | It6 | CU18, CU19 | [v0.6.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.6.0) | 0.10.0 | 1.10.0 | 1.18.0 | Publicada |
-| It7 | CU16, CU11, CU21 | v0.7.0 | 0.12.0-SNAPSHOT | 1.12.0-SNAPSHOT | 1.20.0-SNAPSHOT | Implementación integrada; publicación pendiente |
-| It8 | Transición y entrega final | v1.0.0 | Pendiente | Pendiente | Pendiente | En proceso de cierre |
+| It7 | CU16, CU11, CU21 | [v0.7.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v0.7.0) | 0.13.0 | 1.13.0 | 1.21.0 | Publicada el 14/12/2026 |
+| It8 | Transición y entrega final | [v1.0.0](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.0) | 0.14.0 | 1.14.0 | 1.22.0 | Publicada el 14/12/2026 |
 
-Las versiones SNAPSHOT de It7 corresponden al estado de desarrollo y no constituyen todavía una release publicada.
+La información de las releases corresponde a las versiones definitivas sin `-SNAPSHOT`; en `develop`, tras el retorno de las releases, se mantiene el estado `SNAPSHOT`.
 
 El histórico completo puede consultarse en [Releases](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases) y en la página de [Planificación](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/wiki/Planificaci%C3%B3n).
 
@@ -335,7 +335,6 @@ Las principales limitaciones identificadas son:
 - Soporte DICOM limitado al subconjunto documentado en CU09.
 - Necesidad de verificar de forma transversal todos los controles de autorización, auditoría y seguridad clínica.
 - Consolidación final de los modelos UML y sus correspondientes mockups.
-- Publicación pendiente de las releases v0.7.0 y v1.0.0.
 
 Estas limitaciones se documentan expresamente para diferenciar el alcance académico implementado de los requisitos que serían necesarios para un sistema hospitalario real en producción.
 
