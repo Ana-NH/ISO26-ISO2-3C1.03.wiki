@@ -199,3 +199,25 @@
 - Cerrar la issue de *release* [#150](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/150) y mover su tarjeta a **Done** en el tablero Kanban.
 - Actualizar las páginas de `Planificación`, `Requisitos y casos de uso`, `Informes de pruebas` y `Calidad` de la Wiki con las métricas y enlaces de `v0.5.0`.
 - Iniciar el desarrollo de los casos de uso de la **Iteración 6** (`CU18`, `CU19`, `CU16`) partiendo de `develop` (`0.6.0-SNAPSHOT`) y completar los flecos pendientes antes de la entrega final del 15/12/2026 (autoevaluaciones individuales, informe individual de `CU02`, diagramas generales de casos de uso y consolidación del seguimiento de horas).
+
+## Acta 11 - 15/12/2026 (Cierre del proyecto, hotfix `v1.0.1` y entrega final)
+**Asistentes:** Todo el equipo del grupo 3C1.03.
+**Modalidad:** Coordinación en línea a través del chat del grupo (14/12 y 15/12/2026).
+
+### Orden del día:
+1. Revisión de la entrega frente al enunciado y a los correos de los profesores.
+2. Ausencia de un lanzador único en la release `v1.0.0` ([issue #106](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/issues/106)).
+3. Actualización final de la Wiki, autoevaluaciones y repositorios de testing.
+
+### Decisiones tomadas (enlazadas a `DECISIONS.md`):
+- Se publica la release final [`v1.0.0`](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.0) el 14/12/2026 ([PR #196](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/196)) y se retorna a `develop` en `1.1.0-SNAPSHOT` ([PR #197](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/197)).
+- Al revisar la entrega se detecta que la `v1.0.0` no se puede ejecutar como aplicación completa. Se decide corregirlo con un **hotfix** desde `main` en lugar de retrasar la entrega, fijando una hora límite: si el lanzador no funcionaba, se entregaría la `v1.0.0` con la limitación documentada.
+- Se aprueba la decisión **D-0015**: nuevo módulo `aplicacion` con lanzador y JAR ejecutable. Se integra en `main` con el [PR #202](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/202), se publica la release [v1.0.1](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/releases/tag/v1.0.1) con el JAR adjunto y se retorna a `develop` con el [PR #203](https://github.com/Ana-NH/ISO26-ISO2-3C1.03/pull/203).
+- Se completan los modelos de análisis BCE y de secuencias pendientes (PR #191, #192, #198 y #201) y la autoevaluación del grupo con el diario del proyecto.
+
+### Compromisos y tareas (Issues asociados):
+- Probar manualmente el JAR con las cuatro cuentas de demostración y registrar el resultado en Informes de pruebas.
+- Actualizar Planificación, Plan de Gestión de la Configuración, Plan de Gestión de la Calidad, Arquitectura, Mantenimiento, Manual, Entrega final y Home con la `v1.0.1`.
+- Publicar `v1.0.1` en los repositorios de testing P1, P2 y P3 tras integrar las pruebas JUnit en la rama `hotfix`.
+- La coordinadora envía al profesor de prácticas el correo de entrega con los componentes, sus usuarios de GitHub y los enlaces a los cuatro repositorios.
+
